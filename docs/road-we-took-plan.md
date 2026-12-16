@@ -13,6 +13,8 @@ pinned: true
 
 The workspace pairs with `rusty-tales` at `be8c414162ea5f60af01c9117ed0a8bb69667fff` (see `tales.json`).
 
+**Current state (2026-12-15):** the workspace and modules are scaffolded; the P0 Hearthwood art proof is generated and wired as the One Clearing tileset; the static preview passes a golden transcript. The five upstream gaps are filed as Den tasks **#11790–#11794** (see [feedback.md](feedback.md)). The distinctive M1 mechanics wait on the first upstream primitives.
+
 Three outcomes, in order:
 
 1. **Capability proof.** Every load-bearing Road Not Taken mechanic is expressible in Rusty Tales through data and bounded scripts, with any missing generic primitives promoted upstream rather than hidden in campaign code.
@@ -78,15 +80,15 @@ Surveyed against `be8c4141`. The world, campaign, UI, art, and meta layers are l
 
 The five candidate upstream tasks are therefore:
 
-**A. Grid board occupants: move, carry, throw, collide, persist, render.** Add ruleset-agnostic, turn-based object occupancy alongside party/actors; operations for create/destroy/move and pick-up/carry/throw with path collision, landing, and multi-cell footprints; queryable object position/tags/state; saved consistently; drawn with figures. *Acceptance signal:* a seeded 10×8 fixture picks all adjacent liftable objects, carries two steps with an energy charge, throws a piece until blocked, and reloads identically.
+**A. Grid board occupants: move, carry, throw, collide, persist, render** (Den **#11790**). Add ruleset-agnostic, turn-based object occupancy alongside party/actors; operations for create/destroy/move and pick-up/carry/throw with path collision, landing, and multi-cell footprints; queryable object position/tags/state; saved consistently; drawn with figures. *Acceptance signal:* a seeded 10×8 fixture picks all adjacent liftable objects, carries two steps with an energy charge, throws a piece until blocked, and reloads identically.
 
-**B. Group predicates, object-group recipes, and group-gated passability.** A reusable connected-group query (tag/type, minimum size, non-touching and multi-cell rules), atomic group transform/consume (catalysts preserved, priority ordered), and guards usable from doors/exits/tiles. *Acceptance signal:* three connected tagged pieces open a gate and separating them closes it; a declared group recipe merges and a partial group refuses atomically; save/load preserves the result.
+**B. Group predicates, object-group recipes, and group-gated passability** (Den **#11792**). A reusable connected-group query (tag/type, minimum size, non-touching and multi-cell rules), atomic group transform/consume (catalysts preserved, priority ordered), and guards usable from doors/exits/tiles. *Acceptance signal:* three connected tagged pieces open a gate and separating them closes it; a declared group recipe merges and a partial group refuses atomically; save/load preserves the result.
 
-**C. Per-action exploration turn clock and hook.** A persisted action-turn counter with an event/hook after each successful player action (move, pickup, throw, use, interact, custom command) and an explicit `pass`; `each_turn` conditions/items and turn-readable expressions. *Acceptance signal:* each of those actions fires exactly one turn event; actors step once per turn; look/status/refusals do not tick; save resumes on the same turn.
+**C. Per-action exploration turn clock and hook** (Den **#11791**). A persisted action-turn counter with an event/hook after each successful player action (move, pickup, throw, use, interact, custom command) and an explicit `pass`; `each_turn` conditions/items and turn-readable expressions. *Acceptance signal:* each of those actions fires exactly one turn event; actors step once per turn; look/status/refusals do not tick; save resumes on the same turn.
 
-**D. Turn-based exploration actor behaviors.** An optional per-actor behavior state machine evaluated each turn, with guards over actor memory, nearby object tags/groups and party distance, and generic actions (move, consume/transform, push, teleport, follow/escort), plus a module hook for special choices. *Acceptance signal:* a critter consumes a tagged piece, poops a product after N turns, a pusher moves the party respecting occupancy, and a save mid-cycle resumes.
+**D. Turn-based exploration actor behaviors** (Den **#11793**). An optional per-actor behavior state machine evaluated each turn, with guards over actor memory, nearby object tags/groups and party distance, and generic actions (move, consume/transform, push, teleport, follow/escort), plus a module hook for special choices. *Acceptance signal:* a critter consumes a tagged piece, poops a product after N turns, a pusher moves the party respecting occupancy, and a save mid-cycle resumes.
 
-**E. Seeded object placement, budgets, and lock/key world generation.** Generator support for object/actor/floor-item pools with count/budget expressions and checks/placement that put each lock's required key group on a reachable side before the lock, optionally over a multi-room graph. *Acceptance signal:* seeds produce worlds within budget with every locked door's key reachable; over-budget generation fails and retries; runtime-generated rooms include objects; `tales gen sample` stays deterministic.
+**E. Seeded object placement, budgets, and lock/key world generation** (Den **#11794**). Generator support for object/actor/floor-item pools with count/budget expressions and checks/placement that put each lock's required key group on a reachable side before the lock, optionally over a multi-room graph. *Acceptance signal:* seeds produce worlds within budget with every locked door's key reachable; over-budget generation fails and retries; runtime-generated rooms include objects; `tales gen sample` stays deterministic.
 
 **Order:** A + B + C unlock the first playable slice; D + E unlock the full-year campaign. File each in Den project `rusty-tales` (`rusty-goldbox`) when a spike confirms the blocker, with a ruleset-agnostic fixture and no Road Not Taken names. Do not ship A–E as large bounded-TS workarounds. Small cover-only glue (year summaries, HUD strings, hand-authored room selection) stays in `road-cover` TS and names the gap it works around if any.
 
@@ -128,8 +130,7 @@ The cover's original look is **Hearthwood Storybook**: a warm, sun-dappled woodl
 
 ## 9. Immediate next steps
 
-1. File task cards A–E in Den project `rusty-tales` as they are confirmed; track their landed commits and re-pin `tales.json`.
-2. Prototype the M1 room definition + test scripts (data-first) and render the P0 art style board.
-3. Create `modules/road-rules`, `modules/road-art`, `modules/road-cover` with manifests, `.rusty-exclude`, and `authoring.modules`.
-4. Add `asset-studio.json`, style profile, and the first concept/tile proof.
-5. Keep `local/` out of every diff.
+1. Track A–E landing commits in [feedback.md](feedback.md) and re-pin `tales.json` as each lands. A, B, and C are the M1 blockers.
+2. Write the M1 proof scripts against the landed primitives (grab-all/carry/throw, group recipe and gate, rescue, per-action turn); keep the current static clearing smoke test green meanwhile.
+3. Split the P0 figure atlas into per-character `directional_stills` sheets, add individual prop assets, and wire props, character figures and the HUD into `road-cover` as the board primitives permit.
+4. Add the first bounded campaign script only for cover glue (year/summary/HUD), naming any gap it works around.

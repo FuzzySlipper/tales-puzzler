@@ -1,0 +1,109 @@
+{
+  "schema": "asset-studio/1",
+  "project": "tales-puzzler",
+  "title": "Road We Took — Hearthwood Storybook",
+  "projectManagement": {
+    "meta": {
+      "description": "Road We Took: a faithful mechanical cover of Road Not Taken performed in an original Hearthwood Storybook voice. Three modules (rules, art, campaign), deterministic Python/Pillow art and Audio, reviewed through Asset Studio.",
+      "status": "active",
+      "tags": ["rusty-tales", "road-not-taken-cover", "pixel-art", "hearthwood-storybook", "public-demo"]
+    },
+    "docs": {
+      "enabled": true,
+      "roots": ["docs"],
+      "includeRootMarkdown": true,
+      "writable": true
+    },
+    "tasks": {
+      "enabled": true,
+      "defaultReviewStatus": true
+    },
+    "crew": {
+      "enabled": false,
+      "scope": "tales-puzzler",
+      "sender": "tales-puzzler.studio",
+      "defaultPolicy": "next_turn"
+    }
+  },
+  "mounts": {
+    "runtime": { "path": "modules/road-art" },
+    "source": { "path": "modules/road-art/source" },
+    "rules": { "path": "modules/road-rules", "readonly": true },
+    "campaign": { "path": "modules/road-cover", "readonly": true }
+  },
+  "stores": {
+    "sqlite": ".asset-studio/studio.sqlite3",
+    "conceptImages": ".asset-studio/concept-images"
+  },
+  "style": "modules/road-art/source/style.json",
+  "pipelines": {
+    "workspace": "modules/road-art/source/generated"
+  },
+  "feed": {
+    "url": "http://192.168.1.10:8960/feed"
+  },
+  "imggen": {
+    "dir": "modules/road-art/source/imggen",
+    "examplesDir": ".asset-studio/imggen-examples",
+    "hosts": [
+      {
+        "id": "den-nimo",
+        "label": "den-nimo (Strix Halo ROCm)",
+        "url": "http://192.168.1.23:8188",
+        "role": "both"
+      },
+      {
+        "id": "den-m5",
+        "label": "den-m5 (Strix Halo ROCm)",
+        "url": "http://192.168.1.24:8188",
+        "role": "both"
+      },
+      {
+        "id": "gpu-lab",
+        "label": "gpu-lab (RTX 5090)",
+        "url": "http://192.168.1.20:8188",
+        "role": "inference"
+      }
+    ]
+  },
+  "catalog": {
+    "enforceFullCoverage": false,
+    "ignore": [
+      ".asset-studio",
+      ".tales",
+      ".runtime",
+      "exports",
+      "local",
+      "modules/road-art/source/concepts/drafts",
+      "modules/road-art/source/generated/drafts",
+      "modules/road-art/source/imggen/runs",
+      "modules/road-art/scripts/out"
+    ],
+    "categories": [
+      { "id": "tiles", "label": "Hearthwood Tiles (P0)", "runtime": "modules/road-art/tiles" },
+      { "id": "props", "label": "Hearthwood Props (P0)", "runtime": "modules/road-art/objects" },
+      { "id": "figures", "label": "Hearthwood Figures (P0)", "runtime": "modules/road-art/sprites" },
+      { "id": "proofs", "label": "Generated P0 Proof Boards", "runtime": "modules/road-art/source/generated", "extensions": [".png"] },
+      { "id": "rules", "label": "Ruleset (road-rules)", "runtime": "modules/road-rules", "extensions": [".json", ".ts"] },
+      { "id": "campaign", "label": "Campaign (road-cover)", "runtime": "modules/road-cover", "extensions": [".json", ".ts"] }
+    ]
+  },
+  "services": {
+    "tales-workbench": {
+      "label": "Rusty Tales Workbench (road-cover)",
+      "command": [
+        "dotnet", "run", "--no-build",
+        "--project", "../rusty-tales/src/RustyTales.Cli", "--",
+        "workbench", "modules/road-cover",
+        "--no-open",
+        "--modules", "modules",
+        "--modules", "../rusty-tales/modules",
+        "--game-project", "../rusty-tales/src/RustyTales.Game/RustyTales.Game.csproj",
+        "--host", "127.0.0.1",
+        "--port", "{port}"
+      ],
+      "healthPath": "/api/modules",
+      "restartNote": "Restarting reloads module JSON/TS definitions and resets any active playtest stream."
+    }
+  }
+}

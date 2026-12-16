@@ -1,0 +1,62 @@
+{
+  "format": 1,
+  "id": "hearthwood-storybook",
+  "title": "Hearthwood Storybook (Warm Woodland Pixel Fable)",
+  "sampling": "nearest",
+  "description": "Original Hearthwood Storybook look for Road We Took: a sun-dappled woodland commons of mossy greens, honey light, berry reds, plum shadows, round storybook shapes and warm lantern-lit cottages. Warm illustrated fable rather than grim survival; readable as a turn-based board at 32 px.",
+  "texel_density": {
+    "tile_px": 32,
+    "figure_px": 48,
+    "icon_px": 32
+  },
+  "pixelation": {
+    "pixel_art": true,
+    "dither": "ordered",
+    "outline": "dark-ink",
+    "snap_fx_texels": true
+  },
+  "palette": {
+    "colors": {
+      "ink": "#3B2A2A",
+      "plum": "#4B3A52",
+      "moss_deep": "#355C46",
+      "moss": "#6E9B66",
+      "meadow": "#A9C97E",
+      "cream": "#F6E5B4",
+      "ochre": "#D9A45B",
+      "terracotta": "#C96F4A",
+      "berry": "#D6585C",
+      "honey": "#F2B84B",
+      "teal": "#7EC8C4",
+      "stone": "#8B98A6",
+      "parchment": "#F3E2C0"
+    },
+    "ramps": {
+      "foliage": ["#355C46", "#6E9B66", "#A9C97E", "#F6E5B4"],
+      "wood": ["#3B2A2A", "#C96F4A", "#D9A45B", "#F6E5B4"],
+      "lock_glow": ["#7EC8C4", "#A9C97E", "#F2B84B", "#F6E5B4"],
+      "water": ["#355C46", "#8B98A6", "#7EC8C4", "#F6E5B4"]
+    }
+  },
+  "lighting": {
+    "mood": "sun-dappled woodland commons",
+    "temperature": "warm",
+    "ambient_range": [0.4, 0.95],
+    "bloom": {
+      "enabled": false
+    }
+  },
+  "generation": {
+    "size": 512,
+    "prefix": "Hearthwood Storybook, warm sun-dappled woodland fable, round storybook shapes, hand-inked pixel art, 13-color warm palette of ink brown, plum, moss green, meadow, cream, ochre, terracotta, berry red, honey, teal, stone and parchment, 1px dark-ink outline, flat hard-edged colour, 3/4 overhead game-board readability, original design",
+    "negative": "no pure black, no pure white, no anti-aliasing, no soft gradients, no photorealism, no grimdark or frostbitten survival tone, no text, no logos, no user interface copied from another game, no Road Not Taken assets, no existing characters"
+  },
+  "notes": [
+    "Runtime P0 art is authored at native resolution (32x32 tiles and props, 32x48 figure frames) and displayed at integer 2x; never resample with smoothing.",
+    "Palette is locked to the thirteen colours in palette.colors; make lighter/darker steps by choosing another palette stop or an explicit ordered dither, never by adding a new colour.",
+    "One-pixel dark-ink outline on figures, props and raised terrain; flat ground tiles stay seamless and keep their ink accents inside the motif.",
+    "Figures use a bottom-centre anchor [16, 47], four directions (south, east, north, west) and two states (idle, step); west frames mirror east.",
+    "Silhouette and role must read at 32 px before detail: meadow/forest/path/stream/hedge/gate/bridge/step each read differently, and props stay mechanically distinct.",
+    "No Road Not Taken pixels, names, logos, lettering or interface layouts; every design here is original Hearthwood material."
+  ]
+}

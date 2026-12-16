@@ -1,0 +1,27 @@
+{
+  "type": "area",
+  "id": "clearing",
+  "name": "One Clearing",
+  "view": "overhead",
+  "tilemap": {
+    "tileset": "hearthwood_clearing",
+    "layers": [
+      [
+        "###g######",
+        "#f.......#",
+        "#f..ff...#",
+        "#...ff.p.#",
+        "#.w....p.#",
+        "#.w..pp..#",
+        "#....p...#",
+        "##########"
+      ]
+    ]
+  },
+  "entries": {
+    "start": {
+      "at": [4, 6],
+      "facing": "north"
+    }
+  }
+}

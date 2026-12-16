@@ -1,0 +1,28 @@
+{
+  "type": "campaign",
+  "id": "road_we_took",
+  "name": "Road We Took",
+  "start": {
+    "area": "clearing",
+    "entry": "start"
+  },
+  "party": {
+    "min": 1,
+    "max": 1
+  },
+  "starting_party": [
+    "wayfinder_start"
+  ],
+  "clock": {
+    "mode": "turn"
+  },
+  "codex": [
+    {
+      "id": "first_clearing",
+      "category": "Almanac",
+      "title": "The First Clearing",
+      "text": "The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.",
+      "done": "false"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "type": "attribute",
+    "id": "strength",
+    "name": "Strength",
+    "min": 1,
+    "max": 30,
+    "default": 10
+  },
+  {
+    "type": "track",
+    "id": "wanderlight",
+    "name": "Wanderlight",
+    "min": "0",
+    "start": "60",
+    "max": "60"
+  },
+  {
+    "type": "class",
+    "id": "wayfinder",
+    "name": "Wayfinder",
+    "prime_requisites": ["strength"],
+    "levels": [
+      { "xp": 0 }
+    ]
+  },
+  {
+    "type": "race",
+    "id": "hearthfolk",
+    "name": "Hearthfolk",
+    "classes": ["wayfinder"],
+    "tags": ["living"]
+  },
+  {
+    "type": "character-creation",
+    "id": "wayfinder_creation",
+    "name": "Wayfinder",
+    "default": true,
+    "attributes": ["strength"],
+    "method": "roll",
+    "attribute_roll": "10",
+    "assignment": "in-order"
+  }
+]

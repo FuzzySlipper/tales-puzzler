@@ -1,0 +1,23 @@
+{
+  "type": "npc",
+  "id": "wayfinder_start",
+  "character": {
+    "name": "Wayfinder",
+    "race": "road-rules:hearthfolk",
+    "creation": "road-rules:wayfinder_creation",
+    "levels": [
+      { "class": "road-rules:wayfinder", "gain": 0 }
+    ],
+    "experience": 0,
+    "attributes": {
+      "strength": 10
+    },
+    "tracks": {
+      "wanderlight": { "current": 60, "max": 60 }
+    },
+    "balances": {},
+    "equipment": [],
+    "pack": [],
+    "conditions": []
+  }
+}

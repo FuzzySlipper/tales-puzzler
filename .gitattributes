@@ -1,0 +1,2 @@
+# Generated play transcripts preserve spaces in ASCII maps; don't fail whitespace checks on them.
+tests/golden/*.txt -whitespace

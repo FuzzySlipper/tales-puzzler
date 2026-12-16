@@ -3,6 +3,15 @@
     "modules",
     "../rusty-tales/modules"
   ],
+  "authoring": {
+    "modules": [
+      "modules/road-rules",
+      "modules/road-art",
+      "modules/road-cover"
+    ],
+    "staging": ".tales/staged",
+    "exports": "exports"
+  },
   "tales": {
     "repository": "git@github.com:FuzzySlipper/rusty-tales.git",
     "commit": "be8c414162ea5f60af01c9117ed0a8bb69667fff"

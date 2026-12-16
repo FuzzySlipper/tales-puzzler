@@ -32,18 +32,18 @@ Read [README.md](README.md) and [the adaptation plan](docs/road-we-took-plan.md)
 - Prefer JSON and expressions; only add TS for campaign state and actions the data layer cannot express.
 - Every accepted behavior gets a deterministic seeded `tales play` transcript. Generation changes get property tests over many seeds (reachable rooms, reachable keys before locks, budgets).
 - Keep `modules/*/scripts/out/`, `.tales/`, `.runtime/`, `.asset-studio/`, `exports/`, and `*.rpak` out of git.
-- When the modules are created, add all three to `tales.json` under `authoring.modules` with staging `.tales/staged` and exports `exports`.
+- The three modules are already listed in `tales.json` under `authoring.modules` with staging `.tales/staged` and exports `exports`.
 
 ## Art and Asset Studio
 
 - Follow [docs/art-direction.md](docs/art-direction.md); update the style profile before a new batch.
 - Runtime art/audio lives under `modules/road-art/` and is tracked. `source/` holds generators, style, and workflows; heavy runs and drafts stay ignored.
 - Review batches through Asset Studio / the art-proof tools and record accepted asset families in [PROVENANCE.md](PROVENANCE.md). Do not accept copied or un-reviewed assets.
-- `asset-studio.json` arrives with `road-art`; do not invent a manifest for directories that do not exist yet.
+- `asset-studio.json` is present and points at the current `road-art`, `road-rules`, and `road-cover` paths; extend its catalog as new asset families land.
 
 ## Validation and git
 
-Once modules exist:
+From the repo root:
 
 ```bash
 node tales.mjs tales module validate modules/road-rules
@@ -51,7 +51,7 @@ node tales.mjs tales module validate modules/road-art
 node tales.mjs tales module validate modules/road-cover
 node tales.mjs tales workspace build .
 node tales.mjs tales module graph modules/road-cover --modules modules --json
-bash scripts/check.sh   # once the check runner lands
+bash scripts/check.sh
 ```
 
 This is a public solo repository (`FuzzySlipper/tales-puzzler`). Work directly on `main`; commit and push completed work once relevant checks pass. Before every commit, confirm `local/` is ignored and no reference extracts are staged.

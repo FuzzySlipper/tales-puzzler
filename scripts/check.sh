@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+# Validate the three modules, build the workspace, and run the seeded golden transcripts.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+if [[ -n "${TALES_CLI:-}" ]]; then
+  read -r -a CLI <<<"$TALES_CLI"
+elif [[ -d ../rusty-tales ]]; then
+  CLI=(dotnet run --no-build --project ../rusty-tales/src/RustyTales.Cli --)
+else
+  CLI=(node tales.mjs tales)
+fi
+
+echo "== module validate =="
+for module in road-rules road-art road-cover; do
+  "${CLI[@]}" module validate "modules/$module" --modules modules >/dev/null
+  echo "$module validates"
+done
+
+echo "== workspace build =="
+"${CLI[@]}" workspace build . >/dev/null
+echo "workspace builds"
+
+echo "== seeded play transcripts =="
+python3 tests/run_tests.py

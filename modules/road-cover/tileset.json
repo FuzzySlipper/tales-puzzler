@@ -1,0 +1,45 @@
+{
+  "type": "tileset",
+  "id": "hearthwood_clearing",
+  "name": "Hearthwood Clearing",
+  "sheet": "road-art:road_tiles_p0",
+  "tiles": {
+    ".": {
+      "name": "Meadow",
+      "variants": [0, 1, 12, 13],
+      "passable": true,
+      "color": "#A9C97E"
+    },
+    "f": {
+      "name": "Forest Floor",
+      "variants": [2, 3],
+      "passable": true,
+      "color": "#6E9B66"
+    },
+    "p": {
+      "name": "Dirt Path",
+      "variants": [4, 5],
+      "passable": true,
+      "color": "#D9A45B"
+    },
+    "w": {
+      "name": "Stream",
+      "variants": [6, 7],
+      "passable": false,
+      "color": "#7EC8C4"
+    },
+    "#": {
+      "name": "Hedge",
+      "variants": [8, 9],
+      "passable": false,
+      "blocks_sight": true,
+      "color": "#355C46"
+    },
+    "g": {
+      "name": "Old Gate",
+      "tile": 11,
+      "passable": true,
+      "color": "#F2B84B"
+    }
+  }
+}
