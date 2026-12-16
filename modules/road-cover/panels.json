@@ -1,0 +1,98 @@
+[
+  {
+    "type": "panel",
+    "id": "wayfinder_board_hud",
+    "title": "Road We Took",
+    "source": "scripts",
+    "placement": "hud",
+    "dock": "center_hud",
+    "body": [
+      {
+        "kind": "section",
+        "layout": "row",
+        "body": [
+          {
+            "kind": "text",
+            "style": "note",
+            "text": "Year {$scripts.road-cover.ui_year}"
+          },
+          {
+            "kind": "text",
+            "style": "note",
+            "text": "{$scripts.road-cover.ui_weather}"
+          },
+          {
+            "kind": "text",
+            "style": "note",
+            "text": "{$scripts.road-cover.ui_terrain}"
+          },
+          {
+            "kind": "text",
+            "style": "note",
+            "text": "Reunited {$scripts.road-cover.ui_reunited}"
+          },
+          {
+            "kind": "text",
+            "style": "note",
+            "text": "Planted {$scripts.road-cover.ui_planted}"
+          },
+          {
+            "kind": "text",
+            "style": "note",
+            "text": "Bonds {$scripts.road-cover.ui_bonds}"
+          },
+          {
+            "kind": "text",
+            "style": "note",
+            "text": "Charms {$scripts.road-cover.ui_charms}"
+          },
+          {
+            "kind": "text",
+            "style": "note",
+            "text": "Trophies {$scripts.road-cover.ui_trophies}"
+          },
+          {
+            "kind": "text",
+            "style": "note",
+            "text": "Falls {$scripts.road-cover.ui_falls}"
+          }
+        ]
+      },
+      {
+        "kind": "actions",
+        "actions": [
+          {
+            "label": "Lift",
+            "command": "lift",
+            "tip": "Lift every adjacent liftable piece"
+          },
+          {
+            "label": "Fling",
+            "command": "fling",
+            "tip": "Fling everything you carry on its pickup side"
+          },
+          {
+            "label": "Survey",
+            "command": "survey",
+            "tip": "Survey this area"
+          },
+          {
+            "label": "Friends",
+            "command": "friends",
+            "tip": "Read neighbour bonds and friendships"
+          },
+          {
+            "label": "Charms",
+            "command": "charms",
+            "tip": "Read the charm collection"
+          },
+          {
+            "label": "Trophies",
+            "command": "trophies",
+            "tip": "Read the trophy collection and bans"
+          }
+        ]
+      }
+    ]
+  }
+]

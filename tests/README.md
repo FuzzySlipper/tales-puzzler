@@ -42,4 +42,6 @@ Scripts ending in `-refusal` intentionally contain a refused command and are run
 
 `tests/provenance_check.py` audits tracked files for `local/` reference material and forbidden reference-shaped names, and verifies that every runtime art/audio file is declared in `modules/road-art/assets.json`. It does not require the local reference corpus.
 
+`tests/ui_check.py` checks the board UI customization: the `hearthwood_board` skin hides controls, hotbar and portraits while keeping the board-cutout widescreen layout; the campaign uses it; only Turns stays on the status strip; and the `wayfinder_board_hud` center panel exposes the Lift, Fling, Survey, Friends, Charms and Trophies actions.
+
 M2's content is in and the suite above passes. `enter_forest` is generator-backed again; Rusty Tales **#11802** (scripts and hooks preserved when a runtime area is added) is pinned at `5ca46115`. `year-end` advances the year and per-year forest instance, restores Wanderlight, pays Hearth Marks and requires a made piece rather than a reunion; the M3 task/milestone tracker lives in Asset Studio. The 8-seed generator check now also verifies each generated Deep Forest has a reachable shrine checkpoint entry. Den **#11808** tracks an each-step respawn overwrite; the campaign's `turn.after` workaround is documented in [feedback.md](../docs/feedback.md).

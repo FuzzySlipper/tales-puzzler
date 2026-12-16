@@ -110,6 +110,7 @@ seed 1
   charm is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":1}.
   charms_owned is now 1.
+  road-cover: ui_charms is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:charm","value":1}.
   charm is now 1.
   road-cover: charm_granted is now 1.
@@ -538,6 +539,7 @@ seed 1
   Wayfinder loses 1 wanderlight (0 left).
   road-cover: {"op":"set_variable","variable":"road-cover:failures","value":1}.
   failures is now 1.
+  road-cover: ui_falls is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:pending_restore","value":1}.
   pending_restore is now 1.
   The last warmed shrine pulls you back from the dark.

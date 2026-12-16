@@ -110,6 +110,7 @@ seed 1
   charm is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":1}.
   charms_owned is now 1.
+  road-cover: ui_charms is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:charm","value":1}.
   charm is now 1.
   road-cover: charm_granted is now 1.
@@ -211,6 +212,7 @@ seed 1
   road-cover: {"op":"destroy_object","id":"lost_folk_3"}.
   Removed lost_folk_3 (lost_folk) from [3, 5].
   road-cover: reunited is now 1.
+  road-cover: ui_reunited is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:reunited","value":1}.
   reunited is now 1.
   The lost neighbour is safely home. Reunited: 1.
@@ -278,6 +280,9 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
+  road-cover: ui_year is now 2.
+  road-cover: ui_terrain is now Hearthwood.
+  road-cover: ui_reunited is now 0.
   The year turns. Year 2 opens in Hearthwood Village. The Deep Forest turns to Hearthwood.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":25}.
   turns is now 25.
@@ -349,6 +354,9 @@ seed 1
   charms_owned is now 3.
   road-cover: {"op":"set_variable","variable":"road-cover:trophies_owned","value":3}.
   trophies_owned is now 3.
+  road-cover: ui_bonds is now 2.
+  road-cover: ui_charms is now 3.
+  road-cover: ui_trophies is now 3.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":32}.
   turns is now 32.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -502,6 +510,8 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
+  road-cover: ui_year is now 3.
+  road-cover: ui_terrain is now Amberfall.
   The year turns. Year 3 opens in Hearthwood Village. The Deep Forest turns to Amberfall.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":49}.
   turns is now 49.
@@ -573,6 +583,9 @@ seed 1
   charms_owned is now 5.
   road-cover: {"op":"set_variable","variable":"road-cover:trophies_owned","value":5}.
   trophies_owned is now 5.
+  road-cover: ui_bonds is now 4.
+  road-cover: ui_charms is now 5.
+  road-cover: ui_trophies is now 5.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":56}.
   turns is now 56.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.

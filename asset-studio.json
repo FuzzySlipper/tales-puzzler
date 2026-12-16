@@ -86,6 +86,7 @@
       { "id": "ui", "label": "Hearthwood Interface (P0/P1)", "runtime": "modules/road-art/ui" },
       { "id": "audio", "label": "Hearthwood Audio (P4)", "runtime": "modules/road-art/audio", "extensions": [".wav"] },
       { "id": "proofs", "label": "Generated Proof Boards (P0/P1/P2/P3/P4)", "runtime": "modules/road-art/source/generated", "extensions": [".png"] },
+      { "id": "live", "label": "Live-play Screenshots (UI polish)", "runtime": "modules/road-art/source/live", "extensions": [".png"] },
       { "id": "rules", "label": "Ruleset (road-rules)", "runtime": "modules/road-rules", "extensions": [".json", ".ts"] },
       { "id": "campaign", "label": "Campaign (road-cover)", "runtime": "modules/road-cover", "extensions": [".json", ".ts"] }
     ]

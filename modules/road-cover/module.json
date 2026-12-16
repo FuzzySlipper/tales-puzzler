@@ -15,7 +15,9 @@
     }
   ],
   "scripts": {
-    "files": ["scripts/clearing.ts"],
+    "files": [
+      "scripts/clearing.ts"
+    ],
     "state": {
       "planted": 0,
       "reunited": 0,
@@ -23,7 +25,16 @@
       "berry_baskets": 0,
       "charm_granted": 0,
       "career_reunited": 0,
-      "career_made": 0
+      "career_made": 0,
+      "ui_year": 1,
+      "ui_weather": "Cold Snap",
+      "ui_terrain": "Hearthwood",
+      "ui_reunited": 0,
+      "ui_planted": 0,
+      "ui_bonds": 0,
+      "ui_charms": 0,
+      "ui_trophies": 1,
+      "ui_falls": 0
     }
   },
   "provenance": "Original Road Not Taken-inspired cover campaign by FuzzySlipper. No original game text, maps, art or audio shipped. MIT."

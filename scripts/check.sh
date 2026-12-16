@@ -35,3 +35,6 @@ python3 tests/terrain_check.py
 
 echo "== provenance audit =="
 python3 tests/provenance_check.py
+
+echo "== bespoke board UI =="
+python3 tests/ui_check.py

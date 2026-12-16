@@ -247,6 +247,19 @@ function grantBondRewards(npc: Neighbour, from: number, to: number): void {
     if (gainedTrophies > 0) {
         op({ op: "set_variable", variable: "road-cover:trophies_owned", value: beforeTrophies + gainedTrophies });
     }
+    const bondsNow = Number(expr("campaign.var.bond_marlow"))
+        + Number(expr("campaign.var.bond_tansy"))
+        + Number(expr("campaign.var.bond_bram"))
+        + Number(expr("campaign.var.bond_elowen"))
+        + Number(expr("campaign.var.bond_rowan"))
+        + Number(expr("campaign.var.bond_juniper"));
+    set("ui_bonds", bondsNow + (to - from));
+    if (gainedCharms > 0) {
+        set("ui_charms", beforeCharms + gainedCharms);
+    }
+    if (gainedTrophies > 0) {
+        set("ui_trophies", beforeTrophies + gainedTrophies);
+    }
 }
 
 function banTargets(): string[] {
@@ -505,6 +518,10 @@ command("year-end", (_words, state) => {
         variable: "road-cover:planted",
         value: 0
     });
+    set("ui_year", year + 1);
+    set("ui_terrain", nextTerrain);
+    if (state.reunited > 0) set("ui_reunited", 0);
+    if (state.planted > 0) set("ui_planted", 0);
     say("The year turns. Year " + String(year + 1) + " opens in Hearthwood Village. The Deep Forest turns to " + nextTerrain + ".");
     return;
 });
@@ -555,6 +572,7 @@ command("shrine", (_words, state) => {
         if (gained) {
             const count = Number(expr("campaign.var.charms_owned")) + 1;
             op({ op: "set_variable", variable: "road-cover:charms_owned", value: count });
+            set("ui_charms", count);
         }
         op({
             op: "set_variable",
@@ -943,6 +961,7 @@ hook("party.defeat", (event, _state) => {
     const checkpointEntry = String(expr("campaign.var.checkpoint_entry"));
     const failures = Number(expr("campaign.var.failures")) + 1;
     op({ op: "set_variable", variable: "road-cover:failures", value: failures });
+    set("ui_falls", failures);
     let paid = false;
     const marks = slice("balances").totals["hearth_mark"] ?? 0;
     if (marks > 0) {
@@ -1045,6 +1064,7 @@ on("turn.after", (event, state) => {
         op({ op: "destroy_object", id: person.id });
         const next = state.reunited + 1;
         set("reunited", next);
+        set("ui_reunited", next);
         op({ op: "set_variable", variable: "road-cover:reunited", value: next });
         say("The lost neighbour is safely home. Reunited: " + String(next) + ".");
         const otherCarried = b.attached.some((a) => a.id !== person.id);
@@ -1084,6 +1104,7 @@ on("turn.after", (event, state) => {
             sprite: "road-art:prop_sapling"
         });
         set("planted", next);
+        set("ui_planted", next);
         op({ op: "set_variable", variable: "road-cover:planted", value: next });
         say("Three acorns take root and become a sapling.");
     }

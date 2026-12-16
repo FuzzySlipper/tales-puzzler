@@ -64,9 +64,11 @@ The generator is checked across eight seeds for rooms, budgets, pre-lock keys, r
 
 **M3.6.1–M3.6.2 — certification and publication** are in:
 
-- **Gate set:** [m3-certification.md](docs/m3-certification.md) records the accepted results: module validation/build, 19/19 goldens, full-career determinism (byte-identical, SHA-256 `f7899264…`), save/load, 8-seed forest check, terrain/audio check, all three module packs, and provenance audit.
+- **Gate set:** [m3-certification.md](docs/m3-certification.md) records the accepted results: module validation/build, 19/19 goldens, full-career determinism (byte-identical, SHA-256 `9da1799b…`), save/load, 8-seed forest check, terrain/audio check, all three module packs, and provenance audit.
 - **Provenance:** `tests/provenance_check.py` now runs in `scripts/check.sh`; Asset Studio catalog reports 0 unprovenanced records and 0 dangling provenance paths, 47 runtime assets declared and 7 proof boards.
 - **Publication:** the P2/P3/P4 proof boards and the generated 29-class parity board were posted to the [Workbench feed](http://192.168.1.10:8960/feed/feed-20261216161222618-f53c494d); the matrix and certification report are visible in Asset Studio project docs. **M3.6.3** remains an optional stretch.
+
+**Board UI polish (post-certification):** the campaign now uses the `road-art:hearthwood_board` cutout skin — full-bleed board, compact journal/map/status, with the generic party strip, hotbar and controls hidden — plus the bespoke `wayfinder_board_hud` center panel (live Year/Weather/Terrain and progression stats, Lift/Fling/Survey/Friends/Charms/Trophies quick actions). The original sidebar skin remains as a fallback. Live playtest screenshots are in [docs/ui-layout.md](docs/ui-layout.md) and on the [Workbench feed](http://192.168.1.10:8960/feed/feed-20261216163741695-1b138d94). `tests/ui_check.py` now guards the layout in `scripts/check.sh`.
 
 ![Hearthwood Storybook P0 style board](modules/road-art/source/generated/road_p0_style_board.png)
 
@@ -82,10 +84,13 @@ The generator is checked across eight seeds for rooms, budgets, pre-lock keys, r
 
 ![M3 proof and parity index](modules/road-art/source/generated/road_m3_parity_board.png)
 
+![Live play with the Hearthwood board UI](modules/road-art/source/live/live_clearing_board.png)
+
 - [Adaptation plan](docs/road-we-took-plan.md) — the tune, the three-module split, Rusty Tales fit, candidate upstream tasks, milestones, and verification.
 - [M3 career plan](docs/m3-career-plan.md) — M3 scope, six milestones and task breakdown, also tracked in Asset Studio.
 - [M3.5 parity matrix](docs/m35-parity.md) — the 29 behaviour classes, exemplars and proofs, plus the terrain/audio map.
 - [M3 certification](docs/m3-certification.md) — accepted M3.6.1 gate results, provenance audit and M3.6.2 publication record.
+- [Board UI layout](docs/ui-layout.md) — the board-cutout skin, custom HUD panel, hidden generic panels and live-play screenshots.
 - [Art & audio direction](docs/art-direction.md) — the original **Hearthwood Storybook** look and the Asset Studio pipeline.
 - [Provenance](PROVENANCE.md) — attribution, licensing, and the no-copied-material boundary.
 - [Agent guidance](AGENTS.md) — rules for working in this workspace.

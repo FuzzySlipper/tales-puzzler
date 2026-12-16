@@ -127,6 +127,7 @@ seed 1
   road-cover: {"op":"spawn_object","id":"sapling_1","kind":"sapling","name":"Sapling","at":[8,4],"blocking":true,"movable":true,"tags":["plant","wood","liftable","sapling"],"sprite":"road-art:prop_sapling"}.
   Spawned sapling_1 (sapling) at [8, 4].
   road-cover: planted is now 1.
+  road-cover: ui_planted is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":1}.
   planted is now 1.
   Three acorns take root and become a sapling.

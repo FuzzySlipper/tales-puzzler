@@ -22,29 +22,29 @@ summary: Accepted M3.6.1 gate results and M3.6.2 publication record for Road We 
 | Gate | Command / evidence | Accepted result |
 | --- | --- | --- |
 | Module validation and workspace build | `bash scripts/check.sh` | `road-rules`, `road-art`, `road-cover` validate; workspace builds |
-| Seeded transcript suite | `python3 tests/run_tests.py` via `check.sh` | **19/19** goldens match, including `m3-full-career` (1,832 lines) |
-| Full-career determinism | `tales play … --seed 1 --script tests/m3-full-career.script --fail-on-refusal` twice | both runs exit 0, byte-identical output; SHA-256 `f789926419f8e3008964bed5cc905f965a585840ef48752e28572a46adfd2018` |
+| Seeded transcript suite | `python3 tests/run_tests.py` via `check.sh` | **19/19** goldens match, including `m3-full-career` (1,863 lines) |
+| Full-career determinism | `tales play … --seed 1 --script tests/m3-full-career.script --fail-on-refusal` twice | both runs exit 0, byte-identical output; SHA-256 `9da1799bfae6914e6e1826c9fbafdccb47b8387e908f4a86de377e0686ac7ab6` |
 | Save/load | `tests/save_load_check.py` via `check.sh` | three round trips preserve carrying, turns, generated areas, script commands and years |
 | Generated forest | `tests/generator_check.py` via `check.sh` | 8 seeds, 6 rooms, open-door keys and reachable exits, deterministic |
 | Terrain/audio | `tests/terrain_check.py` via `check.sh` | six family blocks, all `tile_when` conditions, six-clip bank and every WAV verified |
-| Provenance (fresh-clone-safe) | `tests/provenance_check.py` via `check.sh` | 155 tracked files, no local reference corpus, 47 runtime assets declared |
+| Provenance (fresh-clone-safe) | `tests/provenance_check.py` via `check.sh` | 162 tracked files, no local reference corpus, 47 runtime assets declared |
 | Module graph | `tales module graph modules/road-cover --modules modules --modules ../rusty-tales/modules --json` | 4 areas, 31 events, 70 variables, 47 assets, 24 items, **0 issues** |
 | Module packs | `tales module pack` for all three modules, output in `/tmp/m3-pack` | all three pack successfully |
 
 ## 3. Determinism, saves and packs
 
-- **Full career:** two fresh `tales play` runs produced the same 1,832-line transcript and no refusals. The golden is checked by the suite.
+- **Full career:** two fresh `tales play` runs produced the same 1,863-line transcript and no refusals. The golden is checked by the suite.
 - **Save/load:** the mid-clearing carry/turn, generated-forest shrine/hook reload, and year-2→3 mid-career save all pass.
 - **Packs (temporary output, not committed):**
   - `road-rules.rpak` — 2.1 KiB, identity `a68aa2512916dbb8d956bc05326212d0e123607cd2dd1dea8b2ad78808de9946`
-  - `road-art.rpak` — 857 KiB, identity `a61d8c3982dca8aaf4d7cdfa5914e71d314cd37278d494b418492939490692b8`
-  - `road-cover.rpak` — 41 KiB, identity `8a5bd3e0fac923c6fdce6af551fa1cbfcfca8ce25a76d540662749b2f7182cb4`
+  - `road-art.rpak` — 857 KiB, identity `95727de8c01063ce6b046de166aba6cae67c6737e5027d0db8b5c51bf323c959`
+  - `road-cover.rpak` — 41 KiB, identity `e85cfd27294046b49bcdc83a467abbafb79335cbbc46f60ca68b2d72030bf42f`
 
 ## 4. Provenance audit
 
 - `local/` is excluded by `.gitignore`; no tracked path is under `local/` and no reference-shaped config, executable, movie, SWF or package file is tracked.
 - The fresh-clone-safe audit checks forbidden basenames/extensions, `roadnottaken` in tracked paths, and that every runtime art/audio file is declared in `assets.json`.
-- A one-off manual audit against the local reference corpus (not a committed test and not required for play) found **0 exact SHA-256 matches** between 53 local reference files and the 155 tracked files, and **0 verbatim matches** for 8,134 long local string literals (40+ characters) in tracked text files.
+- A one-off manual audit against the local reference corpus (not a committed test and not required for play) found **0 exact SHA-256 matches** between 53 local reference files and the 162 tracked files, and **0 verbatim matches** for 8,134 long local string literals (40+ characters) in tracked text files.
 - Asset Studio catalog after publication: 7 proof boards, 6 audio clips, 47 assets across categories; **0 unprovenanced records, 0 dangling provenance paths**.
 - No reference pixels, audio, fonts, maps, localized strings or configuration files are shipped.
 
@@ -55,7 +55,11 @@ summary: Accepted M3.6.1 gate results and M3.6.2 publication record for Road We 
 - **M3 proof boards:** [P2 interior room](../modules/road-art/source/generated/road_p2_style_board.png), [P3 neighbour cast](../modules/road-art/source/generated/road_p3_style_board.png), [P4 terrain families](../modules/road-art/source/generated/road_p4_style_board.png) and [P4 terrain ambience](../modules/road-art/source/generated/road_p4_audio_board.png).
 - **Workbench feed batch:** [Road We Took — M3 proof boards and 29-class parity matrix](http://192.168.1.10:8960/feed/feed-20261216161222618-f53c494d).
 
-## 6. Residuals
+## 6. Post-certification UI polish
+
+A board-specific UI layout followed certification: `road-art:hearthwood_board` extends the Hearthwood skin with a full-bleed widescreen board, hides the party strip, hotbar and controls, and adds the scripts-driven `wayfinder_board_hud` center panel. The original sidebar skin remains the fallback. The full gate set was rerun after the change, with `tests/ui_check.py` added to `scripts/check.sh`; the full-career transcript is now 1,863 lines and hashes to `9da1799bfae6914e6e1826c9fbafdccb47b8387e908f4a86de377e0686ac7ab6`. Three live-play captures are published on the [Workbench feed](http://192.168.1.10:8960/feed/feed-20261216163741695-1b138d94) and described in [ui-layout.md](ui-layout.md). The Asset Studio catalog reports 3 live screenshots with 0 unprovenanced records.
+
+## 7. Residuals
 
 - **M3.6.3** hard and timed modes remain an optional stretch; they were not attempted as part of this certification.
 - Den **#11808** (each-step respawn overwrite) remains pending upstream; the documented `party.defeat` / `turn.after` workaround is still in place.

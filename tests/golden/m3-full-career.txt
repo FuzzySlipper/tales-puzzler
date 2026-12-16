@@ -110,6 +110,7 @@ seed 1
   charm is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":1}.
   charms_owned is now 1.
+  road-cover: ui_charms is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:charm","value":1}.
   charm is now 1.
   road-cover: charm_granted is now 1.
@@ -211,6 +212,7 @@ seed 1
   road-cover: {"op":"destroy_object","id":"lost_folk_3"}.
   Removed lost_folk_3 (lost_folk) from [3, 5].
   road-cover: reunited is now 1.
+  road-cover: ui_reunited is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:reunited","value":1}.
   reunited is now 1.
   The lost neighbour is safely home. Reunited: 1.
@@ -280,6 +282,9 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
+  road-cover: ui_year is now 2.
+  road-cover: ui_terrain is now Hearthwood.
+  road-cover: ui_reunited is now 0.
   The year turns. Year 2 opens in Hearthwood Village. The Deep Forest turns to Hearthwood.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":25}.
   turns is now 25.
@@ -392,6 +397,8 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
+  road-cover: ui_year is now 3.
+  road-cover: ui_terrain is now Amberfall.
   The year turns. Year 3 opens in Hearthwood Village. The Deep Forest turns to Amberfall.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":36}.
   turns is now 36.
@@ -504,6 +511,8 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
+  road-cover: ui_year is now 4.
+  road-cover: ui_terrain is now Amberfall.
   The year turns. Year 4 opens in Hearthwood Village. The Deep Forest turns to Amberfall.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":47}.
   turns is now 47.
@@ -615,6 +624,8 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
+  road-cover: ui_year is now 5.
+  road-cover: ui_terrain is now Amberfall.
   The year turns. Year 5 opens in Hearthwood Village. The Deep Forest turns to Amberfall.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":58}.
   turns is now 58.
@@ -726,6 +737,8 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
+  road-cover: ui_year is now 6.
+  road-cover: ui_terrain is now Duskwood.
   The year turns. Year 6 opens in Hearthwood Village. The Deep Forest turns to Duskwood.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":69}.
   turns is now 69.
@@ -837,6 +850,8 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
+  road-cover: ui_year is now 7.
+  road-cover: ui_terrain is now Duskwood.
   The year turns. Year 7 opens in Hearthwood Village. The Deep Forest turns to Duskwood.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":80}.
   turns is now 80.
@@ -949,6 +964,8 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
+  road-cover: ui_year is now 8.
+  road-cover: ui_terrain is now Duskwood.
   The year turns. Year 8 opens in Hearthwood Village. The Deep Forest turns to Duskwood.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":91}.
   turns is now 91.
@@ -1060,6 +1077,8 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
+  road-cover: ui_year is now 9.
+  road-cover: ui_terrain is now Frostmere.
   The year turns. Year 9 opens in Hearthwood Village. The Deep Forest turns to Frostmere.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":102}.
   turns is now 102.
@@ -1171,6 +1190,8 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
+  road-cover: ui_year is now 10.
+  road-cover: ui_terrain is now Frostmere.
   The year turns. Year 10 opens in Hearthwood Village. The Deep Forest turns to Frostmere.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":113}.
   turns is now 113.
@@ -1282,6 +1303,8 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
+  road-cover: ui_year is now 11.
+  road-cover: ui_terrain is now Frostmere.
   The year turns. Year 11 opens in Hearthwood Village. The Deep Forest turns to Frostmere.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":124}.
   turns is now 124.
@@ -1393,6 +1416,8 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
+  road-cover: ui_year is now 12.
+  road-cover: ui_terrain is now Icehollow.
   The year turns. Year 12 opens in Hearthwood Village. The Deep Forest turns to Icehollow.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":135}.
   turns is now 135.
@@ -1504,6 +1529,8 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
+  road-cover: ui_year is now 13.
+  road-cover: ui_terrain is now Icehollow.
   The year turns. Year 13 opens in Hearthwood Village. The Deep Forest turns to Icehollow.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":146}.
   turns is now 146.
@@ -1615,6 +1642,8 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
+  road-cover: ui_year is now 14.
+  road-cover: ui_terrain is now Icehollow.
   The year turns. Year 14 opens in Hearthwood Village. The Deep Forest turns to Icehollow.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":157}.
   turns is now 157.
@@ -1727,6 +1756,8 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
+  road-cover: ui_year is now 15.
+  road-cover: ui_terrain is now Weaver.
   The year turns. Year 15 opens in Hearthwood Village. The Deep Forest turns to Weaver.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":168}.
   turns is now 168.

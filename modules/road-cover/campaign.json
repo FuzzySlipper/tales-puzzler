@@ -13,25 +13,25 @@
   "starting_party": [
     "wayfinder_start"
   ],
-  "skin": "road-art:hearthwood",
+  "skin": "road-art:hearthwood_board",
   "hud": [
     {
       "id": "year",
       "label": "Year",
       "value": "campaign.var.year",
-      "slot": "top"
+      "slot": "context"
     },
     {
       "id": "weather",
       "label": "Weather",
       "value": "campaign.var.weather",
-      "slot": "top"
+      "slot": "context"
     },
     {
       "id": "reunited",
       "label": "Reunited",
       "value": "campaign.var.reunited",
-      "slot": "top"
+      "slot": "context"
     },
     {
       "id": "turns",
@@ -43,37 +43,37 @@
       "id": "planted",
       "label": "Planted",
       "value": "campaign.var.planted",
-      "slot": "top"
+      "slot": "context"
     },
     {
       "id": "bonds",
       "label": "Bonds",
       "value": "campaign.var.bond_marlow + campaign.var.bond_tansy + campaign.var.bond_bram + campaign.var.bond_elowen + campaign.var.bond_rowan + campaign.var.bond_juniper",
-      "slot": "top"
+      "slot": "context"
     },
     {
       "id": "charms",
       "label": "Charms",
       "value": "campaign.var.charms_owned",
-      "slot": "top"
+      "slot": "context"
     },
     {
       "id": "trophies",
       "label": "Trophies",
       "value": "campaign.var.trophies_owned",
-      "slot": "top"
+      "slot": "context"
     },
     {
       "id": "falls",
       "label": "Falls",
       "value": "campaign.var.failures",
-      "slot": "top"
+      "slot": "context"
     },
     {
       "id": "terrain",
       "label": "Terrain",
       "value": "campaign.var.terrain_family",
-      "slot": "top"
+      "slot": "context"
     }
   ],
   "clock": {

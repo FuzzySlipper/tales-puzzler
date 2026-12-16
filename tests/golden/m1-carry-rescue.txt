@@ -28,6 +28,7 @@ seed 1
   road-cover: {"op":"destroy_object","id":"lost_folk_west"}.
   Removed lost_folk_west (lost_folk) from [2, 6].
   road-cover: reunited is now 1.
+  road-cover: ui_reunited is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:reunited","value":1}.
   reunited is now 1.
   The lost neighbour is safely home. Reunited: 1.

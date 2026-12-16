@@ -1,0 +1,18 @@
+{
+  "type": "skin",
+  "id": "hearthwood_board",
+  "extends": "hearthwood",
+  "name": "Hearthwood Storybook — Board Cutout",
+  "hud_backdrop_opacity": 0.92,
+  "layout": {
+    "preset": "widescreen_bar",
+    "right_stack": "status_bottom",
+    "right_map_side": "right",
+    "show_controls": false,
+    "show_hotbar": false,
+    "show_portraits": false,
+    "map_scale": 0.78,
+    "text_scale": 1.05,
+    "log_text_scale": 1.0
+  }
+}

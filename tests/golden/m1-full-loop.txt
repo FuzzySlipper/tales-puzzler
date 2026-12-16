@@ -17,6 +17,7 @@ seed 1
   road-cover: {"op":"destroy_object","id":"lost_folk_west"}.
   Removed lost_folk_west (lost_folk) from [2, 6].
   road-cover: reunited is now 1.
+  road-cover: ui_reunited is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:reunited","value":1}.
   reunited is now 1.
   The lost neighbour is safely home. Reunited: 1.
@@ -143,6 +144,7 @@ seed 1
   road-cover: {"op":"spawn_object","id":"sapling_1","kind":"sapling","name":"Sapling","at":[8,4],"blocking":true,"movable":true,"tags":["plant","wood","liftable","sapling"],"sprite":"road-art:prop_sapling"}.
   Spawned sapling_1 (sapling) at [8, 4].
   road-cover: planted is now 1.
+  road-cover: ui_planted is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":1}.
   planted is now 1.
   Three acorns take root and become a sapling.
@@ -178,6 +180,10 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
+  road-cover: ui_year is now 2.
+  road-cover: ui_terrain is now Hearthwood.
+  road-cover: ui_reunited is now 0.
+  road-cover: ui_planted is now 0.
   The year turns. Year 2 opens in Hearthwood Village. The Deep Forest turns to Hearthwood.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":23}.
   turns is now 23.
