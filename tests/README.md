@@ -14,6 +14,7 @@ The tests directory holds deterministic `tales play` scripts for the **Road We T
 - `m2-village.script` — walk west to Hearthwood Village, talk to Hearthkeeper Marlow, then return to the clearing.
 - `m3-year-rollover.script` — complete year 1, close it, return from the village, clear the grown sapling from the clearing gate and enter the dynamically generated year-2 forest.
 - `m3-full-career.script` — a deterministic 15-year run from the year-1 forest through repeated yearly forest visits to the year-15 finale.
+- `m3-home-hub.script` — after a year's work and Hearth Mark payout, enter the Wayfinder's Cottage, buy all three house upgrades, inspect the new hearth/guest bed/shelf and leave through the door.
 
 Run:
 
@@ -28,4 +29,4 @@ Scripts ending in `-refusal` intentionally contain a refused command and are run
 
 `tests/generator_check.py` checks `forest_world` over seeds 1..8 twice for identical output, six rooms, required counts, recipe pairs and budgets, then runs each seed's generator output and verifies with real blocking-object reachability that the key flowers and lost folk are reachable before the lock and the exit is behind it.
 
-M2's content is in and the suite above passes. `enter_forest` is generator-backed again; Rusty Tales **#11802** (scripts and hooks preserved when a runtime area is added) is pinned at `5ca46115`. `year-end` now advances the year and per-year forest instance instead of ending the run, restores Wanderlight for the new year, and requires a made piece rather than a reunion; the M3 task/milestone tracker lives in Asset Studio.
+M2's content is in and the suite above passes. `enter_forest` is generator-backed again; Rusty Tales **#11802** (scripts and hooks preserved when a runtime area is added) is pinned at `5ca46115`. `year-end` now advances the year and per-year forest instance instead of ending the run, restores Wanderlight for the new year, pays Hearth Marks, and requires a made piece rather than a reunion; the M3 task/milestone tracker lives in Asset Studio.

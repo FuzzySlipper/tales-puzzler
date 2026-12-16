@@ -82,5 +82,12 @@
     "value_type": "text",
     "initial": "'year_1'",
     "description": "The generator instance key for this year's Deep Forest."
+  },
+  {
+    "type": "variable",
+    "id": "home_level",
+    "value_type": "number",
+    "initial": "0",
+    "description": "The Wayfinder's Cottage improvement level (0–3)."
   }
 ]

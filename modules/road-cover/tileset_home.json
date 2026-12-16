@@ -1,0 +1,34 @@
+{
+  "type": "tileset",
+  "id": "hearthwood_home",
+  "name": "Hearthwood Home",
+  "sheet": "road-art:road_interior_p2",
+  "tiles": {
+    ".": {
+      "name": "Oak Floor",
+      "variants": [0, 1],
+      "passable": true,
+      "color": "#D9A45B"
+    },
+    "#": {
+      "name": "Plaster Wall",
+      "variants": [2, 3],
+      "passable": false,
+      "blocks_sight": true,
+      "color": "#F3E2C0"
+    },
+    "r": {
+      "name": "Woven Rug",
+      "tile": 4,
+      "passable": true,
+      "color": "#C96F4A"
+    },
+    "g": {
+      "name": "Cottage Door",
+      "tile": 5,
+      "passable": true,
+      "door": true,
+      "color": "#F2B84B"
+    }
+  }
+}

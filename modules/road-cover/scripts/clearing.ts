@@ -104,6 +104,17 @@ command("year-end", (_words, state) => {
         variable: "road-cover:career_made",
         value: careerMade
     });
+    const marks = 2 + state.reunited;
+    op({
+        op: "apply",
+        do: {
+            op: "give_currency",
+            currency: "road-rules:hearth_mark",
+            amount: String(marks),
+            to: "self"
+        }
+    });
+    say("Hearthwood pays " + String(marks) + " Hearth Mark(s) for the year's work.");
     say("Year " + String(year) + " in Hearthwood closes: "
         + String(state.reunited) + " neighbour reunited, "
         + String(made) + " piece(s) made, "
@@ -202,6 +213,47 @@ command("shrine", (_words, state) => {
     } else {
         say("The shrine remembers Year " + String(expr("campaign.var.year")) + " and warms your Wanderlight.");
     }
+    return;
+});
+
+command("home-upgrade", (_words, _state) => {
+    const b = slice("board");
+    if (!b || b.area.indexOf("wayfinder_home") < 0) {
+        return "You can only improve the cottage from inside.";
+    }
+    const level = Number(expr("campaign.var.home_level"));
+    const costs = [1, 1, 1];
+    if (level >= costs.length) {
+        return "The cottage is as complete as the Wayfinder needs.";
+    }
+    const cost = costs[level];
+    if (cost === undefined) {
+        return "The cottage is as complete as the Wayfinder needs.";
+    }
+    const marks = slice("balances").totals["hearth_mark"] ?? 0;
+    if (marks < cost) {
+        return "The next improvement costs " + String(cost) + " Hearth Mark(s); you have " + String(marks) + ".";
+    }
+    op({
+        op: "apply",
+        do: {
+            op: "take_currency",
+            currency: "road-rules:hearth_mark",
+            amount: String(cost)
+        }
+    });
+    const next = level + 1;
+    op({
+        op: "set_variable",
+        variable: "road-cover:home_level",
+        value: next
+    });
+    const upgrades = [
+        "The cottage gains a hearth: a stone fireplace warms the room.",
+        "A guest bed is made up in the corner, ready for a neighbour.",
+        "A Hearthwood Shelf appears, filled with field notes and stories."
+    ];
+    say(upgrades[level] ?? "The cottage is improved.");
     return;
 });
 

@@ -1,0 +1,115 @@
+{
+  "type": "area",
+  "id": "wayfinder_home",
+  "name": "Wayfinder's Cottage",
+  "view": "overhead",
+  "turn_mode": "per_action",
+  "board": {
+    "objects_block": true,
+    "carry_across_areas": true
+  },
+  "tilemap": {
+    "tileset": "hearthwood_home",
+    "layers": [
+      [
+        "##########",
+        "#........#",
+        "#........#",
+        "#........#",
+        "#..rrrr..#",
+        "#..rrrr..#",
+        "#........#",
+        "####g#####"
+      ]
+    ]
+  },
+  "entries": {
+    "start": {
+      "at": [4, 6],
+      "facing": "north"
+    }
+  },
+  "cells": [
+    {
+      "at": [4, 7],
+      "event": "leave_home"
+    }
+  ],
+  "objects": [
+    {
+      "id": "home_cot",
+      "kind": "bed",
+      "name": "Wayfinder's Cot",
+      "at": [2, 2],
+      "aliases": ["cot", "bed"],
+      "description": "A narrow cot under the window, made up with a berry quilt.",
+      "tags": ["furniture", "bed"],
+      "blocking": true,
+      "movable": false,
+      "sprite": "road-art:prop_bed"
+    },
+    {
+      "id": "home_table",
+      "kind": "table",
+      "name": "Kitchen Table",
+      "at": [6, 2],
+      "aliases": ["table", "desk"],
+      "description": "A sturdy table with a plate and a cup left from breakfast.",
+      "tags": ["furniture"],
+      "blocking": true,
+      "movable": false,
+      "sprite": "road-art:prop_table"
+    },
+    {
+      "id": "home_lantern",
+      "kind": "lantern",
+      "name": "Cottage Lantern",
+      "at": [4, 2],
+      "aliases": ["lantern", "light"],
+      "description": "A little lantern keeping the back wall warm.",
+      "tags": ["light", "lantern"],
+      "blocking": false,
+      "movable": true,
+      "sprite": "road-art:prop_lantern"
+    },
+    {
+      "id": "home_hearth",
+      "kind": "hearth",
+      "name": "Hearth",
+      "at": [7, 4],
+      "aliases": ["hearth", "fireplace", "fire"],
+      "description": "A stone hearth with a bright fire. The room feels like home.",
+      "tags": ["furniture", "hearth"],
+      "when": "campaign.var.home_level >= 1",
+      "blocking": true,
+      "movable": false,
+      "sprite": "road-art:prop_hearth"
+    },
+    {
+      "id": "home_guest_bed",
+      "kind": "bed",
+      "name": "Guest Bed",
+      "at": [2, 4],
+      "aliases": ["bed", "guest bed"],
+      "description": "A second bed, made up for a neighbour who stays late.",
+      "tags": ["furniture", "bed"],
+      "when": "campaign.var.home_level >= 2",
+      "blocking": true,
+      "movable": false,
+      "sprite": "road-art:prop_bed"
+    },
+    {
+      "id": "home_shelf",
+      "kind": "shelf",
+      "name": "Hearthwood Shelf",
+      "at": [7, 1],
+      "aliases": ["shelf", "bookshelf", "books"],
+      "description": "A shelf of field notes, seed packets and stories from the road.",
+      "tags": ["furniture", "books"],
+      "when": "campaign.var.home_level >= 3",
+      "blocking": true,
+      "movable": false,
+      "sprite": "road-art:prop_shelf"
+    }
+  ]
+}

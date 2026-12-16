@@ -45,6 +45,8 @@ Sun-dappled woodland commons: mossy greens, honey light, berry reds, plum shadow
 
 **M2/P1 batch delivered and reviewed (2026-12-16):** `generate_p1.py` adds the two recipe outputs (wood bundle, berry basket), three village hub props (well, bench, cottage) and the first charm icon, with `road_p1_style_board.png` as the review contact sheet. It uses the same locked Hearthwood palette, 32×32 native grid, hard alpha, one-pixel ink and deterministic generation as P0. The full P1 terrain/audio/cast breadth remains a later batch.
 
+**M3/P2 interior batch delivered and reviewed (2026-12-16):** `generate_p2.py` adds the Wayfinder's Cottage interior: six 32×32 tiles (oak floor, plaster/timber walls, woven rug, cottage door) and four furniture props (bed, hearth, table, shelf), plus a 10×8 home mockup on `road_p2_style_board.png`. The cottage uses the same palette and review rules; seasonal/town exterior breadth remains later.
+
 **P2 — breadth and polish**
 
 - Remaining terrain/weather overlays and seasonal variants; additional creature and piece sets; animated water/weather; portraits and illustrated Almanac entries; additional music loops; controller/UI iconography and accessibility states.

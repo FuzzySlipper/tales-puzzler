@@ -12,7 +12,7 @@ The cover exists to do three things:
 
 ## Status
 
-**M2 — One Year is playable.** The three modules validate and build. **One Clearing** is the M1 board loop:
+**M1 and M2 are complete; M3 is underway.** The three modules validate and build. **One Clearing** is the M1 board loop:
 
 - `lift` picks up every adjacent liftable piece; `fling` keeps each piece on the side it was lifted from and slides it until wall, edge, or blocker.
 - Cold Snap charges one Wanderlight per step, and carrying adds another through a `road-rules:laden` condition.
@@ -31,15 +31,19 @@ The P0 Hearthwood art is generated from its own source scripts and wired into th
 - **Almanac and summary** — six new Almanac entries unlock as the forest, shrine, charm and village are discovered; `year-end` reports neighbours reunited, pieces made and turns taken.
 - **P1/M2 art** — wood bundle, berry basket, well, bench, cottage and Hearth Charm sprites in `modules/road-art/`; the review board is [road_p1_style_board.png](modules/road-art/source/generated/road_p1_style_board.png).
 
-The generator is checked across eight seeds for rooms, budgets, pre-lock keys, reachable exits, recipe pairs and deterministic output. Ten seeded golden transcripts, a mid-room/generated-area/career save/load check and the generator check pass under `bash scripts/check.sh`.
+The generator is checked across eight seeds for rooms, budgets, pre-lock keys, reachable exits, recipe pairs and deterministic output. Eleven seeded golden transcripts, a mid-room/generated-area/career save/load check and the generator check pass under `bash scripts/check.sh`.
 
 **Runtime generation is restored.** The clearing's east gate generates the **Deep Forest** through `forest_world`; script commands and hooks survive the generated area via the `#11802` fix pinned at `5ca46115`. The eight-seed generator check still runs the generator directly.
 
 **M3 has begun.** `year-end` now closes a year, accumulates career totals, resets per-year counters, restores Wanderlight, opens the next year in Hearthwood Village and keys each year's forest instance (`year_1`, `year_2`, …). `m3-full-career` reaches the year-15 finale and the save/load check resumes mid-career into year 3. The M3 scope and task breakdown are in [docs/m3-career-plan.md](docs/m3-career-plan.md) and are tracked in Asset Studio as milestones **M3.1–M3.6** and their tasks.
 
+**M3.2.1 — the town/house hub** is in: the Wayfinder's Cottage can be entered from the village green, its interior is built from the P2 Hearthwood interior tileset, and three Hearth Mark upgrades add a hearth, a guest bed and a Hearthwood Shelf. Year-end pays Hearth Marks for the year's work, and the cottage interior has readable look/verb text actions.
+
 ![Hearthwood Storybook P0 style board](modules/road-art/source/generated/road_p0_style_board.png)
 
 ![Hearthwood Storybook P1/M2 sprite batch](modules/road-art/source/generated/road_p1_style_board.png)
+
+![Hearthwood Storybook P2 interior batch](modules/road-art/source/generated/road_p2_style_board.png)
 
 - [Adaptation plan](docs/road-we-took-plan.md) — the tune, the three-module split, Rusty Tales fit, candidate upstream tasks, milestones, and verification.
 - [M3 career plan](docs/m3-career-plan.md) — M3 scope, six milestones and task breakdown, also tracked in Asset Studio.
@@ -52,8 +56,8 @@ The generator is checked across eight seeds for rooms, budgets, pre-lock keys, r
 | Module | Rusty Tales kind | Role |
 | --- | --- | --- |
 | `road-rules` | `ruleset` | Campaign-agnostic puzzle-survival mechanics: Wayfinder/Wanderlight, actions and turns, weather costs, grid-piece behaviors, grab/carry/throw traits, group recipes, locks, charms, resources. No story, maps, or art. Currently owns the Wayfinder/Wanderlight core, Cold Snap/Laden conditions, the Hearth Mark currency, Charm slot and Hearth Charm item. |
-| `road-art` | `assets` | Original Hearthwood Storybook tiles, figures, object sheets, HUD/skin, FX, and audio, plus ignored `source/` generators and style profile. Ships P0 sheets and stills plus the P1/M2 recipe, village and charm sprites and their proof board. |
-| `road-cover` | `campaign` | The Road Not Taken-shaped campaign: 15-year loop, generated forest, town/house hub, lost folk and searchers, shrine, Almanac, NPCs, year handoff, and HUD. Requires `road-rules` + `road-art`. Currently contains One Clearing, the generated Deep Forest, Hearthwood Village, the forest generator/events and the bounded campaign script. |
+| `road-art` | `assets` | Original Hearthwood Storybook tiles, figures, object sheets, HUD/skin, FX, and audio, plus ignored `source/` generators and style profile. Ships P0 sheets and stills, P1/M2 recipe/village/charm sprites, and the P2 interior tileset and furniture batch with proof boards. |
+| `road-cover` | `campaign` | The Road Not Taken-shaped campaign: 15-year loop, generated forest, town/house hub, lost folk and searchers, shrine, Almanac, NPCs, year handoff, and HUD. Requires `road-rules` + `road-art`. Currently contains One Clearing, the generated Deep Forest, Hearthwood Village, the Wayfinder's Cottage, the forest generator/events and the bounded campaign script. |
 
 The plan recommends **systems parity first**: every mechanic and behavior class gets an exemplar and a test; content breadth (the reference's 218 object types, 91 recipes, 60 custom rooms, etc.) is a separate expansion track. That keeps the bones useful to the RPG spin before we recreate a whole game's worth of content.
 

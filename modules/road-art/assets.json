@@ -10,6 +10,15 @@
   },
   {
     "type": "asset",
+    "id": "road_interior_p2",
+    "media": "sheet",
+    "file": "tiles/road_interior_p2.png",
+    "sampling": "nearest",
+    "frame_size": [32, 32],
+    "frame_count": 6
+  },
+  {
+    "type": "asset",
     "id": "road_props_p0",
     "media": "sheet",
     "file": "objects/road_props_p0.png",
@@ -334,6 +343,58 @@
     "faces": "right",
     "anchor": [16, 31],
     "height": 1.35,
+    "animations": { "idle": { "frames": [0], "fps": 1, "loop": true } }
+  },
+  {
+    "type": "asset",
+    "id": "prop_bed",
+    "media": "sheet",
+    "file": "objects/props/bed.png",
+    "sampling": "nearest",
+    "frame_size": [32, 32],
+    "frame_count": 1,
+    "faces": "right",
+    "anchor": [16, 31],
+    "height": 0.65,
+    "animations": { "idle": { "frames": [0], "fps": 1, "loop": true } }
+  },
+  {
+    "type": "asset",
+    "id": "prop_hearth",
+    "media": "sheet",
+    "file": "objects/props/hearth.png",
+    "sampling": "nearest",
+    "frame_size": [32, 32],
+    "frame_count": 1,
+    "faces": "right",
+    "anchor": [16, 31],
+    "height": 1.10,
+    "animations": { "idle": { "frames": [0], "fps": 1, "loop": true } }
+  },
+  {
+    "type": "asset",
+    "id": "prop_table",
+    "media": "sheet",
+    "file": "objects/props/table.png",
+    "sampling": "nearest",
+    "frame_size": [32, 32],
+    "frame_count": 1,
+    "faces": "right",
+    "anchor": [16, 31],
+    "height": 0.55,
+    "animations": { "idle": { "frames": [0], "fps": 1, "loop": true } }
+  },
+  {
+    "type": "asset",
+    "id": "prop_shelf",
+    "media": "sheet",
+    "file": "objects/props/shelf.png",
+    "sampling": "nearest",
+    "frame_size": [32, 32],
+    "frame_count": 1,
+    "faces": "right",
+    "anchor": [16, 31],
+    "height": 1.00,
     "animations": { "idle": { "frames": [0], "fps": 1, "loop": true } }
   },
   {

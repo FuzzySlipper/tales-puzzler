@@ -73,6 +73,13 @@
       "title": "Hearthwood Village",
       "text": "A green with two cottages, a well, a bench, and Hearthkeeper Marlow. The forest gate is east of the clearing and the village lane runs west.",
       "when": "campaign.var.village > 0"
+    },
+    {
+      "id": "wayfinder_cottage",
+      "category": "Almanac",
+      "title": "Wayfinder's Cottage",
+      "text": "The cottage grows with the years: a hearth at the first improvement, a guest bed at the second, and a Hearthwood Shelf at the third.",
+      "when": "campaign.var.home_level > 0"
     }
   ]
 }

@@ -46,7 +46,15 @@
       "tags": ["building", "home"],
       "blocking": true,
       "movable": false,
-      "sprite": "road-art:prop_cottage"
+      "sprite": "road-art:prop_cottage",
+      "verbs": [
+        {
+          "verb": "enter",
+          "aliases": ["go in"],
+          "label": "Enter Home",
+          "event": "enter_home"
+        }
+      ]
     },
     {
       "id": "neighbour_cottage",
