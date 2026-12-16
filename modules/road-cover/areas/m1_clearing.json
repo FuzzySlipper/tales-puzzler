@@ -16,7 +16,7 @@
         "#f.......#",
         "#f..ff...#",
         "#...ff.p.#",
-        "#.w....p.g",
+        "g.w....p.g",
         "#.w..pp..#",
         "#....p...#",
         "##########"
@@ -37,6 +37,10 @@
     {
       "at": [9, 4],
       "event": "enter_forest"
+    },
+    {
+      "at": [0, 4],
+      "event": "enter_village"
     }
   ],
   "objects": [
@@ -128,7 +132,7 @@
       "id": "signpost_path",
       "kind": "signpost",
       "name": "Signpost",
-      "at": [1, 4],
+      "at": [7, 5],
       "aliases": ["sign", "signpost"],
       "description": "A wooden signpost pointing toward the deeper wood.",
       "tags": ["sign"],

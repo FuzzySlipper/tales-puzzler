@@ -66,7 +66,8 @@ seed 1
 > journal
   Road We Took — One Clearing [3, 0] facing north (day 0, 9 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 51/60, Cold Snap)
-  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=11
+  Wealth: Hearth Mark 0
+  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=11 | Planted=0
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
 > south
@@ -124,10 +125,13 @@ seed 1
   road-cover: {"op":"spawn_object","id":"sapling_1","kind":"sapling","name":"Sapling","at":[8,4],"blocking":true,"movable":true,"tags":["plant","wood","liftable","sapling"],"sprite":"road-art:prop_sapling"}.
   Spawned sapling_1 (sapling) at [8, 4].
   road-cover: planted is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:planted","value":1}.
+  planted is now 1.
   Three acorns take root and become a sapling.
 > journal
   Road We Took — One Clearing [5, 4] facing east (day 0, 15 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 45/60, Cold Snap)
-  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=19
+  Wealth: Hearth Mark 0
+  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=19 | Planted=1
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.

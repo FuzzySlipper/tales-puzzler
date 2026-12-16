@@ -13,7 +13,7 @@ pinned: true
 
 The workspace pairs with `rusty-tales` at `37428c6af71898dc135cb6868bec6d59415fe79f` (see `tales.json`).
 
-**Current state (2026-12-16):** **M1 is playable and M2 is underway.** One Clearing has the M1 board loop (blocking pieces, lift/fling, Cold Snap/Laden, acorn gate + recipe, reunion, turns, HUD, year-end), six seeded transcripts and a mid-room save/load check. All five upstream tasks are landed and adapted. M2's first slice is in: the `forest_world` generator makes a seeded 3×2 Deep Forest with split flower keys before a locked room, four lost folk, two searchers, a shrine, several object types and shy Mossling actors using `actor.turn`; the clearing's east gate enters it and the exit returns. Remaining M2 work is content and the full-year script. See [feedback.md](feedback.md).
+**Current state (2026-12-16):** **M1 is done and M2 — One Year is playable.** M1 has One Clearing's board loop (lift/fling, Cold Snap/Laden, acorn gate + recipe, rescue, turns, HUD, year-end), seeded transcripts and a mid-room save/load check. M2 adds the generated 3×2 Deep Forest (split flower keys, four lost folk, two searchers, eight-plus object kinds, recipes, Mossling actors), Hearthwood Village with Hearthkeeper Marlow, a usable shrine, the Hearth Charm, six Almanac entries, a P1/M2 sprite batch, and an eight-transcript suite. `docs/m2-systems.md` maps the eight-plus behavior exemplars to proofs. All five A–E tasks are landed and adapted; a new upstream bug (**#11802**) drops script commands after runtime generation, so M2 temporarily teleports to the baked seed-1 forest while the generator stays exercised by its seed check. See [feedback.md](feedback.md).
 
 Three outcomes, in order:
 
@@ -98,7 +98,7 @@ The five upstream tasks filed for these gaps, with current status:
 | --- | --- | --- |
 | **M0 — bones** | Repo, pair, plan, provenance, ignore rules. | `tales.json` valid; `local/` ignored; plan reviewed. |
 | **M1 — One Clearing** | One 10×8 room; Wayfinder, a handful of original pieces (tree-like, stone, food, mote, a creature, lost folk, a searcher); grab-all/throw-side, carry energy, one group recipe, one group-gated exit, one rescue, one weather cost, year-end summary. Original P0 art. | **Done.** Seeded transcripts prove each verb, gate refusal/open, recipe, rescue and the full room loop; save/load mid-room passes; A/B/C adapted; determinism holds. |
-| **M2 — One Year** | A generated 3×2 forest; 4 lost folk and 2–4 searchers; locks and split keys across rooms; 8–12 piece types and 8+ behaviors; several recipes; shrine; town/hub stub; Almanac entries; one charm; partial-year HUD and summary. | **In progress.** Generated Deep Forest (3×2, 3-flower key group across 2 rooms, 4 lost folk, 2 searchers, 8+ object kinds, Mossling `actor.turn`, runtime entry/exit, 8-seed check) is in. Still to do: more recipes and behavior classes, shrine use, town/hub stub, Almanac entries, one charm, full-year script and P1 art review. |
+| **M2 — One Year** | A generated 3×2 forest; 4 lost folk and 2–4 searchers; locks and split keys across rooms; 8–12 piece types and 8+ behaviors; several recipes; shrine; town/hub stub; Almanac entries; one charm; partial-year HUD and summary. | **Done, with #11802 fallback.** Generated Deep Forest (3×2, flower key group across 2 rooms, 4 lost folk, 2 searchers, 10+ object kinds, 12 behavior exemplars), three recipes, usable shrine, village hub/NPC, six Almanac entries, Hearth Charm, P1/M2 art proof, 8-seed playability check and `m2-full-year` golden pass. Runtime generation is baked until the new upstream #11802 lands. |
 | **M3 — Career cover** | Full 15-year career; town and house hub; 6 relationship NPCs and yearly events; resources; 24 charms; 31 trophies/bans; Book/Almanac; shrine checkpoint and retirement/graveyard; all 29 behavior classes represented; all terrain families; hard/timed modes as stretch. | Systems-parity matrix green; deterministic full-career goldens; no RNT assets or text; modules validate and pack. |
 | **M4 — Shareable base** | Extension guide and examples for an RPG spin; docs and parity ledger; release-ready modules; optional content expansion pass. | A new campaign can require `road-rules` + `road-art` and ship a different cover without editing them. |
 
@@ -130,7 +130,7 @@ The cover's original look is **Hearthwood Storybook**: a warm, sun-dappled woodl
 
 ## 9. Immediate next steps
 
-1. Finish the M2 year content: several more group recipes, 8+ behavior classes, a usable shrine, town/hub stub, Almanac entries, first charm, a generated full-year script/golden and P1 art review.
-2. Keep the generated Deep Forest green: widen the seed check and add a locked-door play proof (flower group opens the generated locked door).
-3. M1/M2 polish: swap door tiles closed/open with the group state, add a weather layer, and make the gate/entry feedback clearer.
-4. Grow P1 art in support of M2 (the cast, town/house props, more terrain) and keep the systems-parity matrix current.
+1. Watch **#11802**; when it lands, re-pin and switch `enter_forest` back from the baked `deep_forest` area to the generator-backed teleport. Keep the 8-seed playability check green.
+2. Add a scripted generated-door proof (flower group opens the Deep Forest's locked branch) and widen the seed check; M1 proves the same group-lock primitive.
+3. Start M3: full 15-year career, the expanded town/house hub, relationship NPCs/yearly events, resources, 24 charms, 31 trophies, the full 29-behavior matrix and the Almanac/Book of Secrets. Keep M1/M2 as regression slices.
+4. Keep growing P1/P2 art in support of the next milestones; polish door-tile states and weather layers.

@@ -13,7 +13,8 @@ seed 1
 > journal
   Road We Took — One Clearing [4, 6] facing north (day 0, 0 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 60/60, Cold Snap, Laden)
-  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=1
+  Wealth: Hearth Mark 0
+  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=1 | Planted=0
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
 > west
@@ -33,7 +34,8 @@ seed 1
 > journal
   Road We Took — One Clearing [3, 6] facing west (day 0, 1 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 58/60, Cold Snap)
-  Status: Year=1 | Weather=Cold Snap | Reunited=1 | Turns=2
+  Wealth: Hearth Mark 0
+  Status: Year=1 | Weather=Cold Snap | Reunited=1 | Turns=2 | Planted=0
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
 > look

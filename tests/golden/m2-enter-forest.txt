@@ -44,14 +44,39 @@ seed 1
   The party moves to [9, 4], facing east.
   Wayfinder loses 1 wanderlight (51 left).
   The party is in Deep Forest at [5, 4], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":9}.
+  turns is now 9.
+  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
+  deep_forest is now 1.
+  road-cover: {"op":"destroy_object","id":"fallen_branch_2"}.
+  Removed fallen_branch_2 (fallen_branch) from [20, 2].
+  road-cover: {"op":"destroy_object","id":"fallen_branch_3"}.
+  Removed fallen_branch_3 (fallen_branch) from [21, 2].
+  road-cover: {"op":"spawn_object","id":"wood_bundle_1","kind":"wood_bundle","name":"Wood Bundle","at":[20,2],"blocking":true,"movable":true,"tags":["wood","bundle","liftable"],"sprite":"road-art:prop_wood_bundle"}.
+  Spawned wood_bundle_1 (wood_bundle) at [20, 2].
+  road-cover: wood_bundles is now 1.
+  Two fallen branches are bound into a Wood Bundle.
+  road-cover: {"op":"destroy_object","id":"berry_bush_2"}.
+  Removed berry_bush_2 (berry_bush) from [16, 9].
+  road-cover: {"op":"destroy_object","id":"berry_bush_3"}.
+  Removed berry_bush_3 (berry_bush) from [16, 10].
+  road-cover: {"op":"spawn_object","id":"berry_basket_1","kind":"berry_basket","name":"Berry Basket","at":[16,9],"blocking":true,"movable":true,"tags":["berry","basket","food","liftable"],"sprite":"road-art:prop_berry_basket"}.
+  Spawned berry_basket_1 (berry_basket) at [16, 9].
+  road-cover: berry_baskets is now 1.
+  Two berry bushes are gathered into a Berry Basket.
 > look
-  Deep Forest [5, 4], facing north. north: open; east: open; south: open; west: open.
+  Deep Forest [5, 4], facing north. north: open; east: open; south: open; west: open; Objects: Lost Folk (look).
 > journal
   Road We Took — Deep Forest [5, 4] facing north (day 0, 9 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 51/60, Cold Snap)
-  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=8
+  Wealth: Hearth Mark 0
+  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=9 | Planted=0
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
+  Codex (3):
+  - [Almanac] The Deep Forest: Beyond the east gate the paths rearrange themselves every year. Six rooms, one locked—the flowers know where the doors are.
+  - [Almanac] Forest Blossoms: Three connected blossoms make a key-group. In the Deep Forest they are found in at least two rooms before the locked gate.
+  - [Almanac] Mosslings: Shy mosslings hop away from a close Wayfinder. Foragers drift toward fallen branches. Both respect walls, doors and ground.
 > map
       0123456789012345678901234567
 00   #########                  

@@ -1,0 +1,15 @@
+[
+  {
+    "type": "event",
+    "id": "enter_village",
+    "kind": "teleport",
+    "area": "hearthwood_village",
+    "entry": "start"
+  },
+  {
+    "type": "event",
+    "id": "village_greeting",
+    "kind": "text",
+    "text": "Hearthkeeper Marlow looks up from the well. “The forest is letting its flowers wander again. Bring our people home, Wayfinder, and the green will keep a lantern lit for you.”"
+  }
+]

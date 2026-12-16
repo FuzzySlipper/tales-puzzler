@@ -143,8 +143,10 @@ seed 1
   road-cover: {"op":"spawn_object","id":"sapling_1","kind":"sapling","name":"Sapling","at":[8,4],"blocking":true,"movable":true,"tags":["plant","wood","liftable","sapling"],"sprite":"road-art:prop_sapling"}.
   Spawned sapling_1 (sapling) at [8, 4].
   road-cover: planted is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:planted","value":1}.
+  planted is now 1.
   Three acorns take root and become a sapling.
 > year-end
-  Year 1 in Hearthwood closes: 1 neighbour reunited, 1 sapling planted, 22 turns taken.
+  Year 1 in Hearthwood closes: 1 neighbour reunited, 1 piece(s) made, 22 turns taken.
   road-cover: {"op":"event","event":{"kind":"end","text":"The first clearing is whole. The road goes on."}}.
   The adventure ends. The first clearing is whole. The road goes on.

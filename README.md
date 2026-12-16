@@ -12,7 +12,7 @@ The cover exists to do three things:
 
 ## Status
 
-**M1 is playable; M2 has its generated forest.** The three modules validate and build. **One Clearing** is a real board loop:
+**M2 — One Year is playable.** The three modules validate and build. **One Clearing** is the M1 board loop:
 
 - `lift` picks up every adjacent liftable piece; `fling` keeps each piece on the side it was lifted from and slides it until wall, edge, or blocker.
 - Cold Snap charges one Wanderlight per step, and carrying adds another through a `road-rules:laden` condition.
@@ -20,13 +20,24 @@ The cover exists to do three things:
 - A lost neighbour carried next to a searcher is reunited, raising the HUD count. When both goals are met, `year-end` closes the year with a summary.
 - Movement, lifting, flinging, refusals and the year-end action are all driven by the landed per-action turn clock and `turn.after` hook.
 
-The P0 Hearthwood art is generated from its own source scripts and wired into the preview: tileset, Wayfinder class figure, per-character `directional_stills` sheets, distinct prop sprites, Hearthwood skin and the Weather/Reunited/Turns HUD.
+The P0 Hearthwood art is generated from its own source scripts and wired into the preview: tileset, Wayfinder class figure, per-character `directional_stills` sheets, distinct prop sprites, Hearthwood skin and the Weather/Reunited/Planted/Turns HUD.
 
-**M2 in progress:** path east from One Clearing into the generated **Deep Forest**. Every seed makes a 3×2 grid of six rooms with one locked room behind a three-flower group, at least three flowers reachable before the lock across two rooms, four lost folk, two searchers, a shrine, berry bushes, saplings, boulders, lanterns, and shy Mossling actors whose `actor.turn` behavior uses the landed actor hooks. The exit feature returns to the clearing.
+**M2 — One Year** adds:
 
-Six seeded golden transcripts, a mid-room save/load check, and an eight-seed generator check pass under `bash scripts/check.sh`. All five upstream tasks are now landed and adapted; see [docs/feedback.md](docs/feedback.md). M2 still needs its remaining year content: more group recipes and behaviors, shrine use, Almanac entries, one charm, the hub, and the full-year script.
+- **Deep Forest** — the east gate leads to a generated 3×2, six-room forest. One room is locked behind a three-flower group; at least three key flowers are reachable before the lock across two rooms. It places four lost folk, two searchers, a shrine, berry bushes, acorns, saplings, boulders, lanterns, shy Mosslings and Forager Mosslings.
+- **Hearthwood Village** — a hub stub west of One Clearing with two cottages, a well, a bench, a lantern, flowers and Hearthkeeper Marlow, who can be talked to.
+- **Recipes and behaviors** — branches → Wood Bundle, berries → Berry Basket, acorns → Sapling; lift/carry/fling, cold and laden costs, group locks, rescue, shy and forager actor turns, shrine and charm. [docs/m2-systems.md](docs/m2-systems.md) maps the behaviors to proofs.
+- **Shrine and Hearth Charm** — stand beside a forest shrine and call `shrine` to refill Wanderlight; the first visit grants the Hearth Charm, which equips for +5 maximum Wanderlight.
+- **Almanac and summary** — six new Almanac entries unlock as the forest, shrine, charm and village are discovered; `year-end` reports neighbours reunited, pieces made and turns taken.
+- **P1/M2 art** — wood bundle, berry basket, well, bench, cottage and Hearth Charm sprites in `modules/road-art/`; the review board is [road_p1_style_board.png](modules/road-art/source/generated/road_p1_style_board.png).
+
+The generator is checked across eight seeds for rooms, budgets, pre-lock keys, reachable exits, recipe pairs and deterministic output. Eight seeded golden transcripts, a mid-room save/load check and the generator check pass under `bash scripts/check.sh`.
+
+**Known upstream gap:** runtime generated areas currently lose module script commands and hooks (`#11802`). To keep M2 playable, the checked-in **Deep Forest** is the seed-1 `forest_world` bake in `modules/road-cover/areas/deep_forest.json`, while `tales gen run/sample` still exercises the generator. The clearing's generator-backed teleport will return once the upstream fix lands. See [docs/feedback.md](docs/feedback.md).
 
 ![Hearthwood Storybook P0 style board](modules/road-art/source/generated/road_p0_style_board.png)
+
+![Hearthwood Storybook P1/M2 sprite batch](modules/road-art/source/generated/road_p1_style_board.png)
 
 - [Adaptation plan](docs/road-we-took-plan.md) — the tune, the three-module split, Rusty Tales fit, candidate upstream tasks, milestones, and verification.
 - [Art & audio direction](docs/art-direction.md) — the original **Hearthwood Storybook** look and the Asset Studio pipeline.
@@ -37,9 +48,9 @@ Six seeded golden transcripts, a mid-room save/load check, and an eight-seed gen
 
 | Module | Rusty Tales kind | Role |
 | --- | --- | --- |
-| `road-rules` | `ruleset` | Campaign-agnostic puzzle-survival mechanics: Wayfinder/Wanderlight, actions and turns, weather costs, grid-piece behaviors, grab/carry/throw traits, group recipes, locks, charms, resources. No story, maps, or art. Currently owns the Wayfinder/Wanderlight core and the Cold Snap / Laden step conditions. |
-| `road-art` | `assets` | Original Hearthwood Storybook tiles, figures, object sheets, HUD/skin, FX, and audio, plus ignored `source/` generators and style profile. P0 currently ships the tile/prop/figure sheets, per-character stills, individual prop sprites, the Hearthwood skin, the Wanderlight icon, and the style board. |
-| `road-cover` | `campaign` | The Road Not Taken-shaped campaign: 15-year loop, generated forest, town/house hub, lost folk and searchers, shrine, Almanac, NPCs, year handoff, and HUD. Requires `road-rules` + `road-art`. Currently contains the One Clearing board loop, the generated Deep Forest, and the bounded campaign script. |
+| `road-rules` | `ruleset` | Campaign-agnostic puzzle-survival mechanics: Wayfinder/Wanderlight, actions and turns, weather costs, grid-piece behaviors, grab/carry/throw traits, group recipes, locks, charms, resources. No story, maps, or art. Currently owns the Wayfinder/Wanderlight core, Cold Snap/Laden conditions, the Hearth Mark currency, Charm slot and Hearth Charm item. |
+| `road-art` | `assets` | Original Hearthwood Storybook tiles, figures, object sheets, HUD/skin, FX, and audio, plus ignored `source/` generators and style profile. Ships P0 sheets and stills plus the P1/M2 recipe, village and charm sprites and their proof board. |
+| `road-cover` | `campaign` | The Road Not Taken-shaped campaign: 15-year loop, generated forest, town/house hub, lost folk and searchers, shrine, Almanac, NPCs, year handoff, and HUD. Requires `road-rules` + `road-art`. Currently contains One Clearing, the Deep Forest bake, Hearthwood Village, the forest generator/events and the bounded campaign script. |
 
 The plan recommends **systems parity first**: every mechanic and behavior class gets an exemplar and a test; content breadth (the reference's 218 object types, 91 recipes, 60 custom rooms, etc.) is a separate expansion track. That keeps the bones useful to the RPG spin before we recreate a whole game's worth of content.
 
@@ -54,12 +65,13 @@ tales-puzzler/
   docs/
     road-we-took-plan.md         adaptation plan and milestones
     art-direction.md             Hearthwood Storybook direction and asset plan
+    m2-systems.md                M2 behavior matrix and proof map
     feedback.md                  upstream gap ledger (filled as tasks are confirmed)
   modules/
-    road-rules/                  Wayfinder/Wanderlight core, cold/laden conditions
-    road-art/                    P0 tiles/props/figures, generator, style, proof board
-    road-cover/                  One Clearing, generated Deep Forest, board script, HUD/skin
-  tests/                         golden transcripts + save/load + generator checks
+    road-rules/                  Wayfinder/Wanderlight, cold/laden, Hearth Charm and slot
+    road-art/                    P0 tiles/props/figures, P1/M2 sprites, generators, proofs
+    road-cover/                  One Clearing, Deep Forest bake, Hearthwood Village, script
+  tests/                         eight golden transcripts + save/load + generator checks
   scripts/check.sh               validate, build, run transcripts + save/load + generation
   local/                         git-ignored Road Not Taken reference copy; never shipped
 ```
@@ -82,7 +94,7 @@ node tales.mjs tales play --campaign modules/road-cover --modules modules \
   --seed 1 --script tests/m1-clearing.script --fail-on-refusal
 ```
 
-The three modules are listed in `tales.json` under `authoring.modules` with staging `.tales/staged` and exports `exports`. See [tests/README.md](tests/README.md) for what each M1 proof script covers and where the remaining upstream gap (E) is tracked.
+The three modules are listed in `tales.json` under `authoring.modules` with staging `.tales/staged` and exports `exports`. See [tests/README.md](tests/README.md) for the M1/M2 proof scripts and [docs/m2-systems.md](docs/m2-systems.md) for the behavior map.
 
 ## Attribution
 

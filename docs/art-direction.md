@@ -43,6 +43,8 @@ Sun-dappled woodland commons: mossy greens, honey light, berry reds, plum shadow
 - Full HUD (year, hour/weather, rescued counter, resources, charm slots), Almanac page, gift/relationship panels, title card; town/house prop set.
 - Footsteps per surface, pick-up/put-down, push/swap, eat/poop, mutate, potion, door, shrine, rescue, town and house ambiences; three stinger/loop cues.
 
+**M2/P1 batch delivered and reviewed (2026-12-16):** `generate_p1.py` adds the two recipe outputs (wood bundle, berry basket), three village hub props (well, bench, cottage) and the first charm icon, with `road_p1_style_board.png` as the review contact sheet. It uses the same locked Hearthwood palette, 32×32 native grid, hard alpha, one-pixel ink and deterministic generation as P0. The full P1 terrain/audio/cast breadth remains a later batch.
+
 **P2 — breadth and polish**
 
 - Remaining terrain/weather overlays and seasonal variants; additional creature and piece sets; animated water/weather; portraits and illustrated Almanac entries; additional music loops; controller/UI iconography and accessibility states.

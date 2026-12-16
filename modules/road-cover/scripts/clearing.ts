@@ -7,6 +7,10 @@
 //     then fling them all on those same sides;
 //   - reunite a lost neighbour with a searcher, and let three acorns take root
 //     as a sapling (the group recipe is campaign-specific composition).
+// M2 adds the campaign's shrine/charm glue and two small group recipes
+// (branches -> wood bundle, berries -> berry basket). The forest generator
+// and branch/berry group inventory are engine data; only the reactions live
+// here.
 //
 // The gate at [3, 0] is data: passable_when "has_group('acorn', 2)".
 
@@ -75,12 +79,13 @@ command("year-end", (_words, state) => {
     if (state.reunited < 1) {
         return "The clearing still has a lost neighbour.";
     }
-    if (state.planted < 1) {
-        return "The acorns have not yet taken root.";
+    const made = state.planted + state.wood_bundles + state.berry_baskets;
+    if (made < 1) {
+        return "Nothing has been made from the forest's pieces yet.";
     }
     say("Year 1 in Hearthwood closes: "
         + String(state.reunited) + " neighbour reunited, "
-        + String(state.planted) + " sapling planted, "
+        + String(made) + " piece(s) made, "
         + String(b.turns) + " turns taken.");
     op({
         op: "event",
@@ -89,13 +94,92 @@ command("year-end", (_words, state) => {
     return;
 });
 
+command("shrine", (_words, state) => {
+    const b = slice("board");
+    if (!b) {
+        return "there is no board here.";
+    }
+    const near = b.objects.some((o) =>
+        o.kind === "shrine"
+        && Math.abs(o.x - b.party.x) + Math.abs(o.y - b.party.y) === 1);
+    if (!near) {
+        return "no shrine is close enough to warm.";
+    }
+    op({
+        op: "apply",
+        do: {
+            op: "heal",
+            track: "road-rules:wanderlight",
+            amount: "999",
+            to: "self"
+        }
+    });
+    op({
+        op: "set_variable",
+        variable: "road-cover:shrine_year",
+        value: expr("campaign.var.year")
+    });
+    if (state.charm_granted < 1) {
+        op({
+            op: "apply",
+            do: {
+                op: "give_item",
+                item: "road-rules:hearth_charm",
+                count: "1",
+                to: "self"
+            }
+        });
+        op({
+            op: "set_variable",
+            variable: "road-cover:charm",
+            value: 1
+        });
+        set("charm_granted", 1);
+        say("The shrine warms your Wanderlight. A Hearth Charm settles into your pack—equip it to carry five extra points of Wanderlight.");
+    } else {
+        say("The shrine remembers Year " + String(expr("campaign.var.year")) + " and warms your Wanderlight.");
+    }
+    return;
+});
+
 on("actor.turn", (event, _state) => {
-    if (event.name !== "Mossling") {
+    if (event.state === "forager") {
+        const b = slice("board");
+        if (!b) {
+            return;
+        }
+        let nearestX = 0;
+        let nearestY = 0;
+        let best = 999;
+        for (const piece of b.objects) {
+            if (piece.kind !== "fallen_branch") {
+                continue;
+            }
+            const distance = Math.abs(piece.x - event.x) + Math.abs(piece.y - event.y);
+            if (distance > 0 && distance < best) {
+                best = distance;
+                nearestX = piece.x;
+                nearestY = piece.y;
+            }
+        }
+        if (best > 6 || best <= 1) {
+            return;
+        }
+        const dx = nearestX - event.x;
+        const dy = nearestY - event.y;
+        let direction: "north" | "east" | "south" | "west";
+        if (Math.abs(dx) >= Math.abs(dy)) {
+            direction = dx > 0 ? "east" : "west";
+        } else {
+            direction = dy > 0 ? "south" : "north";
+        }
+        op({ op: "move_actor", actor: event.actor, direction, steps: 1 });
         return;
     }
-    // The mossling is shy: once the Wayfinder comes close, it hops one cell
-    // away. move_actor enforces walls, occupancy and map bounds.
-    if (event.distance > 0 && event.distance <= 2) {
+    // Shy mosslings hop away when the Wayfinder comes close. Foragers drift
+    // toward the nearest fallen branch. move_actor enforces walls, occupancy,
+    // doors and map bounds for both.
+    if (event.state === "shy" && event.distance > 0 && event.distance <= 2) {
         op({ op: "move_actor", actor: event.actor, direction: "away_from_party", steps: 1 });
     }
 });
@@ -106,6 +190,12 @@ on("turn.after", (event, state) => {
     let b = slice("board");
     if (!b) {
         return;
+    }
+    if (b.area.indexOf("deep_forest") >= 0) {
+        op({ op: "set_variable", variable: "road-cover:deep_forest", value: 1 });
+    }
+    if (b.area.indexOf("hearthwood_village") >= 0) {
+        op({ op: "set_variable", variable: "road-cover:village", value: 1 });
     }
 
     // A lost neighbour next to a searcher is home. The lost piece leaves the
@@ -159,6 +249,57 @@ on("turn.after", (event, state) => {
             sprite: "road-art:prop_sapling"
         });
         set("planted", next);
+        op({ op: "set_variable", variable: "road-cover:planted", value: next });
         say("Three acorns take root and become a sapling.");
+    }
+
+    // Two connected fallen branches make a Wood Bundle.
+    const branchGroup = board_groups("fallen_branch", 2)[0];
+    if (branchGroup) {
+        const anchor = branchGroup.cells[0];
+        if (anchor) {
+            for (const id of branchGroup.ids.slice(0, 2)) {
+                op({ op: "destroy_object", id });
+            }
+            const next = state.wood_bundles + 1;
+            op({
+                op: "spawn_object",
+                id: "wood_bundle_" + String(next),
+                kind: "wood_bundle",
+                name: "Wood Bundle",
+                at: [anchor.x, anchor.y],
+                blocking: true,
+                movable: true,
+                tags: ["wood", "bundle", "liftable"],
+                sprite: "road-art:prop_wood_bundle"
+            });
+            set("wood_bundles", next);
+            say("Two fallen branches are bound into a Wood Bundle.");
+        }
+    }
+
+    // Two connected berry bushes make a Berry Basket.
+    const berryGroup = board_groups("berry_bush", 2)[0];
+    if (berryGroup) {
+        const anchor = berryGroup.cells[0];
+        if (anchor) {
+            for (const id of berryGroup.ids.slice(0, 2)) {
+                op({ op: "destroy_object", id });
+            }
+            const next = state.berry_baskets + 1;
+            op({
+                op: "spawn_object",
+                id: "berry_basket_" + String(next),
+                kind: "berry_basket",
+                name: "Berry Basket",
+                at: [anchor.x, anchor.y],
+                blocking: true,
+                movable: true,
+                tags: ["berry", "basket", "food", "liftable"],
+                sprite: "road-art:prop_berry_basket"
+            });
+            set("berry_baskets", next);
+            say("Two berry bushes are gathered into a Berry Basket.");
+        }
     }
 });

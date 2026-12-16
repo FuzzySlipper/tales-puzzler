@@ -1,0 +1,416 @@
+{
+  "type": "area",
+  "id": "deep_forest",
+  "name": "Deep Forest",
+  "view": "overhead",
+  "turn_mode": "per_action",
+  "board": {
+    "objects_block": true,
+    "carry_across_areas": true
+  },
+  "tilemap": {
+    "tileset": "hearthwood_clearing",
+    "layers": [
+      [
+        "############################",
+        "#ffffffff#ffffffff#ffffffff#",
+        "#ffffffff#ffffffff#ffffffff#",
+        "#ffffffffgffffffffgffffffff#",
+        "#ffffffff#ffffffff#ffffffff#",
+        "#ffffffff#ffffffff#ffffffff#",
+        "#ffffffff#ffffffff#ffffffff#",
+        "#############g##############",
+        "#ffffffff#ffffffff#ffffffff#",
+        "#ffffffff#ffffffff#ffffffff#",
+        "#ffffffffgffffffffgffffffff#",
+        "#ffffffff#ffffffff#ffffffff#",
+        "#ffffffff#ffffffff#ffffffff#",
+        "#ffffffff#ffffffff#ffffffff#",
+        "############################"
+      ]
+    ]
+  },
+  "cells": [
+    {
+      "at": [5, 11],
+      "event": "return_to_clearing"
+    }
+  ],
+  "doors": [
+    {
+      "locked": true,
+      "open_when": "has_group('flower', 3)",
+      "id": "door_1",
+      "at": [8, 10],
+      "facing": "east"
+    }
+  ],
+  "objects": [
+    {
+      "id": "flower_1",
+      "name": "Forest Blossom",
+      "kind": "flower",
+      "blocking": true,
+      "movable": true,
+      "tags": [
+        "flower",
+        "plant",
+        "liftable",
+        "key"
+      ],
+      "description": "A pale blossom that hums faintly when its kin are near.",
+      "sprite": "road-art:prop_flower",
+      "at": [23, 9]
+    },
+    {
+      "id": "flower_2",
+      "name": "Forest Blossom",
+      "kind": "flower",
+      "blocking": true,
+      "movable": true,
+      "tags": [
+        "flower",
+        "plant",
+        "liftable",
+        "key"
+      ],
+      "description": "A pale blossom that hums faintly when its kin are near.",
+      "sprite": "road-art:prop_flower",
+      "at": [7, 2]
+    },
+    {
+      "id": "flower_3",
+      "name": "Forest Blossom",
+      "kind": "flower",
+      "blocking": true,
+      "movable": true,
+      "tags": [
+        "flower",
+        "plant",
+        "liftable",
+        "key"
+      ],
+      "description": "A pale blossom that hums faintly when its kin are near.",
+      "sprite": "road-art:prop_flower",
+      "at": [24, 4]
+    },
+    {
+      "id": "acorn_1",
+      "name": "Acorn",
+      "kind": "acorn",
+      "blocking": true,
+      "movable": true,
+      "tags": [
+        "seed",
+        "acorn",
+        "liftable"
+      ],
+      "description": "A fat acorn with a cap of textured scales.",
+      "sprite": "road-art:prop_acorn",
+      "at": [22, 11]
+    },
+    {
+      "id": "acorn_2",
+      "name": "Acorn",
+      "kind": "acorn",
+      "blocking": true,
+      "movable": true,
+      "tags": [
+        "seed",
+        "acorn",
+        "liftable"
+      ],
+      "description": "A fat acorn with a cap of textured scales.",
+      "sprite": "road-art:prop_acorn",
+      "at": [14, 9]
+    },
+    {
+      "id": "acorn_3",
+      "name": "Acorn",
+      "kind": "acorn",
+      "blocking": true,
+      "movable": true,
+      "tags": [
+        "seed",
+        "acorn",
+        "liftable"
+      ],
+      "description": "A fat acorn with a cap of textured scales.",
+      "sprite": "road-art:prop_acorn",
+      "at": [23, 2]
+    },
+    {
+      "id": "lost_folk_1",
+      "name": "Lost Folk",
+      "kind": "lost_folk",
+      "blocking": true,
+      "movable": true,
+      "tags": [
+        "person",
+        "lost",
+        "liftable"
+      ],
+      "facing": "south",
+      "description": "Someone who took a wrong turn when the light was low.",
+      "sprite": "road-art:lost_folk_stills",
+      "at": [14, 11]
+    },
+    {
+      "id": "lost_folk_2",
+      "name": "Lost Folk",
+      "kind": "lost_folk",
+      "blocking": true,
+      "movable": true,
+      "tags": [
+        "person",
+        "lost",
+        "liftable"
+      ],
+      "facing": "south",
+      "description": "Someone who took a wrong turn when the light was low.",
+      "sprite": "road-art:lost_folk_stills",
+      "at": [11, 5]
+    },
+    {
+      "id": "lost_folk_3",
+      "name": "Lost Folk",
+      "kind": "lost_folk",
+      "blocking": true,
+      "movable": true,
+      "tags": [
+        "person",
+        "lost",
+        "liftable"
+      ],
+      "facing": "south",
+      "description": "Someone who took a wrong turn when the light was low.",
+      "sprite": "road-art:lost_folk_stills",
+      "at": [5, 5]
+    },
+    {
+      "id": "lost_folk_4",
+      "name": "Lost Folk",
+      "kind": "lost_folk",
+      "blocking": true,
+      "movable": true,
+      "tags": [
+        "person",
+        "lost",
+        "liftable"
+      ],
+      "facing": "south",
+      "description": "Someone who took a wrong turn when the light was low.",
+      "sprite": "road-art:lost_folk_stills",
+      "at": [25, 12]
+    },
+    {
+      "id": "searcher_1",
+      "name": "Searcher",
+      "kind": "searcher",
+      "blocking": true,
+      "movable": false,
+      "tags": [
+        "person",
+        "searcher"
+      ],
+      "facing": "south",
+      "description": "A neighbour who knows these paths by heart.",
+      "sprite": "road-art:searcher_stills",
+      "at": [2, 5]
+    },
+    {
+      "id": "searcher_2",
+      "name": "Searcher",
+      "kind": "searcher",
+      "blocking": true,
+      "movable": false,
+      "tags": [
+        "person",
+        "searcher"
+      ],
+      "facing": "south",
+      "description": "A neighbour who knows these paths by heart.",
+      "sprite": "road-art:searcher_stills",
+      "at": [20, 9]
+    },
+    {
+      "id": "shrine_1",
+      "name": "Forest Shrine",
+      "kind": "shrine",
+      "blocking": true,
+      "movable": false,
+      "tags": [
+        "shrine",
+        "stone"
+      ],
+      "description": "An old waystone where a traveller might leave an offering.",
+      "sprite": "road-art:prop_waystone",
+      "at": [3, 3]
+    },
+    {
+      "id": "berry_bush_1",
+      "name": "Berry Bush",
+      "kind": "berry_bush",
+      "blocking": true,
+      "movable": true,
+      "tags": [
+        "plant",
+        "berry",
+        "liftable"
+      ],
+      "description": "Bright berries hide among the leaves.",
+      "sprite": "road-art:prop_berry_bush",
+      "at": [13, 4]
+    },
+    {
+      "id": "berry_bush_2",
+      "name": "Berry Bush",
+      "kind": "berry_bush",
+      "blocking": true,
+      "movable": true,
+      "tags": [
+        "plant",
+        "berry",
+        "liftable"
+      ],
+      "description": "Bright berries hide among the leaves.",
+      "sprite": "road-art:prop_berry_bush",
+      "at": [16, 9]
+    },
+    {
+      "id": "fallen_branch_1",
+      "name": "Fallen Branch",
+      "kind": "fallen_branch",
+      "blocking": false,
+      "movable": true,
+      "tags": [
+        "wood",
+        "liftable"
+      ],
+      "description": "A dry branch, light enough to carry.",
+      "sprite": "road-art:prop_fallen_branch",
+      "at": [14, 3]
+    },
+    {
+      "id": "fallen_branch_2",
+      "name": "Fallen Branch",
+      "kind": "fallen_branch",
+      "blocking": false,
+      "movable": true,
+      "tags": [
+        "wood",
+        "liftable"
+      ],
+      "description": "A dry branch, light enough to carry.",
+      "sprite": "road-art:prop_fallen_branch",
+      "at": [20, 2]
+    },
+    {
+      "id": "sapling_1",
+      "name": "Sapling",
+      "kind": "sapling",
+      "blocking": true,
+      "movable": true,
+      "tags": [
+        "plant",
+        "wood",
+        "liftable",
+        "sapling"
+      ],
+      "description": "A young Hearthwood tree. Its roots are still finding the soil.",
+      "sprite": "road-art:prop_sapling",
+      "at": [15, 4]
+    },
+    {
+      "id": "sapling_2",
+      "name": "Sapling",
+      "kind": "sapling",
+      "blocking": true,
+      "movable": true,
+      "tags": [
+        "plant",
+        "wood",
+        "liftable",
+        "sapling"
+      ],
+      "description": "A young Hearthwood tree. Its roots are still finding the soil.",
+      "sprite": "road-art:prop_sapling",
+      "at": [16, 5]
+    },
+    {
+      "id": "sapling_3",
+      "name": "Sapling",
+      "kind": "sapling",
+      "blocking": true,
+      "movable": true,
+      "tags": [
+        "plant",
+        "wood",
+        "liftable",
+        "sapling"
+      ],
+      "description": "A young Hearthwood tree. Its roots are still finding the soil.",
+      "sprite": "road-art:prop_sapling",
+      "at": [16, 3]
+    },
+    {
+      "id": "fallen_branch_3",
+      "name": "Fallen Branch",
+      "kind": "fallen_branch",
+      "blocking": false,
+      "movable": true,
+      "tags": [
+        "wood",
+        "liftable"
+      ],
+      "description": "A dry branch, light enough to carry.",
+      "sprite": "road-art:prop_fallen_branch",
+      "at": [21, 2]
+    },
+    {
+      "id": "berry_bush_3",
+      "name": "Berry Bush",
+      "kind": "berry_bush",
+      "blocking": true,
+      "movable": true,
+      "tags": [
+        "plant",
+        "berry",
+        "liftable"
+      ],
+      "description": "Bright berries hide among the leaves.",
+      "sprite": "road-art:prop_berry_bush",
+      "at": [16, 10]
+    }
+  ],
+  "actors": [
+    {
+      "id": "critter_1",
+      "name": "Mossling",
+      "sprite": "road-art:critter_stills",
+      "movement": "script",
+      "acts_every_turns": 2,
+      "initial_state": "shy",
+      "at": [22, 4]
+    },
+    {
+      "id": "forager_1",
+      "name": "Forager Mossling",
+      "sprite": "road-art:critter_stills",
+      "movement": "script",
+      "acts_every_turns": 1,
+      "initial_state": "forager",
+      "at": [12, 12]
+    }
+  ],
+  "entries": {
+    "entry": {
+      "at": [5, 4],
+      "facing": "north"
+    },
+    "exit": {
+      "at": [5, 11],
+      "facing": "north"
+    }
+  }
+}

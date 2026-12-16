@@ -1,0 +1,26 @@
+[
+  {
+    "type": "currency",
+    "id": "hearth_mark",
+    "name": "Hearth Mark"
+  },
+  {
+    "type": "slot",
+    "id": "charm",
+    "name": "Charm",
+    "kinds": ["charm"]
+  },
+  {
+    "type": "item",
+    "id": "hearth_charm",
+    "name": "Hearth Charm",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "hearth_mark",
+    "weight": 0,
+    "tags": ["charm", "hearthwood"],
+    "modifiers": [
+      { "track": "wanderlight", "value": "5" }
+    ]
+  }
+]

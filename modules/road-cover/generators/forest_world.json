@@ -2,10 +2,18 @@
   "type": "generator",
   "id": "forest_world",
   "name": "Deep Forest",
-  "size": [28, 15],
+  "size": [
+    28,
+    15
+  ],
   "terrain": {
-    "wall": { "glyph": "#", "solid": true },
-    "floor": { "glyph": "f" }
+    "wall": {
+      "glyph": "#",
+      "solid": true
+    },
+    "floor": {
+      "glyph": "f"
+    }
   },
   "params": {
     "year": 1
@@ -44,7 +52,7 @@
           "max_per_region": 1,
           "cost": "1",
           "weight": "1",
-          "where": "cell.reachable.entry == 1 and cell.region > 0"
+          "where": "cell.reachable.entry == 1 and cell.region > 0 and cell.x % 9 >= 2 and cell.x % 9 <= 7 and cell.y % 7 >= 2 and cell.y % 7 <= 5"
         },
         {
           "feature": "acorn",
@@ -53,7 +61,7 @@
           "max_per_region": 1,
           "cost": "1",
           "weight": "1",
-          "where": "cell.reachable.entry == 1 and cell.region > 0"
+          "where": "cell.reachable.entry == 1 and cell.region > 0 and cell.x % 9 >= 2 and cell.x % 9 <= 7 and cell.y % 7 >= 2 and cell.y % 7 <= 5"
         },
         {
           "feature": "lost_folk",
@@ -62,7 +70,7 @@
           "max_per_region": 1,
           "cost": "1",
           "weight": "1",
-          "where": "cell.reachable.entry == 1 and cell.region > 0"
+          "where": "cell.reachable.entry == 1 and cell.region > 0 and cell.x % 9 >= 2 and cell.x % 9 <= 7 and cell.y % 7 >= 2 and cell.y % 7 <= 5"
         },
         {
           "feature": "searcher",
@@ -71,7 +79,7 @@
           "max_per_region": 1,
           "cost": "1",
           "weight": "1",
-          "where": "cell.reachable.entry == 1 and cell.region > 0"
+          "where": "cell.reachable.entry == 1 and cell.region > 0 and cell.x % 9 >= 2 and cell.x % 9 <= 7 and cell.y % 7 >= 2 and cell.y % 7 <= 5"
         },
         {
           "feature": "shrine",
@@ -80,7 +88,7 @@
           "max_per_region": 1,
           "cost": "3",
           "weight": "1",
-          "where": "cell.reachable.entry == 1 and cell.distance.entry >= 2"
+          "where": "cell.reachable.entry == 1 and cell.distance.entry >= 2 and cell.x % 9 >= 2 and cell.x % 9 <= 7 and cell.y % 7 >= 2 and cell.y % 7 <= 5"
         },
         {
           "feature": "critter",
@@ -89,42 +97,76 @@
           "max_per_region": 1,
           "cost": "2",
           "weight": "gen.param.year",
-          "where": "cell.reachable.entry == 1 and cell.distance.entry >= 2"
+          "where": "cell.reachable.entry == 1 and cell.distance.entry >= 2 and cell.x % 9 >= 2 and cell.x % 9 <= 7 and cell.y % 7 >= 2 and cell.y % 7 <= 5"
+        },
+        {
+          "feature": "forager",
+          "min": "1",
+          "max": "1",
+          "max_per_region": 1,
+          "cost": "2",
+          "weight": "1",
+          "where": "cell.reachable.entry == 1 and cell.distance.entry >= 2 and cell.x % 9 >= 2 and cell.x % 9 <= 7 and cell.y % 7 >= 2 and cell.y % 7 <= 5"
         },
         {
           "feature": "sapling",
           "max": "5",
           "cost": "1",
           "weight": "2",
-          "where": "cell.reachable.entry == 1 and cell.region > 0"
+          "where": "cell.reachable.entry == 1 and cell.region > 0 and cell.x % 9 >= 2 and cell.x % 9 <= 7 and cell.y % 7 >= 2 and cell.y % 7 <= 5"
         },
         {
           "feature": "boulder",
           "max": "3",
           "cost": "2",
           "weight": "2",
-          "where": "cell.reachable.entry == 1 and cell.region > 0"
+          "where": "cell.reachable.entry == 1 and cell.region > 0 and cell.x % 9 >= 2 and cell.x % 9 <= 7 and cell.y % 7 >= 2 and cell.y % 7 <= 5"
         },
         {
           "feature": "berry_bush",
+          "min": "2",
           "max": "4",
           "cost": "1",
           "weight": "1",
-          "where": "cell.reachable.entry == 1 and cell.region > 0"
+          "where": "cell.reachable.entry == 1 and cell.region > 0 and cell.x % 9 >= 2 and cell.x % 9 <= 7 and cell.y % 7 >= 2 and cell.y % 7 <= 5"
         },
         {
           "feature": "fallen_branch",
+          "min": "2",
           "max": "4",
           "cost": "1",
           "weight": "1",
-          "where": "cell.reachable.entry == 1 and cell.region > 0"
+          "where": "cell.reachable.entry == 1 and cell.region > 0 and cell.x % 9 >= 2 and cell.x % 9 <= 7 and cell.y % 7 >= 2 and cell.y % 7 <= 5"
         },
         {
           "feature": "lantern",
           "max": "2",
           "cost": "1",
           "weight": "1",
-          "where": "cell.reachable.entry == 1 and cell.region > 0"
+          "where": "cell.reachable.entry == 1 and cell.region > 0 and cell.x % 9 >= 2 and cell.x % 9 <= 7 and cell.y % 7 >= 2 and cell.y % 7 <= 5"
+        }
+      ]
+    },
+    {
+      "id": "pairs",
+      "step": "populate",
+      "max_per_region": 2,
+      "pool": [
+        {
+          "feature": "fallen_branch",
+          "min": "1",
+          "max": "1",
+          "cost": "1",
+          "weight": "1",
+          "where": "cell.distance.fallen_branch == 1 and cell.reachable.entry == 1"
+        },
+        {
+          "feature": "berry_bush",
+          "min": "1",
+          "max": "1",
+          "cost": "1",
+          "weight": "1",
+          "where": "cell.distance.berry_bush == 1 and cell.reachable.entry == 1"
         }
       ]
     }
@@ -144,7 +186,10 @@
       "message": "expected a 3x2 forest of 6 connected rooms"
     },
     {
-      "connected": ["entry", "exit"],
+      "connected": [
+        "entry",
+        "exit"
+      ],
       "message": "entry and exit must be connected"
     }
   ],
@@ -176,7 +221,12 @@
         "kind": "flower",
         "blocking": true,
         "movable": true,
-        "tags": ["flower", "plant", "liftable", "key"],
+        "tags": [
+          "flower",
+          "plant",
+          "liftable",
+          "key"
+        ],
         "description": "A pale blossom that hums faintly when its kin are near.",
         "sprite": "road-art:prop_flower"
       },
@@ -185,7 +235,11 @@
         "kind": "acorn",
         "blocking": true,
         "movable": true,
-        "tags": ["seed", "acorn", "liftable"],
+        "tags": [
+          "seed",
+          "acorn",
+          "liftable"
+        ],
         "description": "A fat acorn with a cap of textured scales.",
         "sprite": "road-art:prop_acorn"
       },
@@ -194,7 +248,11 @@
         "kind": "lost_folk",
         "blocking": true,
         "movable": true,
-        "tags": ["person", "lost", "liftable"],
+        "tags": [
+          "person",
+          "lost",
+          "liftable"
+        ],
         "facing": "south",
         "description": "Someone who took a wrong turn when the light was low.",
         "sprite": "road-art:lost_folk_stills"
@@ -204,7 +262,10 @@
         "kind": "searcher",
         "blocking": true,
         "movable": false,
-        "tags": ["person", "searcher"],
+        "tags": [
+          "person",
+          "searcher"
+        ],
         "facing": "south",
         "description": "A neighbour who knows these paths by heart.",
         "sprite": "road-art:searcher_stills"
@@ -214,7 +275,10 @@
         "kind": "shrine",
         "blocking": true,
         "movable": false,
-        "tags": ["shrine", "stone"],
+        "tags": [
+          "shrine",
+          "stone"
+        ],
         "description": "An old waystone where a traveller might leave an offering.",
         "sprite": "road-art:prop_waystone"
       },
@@ -223,7 +287,12 @@
         "kind": "sapling",
         "blocking": true,
         "movable": true,
-        "tags": ["plant", "wood", "liftable", "sapling"],
+        "tags": [
+          "plant",
+          "wood",
+          "liftable",
+          "sapling"
+        ],
         "description": "A young Hearthwood tree. Its roots are still finding the soil.",
         "sprite": "road-art:prop_sapling"
       },
@@ -232,7 +301,10 @@
         "kind": "boulder",
         "blocking": true,
         "movable": false,
-        "tags": ["stone", "heavy"],
+        "tags": [
+          "stone",
+          "heavy"
+        ],
         "description": "A round grey stone with a cap of moss.",
         "sprite": "road-art:prop_boulder"
       },
@@ -241,7 +313,11 @@
         "kind": "berry_bush",
         "blocking": true,
         "movable": true,
-        "tags": ["plant", "berry"],
+        "tags": [
+          "plant",
+          "berry",
+          "liftable"
+        ],
         "description": "Bright berries hide among the leaves.",
         "sprite": "road-art:prop_berry_bush"
       },
@@ -250,7 +326,10 @@
         "kind": "fallen_branch",
         "blocking": false,
         "movable": true,
-        "tags": ["wood"],
+        "tags": [
+          "wood",
+          "liftable"
+        ],
         "description": "A dry branch, light enough to carry.",
         "sprite": "road-art:prop_fallen_branch"
       },
@@ -259,7 +338,10 @@
         "kind": "lantern",
         "blocking": false,
         "movable": true,
-        "tags": ["light", "lantern"],
+        "tags": [
+          "light",
+          "lantern"
+        ],
         "description": "A warm little lantern, waiting to be carried.",
         "sprite": "road-art:prop_lantern"
       }
@@ -271,6 +353,13 @@
         "movement": "script",
         "acts_every_turns": 2,
         "initial_state": "shy"
+      },
+      "forager": {
+        "name": "Forager Mossling",
+        "sprite": "road-art:critter_stills",
+        "movement": "script",
+        "acts_every_turns": 1,
+        "initial_state": "forager"
       }
     }
   }

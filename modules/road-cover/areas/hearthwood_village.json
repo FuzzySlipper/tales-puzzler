@@ -1,0 +1,146 @@
+{
+  "type": "area",
+  "id": "hearthwood_village",
+  "name": "Hearthwood Village",
+  "view": "overhead",
+  "turn_mode": "per_action",
+  "board": {
+    "objects_block": true,
+    "carry_across_areas": true
+  },
+  "tilemap": {
+    "tileset": "hearthwood_clearing",
+    "layers": [
+      [
+        "##########",
+        "#........#",
+        "#..ppp...#",
+        "#..p.....#",
+        "#..p.....g",
+        "#........#",
+        "#........#",
+        "##########"
+      ]
+    ]
+  },
+  "entries": {
+    "start": {
+      "at": [8, 4],
+      "facing": "west"
+    }
+  },
+  "cells": [
+    {
+      "at": [9, 4],
+      "event": "return_to_clearing"
+    }
+  ],
+  "objects": [
+    {
+      "id": "wayfinder_cottage",
+      "kind": "cottage",
+      "name": "Wayfinder's Cottage",
+      "at": [2, 1],
+      "aliases": ["cottage", "home"],
+      "description": "A cream-walled cottage with a low thatched roof and a warm window.",
+      "tags": ["building", "home"],
+      "blocking": true,
+      "movable": false,
+      "sprite": "road-art:prop_cottage"
+    },
+    {
+      "id": "neighbour_cottage",
+      "kind": "cottage",
+      "name": "Neighbour's Cottage",
+      "at": [7, 1],
+      "aliases": ["cottage", "house"],
+      "description": "A second cottage leans toward the green, its doorstep swept clean.",
+      "tags": ["building"],
+      "blocking": true,
+      "movable": false,
+      "sprite": "road-art:prop_cottage"
+    },
+    {
+      "id": "village_well",
+      "kind": "well",
+      "name": "Hearthwood Well",
+      "at": [6, 3],
+      "aliases": ["well", "water"],
+      "description": "Cool water and a shingled roof. The rope is always left tied.",
+      "tags": ["water", "building"],
+      "blocking": true,
+      "movable": false,
+      "sprite": "road-art:prop_well"
+    },
+    {
+      "id": "village_bench",
+      "kind": "bench",
+      "name": "Green Bench",
+      "at": [7, 5],
+      "aliases": ["bench", "seat"],
+      "description": "A broad bench where neighbours watch the evening settle.",
+      "tags": ["furniture"],
+      "blocking": true,
+      "movable": false,
+      "sprite": "road-art:prop_bench"
+    },
+    {
+      "id": "village_signpost",
+      "kind": "signpost",
+      "name": "Green Signpost",
+      "at": [1, 2],
+      "aliases": ["signpost", "sign"],
+      "description": "Two arrows: the forest to the east, the wide road to the west.",
+      "tags": ["sign"],
+      "blocking": true,
+      "movable": false,
+      "sprite": "road-art:prop_signpost"
+    },
+    {
+      "id": "village_lantern",
+      "kind": "lantern",
+      "name": "Green Lantern",
+      "at": [6, 2],
+      "aliases": ["lantern", "light"],
+      "description": "A lantern hung for late walkers, already lit.",
+      "tags": ["light", "lantern"],
+      "blocking": false,
+      "movable": true,
+      "sprite": "road-art:prop_lantern"
+    },
+    {
+      "id": "village_flower_west",
+      "kind": "flower",
+      "name": "Dooryard Blossom",
+      "at": [2, 6],
+      "aliases": ["flower", "blossom"],
+      "description": "A small cream blossom turning toward the lane.",
+      "tags": ["flower", "plant"],
+      "blocking": false,
+      "movable": true,
+      "sprite": "road-art:prop_flower"
+    },
+    {
+      "id": "village_flower_east",
+      "kind": "flower",
+      "name": "Dooryard Blossom",
+      "at": [7, 6],
+      "aliases": ["flower", "blossom"],
+      "description": "A small cream blossom turning toward the lane.",
+      "tags": ["flower", "plant"],
+      "blocking": false,
+      "movable": true,
+      "sprite": "road-art:prop_flower"
+    }
+  ],
+  "actors": [
+    {
+      "id": "hearthkeeper",
+      "name": "Hearthkeeper Marlow",
+      "at": [4, 5],
+      "sprite": "road-art:searcher_stills",
+      "movement": "still",
+      "event": "village_greeting"
+    }
+  ]
+}

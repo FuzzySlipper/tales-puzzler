@@ -18,7 +18,10 @@
     "files": ["scripts/clearing.ts"],
     "state": {
       "planted": 0,
-      "reunited": 0
+      "reunited": 0,
+      "wood_bundles": 0,
+      "berry_baskets": 0,
+      "charm_granted": 0
     }
   },
   "provenance": "Original Road Not Taken-inspired cover campaign by FuzzySlipper. No original game text, maps, art or audio shipped. MIT."

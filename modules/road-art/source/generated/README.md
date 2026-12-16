@@ -6,10 +6,12 @@ Run from the repository root, in this order:
 python3 modules/road-art/source/generated/generate_p0.py
 python3 modules/road-art/source/generated/derive_p0_frames.py
 python3 modules/road-art/source/generated/generate_p0_ui.py
+python3 modules/road-art/source/generated/generate_p1.py
 ```
 
 - `generate_p0.py` draws the original sheets and the review board.
 - `derive_p0_frames.py` reorders the figure atlas into pose-major per-character `directional_stills` sheets and crops the individual prop sheets.
 - `generate_p0_ui.py` draws the Hearthwood panel, frame, button and Wanderlight icon.
+- `generate_p1.py` draws the P1/M2 recipe outputs (wood bundle, berry basket), village hub props (well, bench, cottage), Hearth Charm icon and `road_p1_style_board.png`.
 
 All three use fixed integer hashes/seeds and the locked Hearthwood palette. No reference game media is read.

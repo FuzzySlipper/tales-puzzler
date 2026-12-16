@@ -26,5 +26,40 @@
     "value_type": "number",
     "initial": "0",
     "description": "Exploration action turns taken in the current clearing."
+  },
+  {
+    "type": "variable",
+    "id": "planted",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Saplings rooted by the Wayfinder's group recipes."
+  },
+  {
+    "type": "variable",
+    "id": "deep_forest",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Set to 1 once the Wayfinder has taken a turn in the generated Deep Forest."
+  },
+  {
+    "type": "variable",
+    "id": "village",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Set to 1 once the Wayfinder has taken a turn in Hearthwood Village."
+  },
+  {
+    "type": "variable",
+    "id": "shrine_year",
+    "value_type": "number",
+    "initial": "0",
+    "description": "The most recent year in which the Wayfinder made an offering at a forest shrine."
+  },
+  {
+    "type": "variable",
+    "id": "charm",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Set to 1 once the Hearth Charm has been found."
   }
 ]

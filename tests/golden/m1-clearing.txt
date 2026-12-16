@@ -24,7 +24,7 @@ seed 1
 01  #f.......#
 02  #f..ff...#
 03  #...ff.p.#
-04  #.w.@..p.g
+04  g.w.@..p.g
 05  #.w..pp..#
 06  #....p...#
 07   #######  
@@ -32,7 +32,8 @@ Legend: @=Party at [4, 4] facing west | #=Hedge (blocked) | .=Meadow | f=Forest 
 > journal
   Road We Took — One Clearing [4, 4] facing west (day 0, 2 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 58/60, Cold Snap)
-  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=2
+  Wealth: Hearth Mark 0
+  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=2 | Planted=0
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
 > codex

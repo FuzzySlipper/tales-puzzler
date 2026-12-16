@@ -273,6 +273,71 @@
   },
   {
     "type": "asset",
+    "id": "prop_wood_bundle",
+    "media": "sheet",
+    "file": "objects/props/wood_bundle.png",
+    "sampling": "nearest",
+    "frame_size": [32, 32],
+    "frame_count": 1,
+    "faces": "right",
+    "anchor": [16, 31],
+    "height": 0.50,
+    "animations": { "idle": { "frames": [0], "fps": 1, "loop": true } }
+  },
+  {
+    "type": "asset",
+    "id": "prop_berry_basket",
+    "media": "sheet",
+    "file": "objects/props/berry_basket.png",
+    "sampling": "nearest",
+    "frame_size": [32, 32],
+    "frame_count": 1,
+    "faces": "right",
+    "anchor": [16, 31],
+    "height": 0.62,
+    "animations": { "idle": { "frames": [0], "fps": 1, "loop": true } }
+  },
+  {
+    "type": "asset",
+    "id": "prop_well",
+    "media": "sheet",
+    "file": "objects/props/well.png",
+    "sampling": "nearest",
+    "frame_size": [32, 32],
+    "frame_count": 1,
+    "faces": "right",
+    "anchor": [16, 31],
+    "height": 1.10,
+    "animations": { "idle": { "frames": [0], "fps": 1, "loop": true } }
+  },
+  {
+    "type": "asset",
+    "id": "prop_bench",
+    "media": "sheet",
+    "file": "objects/props/bench.png",
+    "sampling": "nearest",
+    "frame_size": [32, 32],
+    "frame_count": 1,
+    "faces": "right",
+    "anchor": [16, 31],
+    "height": 0.55,
+    "animations": { "idle": { "frames": [0], "fps": 1, "loop": true } }
+  },
+  {
+    "type": "asset",
+    "id": "prop_cottage",
+    "media": "sheet",
+    "file": "objects/props/cottage.png",
+    "sampling": "nearest",
+    "frame_size": [32, 32],
+    "frame_count": 1,
+    "faces": "right",
+    "anchor": [16, 31],
+    "height": 1.35,
+    "animations": { "idle": { "frames": [0], "fps": 1, "loop": true } }
+  },
+  {
+    "type": "asset",
     "id": "ui_hearthwood_panel",
     "media": "image",
     "file": "ui/hearthwood_panel.png",
@@ -297,6 +362,13 @@
     "id": "icon_wanderlight",
     "media": "image",
     "file": "ui/icon_wanderlight.png",
+    "sampling": "nearest"
+  },
+  {
+    "type": "asset",
+    "id": "icon_hearth_charm",
+    "media": "image",
+    "file": "ui/icon_hearth_charm.png",
     "sampling": "nearest"
   }
 ]
