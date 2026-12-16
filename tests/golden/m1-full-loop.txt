@@ -128,7 +128,7 @@ seed 1
   turns is now 21.
 > fling
   road-cover: {"op":"slide_object","id":"acorn_center","direction":"east","max_distance":999}.
-  Slid acorn_center from [6, 4] to [8, 4] (2 cells, stopped by wall).
+  Slid acorn_center from [6, 4] to [8, 4] (2 cells, stopped by door).
   road-cover: {"op":"apply","do":{"op":"remove_condition","condition":"road-rules:laden","to":"self"}}.
   Wayfinder is no longer Laden.
   Flung all carried pieces.

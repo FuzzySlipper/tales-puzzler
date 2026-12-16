@@ -11,9 +11,9 @@ pinned: true
 
 **Road We Took** is a faithful mechanical cover of Spry Fox's **Road Not Taken** (2014), built as a Rusty Tales game with original writing, art, audio, and interface. It is a cover in the musical sense: the mechanics and structure are learned and re-performed in our own voice, not a mod, asset rip, or data dump.
 
-The workspace pairs with `rusty-tales` at `5aa28ad394be411531dca32730005880e33f3d5b` (see `tales.json`).
+The workspace pairs with `rusty-tales` at `37428c6af71898dc135cb6868bec6d59415fe79f` (see `tales.json`).
 
-**Current state (2026-12-15):** **M1 is playable.** One Clearing now has blocking board pieces, lift-all/fixed-side carry and fling, Wanderlight costs for cold and carrying, an acorn group that gates the Old Gate and a three-acorn recipe that roots a sapling, a reunion rescue, a per-action turn counter and the Hearthwood skin/HUD. Five seeded golden transcripts and a mid-room save/load check pass. Upstream tasks A–C are adapted and D is available; only E (**#11794**, generated multi-room forest) is pending. See [feedback.md](feedback.md).
+**Current state (2026-12-16):** **M1 is playable and M2 is underway.** One Clearing has the M1 board loop (blocking pieces, lift/fling, Cold Snap/Laden, acorn gate + recipe, reunion, turns, HUD, year-end), six seeded transcripts and a mid-room save/load check. All five upstream tasks are landed and adapted. M2's first slice is in: the `forest_world` generator makes a seeded 3×2 Deep Forest with split flower keys before a locked room, four lost folk, two searchers, a shrine, several object types and shy Mossling actors using `actor.turn`; the clearing's east gate enters it and the exit returns. Remaining M2 work is content and the full-year script. See [feedback.md](feedback.md).
 
 Three outcomes, in order:
 
@@ -64,7 +64,7 @@ The usual split, named for the game:
 
 ## 4. Fit with Rusty Tales at survey time
 
-Surveyed against `be8c4141`; A–D have since landed in `415b626e` and `5aa28ad3`, and M1 now uses them. The world, campaign, UI, art, and meta layers were already largely present.
+Surveyed against `be8c4141`; all five tasks have since landed (`415b626e`, `5aa28ad3`, `feaf87af`) and M1/M2 now use them. The world, campaign, UI, art, and meta layers were already largely present.
 
 | Need | Fit at be8c4141 | Path |
 | --- | --- | --- |
@@ -88,9 +88,9 @@ The five upstream tasks filed for these gaps, with current status:
 
 **D. Turn-based exploration actor behaviors** (Den **#11793**, landed `5aa28ad3`). An optional per-actor behavior state machine evaluated each turn, with guards over actor memory, nearby object tags/groups and party distance, and generic actions (move, consume/transform, push, teleport, follow/escort), plus a module hook for special choices. *Acceptance signal:* a critter consumes a tagged piece, poops a product after N turns, a pusher moves the party respecting occupancy, and a save mid-cycle resumes.
 
-**E. Seeded object placement, budgets, and lock/key world generation** (Den **#11794**, pending). Generator support for object/actor/floor-item pools with count/budget expressions and checks/placement that put each lock's required key group on a reachable side before the lock, optionally over a multi-room graph. *Acceptance signal:* seeds produce worlds within budget with every locked door's key reachable; over-budget generation fails and retries; runtime-generated rooms include objects; `tales gen sample` stays deterministic.
+**E. Seeded object placement, budgets, and lock/key world generation** (Den **#11794**, landed `feaf87af`). Generator support for object/actor/floor-item pools with count/budget expressions and checks/placement that put each lock's required key group on a reachable side before the lock, optionally over a multi-room graph. *Acceptance signal:* seeds produce worlds within budget with every locked door's key reachable; over-budget generation fails and retries; runtime-generated rooms include objects; `tales gen sample` stays deterministic.
 
-**Order:** A + B + C unlocked M1; D + E unlock M2. A–D have landed and E is pending. Small cover-only glue (multi-piece action composition, reunion, recipe orchestration, year summaries, HUD strings) stays in `road-cover` TS and names the gap it works around if any.
+**Order:** A + B + C unlocked M1; D + E unlock M2. All five have landed. Small cover-only glue (multi-piece action composition, reunion, recipe orchestration, Mossling turns, year summaries, HUD strings) stays in `road-cover` TS.
 
 ## 5. Milestones
 
@@ -98,7 +98,7 @@ The five upstream tasks filed for these gaps, with current status:
 | --- | --- | --- |
 | **M0 — bones** | Repo, pair, plan, provenance, ignore rules. | `tales.json` valid; `local/` ignored; plan reviewed. |
 | **M1 — One Clearing** | One 10×8 room; Wayfinder, a handful of original pieces (tree-like, stone, food, mote, a creature, lost folk, a searcher); grab-all/throw-side, carry energy, one group recipe, one group-gated exit, one rescue, one weather cost, year-end summary. Original P0 art. | **Done.** Seeded transcripts prove each verb, gate refusal/open, recipe, rescue and the full room loop; save/load mid-room passes; A/B/C adapted; determinism holds. |
-| **M2 — One Year** | A generated 3×2 forest; 4 lost folk and 2–4 searchers; locks and split keys across rooms; 8–12 piece types and 8+ behaviors; several recipes; shrine; town/hub stub; Almanac entries; one charm; partial-year HUD and summary. | Generation property tests pass over many seeds; a full year script passes; D/E available; art P1 reviewed. |
+| **M2 — One Year** | A generated 3×2 forest; 4 lost folk and 2–4 searchers; locks and split keys across rooms; 8–12 piece types and 8+ behaviors; several recipes; shrine; town/hub stub; Almanac entries; one charm; partial-year HUD and summary. | **In progress.** Generated Deep Forest (3×2, 3-flower key group across 2 rooms, 4 lost folk, 2 searchers, 8+ object kinds, Mossling `actor.turn`, runtime entry/exit, 8-seed check) is in. Still to do: more recipes and behavior classes, shrine use, town/hub stub, Almanac entries, one charm, full-year script and P1 art review. |
 | **M3 — Career cover** | Full 15-year career; town and house hub; 6 relationship NPCs and yearly events; resources; 24 charms; 31 trophies/bans; Book/Almanac; shrine checkpoint and retirement/graveyard; all 29 behavior classes represented; all terrain families; hard/timed modes as stretch. | Systems-parity matrix green; deterministic full-career goldens; no RNT assets or text; modules validate and pack. |
 | **M4 — Shareable base** | Extension guide and examples for an RPG spin; docs and parity ledger; release-ready modules; optional content expansion pass. | A new campaign can require `road-rules` + `road-art` and ship a different cover without editing them. |
 
@@ -130,7 +130,7 @@ The cover's original look is **Hearthwood Storybook**: a warm, sun-dappled woodl
 
 ## 9. Immediate next steps
 
-1. Wait for E (**#11794**) to land, verify it against a clean `rusty-tales` checkout, record the commit, and re-pin `tales.json`.
-2. Start M2: a generated 3×2 forest, split lock keys, shrine, town/hub stub, Almanac entries and the first charm. Use D for the M2 mossling/animal behavior; keep M1 as the regression slice.
-3. M1 polish that is not blocking: swap the gate tile closed/open with the group state, give the clearing a visible weather layer, and add a second objective if useful.
+1. Finish the M2 year content: several more group recipes, 8+ behavior classes, a usable shrine, town/hub stub, Almanac entries, first charm, a generated full-year script/golden and P1 art review.
+2. Keep the generated Deep Forest green: widen the seed check and add a locked-door play proof (flower group opens the generated locked door).
+3. M1/M2 polish: swap door tiles closed/open with the group state, add a weather layer, and make the gate/entry feedback clearer.
 4. Grow P1 art in support of M2 (the cast, town/house props, more terrain) and keep the systems-parity matrix current.

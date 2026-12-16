@@ -62,7 +62,7 @@ seed 1
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":11}.
   turns is now 11.
 > look
-  One Clearing [3, 0], facing north. north: wall; east: wall; south: open; west: wall.
+  One Clearing [3, 0], facing north. north: wall; east: wall; south: door; west: wall.
 > journal
   Road We Took — One Clearing [3, 0] facing north (day 0, 9 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 51/60, Cold Snap)
@@ -109,7 +109,7 @@ seed 1
   turns is now 18.
 > fling
   road-cover: {"op":"slide_object","id":"acorn_center","direction":"east","max_distance":999}.
-  Slid acorn_center from [6, 4] to [8, 4] (2 cells, stopped by wall).
+  Slid acorn_center from [6, 4] to [8, 4] (2 cells, stopped by door).
   road-cover: {"op":"apply","do":{"op":"remove_condition","condition":"road-rules:laden","to":"self"}}.
   Wayfinder is no longer Laden.
   Flung all carried pieces.

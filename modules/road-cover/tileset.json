@@ -39,6 +39,7 @@
       "name": "Old Gate",
       "tile": 11,
       "passable": true,
+      "door": true,
       "color": "#F2B84B"
     }
   }

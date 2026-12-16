@@ -26,3 +26,6 @@ python3 tests/run_tests.py
 
 echo "== mid-room save/load =="
 python3 tests/save_load_check.py
+
+echo "== generated forest =="
+python3 tests/generator_check.py

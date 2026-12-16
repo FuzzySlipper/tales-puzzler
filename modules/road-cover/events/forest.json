@@ -1,0 +1,20 @@
+[
+  {
+    "type": "event",
+    "id": "enter_forest",
+    "kind": "teleport",
+    "generator": "forest_world",
+    "instance": "'year_1'",
+    "params": {
+      "year": "1"
+    },
+    "entry": "entry"
+  },
+  {
+    "type": "event",
+    "id": "return_to_clearing",
+    "kind": "teleport",
+    "area": "clearing",
+    "entry": "start"
+  }
+]

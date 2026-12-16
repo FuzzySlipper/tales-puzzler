@@ -89,6 +89,17 @@ command("year-end", (_words, state) => {
     return;
 });
 
+on("actor.turn", (event, _state) => {
+    if (event.name !== "Mossling") {
+        return;
+    }
+    // The mossling is shy: once the Wayfinder comes close, it hops one cell
+    // away. move_actor enforces walls, occupancy and map bounds.
+    if (event.distance > 0 && event.distance <= 2) {
+        op({ op: "move_actor", actor: event.actor, direction: "away_from_party", steps: 1 });
+    }
+});
+
 on("turn.after", (event, state) => {
     op({ op: "set_variable", variable: "road-cover:turns", value: event.turn });
 

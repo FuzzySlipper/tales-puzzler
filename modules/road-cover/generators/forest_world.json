@@ -1,0 +1,277 @@
+{
+  "type": "generator",
+  "id": "forest_world",
+  "name": "Deep Forest",
+  "size": [28, 15],
+  "terrain": {
+    "wall": { "glyph": "#", "solid": true },
+    "floor": { "glyph": "f" }
+  },
+  "params": {
+    "year": 1
+  },
+  "attempts": 32,
+  "layers": [
+    {
+      "id": "grid",
+      "step": "room_grid",
+      "cols": "3",
+      "rows": "2",
+      "room_width": 8,
+      "room_height": 6,
+      "terrain": "floor",
+      "wall": "wall",
+      "start": "corner",
+      "loops": "0.25",
+      "locked_doors": "1",
+      "locked_door_fields": {
+        "locked": true,
+        "open_when": "has_group('flower', 3)"
+      }
+    },
+    {
+      "id": "pieces",
+      "step": "populate",
+      "budget": "22 + gen.param.year * 4",
+      "max_per_region": 6,
+      "max_types_per_region": 4,
+      "avoid_adjacent": true,
+      "pool": [
+        {
+          "feature": "flower",
+          "min": "3",
+          "max": "4",
+          "max_per_region": 1,
+          "cost": "1",
+          "weight": "1",
+          "where": "cell.reachable.entry == 1 and cell.region > 0"
+        },
+        {
+          "feature": "acorn",
+          "min": "3",
+          "max": "4",
+          "max_per_region": 1,
+          "cost": "1",
+          "weight": "1",
+          "where": "cell.reachable.entry == 1 and cell.region > 0"
+        },
+        {
+          "feature": "lost_folk",
+          "min": "4",
+          "max": "4",
+          "max_per_region": 1,
+          "cost": "1",
+          "weight": "1",
+          "where": "cell.reachable.entry == 1 and cell.region > 0"
+        },
+        {
+          "feature": "searcher",
+          "min": "2",
+          "max": "2",
+          "max_per_region": 1,
+          "cost": "1",
+          "weight": "1",
+          "where": "cell.reachable.entry == 1 and cell.region > 0"
+        },
+        {
+          "feature": "shrine",
+          "min": "1",
+          "max": "1",
+          "max_per_region": 1,
+          "cost": "3",
+          "weight": "1",
+          "where": "cell.reachable.entry == 1 and cell.distance.entry >= 2"
+        },
+        {
+          "feature": "critter",
+          "min": "1",
+          "max": "2",
+          "max_per_region": 1,
+          "cost": "2",
+          "weight": "gen.param.year",
+          "where": "cell.reachable.entry == 1 and cell.distance.entry >= 2"
+        },
+        {
+          "feature": "sapling",
+          "max": "5",
+          "cost": "1",
+          "weight": "2",
+          "where": "cell.reachable.entry == 1 and cell.region > 0"
+        },
+        {
+          "feature": "boulder",
+          "max": "3",
+          "cost": "2",
+          "weight": "2",
+          "where": "cell.reachable.entry == 1 and cell.region > 0"
+        },
+        {
+          "feature": "berry_bush",
+          "max": "4",
+          "cost": "1",
+          "weight": "1",
+          "where": "cell.reachable.entry == 1 and cell.region > 0"
+        },
+        {
+          "feature": "fallen_branch",
+          "max": "4",
+          "cost": "1",
+          "weight": "1",
+          "where": "cell.reachable.entry == 1 and cell.region > 0"
+        },
+        {
+          "feature": "lantern",
+          "max": "2",
+          "cost": "1",
+          "weight": "1",
+          "where": "cell.reachable.entry == 1 and cell.region > 0"
+        }
+      ]
+    }
+  ],
+  "require": [
+    {
+      "key_group": "flower",
+      "count": 3,
+      "from": "entry",
+      "to": "exit",
+      "behind_lock": true,
+      "spread_regions": 2,
+      "message": "3 flowers must be reachable before the locked gate across at least 2 rooms"
+    },
+    {
+      "holds": "gen.count.room == 6",
+      "message": "expected a 3x2 forest of 6 connected rooms"
+    },
+    {
+      "connected": ["entry", "exit"],
+      "message": "entry and exit must be connected"
+    }
+  ],
+  "emit": {
+    "view": "overhead",
+    "id": "deep_forest",
+    "tileset": "hearthwood_clearing",
+    "door": "g",
+    "area": {
+      "name": "Deep Forest",
+      "turn_mode": "per_action",
+      "board": {
+        "objects_block": true,
+        "carry_across_areas": true
+      }
+    },
+    "entries": {
+      "entry": "entry",
+      "exit": "exit"
+    },
+    "cells": {
+      "exit": {
+        "event": "return_to_clearing"
+      }
+    },
+    "objects": {
+      "flower": {
+        "name": "Forest Blossom",
+        "kind": "flower",
+        "blocking": true,
+        "movable": true,
+        "tags": ["flower", "plant", "liftable", "key"],
+        "description": "A pale blossom that hums faintly when its kin are near.",
+        "sprite": "road-art:prop_flower"
+      },
+      "acorn": {
+        "name": "Acorn",
+        "kind": "acorn",
+        "blocking": true,
+        "movable": true,
+        "tags": ["seed", "acorn", "liftable"],
+        "description": "A fat acorn with a cap of textured scales.",
+        "sprite": "road-art:prop_acorn"
+      },
+      "lost_folk": {
+        "name": "Lost Folk",
+        "kind": "lost_folk",
+        "blocking": true,
+        "movable": true,
+        "tags": ["person", "lost", "liftable"],
+        "facing": "south",
+        "description": "Someone who took a wrong turn when the light was low.",
+        "sprite": "road-art:lost_folk_stills"
+      },
+      "searcher": {
+        "name": "Searcher",
+        "kind": "searcher",
+        "blocking": true,
+        "movable": false,
+        "tags": ["person", "searcher"],
+        "facing": "south",
+        "description": "A neighbour who knows these paths by heart.",
+        "sprite": "road-art:searcher_stills"
+      },
+      "shrine": {
+        "name": "Forest Shrine",
+        "kind": "shrine",
+        "blocking": true,
+        "movable": false,
+        "tags": ["shrine", "stone"],
+        "description": "An old waystone where a traveller might leave an offering.",
+        "sprite": "road-art:prop_waystone"
+      },
+      "sapling": {
+        "name": "Sapling",
+        "kind": "sapling",
+        "blocking": true,
+        "movable": true,
+        "tags": ["plant", "wood", "liftable", "sapling"],
+        "description": "A young Hearthwood tree. Its roots are still finding the soil.",
+        "sprite": "road-art:prop_sapling"
+      },
+      "boulder": {
+        "name": "Boulder",
+        "kind": "boulder",
+        "blocking": true,
+        "movable": false,
+        "tags": ["stone", "heavy"],
+        "description": "A round grey stone with a cap of moss.",
+        "sprite": "road-art:prop_boulder"
+      },
+      "berry_bush": {
+        "name": "Berry Bush",
+        "kind": "berry_bush",
+        "blocking": true,
+        "movable": true,
+        "tags": ["plant", "berry"],
+        "description": "Bright berries hide among the leaves.",
+        "sprite": "road-art:prop_berry_bush"
+      },
+      "fallen_branch": {
+        "name": "Fallen Branch",
+        "kind": "fallen_branch",
+        "blocking": false,
+        "movable": true,
+        "tags": ["wood"],
+        "description": "A dry branch, light enough to carry.",
+        "sprite": "road-art:prop_fallen_branch"
+      },
+      "lantern": {
+        "name": "Lantern",
+        "kind": "lantern",
+        "blocking": false,
+        "movable": true,
+        "tags": ["light", "lantern"],
+        "description": "A warm little lantern, waiting to be carried.",
+        "sprite": "road-art:prop_lantern"
+      }
+    },
+    "actors": {
+      "critter": {
+        "name": "Mossling",
+        "sprite": "road-art:critter_stills",
+        "movement": "script",
+        "acts_every_turns": 2,
+        "initial_state": "shy"
+      }
+    }
+  }
+}

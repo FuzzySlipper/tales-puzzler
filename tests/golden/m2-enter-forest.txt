@@ -1,0 +1,72 @@
+seed 1
+  The party is in One Clearing at [4, 6], facing north.
+> north
+  The party moves to [4, 5], facing north.
+  Wayfinder loses 1 wanderlight (59 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":1}.
+  turns is now 1.
+> north
+  The party moves to [4, 4], facing north.
+  Wayfinder loses 1 wanderlight (58 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":2}.
+  turns is now 2.
+> north
+  The party moves to [4, 3], facing north.
+  Wayfinder loses 1 wanderlight (57 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":3}.
+  turns is now 3.
+> east
+  The party moves to [5, 3], facing east.
+  Wayfinder loses 1 wanderlight (56 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":4}.
+  turns is now 4.
+> east
+  The party moves to [6, 3], facing east.
+  Wayfinder loses 1 wanderlight (55 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":5}.
+  turns is now 5.
+> east
+  The party moves to [7, 3], facing east.
+  Wayfinder loses 1 wanderlight (54 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":6}.
+  turns is now 6.
+> south
+  The party moves to [7, 4], facing south.
+  Wayfinder loses 1 wanderlight (53 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":7}.
+  turns is now 7.
+> east
+  The party moves to [8, 4], facing east.
+  Wayfinder loses 1 wanderlight (52 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":8}.
+  turns is now 8.
+> east
+  The party moves to [9, 4], facing east.
+  Wayfinder loses 1 wanderlight (51 left).
+  The party is in Deep Forest at [5, 4], facing north.
+> look
+  Deep Forest [5, 4], facing north. north: open; east: open; south: open; west: open.
+> journal
+  Road We Took — Deep Forest [5, 4] facing north (day 0, 9 steps)
+  Party: Wayfinder (Wayfinder 1, wanderlight 51/60, Cold Snap)
+  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=8
+  Active Quests:
+  - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
+> map
+      0123456789012345678901234567
+00   #########                  
+01  #ffffffff#                  
+02  #ffffffff#                  
+03  #ffffffffgf                 
+04  #ffff@fff#                  
+05  #ffffffff#                  
+06  #ffffffff#                  
+07    #######                   
+08                              
+09                              
+10                              
+11                              
+12                              
+13                              
+14                              
+Legend: @=Party at [5, 4] facing north | #=Hedge (blocked) | f=Forest Floor | g=Old Gate
