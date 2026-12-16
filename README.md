@@ -31,7 +31,7 @@ The P0 Hearthwood art is generated from its own source scripts and wired into th
 - **Almanac and summary** — six new Almanac entries unlock as the forest, shrine, charm and village are discovered; `year-end` reports neighbours reunited, pieces made and turns taken.
 - **P1/M2 art** — wood bundle, berry basket, well, bench, cottage and Hearth Charm sprites in `modules/road-art/`; the review board is [road_p1_style_board.png](modules/road-art/source/generated/road_p1_style_board.png).
 
-The generator is checked across eight seeds for rooms, budgets, pre-lock keys, reachable exits, recipe pairs and deterministic output. Twelve seeded golden transcripts, a mid-room/generated-area/career save/load check and the generator check pass under `bash scripts/check.sh`.
+The generator is checked across eight seeds for rooms, budgets, pre-lock keys, reachable exits, recipe pairs and deterministic output. Thirteen seeded golden transcripts, a mid-room/generated-area/career save/load check and the generator check pass under `bash scripts/check.sh`.
 
 **Runtime generation is restored.** The clearing's east gate generates the **Deep Forest** through `forest_world`; script commands and hooks survive the generated area via the `#11802` fix pinned at `5ca46115`. The eight-seed generator check still runs the generator directly.
 
@@ -39,7 +39,9 @@ The generator is checked across eight seeds for rooms, budgets, pre-lock keys, r
 
 **M3.2.1 — the town/house hub** is in: the Wayfinder's Cottage can be entered from the village green, its interior is built from the P2 Hearthwood interior tileset, and three Hearth Mark upgrades add a hearth, a guest bed and a Hearthwood Shelf. Year-end pays Hearth Marks for the year's work, and the cottage interior has readable look/verb text actions.
 
-**M3.2.2 — six relationship neighbours** are in: Hearthkeeper Marlow, Tansy the baker, Bram the cooper, Elowen the weaver, Rowan the seed-keeper and Juniper the herbalist now stand on the village green with original P3 stills. `talk` follows a hello → warm → yearly event path per bond, `gift <neighbour>` shares one gift a year and builds that bond, and `friends` prints the current bonds. Bonds persist across years; CTA/year handoff events and a HUD readout are M3.2.3.
+**M3.2.2 — six relationship neighbours** are in: Hearthkeeper Marlow, Tansy the baker, Bram the cooper, Elowen the weaver, Rowan the seed-keeper and Juniper the herbalist now stand on the village green with original P3 stills. `talk` follows a hello → warm → yearly event path per bond, `gift <neighbour>` shares one gift a year and builds that bond, and `friends` prints the current bonds.
+
+**M3.2.3–M3.2.4 — yearly events and the gift/resource loop** are in: bonds surface as the HUD **Bonds** total and as Almanac entries, and at every year's handoff each bonded neighbour triggers their yearly event. Forest recipes now feed the hub economy: year-end pays 2 Hearth Marks, 1 per neighbour reunited and 2 per piece made, while gifts and cottage upgrades spend those marks. The `m3-yearly-events` transcript proves the HUD, Almanac, handoff events and payout.
 
 ![Hearthwood Storybook P0 style board](modules/road-art/source/generated/road_p0_style_board.png)
 

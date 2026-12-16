@@ -155,9 +155,9 @@ seed 1
   career_reunited is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:career_made","value":1}.
   career_made is now 1.
-  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:hearth_mark","amount":"3","to":"self"}}.
-  Received 3 Hearth Mark.
-  Hearthwood pays 3 Hearth Mark(s) for the year's work.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:hearth_mark","amount":"5","to":"self"}}.
+  Received 5 Hearth Mark.
+  Hearthwood pays 5 Hearth Mark(s) for the year's work.
   Year 1 in Hearthwood closes: 1 neighbour reunited, 1 piece(s) made, 22 turns taken.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.

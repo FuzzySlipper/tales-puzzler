@@ -119,7 +119,7 @@ command("year-end", (_words, state) => {
         variable: "road-cover:career_made",
         value: careerMade
     });
-    const marks = 2 + state.reunited;
+    const marks = 2 + state.reunited + 2 * made;
     op({
         op: "apply",
         do: {
@@ -134,6 +134,24 @@ command("year-end", (_words, state) => {
         + String(state.reunited) + " neighbour reunited, "
         + String(made) + " piece(s) made, "
         + String(b.turns) + " turns taken.");
+    if (Number(expr("campaign.var.bond_marlow")) >= 1) {
+        op({ op: "run_event", event: "road-cover:marlow_yearly" });
+    }
+    if (Number(expr("campaign.var.bond_tansy")) >= 1) {
+        op({ op: "run_event", event: "road-cover:tansy_yearly" });
+    }
+    if (Number(expr("campaign.var.bond_bram")) >= 1) {
+        op({ op: "run_event", event: "road-cover:bram_yearly" });
+    }
+    if (Number(expr("campaign.var.bond_elowen")) >= 1) {
+        op({ op: "run_event", event: "road-cover:elowen_yearly" });
+    }
+    if (Number(expr("campaign.var.bond_rowan")) >= 1) {
+        op({ op: "run_event", event: "road-cover:rowan_yearly" });
+    }
+    if (Number(expr("campaign.var.bond_juniper")) >= 1) {
+        op({ op: "run_event", event: "road-cover:juniper_yearly" });
+    }
     if (year >= 15) {
         const homeWord = careerReunited === 1 ? "neighbour" : "neighbours";
         op({
@@ -302,12 +320,24 @@ command("gift", (words, _state) => {
     if (bond >= 5) {
         return npc.name + " already holds you close.";
     }
+    const marks = slice("balances").totals["hearth_mark"] ?? 0;
+    if (marks < 1) {
+        return "A gift takes a Hearth Mark; you have none.";
+    }
+    op({
+        op: "apply",
+        do: {
+            op: "take_currency",
+            currency: "road-rules:hearth_mark",
+            amount: "1"
+        }
+    });
     const next = Math.min(bond + 1, 5);
     const giftVar = ("road-cover:gift_" + npc.key) as Ids["variable"];
     const bondVar = ("road-cover:bond_" + npc.key) as Ids["variable"];
     op({ op: "set_variable", variable: giftVar, value: year });
     op({ op: "set_variable", variable: bondVar, value: next });
-    say("You share a gift of time with " + npc.name + ". Bond " + String(next) + ".");
+    say("You give " + npc.name + " a Hearth Mark and share a moment. Bond " + String(next) + ".");
     return;
 });
 
