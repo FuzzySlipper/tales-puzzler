@@ -418,5 +418,68 @@
     "value_type": "number",
     "initial": "0",
     "description": "Trophy: Stone Marker (bans stone_marker; Juniper bond 5)."
+  },
+  {
+    "type": "variable",
+    "id": "failures",
+    "value_type": "number",
+    "initial": "0",
+    "description": "How many times the Wayfinder has fallen and been returned to a checkpoint."
+  },
+  {
+    "type": "variable",
+    "id": "checkpoint_year",
+    "value_type": "number",
+    "initial": "0",
+    "description": "The year of the last warmed shrine checkpoint."
+  },
+  {
+    "type": "variable",
+    "id": "checkpoint_area",
+    "value_type": "text",
+    "initial": "''",
+    "description": "The area of the last warmed shrine checkpoint."
+  },
+  {
+    "type": "variable",
+    "id": "checkpoint_entry",
+    "value_type": "text",
+    "initial": "''",
+    "description": "The entry of the last warmed shrine checkpoint."
+  },
+  {
+    "type": "variable",
+    "id": "retired",
+    "value_type": "number",
+    "initial": "0",
+    "description": "1 once the Wayfinder has retired (early or at year 15)."
+  },
+  {
+    "type": "variable",
+    "id": "retirement_year",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Completed years served when the Wayfinder retired."
+  },
+  {
+    "type": "variable",
+    "id": "graveyard",
+    "value_type": "text",
+    "initial": "''",
+    "description": "The carved Hearthwood graveyard record for the current Wayfinder."
+  },
+  {
+    "type": "variable",
+    "id": "graveyard_visited",
+    "value_type": "number",
+    "initial": "0",
+    "description": "1 once the Wayfinder has visited the Hearthwood Graveyard."
+  },
+  {
+    "type": "variable",
+    "id": "pending_restore",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Set by a party.defeat respawn and consumed by turn.after to finish restoring the party."
   }
 ]

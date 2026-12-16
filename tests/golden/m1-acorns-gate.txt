@@ -67,9 +67,11 @@ seed 1
   Road We Took — One Clearing [3, 0] facing north (day 0, 9 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 51/60, Cold Snap)
   Wealth: Hearth Mark 0 | Timber 0 | Berries 0 | Herbs 0
-  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=11 | Planted=0 | Bonds=0 | Charms=0 | Trophies=1
+  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=11 | Planted=0 | Bonds=0 | Charms=0 | Trophies=1 | Falls=0
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
+  Codex (1):
+  - [Almanac] The Wayfinder's Almanac: This book fills as you walk: places you enter, people you befriend, charms you collect, trophies you earn, shrines you warm and roads you lay down are written here. Use codex <title> or journal to read it.
 > south
   The party moves to [3, 1], facing south.
   Wayfinder loses 1 wanderlight (50 left).
@@ -132,6 +134,8 @@ seed 1
   Road We Took — One Clearing [5, 4] facing east (day 0, 15 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 45/60, Cold Snap)
   Wealth: Hearth Mark 0 | Timber 0 | Berries 0 | Herbs 0
-  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=19 | Planted=1 | Bonds=0 | Charms=0 | Trophies=1
+  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=19 | Planted=1 | Bonds=0 | Charms=0 | Trophies=1 | Falls=0
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
+  Codex (1):
+  - [Almanac] The Wayfinder's Almanac: This book fills as you walk: places you enter, people you befriend, charms you collect, trophies you earn, shrines you warm and roads you lay down are written here. Use codex <title> or journal to read it.

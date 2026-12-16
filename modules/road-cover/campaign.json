@@ -62,6 +62,12 @@
       "label": "Trophies",
       "value": "campaign.var.trophies_owned",
       "slot": "top"
+    },
+    {
+      "id": "falls",
+      "label": "Falls",
+      "value": "campaign.var.failures",
+      "slot": "top"
     }
   ],
   "clock": {
@@ -193,6 +199,40 @@
       "title": "Trophies of Hearthwood",
       "text": "Thirty-one trophies: First Stone, Acorn Crown, Homeward Bell, Pathfinder's Knot, Cold Hearth, Wandering Lamp, Berry Bramble, Dry Bough, Clover Cup, Mushroom Ring, Fern Frond, First Leaf, Reed Whistle, Hollow Stump, Mossy Log, Pebble Trail, Rill Stone, Wind Chime, Bee Skep, Bramble Knot, Dew Cup, Moth Lantern, Frog Pond, Heron Post, Foxglove, Thistle, Briar, Nest, Hollow, Wren House, Stone Marker. Every trophy you earn can ban its forest object from future Deep Forest visits. Use trophies to see the collection and ban <trophy> to set an object ban.",
       "when": "campaign.var.trophies_owned > 1"
+    },
+    {
+      "id": "wayfinders_almanac",
+      "category": "Almanac",
+      "title": "The Wayfinder's Almanac",
+      "text": "This book fills as you walk: places you enter, people you befriend, charms you collect, trophies you earn, shrines you warm and roads you lay down are written here. Use codex <title> or journal to read it."
+    },
+    {
+      "id": "the_long_road",
+      "category": "Almanac",
+      "title": "The Long Road",
+      "text": "A Wayfinder may serve up to fifteen years. While in Hearthwood Village or your cottage, use retire to lay down the lantern early. The village carves a stone in the Hearthwood Graveyard.",
+      "when": "campaign.var.year >= 2"
+    },
+    {
+      "id": "shrine_checkpoints",
+      "category": "Almanac",
+      "title": "Shrine Checkpoints",
+      "text": "A warmed forest shrine is a checkpoint for that year. If your Wanderlight fails, you return to the last shrine with Wanderlight restored, carrying cleared and the weather reapplied, at a cost of one Hearth Mark. Without a current shrine, the road returns you to Hearthwood Village.",
+      "when": "campaign.var.checkpoint_year > 0"
+    },
+    {
+      "id": "hearthwood_graveyard",
+      "category": "Almanac",
+      "title": "Hearthwood Graveyard",
+      "text": "A narrow waystone path leads from the north of the village green to the graveyard. Use graveyard to read the stone this road will carve.",
+      "when": "campaign.var.graveyard_visited > 0"
+    },
+    {
+      "id": "the_wayfinders_rest",
+      "category": "Almanac",
+      "title": "The Wayfinder's Rest",
+      "text": "A finished road ends in an epilogue and a stone in the Hearthwood Graveyard. The years served, neighbours brought home, pieces made and falls remembered are carved there.",
+      "when": "campaign.var.retired > 0"
     }
   ]
 }

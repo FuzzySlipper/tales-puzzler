@@ -182,6 +182,11 @@ def main() -> int:
         if exit_at not in opened or exit_at in closed:
             print(f"seed {seed}: exit is not behind the locked door or not reachable when open", file=sys.stderr)
             return 1
+        shrine_entry = tuple(area["entries"]["shrine"]["at"])
+        shrine_cells = [tuple(o["at"]) for o in area["objects"] if o["kind"] == "shrine"]
+        if shrine_entry not in shrine_cells or not adjacent_cell_reachable(shrine_entry, closed):
+            print(f"seed {seed}: no reachable shrine checkpoint entry", file=sys.stderr)
+            return 1
         lost = [tuple(o["at"]) for o in area["objects"] if o["kind"] == "lost_folk"]
         if any(not adjacent_cell_reachable(cell, closed) for cell in lost):
             print(f"seed {seed}: a lost neighbour is unreachable before the lock", file=sys.stderr)

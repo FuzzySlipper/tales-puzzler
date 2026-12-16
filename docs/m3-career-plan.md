@@ -32,11 +32,11 @@ Status is tracked in the Asset Studio project **tales-puzzler** as milestones an
 
 ## M3.4 — Almanac, shrines and legacy
 
-- **M3.4.1 — Expand the Wayfinder's Almanac / Book of Secrets** with discovery rules and M3 entries.
-- **M3.4.2 — Make shrines true checkpoints** with restore, return and failure handling.
-- **M3.4.3 — Add retirement, the graveyard and the end-of-career epilogue**, including the 15-year finale and an early-retire path.
+- **M3.4.1 — Expand the Wayfinder's Almanac / Book of Secrets** with discovery rules and M3 entries. *(Done: Almanac introduction, The Long Road, Shrine Checkpoints, Hearthwood Graveyard and The Wayfinder's Rest entries with discovery conditions; HUD Falls; `m3-graveyard` discovery proof.)*
+- **M3.4.2 — Make shrines true checkpoints** with restore, return and failure handling. *(Done: generated `shrine` entry, checkpoint variables, `party.defeat` hook, one-Hearth-Mark toll, failure counter and `checkpoint` command. Each-step respawn overwrite tracked in Den **#11808**, with a `turn.after` workaround; `m3-checkpoints` proves restored 60/60, Cold Snap reapplied and continued movement.)*
+- **M3.4.3 — Add retirement, the graveyard and the end-of-career epilogue**, including the 15-year finale and an early-retire path. *(Done: visitable Hearthwood Graveyard area, `graveyard` and `retire` commands, shared graveyard record/epilogue for early retirement and year 15, graveyard record variable; `m3-retire` and `m3-full-career` prove both endings.)*
 
-**Exit:** discovery, checkpoints and retirement have text actions, visible state and deterministic tests.
+**Exit met:** discovery, checkpoints and retirement have text actions, visible state and deterministic tests.
 
 ## M3.5 — Behaviour and terrain parity
 

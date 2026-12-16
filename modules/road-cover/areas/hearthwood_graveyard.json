@@ -1,0 +1,218 @@
+{
+  "type": "area",
+  "id": "hearthwood_graveyard",
+  "name": "Hearthwood Graveyard",
+  "view": "overhead",
+  "turn_mode": "per_action",
+  "board": {
+    "objects_block": true,
+    "carry_across_areas": true
+  },
+  "tilemap": {
+    "tileset": "hearthwood_clearing",
+    "layers": [
+      [
+        "##########",
+        "#........#",
+        "#........#",
+        "#........#",
+        "#........#",
+        "#........#",
+        "#........#",
+        "####g#####"
+      ]
+    ]
+  },
+  "entries": {
+    "start": {
+      "at": [
+        4,
+        6
+      ],
+      "facing": "north"
+    }
+  },
+  "cells": [
+    {
+      "at": [
+        4,
+        7
+      ],
+      "event": "leave_graveyard"
+    }
+  ],
+  "objects": [
+    {
+      "id": "grave_new",
+      "kind": "grave",
+      "name": "The Wayfinder's Stone",
+      "at": [
+        4,
+        2
+      ],
+      "aliases": [
+        "stone",
+        "new stone",
+        "wayfinder stone"
+      ],
+      "description": "A fresh stone facing the green. It is blank until a Wayfinder retires; the village will carve the years and the hands they brought home.",
+      "tags": [
+        "grave",
+        "stone",
+        "memorial"
+      ],
+      "blocking": true,
+      "movable": false,
+      "sprite": "road-art:prop_waystone"
+    },
+    {
+      "id": "grave_west",
+      "kind": "grave",
+      "name": "Old Waystone",
+      "at": [
+        2,
+        2
+      ],
+      "aliases": [
+        "stone",
+        "old stone",
+        "waystone"
+      ],
+      "description": "A weathered stone from an earlier road. The name has worn smooth, but the carving of a lantern still shows.",
+      "tags": [
+        "grave",
+        "stone"
+      ],
+      "blocking": true,
+      "movable": false,
+      "sprite": "road-art:prop_waystone"
+    },
+    {
+      "id": "grave_east",
+      "kind": "grave",
+      "name": "Mossy Waystone",
+      "at": [
+        7,
+        2
+      ],
+      "aliases": [
+        "stone",
+        "mossy stone",
+        "waystone"
+      ],
+      "description": "Moss has crept over the letters, leaving only the shape of a hand and a seed.",
+      "tags": [
+        "grave",
+        "stone"
+      ],
+      "blocking": true,
+      "movable": false,
+      "sprite": "road-art:prop_waystone"
+    },
+    {
+      "id": "grave_southwest",
+      "kind": "grave",
+      "name": "Quiet Waystone",
+      "at": [
+        2,
+        5
+      ],
+      "aliases": [
+        "stone",
+        "quiet stone"
+      ],
+      "description": "This stone faces the lane. Someone still leaves a fresh flower at its foot.",
+      "tags": [
+        "grave",
+        "stone"
+      ],
+      "blocking": true,
+      "movable": false,
+      "sprite": "road-art:prop_waystone"
+    },
+    {
+      "id": "grave_southeast",
+      "kind": "grave",
+      "name": "Stone of Years",
+      "at": [
+        7,
+        5
+      ],
+      "aliases": [
+        "stone",
+        "stone of years"
+      ],
+      "description": "Fifteen little notches run down one side, and a longer line for each year a Wayfinder came home.",
+      "tags": [
+        "grave",
+        "stone"
+      ],
+      "blocking": true,
+      "movable": false,
+      "sprite": "road-art:prop_waystone"
+    },
+    {
+      "id": "grave_sign",
+      "kind": "signpost",
+      "name": "Graveyard Sign",
+      "at": [
+        2,
+        3
+      ],
+      "aliases": [
+        "sign",
+        "signpost"
+      ],
+      "description": "A small wooden sign: Hearthwood Graveyard — the Wayfinders who laid the lantern down. Use the graveyard command to read the stone this road will carve.",
+      "tags": [
+        "sign",
+        "graveyard"
+      ],
+      "blocking": false,
+      "movable": false,
+      "sprite": "road-art:prop_signpost"
+    },
+    {
+      "id": "grave_flower_west",
+      "kind": "flower",
+      "name": "Grave Blossom",
+      "at": [
+        1,
+        4
+      ],
+      "aliases": [
+        "flower",
+        "blossom"
+      ],
+      "description": "A cream blossom leaning toward the old stones.",
+      "tags": [
+        "flower",
+        "plant"
+      ],
+      "blocking": false,
+      "movable": true,
+      "sprite": "road-art:prop_flower"
+    },
+    {
+      "id": "grave_flower_east",
+      "kind": "flower",
+      "name": "Grave Blossom",
+      "at": [
+        8,
+        4
+      ],
+      "aliases": [
+        "flower",
+        "blossom"
+      ],
+      "description": "A cream blossom leaning toward the old stones.",
+      "tags": [
+        "flower",
+        "plant"
+      ],
+      "blocking": false,
+      "movable": true,
+      "sprite": "road-art:prop_flower"
+    }
+  ]
+}

@@ -80,13 +80,14 @@ seed 1
   Road We Took — Deep Forest [5, 4] facing north (day 0, 9 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 51/60, Cold Snap)
   Wealth: Hearth Mark 0 | Timber 0 | Berries 0 | Herbs 0
-  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=10 | Planted=0 | Bonds=0 | Charms=0 | Trophies=1
+  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=10 | Planted=0 | Bonds=0 | Charms=0 | Trophies=1 | Falls=0
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
-  Codex (3):
+  Codex (4):
   - [Almanac] The Deep Forest: Beyond the east gate the paths rearrange themselves every year. Six rooms, one locked—the flowers know where the doors are.
   - [Almanac] Forest Blossoms: Three connected blossoms make a key-group. In the Deep Forest they are found in at least two rooms before the locked gate.
   - [Almanac] Mosslings: Shy mosslings hop away from a close Wayfinder. Foragers drift toward fallen branches. Both respect walls, doors and ground.
+  - [Almanac] The Wayfinder's Almanac: This book fills as you walk: places you enter, people you befriend, charms you collect, trophies you earn, shrines you warm and roads you lay down are written here. Use codex <title> or journal to read it.
 > map
       0123456789012345678901234567
 00   #########                  
@@ -111,10 +112,11 @@ Legend: @=Party at [5, 4] facing north | #=Hedge (blocked) | f=Forest Floor | g=
   Road We Took — Deep Forest [5, 4] facing north (day 0, 9 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 51/60, Cold Snap)
   Wealth: Hearth Mark 0 | Timber 0 | Berries 0 | Herbs 0
-  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=10 | Planted=0 | Bonds=0 | Charms=0 | Trophies=1
+  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=10 | Planted=0 | Bonds=0 | Charms=0 | Trophies=1 | Falls=0
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
-  Codex (3):
+  Codex (4):
   - [Almanac] The Deep Forest: Beyond the east gate the paths rearrange themselves every year. Six rooms, one locked—the flowers know where the doors are.
   - [Almanac] Forest Blossoms: Three connected blossoms make a key-group. In the Deep Forest they are found in at least two rooms before the locked gate.
   - [Almanac] Mosslings: Shy mosslings hop away from a close Wayfinder. Foragers drift toward fallen branches. Both respect walls, doors and ground.
+  - [Almanac] The Wayfinder's Almanac: This book fills as you walk: places you enter, people you befriend, charms you collect, trophies you earn, shrines you warm and roads you lay down are written here. Use codex <title> or journal to read it.

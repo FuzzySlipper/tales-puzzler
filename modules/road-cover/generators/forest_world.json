@@ -208,7 +208,8 @@
     },
     "entries": {
       "entry": "entry",
-      "exit": "exit"
+      "exit": "exit",
+      "shrine": "shrine"
     },
     "cells": {
       "exit": {

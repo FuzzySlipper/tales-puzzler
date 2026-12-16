@@ -97,6 +97,13 @@ seed 1
   Wayfinder regains 13 wanderlight (60).
   road-cover: {"op":"set_variable","variable":"road-cover:shrine_year","value":1}.
   shrine_year is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:checkpoint_year","value":1}.
+  checkpoint_year is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:checkpoint_area","value":"road-cover:deep_forest_year_1"}.
+  checkpoint_area is now road-cover:deep_forest_year_1.
+  road-cover: {"op":"set_variable","variable":"road-cover:checkpoint_entry","value":"shrine"}.
+  checkpoint_entry is now shrine.
+  This shrine is your checkpoint for Year 1.
   road-cover: {"op":"apply","do":{"op":"give_item","item":"road-rules:hearth_charm","count":"1","to":"self"}}.
   Received 1x Hearth Charm.
   road-cover: {"op":"set_variable","variable":"road-cover:charm","value":1}.
@@ -121,16 +128,18 @@ seed 1
   Road We Took — Deep Forest [2, 3] facing north (day 0, 13 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 60/65, Cold Snap)
   Wealth: Hearth Mark 0 | Timber 0 | Berries 0 | Herbs 0
-  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=15 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1
+  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=15 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1 | Falls=0
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
-  Codex (6):
+  Codex (8):
   - [Almanac] The Deep Forest: Beyond the east gate the paths rearrange themselves every year. Six rooms, one locked—the flowers know where the doors are.
   - [Almanac] Forest Blossoms: Three connected blossoms make a key-group. In the Deep Forest they are found in at least two rooms before the locked gate.
   - [Almanac] Mosslings: Shy mosslings hop away from a close Wayfinder. Foragers drift toward fallen branches. Both respect walls, doors and ground.
   - [Almanac] Hearth Shrines: A forest shrine remembers the year it was warmed. Stand beside it and call 'shrine' to refill Wanderlight and receive the Hearth Charm.
   - [Almanac] The Hearth Charm: A small wooden hearth that carries five extra points of Wanderlight. Equip it from the pack at a shrine.
   - [Almanac] Charms of Hearthwood: Twenty-four charms: Hearth Charm, Warm Roll, Sturdy Hoop, Bright Thread, Acorn Cap, Mint Sprig, Lantern Vigil, Kettle Comfort, Bent Stave, Loom Rhythm, Rain Call, Herb Wreath, Well Wishes, Seed Bread, Pale Timber, Teal Thread, Sapling Song, Herb Basket, Kettle Welcome, Baker's Measure, Gate Mender, Teal Banner, Patient Row, Wellness. Each neighbour shares four charms as your bond grows; the Hearth Charm also rests in forest shrines. Use charms to see ownership and equip Wayfinder <charm> to wear one.
+  - [Almanac] The Wayfinder's Almanac: This book fills as you walk: places you enter, people you befriend, charms you collect, trophies you earn, shrines you warm and roads you lay down are written here. Use codex <title> or journal to read it.
+  - [Almanac] Shrine Checkpoints: A warmed forest shrine is a checkpoint for that year. If your Wanderlight fails, you return to the last shrine with Wanderlight restored, carrying cleared and the weather reapplied, at a cost of one Hearth Mark. Without a current shrine, the road returns you to Hearthwood Village.
 > south
   The party moves to [2, 4], facing south.
   Wayfinder loses 1 wanderlight (59 left).
@@ -211,16 +220,18 @@ seed 1
   Road We Took — Deep Forest [4, 5] facing west (day 0, 21 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 50/65, Cold Snap)
   Wealth: Hearth Mark 0 | Timber 0 | Berries 0 | Herbs 0
-  Status: Year=1 | Weather=Cold Snap | Reunited=1 | Turns=24 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1
+  Status: Year=1 | Weather=Cold Snap | Reunited=1 | Turns=24 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1 | Falls=0
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
-  Codex (6):
+  Codex (8):
   - [Almanac] The Deep Forest: Beyond the east gate the paths rearrange themselves every year. Six rooms, one locked—the flowers know where the doors are.
   - [Almanac] Forest Blossoms: Three connected blossoms make a key-group. In the Deep Forest they are found in at least two rooms before the locked gate.
   - [Almanac] Mosslings: Shy mosslings hop away from a close Wayfinder. Foragers drift toward fallen branches. Both respect walls, doors and ground.
   - [Almanac] Hearth Shrines: A forest shrine remembers the year it was warmed. Stand beside it and call 'shrine' to refill Wanderlight and receive the Hearth Charm.
   - [Almanac] The Hearth Charm: A small wooden hearth that carries five extra points of Wanderlight. Equip it from the pack at a shrine.
   - [Almanac] Charms of Hearthwood: Twenty-four charms: Hearth Charm, Warm Roll, Sturdy Hoop, Bright Thread, Acorn Cap, Mint Sprig, Lantern Vigil, Kettle Comfort, Bent Stave, Loom Rhythm, Rain Call, Herb Wreath, Well Wishes, Seed Bread, Pale Timber, Teal Thread, Sapling Song, Herb Basket, Kettle Welcome, Baker's Measure, Gate Mender, Teal Banner, Patient Row, Wellness. Each neighbour shares four charms as your bond grows; the Hearth Charm also rests in forest shrines. Use charms to see ownership and equip Wayfinder <charm> to wear one.
+  - [Almanac] The Wayfinder's Almanac: This book fills as you walk: places you enter, people you befriend, charms you collect, trophies you earn, shrines you warm and roads you lay down are written here. Use codex <title> or journal to read it.
+  - [Almanac] Shrine Checkpoints: A warmed forest shrine is a checkpoint for that year. If your Wanderlight fails, you return to the last shrine with Wanderlight restored, carrying cleared and the weather reapplied, at a cost of one Hearth Mark. Without a current shrine, the road returns you to Hearthwood Village.
 > codex
   [Almanac | ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
   [Almanac] The Deep Forest: Beyond the east gate the paths rearrange themselves every year. Six rooms, one locked—the flowers know where the doors are.
@@ -229,6 +240,8 @@ seed 1
   [Almanac] Hearth Shrines: A forest shrine remembers the year it was warmed. Stand beside it and call 'shrine' to refill Wanderlight and receive the Hearth Charm.
   [Almanac] The Hearth Charm: A small wooden hearth that carries five extra points of Wanderlight. Equip it from the pack at a shrine.
   [Almanac] Charms of Hearthwood: Twenty-four charms: Hearth Charm, Warm Roll, Sturdy Hoop, Bright Thread, Acorn Cap, Mint Sprig, Lantern Vigil, Kettle Comfort, Bent Stave, Loom Rhythm, Rain Call, Herb Wreath, Well Wishes, Seed Bread, Pale Timber, Teal Thread, Sapling Song, Herb Basket, Kettle Welcome, Baker's Measure, Gate Mender, Teal Banner, Patient Row, Wellness. Each neighbour shares four charms as your bond grows; the Hearth Charm also rests in forest shrines. Use charms to see ownership and equip Wayfinder <charm> to wear one.
+  [Almanac] The Wayfinder's Almanac: This book fills as you walk: places you enter, people you befriend, charms you collect, trophies you earn, shrines you warm and roads you lay down are written here. Use codex <title> or journal to read it.
+  [Almanac] Shrine Checkpoints: A warmed forest shrine is a checkpoint for that year. If your Wanderlight fails, you return to the last shrine with Wanderlight restored, carrying cleared and the weather reapplied, at a cost of one Hearth Mark. Without a current shrine, the road returns you to Hearthwood Village.
 > year-end
   road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"999","to":"self"}}.
   Wayfinder regains 15 wanderlight (65).

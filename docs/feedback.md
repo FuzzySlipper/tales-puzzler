@@ -17,3 +17,9 @@ This ledger records Rusty Tales primitives that **Road We Took** needs, the Den 
 | Gap | Task | Landed | Current adaptation |
 | --- | --- | --- | --- |
 | After the first runtime generator teleport, module script commands and hooks stop working for the rest of the run (a generated area rebuilds the campaign's ruleset without its `Scripts` set) | Den **#11802** | `5ca46115` | Fixed. The baked fallback was removed; `enter_forest` is generator-backed again and the golden suite plus the eight-seed generator check pass. |
+
+## Follow-up gap found during M3.4
+
+| Gap | Task | Landed | Current adaptation |
+| --- | --- | --- | --- |
+| A `party.defeat` respawn triggered by an `each_step`/`each_turn` damage operation is restored by `PartyStatus.TryRespawn` and then overwritten to 0 by the trailing `Sync(character, creature)` in `SceneOperations.Apply`; the party remains at 0 at the checkpoint. | Den **#11808** | Pending | Workaround: `party.defeat` sets `pending_restore`; `turn.after` finishes the heal and weather/carrying cleanup after the triggering operation. The deterministic checkpoint proof (`m3-checkpoints`) passes and can be simplified once #11808 lands. |

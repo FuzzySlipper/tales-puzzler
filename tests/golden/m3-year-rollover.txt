@@ -185,13 +185,15 @@ seed 1
   Road We Took — Hearthwood Village [8, 4] facing west (day 0, 17 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 60/60, Cold Snap)
   Wealth: Hearth Mark 5 | Timber 0 | Berries 0 | Herbs 2
-  Status: Year=2 | Weather=Cold Snap | Reunited=0 | Turns=23 | Planted=0 | Bonds=0 | Charms=0 | Trophies=1
+  Status: Year=2 | Weather=Cold Snap | Reunited=0 | Turns=23 | Planted=0 | Bonds=0 | Charms=0 | Trophies=1 | Falls=0
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
-  Codex (3):
+  Codex (5):
   - [Almanac] Hearthwood Village: A green with two cottages, a well, a bench, and Hearthkeeper Marlow. The forest gate is east of the clearing and the village lane runs west.
   - [Almanac] Hearth Marks: At the year's close Hearthwood pays two Hearth Marks, one more for every neighbour brought home, and two for every piece made from forest pieces. Marks buy cottage upgrades and small gifts.
   - [Almanac] Hearthwood Resources: Forest pieces become resources at the year's close: 1 Timber per Wood Bundle, 1 Berries per Berry Basket, and 1 Herbs per planted sapling or neighbour reunited. Give a Hearth Mark or one of these resources to a neighbour each year; a favourite resource builds extra bond. Use gift <neighbour> [timber|berries|herbs].
+  - [Almanac] The Wayfinder's Almanac: This book fills as you walk: places you enter, people you befriend, charms you collect, trophies you earn, shrines you warm and roads you lay down are written here. Use codex <title> or journal to read it.
+  - [Almanac] The Long Road: A Wayfinder may serve up to fifteen years. While in Hearthwood Village or your cottage, use retire to lay down the lantern early. The village carves a stone in the Hearthwood Graveyard.
 > east
   The party moves to [9, 4], facing east.
   Wayfinder loses 1 wanderlight (59 left).
@@ -307,13 +309,15 @@ seed 1
   Road We Took — Deep Forest [5, 4] facing north (day 0, 31 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 44/60, Cold Snap)
   Wealth: Hearth Mark 5 | Timber 0 | Berries 0 | Herbs 2
-  Status: Year=2 | Weather=Cold Snap | Reunited=0 | Turns=39 | Planted=0 | Bonds=0 | Charms=0 | Trophies=1
+  Status: Year=2 | Weather=Cold Snap | Reunited=0 | Turns=39 | Planted=0 | Bonds=0 | Charms=0 | Trophies=1 | Falls=0
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
-  Codex (6):
+  Codex (8):
   - [Almanac] The Deep Forest: Beyond the east gate the paths rearrange themselves every year. Six rooms, one locked—the flowers know where the doors are.
   - [Almanac] Forest Blossoms: Three connected blossoms make a key-group. In the Deep Forest they are found in at least two rooms before the locked gate.
   - [Almanac] Mosslings: Shy mosslings hop away from a close Wayfinder. Foragers drift toward fallen branches. Both respect walls, doors and ground.
   - [Almanac] Hearthwood Village: A green with two cottages, a well, a bench, and Hearthkeeper Marlow. The forest gate is east of the clearing and the village lane runs west.
   - [Almanac] Hearth Marks: At the year's close Hearthwood pays two Hearth Marks, one more for every neighbour brought home, and two for every piece made from forest pieces. Marks buy cottage upgrades and small gifts.
   - [Almanac] Hearthwood Resources: Forest pieces become resources at the year's close: 1 Timber per Wood Bundle, 1 Berries per Berry Basket, and 1 Herbs per planted sapling or neighbour reunited. Give a Hearth Mark or one of these resources to a neighbour each year; a favourite resource builds extra bond. Use gift <neighbour> [timber|berries|herbs].
+  - [Almanac] The Wayfinder's Almanac: This book fills as you walk: places you enter, people you befriend, charms you collect, trophies you earn, shrines you warm and roads you lay down are written here. Use codex <title> or journal to read it.
+  - [Almanac] The Long Road: A Wayfinder may serve up to fifteen years. While in Hearthwood Village or your cottage, use retire to lay down the lantern early. The village carves a stone in the Hearthwood Graveyard.

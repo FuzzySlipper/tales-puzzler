@@ -262,6 +262,26 @@ function trophyOwned(id: string): boolean {
     return Number(expr("campaign.var.trophy_" + id)) > 0;
 }
 
+function finishCareer(early: boolean, yearsServed: number, reunited: number, made: number): void {
+    const failures = Number(expr("campaign.var.failures"));
+    const yearWord = yearsServed === 1 ? "year" : "years";
+    const record = "After " + String(yearsServed) + " " + yearWord + ": "
+        + String(reunited) + " neighbour(s) home, "
+        + String(made) + " piece(s) made, "
+        + String(failures) + " fall(s).";
+    op({ op: "set_variable", variable: "road-cover:retired", value: 1 });
+    op({ op: "set_variable", variable: "road-cover:retirement_year", value: yearsServed });
+    op({ op: "set_variable", variable: "road-cover:graveyard", value: record });
+    const lead = early ? "The Wayfinder lays down the lantern early. " : "Fifteen years in Hearthwood close. ";
+    op({
+        op: "event",
+        event: {
+            kind: "end",
+            text: lead + record + " The stone is carved in the Hearthwood graveyard. The road goes on."
+        }
+    });
+}
+
 command("lift", (_words, _state) => {
     const b = slice("board");
     if (!b) {
@@ -426,16 +446,7 @@ command("year-end", (_words, state) => {
         op({ op: "run_event", event: "road-cover:juniper_yearly" });
     }
     if (year >= 15) {
-        const homeWord = careerReunited === 1 ? "neighbour" : "neighbours";
-        op({
-            op: "event",
-            event: {
-                kind: "end",
-                text: "Fifteen years in Hearthwood close: "
-                    + String(careerReunited) + " " + homeWord + " home, "
-                    + String(careerMade) + " pieces made. The road goes on."
-            }
-        });
+        finishCareer(false, year, careerReunited, careerMade);
         return;
     }
     op({
@@ -499,6 +510,22 @@ command("shrine", (_words, state) => {
         variable: "road-cover:shrine_year",
         value: expr("campaign.var.year")
     });
+    op({
+        op: "set_variable",
+        variable: "road-cover:checkpoint_year",
+        value: expr("campaign.var.year")
+    });
+    op({
+        op: "set_variable",
+        variable: "road-cover:checkpoint_area",
+        value: b.area
+    });
+    op({
+        op: "set_variable",
+        variable: "road-cover:checkpoint_entry",
+        value: "shrine"
+    });
+    say("This shrine is your checkpoint for Year " + String(expr("campaign.var.year")) + ".");
     if (state.charm_granted < 1) {
         const gained = grantCharm("road-rules:hearth_charm");
         if (gained) {
@@ -785,6 +812,58 @@ command("survey", (_words, _state) => {
     return;
 });
 
+command("checkpoint", (_words, _state) => {
+    const year = Number(expr("campaign.var.year"));
+    const cpYear = Number(expr("campaign.var.checkpoint_year"));
+    const failures = Number(expr("campaign.var.failures"));
+    if (cpYear === year) {
+        say("Checkpoint — the last warmed shrine (Year " + String(cpYear) + "); falls: " + String(failures) + ".");
+    } else if (cpYear > 0) {
+        say("Checkpoint — Hearthwood Village (the last shrine was Year " + String(cpYear) + "); falls: " + String(failures) + ".");
+    } else {
+        say("Checkpoint — Hearthwood Village (no shrine warmed yet); falls: " + String(failures) + ".");
+    }
+    return;
+});
+
+command("graveyard", (_words, _state) => {
+    const record = String(expr("campaign.var.graveyard"));
+    if (record.length > 0) {
+        say("Hearthwood Graveyard — " + record);
+        return;
+    }
+    const year = Number(expr("campaign.var.year"));
+    const served = year > 1 ? year - 1 : 0;
+    const reunited = Number(expr("campaign.var.career_reunited"));
+    const made = Number(expr("campaign.var.career_made"));
+    const failures = Number(expr("campaign.var.failures"));
+    say("Hearthwood Graveyard — the newest stone is still blank. It would read: "
+        + String(served) + " year(s), " + String(reunited) + " neighbour(s) home, "
+        + String(made) + " piece(s) made, " + String(failures) + " fall(s).");
+    return;
+});
+
+command("retire", (_words, _state) => {
+    const b = slice("board");
+    if (!b) {
+        return "there is no board here.";
+    }
+    if (b.area.indexOf("hearthwood_village") < 0 && b.area.indexOf("wayfinder_home") < 0) {
+        return "Return to Hearthwood Village or the Wayfinder's Cottage to retire.";
+    }
+    if (Number(expr("campaign.var.retired")) > 0) {
+        return "The Wayfinder has already retired.";
+    }
+    const year = Number(expr("campaign.var.year"));
+    if (year < 2) {
+        return "Serve at least one year before retiring.";
+    }
+    const reunited = Number(expr("campaign.var.career_reunited"));
+    const made = Number(expr("campaign.var.career_made"));
+    finishCareer(true, year - 1, reunited, made);
+    return;
+});
+
 on("actor.turn", (event, _state) => {
     if (event.state === "forager") {
         const b = slice("board");
@@ -827,8 +906,71 @@ on("actor.turn", (event, _state) => {
     }
 });
 
+hook("party.defeat", (event, _state) => {
+    const year = Number(expr("campaign.var.year"));
+    const checkpointYear = Number(expr("campaign.var.checkpoint_year"));
+    const checkpointArea = String(expr("campaign.var.checkpoint_area"));
+    const checkpointEntry = String(expr("campaign.var.checkpoint_entry"));
+    const failures = Number(expr("campaign.var.failures")) + 1;
+    op({ op: "set_variable", variable: "road-cover:failures", value: failures });
+    let paid = false;
+    const marks = slice("balances").totals["hearth_mark"] ?? 0;
+    if (marks > 0) {
+        op({
+            op: "apply",
+            do: {
+                op: "take_currency",
+                currency: "road-rules:hearth_mark",
+                amount: "1"
+            }
+        });
+        paid = true;
+    }
+    const toll = paid ? " A Hearth Mark is spent on the way." : "";
+    op({ op: "set_variable", variable: "road-cover:pending_restore", value: 1 });
+    if (checkpointYear === year && checkpointArea.length > 0 && checkpointEntry.length > 0) {
+        say("The last warmed shrine pulls you back from the dark." + toll);
+        return checkpointArea + "/" + checkpointEntry;
+    }
+    say("You wake on the green in Hearthwood Village." + toll);
+    return "road-cover:hearthwood_village/start";
+});
+
 on("turn.after", (event, state) => {
     op({ op: "set_variable", variable: "road-cover:turns", value: event.turn });
+    // #11808: an each_step/each_turn defeat's SceneOperations.Sync writes the
+    // rolled-back creature track back after PartyStatus.TryRespawn restores it,
+    // so finish the checkpoint restore once the triggering action is done.
+    if (Number(expr("campaign.var.pending_restore")) > 0) {
+        op({
+            op: "apply",
+            do: {
+                op: "heal",
+                track: "road-rules:wanderlight",
+                amount: "999",
+                to: "self"
+            }
+        });
+        op({
+            op: "apply",
+            do: {
+                op: "remove_condition",
+                condition: LADEN,
+                to: "self"
+            }
+        });
+        if (String(expr("campaign.var.weather")) === "Cold Snap") {
+            op({
+                op: "apply",
+                do: {
+                    op: "apply_condition",
+                    condition: "road-rules:cold_snap",
+                    to: "self"
+                }
+            });
+        }
+        op({ op: "set_variable", variable: "road-cover:pending_restore", value: 0 });
+    }
 
     let b = slice("board");
     if (!b) {
@@ -855,6 +997,10 @@ on("turn.after", (event, state) => {
     }
     if (b.area.indexOf("hearthwood_village") >= 0) {
         op({ op: "set_variable", variable: "road-cover:village", value: 1 });
+    }
+    if (b.area.indexOf("hearthwood_graveyard") >= 0
+        && Number(expr("campaign.var.graveyard_visited")) < 1) {
+        op({ op: "set_variable", variable: "road-cover:graveyard_visited", value: 1 });
     }
 
     // A lost neighbour next to a searcher is home. The lost piece leaves the

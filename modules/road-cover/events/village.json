@@ -19,5 +19,19 @@
     "kind": "teleport",
     "area": "hearthwood_village",
     "entry": "start"
+  },
+  {
+    "type": "event",
+    "id": "enter_graveyard",
+    "kind": "teleport",
+    "area": "hearthwood_graveyard",
+    "entry": "start"
+  },
+  {
+    "type": "event",
+    "id": "leave_graveyard",
+    "kind": "teleport",
+    "area": "hearthwood_village",
+    "entry": "start"
   }
 ]
