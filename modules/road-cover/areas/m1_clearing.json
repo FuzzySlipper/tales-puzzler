@@ -23,5 +23,127 @@
       "at": [4, 6],
       "facing": "north"
     }
-  }
+  },
+  "objects": [
+    {
+      "id": "sapling_west",
+      "name": "Sapling",
+      "at": [1, 2],
+      "aliases": ["sapling", "tree"],
+      "description": "A young Hearthwood tree. Its roots are still finding the soil.",
+      "tags": ["piece", "plant", "wood"],
+      "sprite": "road-art:prop_sapling"
+    },
+    {
+      "id": "boulder_east",
+      "name": "Boulder",
+      "at": [8, 2],
+      "aliases": ["boulder", "stone", "rock"],
+      "description": "A round grey stone with a cap of moss.",
+      "tags": ["piece", "stone"],
+      "sprite": "road-art:prop_boulder"
+    },
+    {
+      "id": "berry_bush_north",
+      "name": "Berry Bush",
+      "at": [2, 1],
+      "aliases": ["bush", "berries"],
+      "description": "Bright berries hide among the leaves.",
+      "tags": ["piece", "plant", "berry"],
+      "sprite": "road-art:prop_berry_bush"
+    },
+    {
+      "id": "flower_east",
+      "name": "Flower",
+      "at": [8, 1],
+      "aliases": ["flower", "blossom"],
+      "description": "A small cream blossom turning toward the light.",
+      "tags": ["piece", "flower", "plant"],
+      "sprite": "road-art:prop_flower"
+    },
+    {
+      "id": "mushroom_west",
+      "name": "Mushroom",
+      "at": [2, 3],
+      "aliases": ["mushroom", "toadstool"],
+      "description": "A red-capped mushroom with pale spots.",
+      "tags": ["piece", "mushroom"],
+      "sprite": "road-art:prop_mushroom"
+    },
+    {
+      "id": "lantern_path",
+      "name": "Lantern",
+      "at": [4, 5],
+      "aliases": ["lantern", "light"],
+      "description": "A warm little lantern, waiting to be carried.",
+      "tags": ["piece", "light", "lantern"],
+      "sprite": "road-art:prop_lantern"
+    },
+    {
+      "id": "waystone_center",
+      "name": "Waystone",
+      "at": [3, 4],
+      "aliases": ["waystone", "stone"],
+      "description": "An old waystone with a teal mark worn into its face.",
+      "tags": ["piece", "waystone", "stone"],
+      "sprite": "road-art:prop_waystone"
+    },
+    {
+      "id": "signpost_path",
+      "name": "Signpost",
+      "at": [5, 4],
+      "aliases": ["sign", "signpost"],
+      "description": "A wooden signpost pointing toward the deeper wood.",
+      "tags": ["piece", "sign"],
+      "sprite": "road-art:prop_signpost"
+    },
+    {
+      "id": "fallen_branch_south",
+      "name": "Fallen Branch",
+      "at": [7, 5],
+      "aliases": ["branch", "stick", "wood"],
+      "description": "A dry branch, light enough to carry.",
+      "tags": ["piece", "wood"],
+      "sprite": "road-art:prop_fallen_branch"
+    },
+    {
+      "id": "acorn_south",
+      "name": "Acorn",
+      "at": [6, 6],
+      "aliases": ["acorn", "seed"],
+      "description": "A fat acorn with a cap of textured scales.",
+      "tags": ["piece", "seed"],
+      "sprite": "road-art:prop_acorn"
+    },
+    {
+      "id": "lost_folk_east",
+      "name": "Lost Folk",
+      "at": [6, 2],
+      "aliases": ["lost folk", "wanderer"],
+      "description": "Someone who took a wrong turn when the light was low.",
+      "tags": ["person", "lost"],
+      "facing": "south",
+      "sprite": "road-art:lost_folk_stills"
+    },
+    {
+      "id": "searcher_west",
+      "name": "Searcher",
+      "at": [1, 5],
+      "aliases": ["searcher", "guide"],
+      "description": "A neighbour who knows these paths by heart.",
+      "tags": ["person", "searcher"],
+      "facing": "south",
+      "sprite": "road-art:searcher_stills"
+    },
+    {
+      "id": "mossling_east",
+      "name": "Mossling",
+      "at": [8, 3],
+      "aliases": ["mossling", "critter"],
+      "description": "A round woodland creature with a sprout on its head.",
+      "tags": ["creature", "critter"],
+      "facing": "south",
+      "sprite": "road-art:critter_stills"
+    }
+  ]
 }

@@ -1,0 +1,14 @@
+[
+  {
+    "type": "figure",
+    "id": "wayfinder_figure",
+    "class": "road-rules:wayfinder",
+    "sprite": "road-art:wayfinder_stills"
+  },
+  {
+    "type": "figure",
+    "id": "wanderlight_figure",
+    "track": "road-rules:wanderlight",
+    "icon": "road-art:icon_wanderlight"
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "type": "variable",
+    "id": "year",
+    "value_type": "number",
+    "initial": "1",
+    "description": "The year of the Wayfinder's stewardship."
+  },
+  {
+    "type": "variable",
+    "id": "reunited",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Lost folk brought home during the current clearing."
+  }
+]

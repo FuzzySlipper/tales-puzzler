@@ -12,7 +12,7 @@ The cover exists to do three things:
 
 ## Status
 
-**M1 scaffold.** The rules, art, and cover modules are scaffolded and validate. A static **One Clearing** preview is playable through `tales play`, with a deterministic golden transcript, and the P0 Hearthwood art proof is generated from its own source script and wired in as the preview tileset.
+**M1 scaffold.** The rules, art, and cover modules are scaffolded and validate. A static **One Clearing** preview is playable through `tales play`, with a deterministic golden transcript. The P0 Hearthwood art proof is generated from its own source scripts; the preview now uses the tile sheet, a real Wayfinder class figure, per-character `directional_stills` sheets, distinct prop sprites, a Hearthwood skin, and a thin Year/Reunited HUD.
 
 The distinctive M1 mechanics—grab-all/carry/throw, connected-group recipes and gates, and the per-action turn clock—are blocked on the upstream Rusty Tales tasks listed in [docs/feedback.md](docs/feedback.md) (Den **#11790–#11794**). The plan calls for them to land as generic primitives, not campaign workarounds.
 
@@ -28,7 +28,7 @@ The distinctive M1 mechanics—grab-all/carry/throw, connected-group recipes and
 | Module | Rusty Tales kind | Role |
 | --- | --- | --- |
 | `road-rules` | `ruleset` | Campaign-agnostic puzzle-survival mechanics: Wayfinder/Wanderlight, actions and turns, weather costs, grid-piece behaviors, grab/carry/throw traits, group recipes, locks, charms, resources. No story, maps, or art. Currently owns the core Wayfinder/Wanderlight definitions; the board/group rules arrive with the upstream primitives. |
-| `road-art` | `assets` | Original Hearthwood Storybook tiles, figures, object sheets, HUD/skin, FX, and audio, plus ignored `source/` generators and style profile. P0 currently ships the tile/prop/figure sheets and the style board. |
+| `road-art` | `assets` | Original Hearthwood Storybook tiles, figures, object sheets, HUD/skin, FX, and audio, plus ignored `source/` generators and style profile. P0 currently ships the tile/prop/figure sheets, per-character stills, individual prop sprites, the Hearthwood skin, the Wanderlight icon, and the style board. |
 | `road-cover` | `campaign` | The Road Not Taken-shaped campaign: 15-year loop, generated forest, town/house hub, lost folk and searchers, shrine, Almanac, NPCs, year handoff, and HUD. Requires `road-rules` + `road-art`. Currently contains the static One Clearing preview. |
 
 The plan recommends **systems parity first**: every mechanic and behavior class gets an exemplar and a test; content breadth (the reference's 218 object types, 91 recipes, 60 custom rooms, etc.) is a separate expansion track. That keeps the bones useful to the RPG spin before we recreate a whole game's worth of content.

@@ -13,6 +13,11 @@
   "starting_party": [
     "wayfinder_start"
   ],
+  "skin": "road-art:hearthwood",
+  "hud": [
+    { "id": "year", "label": "Year", "value": "campaign.var.year", "slot": "top" },
+    { "id": "reunited", "label": "Reunited", "value": "campaign.var.reunited", "slot": "top" }
+  ],
   "clock": {
     "mode": "turn"
   },

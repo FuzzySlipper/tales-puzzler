@@ -1,13 +1,17 @@
 seed 1
   The party is in One Clearing at [4, 6], facing north.
 > look
-  One Clearing [4, 6], facing north. north: open; east: open; south: wall; west: open.
+  One Clearing [4, 6], facing north. north: open; east: open; south: wall; west: open; Objects: Lantern (look).
+> look at lantern
+  A warm little lantern, waiting to be carried.
 > north
   The party moves to [4, 5], facing north.
 > north
   The party moves to [4, 4], facing north.
 > west
   The party moves to [3, 4], facing west.
+> look at waystone
+  An old waystone with a teal mark worn into its face.
 > south
   The party moves to [3, 5], facing south.
 > south
@@ -15,7 +19,7 @@ seed 1
 > east
   The party moves to [4, 6], facing east.
 > look
-  One Clearing [4, 6], facing east. east: open; south: wall; west: open; north: open.
+  One Clearing [4, 6], facing east. east: open; south: wall; west: open; north: open; Objects: Lantern (look).
 > map
       0123456789
 00  ###g##### 
@@ -30,6 +34,7 @@ Legend: @=Party at [4, 6] facing east | #=Hedge (blocked) | .=Meadow | f=Forest 
 > journal
   Road We Took — One Clearing [4, 6] facing east (day 0, 6 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 60/60)
+  Status: Year=1 | Reunited=0
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
 > codex

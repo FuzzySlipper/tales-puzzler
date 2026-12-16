@@ -4,7 +4,7 @@ The tests directory holds deterministic `tales play` scripts for the **Road We T
 
 ## Working now
 
-- `m1-clearing.script` — the static M1 preview room: movement through the Hearthwood clearing, two looks, the map, the journal, and the Almanac. Golden output lives in `tests/golden/`.
+- `m1-clearing.script` — the static M1 preview room: movement through the Hearthwood clearing, the map, the journal, the Almanac, the Year/Reunited HUD, and inspecting the Lantern and Waystone prop sprites. Golden output lives in `tests/golden/`.
 
 Run:
 

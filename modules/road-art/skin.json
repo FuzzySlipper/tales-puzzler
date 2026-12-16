@@ -1,0 +1,32 @@
+{
+  "type": "skin",
+  "id": "hearthwood",
+  "name": "Hearthwood Storybook",
+  "colors": {
+    "background": "#3B2A2Af0",
+    "text": "#F6E5B4",
+    "muted": "#8B98A6",
+    "accent": "#F2B84B",
+    "border": "#D9A45B",
+    "inset": "#4B3A52",
+    "button": "#6E9B66",
+    "button_text": "#F6E5B4",
+    "page": "#F3E2C0",
+    "page_text": "#3B2A2A",
+    "page_accent": "#C96F4A",
+    "page_link": "#355C46"
+  },
+  "panel": "ui_hearthwood_panel",
+  "frame": {
+    "picture": "ui_hearthwood_frame",
+    "slice": 8
+  },
+  "button": {
+    "picture": "ui_hearthwood_button",
+    "slice": 4
+  },
+  "layout": {
+    "log_share": 0.42,
+    "text_scale": 1.05
+  }
+}

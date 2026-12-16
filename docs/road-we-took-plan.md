@@ -13,7 +13,7 @@ pinned: true
 
 The workspace pairs with `rusty-tales` at `be8c414162ea5f60af01c9117ed0a8bb69667fff` (see `tales.json`).
 
-**Current state (2026-12-15):** the workspace and modules are scaffolded; the P0 Hearthwood art proof is generated and wired as the One Clearing tileset; the static preview passes a golden transcript. The five upstream gaps are filed as Den tasks **#11790–#11794** (see [feedback.md](feedback.md)). The distinctive M1 mechanics wait on the first upstream primitives.
+**Current state (2026-12-15):** the workspace and modules are scaffolded; the P0 Hearthwood art proof is generated and wired into the One Clearing preview (tileset, Wayfinder class figure, prop/character sprites, skin and thin HUD), and the static preview passes a golden transcript. The five upstream gaps are filed as Den tasks **#11790–#11794** (see [feedback.md](feedback.md)). The distinctive M1 mechanics wait on the first upstream primitives.
 
 Three outcomes, in order:
 
@@ -132,5 +132,4 @@ The cover's original look is **Hearthwood Storybook**: a warm, sun-dappled woodl
 
 1. Track A–E landing commits in [feedback.md](feedback.md) and re-pin `tales.json` as each lands. A, B, and C are the M1 blockers.
 2. Write the M1 proof scripts against the landed primitives (grab-all/carry/throw, group recipe and gate, rescue, per-action turn); keep the current static clearing smoke test green meanwhile.
-3. Split the P0 figure atlas into per-character `directional_stills` sheets, add individual prop assets, and wire props, character figures and the HUD into `road-cover` as the board primitives permit.
-4. Add the first bounded campaign script only for cover glue (year/summary/HUD), naming any gap it works around.
+3. Add the first bounded campaign script only for cover glue (year/summary/HUD), naming any gap it works around; wire movable board sprites when the board primitives land.
