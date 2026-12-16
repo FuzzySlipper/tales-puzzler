@@ -16,4 +16,4 @@ This ledger records Rusty Tales primitives that **Road We Took** needs, the Den 
 
 | Gap | Task | Landed | Current adaptation |
 | --- | --- | --- | --- |
-| After the first runtime generator teleport, module script commands and hooks stop working for the rest of the run (a generated area rebuilds the campaign's ruleset without its `Scripts` set) | Den **#11802** | `5ca46115` | Fixed. The baked fallback was removed; `enter_forest` is generator-backed again and the eight-transcript suite plus the eight-seed generator check pass. |
+| After the first runtime generator teleport, module script commands and hooks stop working for the rest of the run (a generated area rebuilds the campaign's ruleset without its `Scripts` set) | Den **#11802** | `5ca46115` | Fixed. The baked fallback was removed; `enter_forest` is generator-backed again and the golden suite plus the eight-seed generator check pass. |

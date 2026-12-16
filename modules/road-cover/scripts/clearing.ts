@@ -76,13 +76,19 @@ command("year-end", (_words, state) => {
     if (!b) {
         return "there is no board here.";
     }
-    if (state.reunited < 1) {
-        return "The clearing still has a lost neighbour.";
-    }
     const made = state.planted + state.wood_bundles + state.berry_baskets;
     if (made < 1) {
         return "Nothing has been made from the forest's pieces yet.";
     }
+    op({
+        op: "apply",
+        do: {
+            op: "heal",
+            track: "road-rules:wanderlight",
+            amount: "999",
+            to: "self"
+        }
+    });
     const year = Number(expr("campaign.var.year"));
     const careerReunited = state.career_reunited + state.reunited;
     const careerMade = state.career_made + made;
@@ -103,12 +109,13 @@ command("year-end", (_words, state) => {
         + String(made) + " piece(s) made, "
         + String(b.turns) + " turns taken.");
     if (year >= 15) {
+        const homeWord = careerReunited === 1 ? "neighbour" : "neighbours";
         op({
             op: "event",
             event: {
                 kind: "end",
                 text: "Fifteen years in Hearthwood close: "
-                    + String(careerReunited) + " neighbours home, "
+                    + String(careerReunited) + " " + homeWord + " home, "
                     + String(careerMade) + " pieces made. The road goes on."
             }
         });

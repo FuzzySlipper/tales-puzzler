@@ -223,6 +223,8 @@ seed 1
   [Almanac] Hearth Shrines: A forest shrine remembers the year it was warmed. Stand beside it and call 'shrine' to refill Wanderlight and receive the Hearth Charm.
   [Almanac] The Hearth Charm: A small wooden hearth that carries five extra points of Wanderlight. Equip it from the pack at a shrine.
 > year-end
+  road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"999","to":"self"}}.
+  Wayfinder regains 15 wanderlight (65).
   road-cover: career_reunited is now 1.
   road-cover: career_made is now 2.
   road-cover: {"op":"set_variable","variable":"road-cover:career_reunited","value":1}.

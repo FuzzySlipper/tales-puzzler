@@ -57,17 +57,23 @@ def main() -> int:
         enter_forest = work / "enter-forest.script"
         resume_forest = work / "resume-forest.script"
         forest_save = work / "forest.save.json"
+        career_prefix = ROOT / "tests" / "m3-year-rollover.script"
+        resume_career = work / "resume-career.script"
+        career_save = work / "career.save.json"
         first.write_text("east\nlift\n")
         second.write_text("journal\nfling\njournal\n")
         enter_forest.write_text(
             "north\nnorth\nnorth\neast\neast\neast\nsouth\neast\neast\n"
         )
         resume_forest.write_text("west\nwest\nwest\nnorth\nshrine\njournal\n")
+        resume_career.write_text("year-end\njournal\n")
 
         run(base, first, "--save", str(save))
         resumed = run(base, second, "--load", str(save))
         entered = run(base, enter_forest, "--save", str(forest_save))
         forest_resumed = run(base, resume_forest, "--load", str(forest_save))
+        run(base, career_prefix, "--save", str(career_save))
+        career_resumed = run(base, resume_career, "--load", str(career_save))
 
     required = [
         "wanderlight 59/60, Cold Snap, Laden",
@@ -97,7 +103,20 @@ def main() -> int:
         for line in missing:
             print(f"  {line}", file=sys.stderr)
         return 1
-    print("ok save/load preserves carrying, turns, generated areas and script commands")
+    career_required = [
+        "Year 2 in Hearthwood closes",
+        "The year turns. Year 3 opens in Hearthwood Village.",
+        "Road We Took — Hearthwood Village [8, 4] facing west",
+        "Status: Year=3 | Weather=Cold Snap | Reunited=0 | Turns=40 | Planted=0",
+        "wanderlight 60/60, Cold Snap",
+    ]
+    missing = [line for line in career_required if line not in career_resumed]
+    if missing:
+        print("mid-career save/load check missing expected state:", file=sys.stderr)
+        for line in missing:
+            print(f"  {line}", file=sys.stderr)
+        return 1
+    print("ok save/load preserves carrying, turns, generated areas, script commands and years")
     return 0
 
 

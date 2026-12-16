@@ -8,7 +8,7 @@ Status is tracked in the Asset Studio project **tales-puzzler** as milestones an
 
 - **M3.1.1 — Design the 15-year career state model and handoff.** Define per-year vs persistent state, the 15-year end condition, the hub/year handoff, dynamic yearly forest instances and save/load expectations. *(Done: this plan and the task breakdown.)*
 - **M3.1.2 — Implement year rollover, resets and dynamic yearly forest.** `year-end` advances the year, accumulates career totals, resets per-year counters, and opens the next year in Hearthwood Village; a new forest instance is keyed by the year. Year 15 ends the career with a summary. *(Done: `m3-year-rollover` and regenerated M1/M2 full-loop goldens prove the handoff.)*
-- **M3.1.3 — Add a full-career script and save/load proof.** A deterministic 15-year script reaches the finale; a save loaded mid-career resumes the same year and generated forest. *(Planned.)*
+- **M3.1.3 — Add a full-career script and save/load proof.** A deterministic 15-year script reaches the finale; a save loaded mid-career resumes the same year and generated forest. *(Done: `m3-full-career` and the mid-career save/load check reach year 15 and resume year 2 into year 3.)*
 
 **Exit:** a 15-year run can be scripted without hand edits, year state is coherent, and save/load preserves it.
 

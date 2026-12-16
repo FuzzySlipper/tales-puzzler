@@ -147,6 +147,8 @@ seed 1
   planted is now 1.
   Three acorns take root and become a sapling.
 > year-end
+  road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"999","to":"self"}}.
+  Wayfinder regains 18 wanderlight (60).
   road-cover: career_reunited is now 1.
   road-cover: career_made is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:career_reunited","value":1}.
