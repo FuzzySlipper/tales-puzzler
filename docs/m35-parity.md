@@ -90,4 +90,4 @@ The reference's 29 object-behavior flags are listed here so the parity matrix ca
 
 ## 4. Validation
 
-`bash scripts/check.sh` runs module validation, workspace build, 19 seeded golden transcripts (including the 15-year terrain run), save/load checks, the 8-seed forest check, and the terrain/audio check. The style profile remains valid and the P4 batch uses the locked thirteen-colour palette.
+`bash scripts/check.sh` runs module validation, workspace build, 19 seeded golden transcripts (including the 15-year terrain run), save/load checks, the 8-seed forest check, the terrain/audio check and the provenance audit. The style profile remains valid and the P4 batch uses the locked thirteen-colour palette. The matrix is rendered as [road_m3_parity_board.png](../modules/road-art/source/generated/road_m3_parity_board.png) by `generate_m3_parity.py`; accepted certification results are in [m3-certification.md](m3-certification.md).

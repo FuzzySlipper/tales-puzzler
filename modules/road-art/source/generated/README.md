@@ -11,6 +11,7 @@ python3 modules/road-art/source/generated/generate_p2.py
 python3 modules/road-art/source/generated/generate_p3.py
 python3 modules/road-art/source/generated/generate_p4.py
 python3 modules/road-art/source/generated/generate_audio.py
+python3 modules/road-art/source/generated/generate_m3_parity.py
 ```
 
 - `generate_p0.py` draws the original sheets and the review board.
@@ -21,5 +22,6 @@ python3 modules/road-art/source/generated/generate_audio.py
 - `generate_p3.py` draws the six P3 relationship-neighbour stills from the original P0 searcher silhouette with role palettes, plus the cast board `road_p3_style_board.png`.
 - `generate_p4.py` remaps the original P0 tile drawings into six locked-palette terrain blocks on `road_tiles_p4.png` and draws `road_p4_style_board.png`; the remap profile is `source/terrain_families.json`.
 - `generate_audio.py` writes six deterministic four-second ambient loops into `audio/` and the waveform review board `road_p4_audio_board.png`.
+- `generate_m3_parity.py` renders `docs/m35-parity.md` as the reviewable M3 proof/parity board `road_m3_parity_board.png`.
 
-All three use fixed integer hashes/seeds and the locked Hearthwood palette. No reference game media is read.
+All generators are deterministic (fixed integer hashes/seeds or deterministic math), art uses the locked Hearthwood palette, and no reference game media is read.

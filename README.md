@@ -35,7 +35,7 @@ The generator is checked across eight seeds for rooms, budgets, pre-lock keys, r
 
 **Runtime generation is restored.** The clearing's east gate generates the **Deep Forest** through `forest_world`; script commands and hooks survive the generated area via the `#11802` fix pinned at `5ca46115`. The eight-seed generator check still runs the generator directly.
 
-**M3 is underway — M3.1–M3.5 are complete.** `year-end` closes a year, accumulates career totals, resets per-year counters, restores Wanderlight, opens the next year in Hearthwood Village and keys each year's forest instance (`year_1`, `year_2`, …). `m3-full-career` reaches the year-15 finale and the save/load check resumes mid-career into year 3. The M3 scope and task breakdown are in [docs/m3-career-plan.md](docs/m3-career-plan.md) and are tracked in Asset Studio as milestones **M3.1–M3.6** and their tasks.
+**M3 is at certification — M3.1–M3.6.2 are complete; only the optional M3.6.3 stretch remains.** `year-end` closes a year, accumulates career totals, resets per-year counters, restores Wanderlight, opens the next year in Hearthwood Village and keys each year's forest instance (`year_1`, `year_2`, …). `m3-full-career` reaches the year-15 finale and the save/load check resumes mid-career into year 3. The M3 scope and task breakdown are in [docs/m3-career-plan.md](docs/m3-career-plan.md) and are tracked in Asset Studio as milestones **M3.1–M3.6** and their tasks.
 
 **M3.2.1 — the town/house hub** is in: the Wayfinder's Cottage can be entered from the village green, its interior is built from the P2 Hearthwood interior tileset, and three Hearth Mark upgrades add a hearth, a guest bed and a Hearthwood Shelf. Year-end pays Hearth Marks for the year's work, and the cottage interior has readable look/verb text actions.
 
@@ -62,6 +62,12 @@ The generator is checked across eight seeds for rooms, budgets, pre-lock keys, r
 - **Six terrain families:** Hearthwood, Amberfall, Duskwood, Frostmere, Icehollow and Weaver are selected by year. The generated Deep Forest uses `deep_forest_terrain` with `tile_when` on `campaign.var.terrain_family`; `terrain` and the HUD show the active family. `m3-full-career` now prints the family before every year-end and exercises all six.
 - **P4 art and audio:** `generate_p4.py` builds a 96-frame atlas from the original P0 tiles with six locked-palette remaps; `generate_audio.py` builds six deterministic four-second ambient loops. The loops are grouped as `road-art:terrain_ambience` and used as the generated forest ambience. Review boards: [road_p4_style_board.png](modules/road-art/source/generated/road_p4_style_board.png) and [road_p4_audio_board.png](modules/road-art/source/generated/road_p4_audio_board.png). `tests/terrain_check.py` verifies the atlas, conditions, bank and every WAV.
 
+**M3.6.1–M3.6.2 — certification and publication** are in:
+
+- **Gate set:** [m3-certification.md](docs/m3-certification.md) records the accepted results: module validation/build, 19/19 goldens, full-career determinism (byte-identical, SHA-256 `f7899264…`), save/load, 8-seed forest check, terrain/audio check, all three module packs, and provenance audit.
+- **Provenance:** `tests/provenance_check.py` now runs in `scripts/check.sh`; Asset Studio catalog reports 0 unprovenanced records and 0 dangling provenance paths, 47 runtime assets declared and 7 proof boards.
+- **Publication:** the P2/P3/P4 proof boards and the generated 29-class parity board were posted to the [Workbench feed](http://192.168.1.10:8960/feed/feed-20261216161222618-f53c494d); the matrix and certification report are visible in Asset Studio project docs. **M3.6.3** remains an optional stretch.
+
 ![Hearthwood Storybook P0 style board](modules/road-art/source/generated/road_p0_style_board.png)
 
 ![Hearthwood Storybook P1/M2 sprite batch](modules/road-art/source/generated/road_p1_style_board.png)
@@ -74,9 +80,12 @@ The generator is checked across eight seeds for rooms, budgets, pre-lock keys, r
 
 ![Hearthwood Storybook P4 terrain ambience](modules/road-art/source/generated/road_p4_audio_board.png)
 
+![M3 proof and parity index](modules/road-art/source/generated/road_m3_parity_board.png)
+
 - [Adaptation plan](docs/road-we-took-plan.md) — the tune, the three-module split, Rusty Tales fit, candidate upstream tasks, milestones, and verification.
 - [M3 career plan](docs/m3-career-plan.md) — M3 scope, six milestones and task breakdown, also tracked in Asset Studio.
 - [M3.5 parity matrix](docs/m35-parity.md) — the 29 behaviour classes, exemplars and proofs, plus the terrain/audio map.
+- [M3 certification](docs/m3-certification.md) — accepted M3.6.1 gate results, provenance audit and M3.6.2 publication record.
 - [Art & audio direction](docs/art-direction.md) — the original **Hearthwood Storybook** look and the Asset Studio pipeline.
 - [Provenance](PROVENANCE.md) — attribution, licensing, and the no-copied-material boundary.
 - [Agent guidance](AGENTS.md) — rules for working in this workspace.
