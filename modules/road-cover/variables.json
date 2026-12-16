@@ -12,5 +12,19 @@
     "value_type": "number",
     "initial": "0",
     "description": "Lost folk brought home during the current clearing."
+  },
+  {
+    "type": "variable",
+    "id": "weather",
+    "value_type": "text",
+    "initial": "'Cold Snap'",
+    "description": "The weather currently wrapping the Hearthwood clearing."
+  },
+  {
+    "type": "variable",
+    "id": "turns",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Exploration action turns taken in the current clearing."
   }
 ]

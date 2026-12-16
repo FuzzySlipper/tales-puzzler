@@ -40,5 +40,23 @@
     "method": "roll",
     "attribute_roll": "10",
     "assignment": "in-order"
+  },
+  {
+    "type": "condition",
+    "id": "cold_snap",
+    "name": "Cold Snap",
+    "description": "A thin wind takes one Wanderlight for every step taken.",
+    "each_step": [
+      { "op": "damage", "track": "wanderlight", "amount": "1" }
+    ]
+  },
+  {
+    "type": "condition",
+    "id": "laden",
+    "name": "Laden",
+    "description": "Carrying pieces takes one Wanderlight for every step taken.",
+    "each_step": [
+      { "op": "damage", "track": "wanderlight", "amount": "1" }
+    ]
   }
 ]

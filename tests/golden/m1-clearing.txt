@@ -1,40 +1,38 @@
 seed 1
   The party is in One Clearing at [4, 6], facing north.
 > look
-  One Clearing [4, 6], facing north. north: open; east: open; south: wall; west: open; Objects: Lantern (look).
+  One Clearing [4, 6], facing north. north: open; east: open; south: wall; west: open; Objects: Lantern (look); Lost Folk (look).
 > look at lantern
   A warm little lantern, waiting to be carried.
 > north
   The party moves to [4, 5], facing north.
+  Wayfinder loses 1 wanderlight (59 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":1}.
+  turns is now 1.
 > north
   The party moves to [4, 4], facing north.
-> west
-  The party moves to [3, 4], facing west.
+  Wayfinder loses 1 wanderlight (58 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":2}.
+  turns is now 2.
 > look at waystone
   An old waystone with a teal mark worn into its face.
-> south
-  The party moves to [3, 5], facing south.
-> south
-  The party moves to [3, 6], facing south.
-> east
-  The party moves to [4, 6], facing east.
 > look
-  One Clearing [4, 6], facing east. east: open; south: wall; west: open; north: open; Objects: Lantern (look).
+  One Clearing [4, 4], facing west. west: open; north: open; east: open; south: open; Objects: Lantern (look); Waystone (look).
 > map
       0123456789
 00  ###g##### 
 01  #f.......#
 02  #f..ff...#
 03  #...ff.p.#
-04  #.w....p.#
+04  #.w.@..p.#
 05  #.w..pp..#
-06  #...@p...#
-07  ########  
-Legend: @=Party at [4, 6] facing east | #=Hedge (blocked) | .=Meadow | f=Forest Floor | g=Old Gate | p=Dirt Path | w=Stream (blocked)
+06  #....p...#
+07   #######  
+Legend: @=Party at [4, 4] facing west | #=Hedge (blocked) | .=Meadow | f=Forest Floor | g=Old Gate | p=Dirt Path | w=Stream (blocked)
 > journal
-  Road We Took — One Clearing [4, 6] facing east (day 0, 6 steps)
-  Party: Wayfinder (Wayfinder 1, wanderlight 60/60)
-  Status: Year=1 | Reunited=0
+  Road We Took — One Clearing [4, 4] facing west (day 0, 2 steps)
+  Party: Wayfinder (Wayfinder 1, wanderlight 58/60, Cold Snap)
+  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=2
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
 > codex

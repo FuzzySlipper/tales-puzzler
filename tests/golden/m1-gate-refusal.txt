@@ -1,0 +1,42 @@
+seed 1
+  The party is in One Clearing at [4, 6], facing north.
+> look
+  One Clearing [4, 6], facing north. north: open; east: open; south: wall; west: open; Objects: Lantern (look); Lost Folk (look).
+> north
+  The party moves to [4, 5], facing north.
+  Wayfinder loses 1 wanderlight (59 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":1}.
+  turns is now 1.
+> north
+  The party moves to [4, 4], facing north.
+  Wayfinder loses 1 wanderlight (58 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":2}.
+  turns is now 2.
+> north
+  The party moves to [4, 3], facing north.
+  Wayfinder loses 1 wanderlight (57 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":3}.
+  turns is now 3.
+> north
+  The party moves to [4, 2], facing north.
+  Wayfinder loses 1 wanderlight (56 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":4}.
+  turns is now 4.
+> north
+  The party moves to [4, 1], facing north.
+  Wayfinder loses 1 wanderlight (55 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":5}.
+  turns is now 5.
+> west
+  The party moves to [3, 1], facing west.
+  Wayfinder loses 1 wanderlight (54 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":6}.
+  turns is now 6.
+> north
+  Can't: the Old Gate blocks the way north.
+> journal
+  Road We Took — One Clearing [3, 1] facing north (day 0, 6 steps)
+  Party: Wayfinder (Wayfinder 1, wanderlight 54/60, Cold Snap)
+  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=6
+  Active Quests:
+  - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.

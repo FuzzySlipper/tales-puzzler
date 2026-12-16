@@ -1,0 +1,150 @@
+seed 1
+  The party is in One Clearing at [4, 6], facing north.
+> lift
+  road-cover: {"op":"attach_object","id":"lost_folk_west"}.
+  Attached lost_folk_west at offset [-1, 0].
+  road-cover: {"op":"apply","do":{"op":"apply_condition","condition":"road-rules:laden","to":"self"}}.
+  Wayfinder is Laden.
+  Lifted 1 piece(s): Lost Folk.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":1}.
+  turns is now 1.
+> west
+  The party moves to [3, 6], facing west.
+  Wayfinder loses 1 wanderlight (59 left).
+  Wayfinder loses 1 wanderlight (58 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":2}.
+  turns is now 2.
+  road-cover: {"op":"destroy_object","id":"lost_folk_west"}.
+  Removed lost_folk_west (lost_folk) from [2, 6].
+  road-cover: reunited is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:reunited","value":1}.
+  reunited is now 1.
+  The lost neighbour is safely home. Reunited: 1.
+  road-cover: {"op":"apply","do":{"op":"remove_condition","condition":"road-rules:laden","to":"self"}}.
+  Wayfinder is no longer Laden.
+> east
+  The party moves to [4, 6], facing east.
+  Wayfinder loses 1 wanderlight (57 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":3}.
+  turns is now 3.
+> east
+  The party moves to [5, 6], facing east.
+  Wayfinder loses 1 wanderlight (56 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":4}.
+  turns is now 4.
+> lift
+  road-cover: {"op":"attach_object","id":"acorn_south"}.
+  Attached acorn_south at offset [1, 0].
+  road-cover: {"op":"apply","do":{"op":"apply_condition","condition":"road-rules:laden","to":"self"}}.
+  Wayfinder is Laden.
+  Lifted 1 piece(s): Acorn.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":5}.
+  turns is now 5.
+> fling
+  road-cover: {"op":"slide_object","id":"acorn_south","direction":"east","max_distance":999}.
+  Slid acorn_south from [6, 6] to [8, 6] (2 cells, stopped by wall).
+  road-cover: {"op":"apply","do":{"op":"remove_condition","condition":"road-rules:laden","to":"self"}}.
+  Wayfinder is no longer Laden.
+  Flung all carried pieces.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":6}.
+  turns is now 6.
+> north
+  The party moves to [5, 5], facing north.
+  Wayfinder loses 1 wanderlight (55 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":7}.
+  turns is now 7.
+> west
+  The party moves to [4, 5], facing west.
+  Wayfinder loses 1 wanderlight (54 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":8}.
+  turns is now 8.
+> north
+  The party moves to [4, 4], facing north.
+  Wayfinder loses 1 wanderlight (53 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":9}.
+  turns is now 9.
+> north
+  The party moves to [4, 3], facing north.
+  Wayfinder loses 1 wanderlight (52 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":10}.
+  turns is now 10.
+> north
+  The party moves to [4, 2], facing north.
+  Wayfinder loses 1 wanderlight (51 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":11}.
+  turns is now 11.
+> north
+  The party moves to [4, 1], facing north.
+  Wayfinder loses 1 wanderlight (50 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":12}.
+  turns is now 12.
+> west
+  The party moves to [3, 1], facing west.
+  Wayfinder loses 1 wanderlight (49 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":13}.
+  turns is now 13.
+> north
+  The party moves to [3, 0], facing north.
+  Wayfinder loses 1 wanderlight (48 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":14}.
+  turns is now 14.
+> south
+  The party moves to [3, 1], facing south.
+  Wayfinder loses 1 wanderlight (47 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":15}.
+  turns is now 15.
+> east
+  The party moves to [4, 1], facing east.
+  Wayfinder loses 1 wanderlight (46 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":16}.
+  turns is now 16.
+> south
+  The party moves to [4, 2], facing south.
+  Wayfinder loses 1 wanderlight (45 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":17}.
+  turns is now 17.
+> south
+  The party moves to [4, 3], facing south.
+  Wayfinder loses 1 wanderlight (44 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":18}.
+  turns is now 18.
+> south
+  The party moves to [4, 4], facing south.
+  Wayfinder loses 1 wanderlight (43 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":19}.
+  turns is now 19.
+> east
+  The party moves to [5, 4], facing east.
+  Wayfinder loses 1 wanderlight (42 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":20}.
+  turns is now 20.
+> lift
+  road-cover: {"op":"attach_object","id":"acorn_center"}.
+  Attached acorn_center at offset [1, 0].
+  road-cover: {"op":"apply","do":{"op":"apply_condition","condition":"road-rules:laden","to":"self"}}.
+  Wayfinder is Laden.
+  Lifted 1 piece(s): Acorn.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":21}.
+  turns is now 21.
+> fling
+  road-cover: {"op":"slide_object","id":"acorn_center","direction":"east","max_distance":999}.
+  Slid acorn_center from [6, 4] to [8, 4] (2 cells, stopped by wall).
+  road-cover: {"op":"apply","do":{"op":"remove_condition","condition":"road-rules:laden","to":"self"}}.
+  Wayfinder is no longer Laden.
+  Flung all carried pieces.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":22}.
+  turns is now 22.
+  road-cover: {"op":"destroy_object","id":"acorn_center"}.
+  Removed acorn_center (acorn) from [8, 4].
+  road-cover: {"op":"destroy_object","id":"acorn_east"}.
+  Removed acorn_east (acorn) from [8, 5].
+  road-cover: {"op":"destroy_object","id":"acorn_south"}.
+  Removed acorn_south (acorn) from [8, 6].
+  road-cover: {"op":"spawn_object","id":"sapling_1","kind":"sapling","name":"Sapling","at":[8,4],"blocking":true,"movable":true,"tags":["plant","wood","liftable","sapling"],"sprite":"road-art:prop_sapling"}.
+  Spawned sapling_1 (sapling) at [8, 4].
+  road-cover: planted is now 1.
+  Three acorns take root and become a sapling.
+> year-end
+  Year 1 in Hearthwood closes: 1 neighbour reunited, 1 sapling planted, 22 turns taken.
+  road-cover: {"op":"event","event":{"kind":"end","text":"The first clearing is whole. The road goes on."}}.
+  The adventure ends. The first clearing is whole. The road goes on.

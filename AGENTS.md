@@ -21,7 +21,7 @@ Read [README.md](README.md) and [the adaptation plan](docs/road-we-took-plan.md)
 
 ## When Rusty Tales is missing a primitive
 
-- The plan lists five likely gaps (grid occupants/move-carry-throw, group predicates/recipes/gates, per-action turn clock, turn-based actor behavior, object-budgeted placement with lock/key generation).
+- A–D (#11790–#11793) have landed and are recorded in [docs/feedback.md](docs/feedback.md); E (#11794, object-budgeted generated worlds) is still pending. The M1 clearing uses A–C; use D for M2 actor behavior and adapt E when it lands.
 - Confirm the gap with a small ruleset-agnostic spike, then file a narrow task in Den project `rusty-tales` (`rusty-goldbox`) with a tiny fixture and acceptance criteria. Do not put Road Not Taken names in the task.
 - Record the task ID, blocked slice, landing commit, and adaptation in `docs/feedback.md`; re-pin `tales.json` when a landed fix is used.
 - Bounded TS is for campaign-only glue that names its gap. It is not a place to hide a missing generic mechanism. A failing mechanic needs a task, not a 500-line workaround.

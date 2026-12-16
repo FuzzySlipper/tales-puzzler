@@ -16,7 +16,9 @@
   "skin": "road-art:hearthwood",
   "hud": [
     { "id": "year", "label": "Year", "value": "campaign.var.year", "slot": "top" },
-    { "id": "reunited", "label": "Reunited", "value": "campaign.var.reunited", "slot": "top" }
+    { "id": "weather", "label": "Weather", "value": "campaign.var.weather", "slot": "top" },
+    { "id": "reunited", "label": "Reunited", "value": "campaign.var.reunited", "slot": "top" },
+    { "id": "turns", "label": "Turns", "value": "campaign.var.turns", "slot": "top" }
   ],
   "clock": {
     "mode": "turn"

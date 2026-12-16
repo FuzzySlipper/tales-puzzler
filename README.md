@@ -12,9 +12,15 @@ The cover exists to do three things:
 
 ## Status
 
-**M1 scaffold.** The rules, art, and cover modules are scaffolded and validate. A static **One Clearing** preview is playable through `tales play`, with a deterministic golden transcript. The P0 Hearthwood art proof is generated from its own source scripts; the preview now uses the tile sheet, a real Wayfinder class figure, per-character `directional_stills` sheets, distinct prop sprites, a Hearthwood skin, and a thin Year/Reunited HUD.
+**M1 vertical slice is playable.** The three modules validate and build. **One Clearing** is now a real board loop, not just a room preview:
 
-The distinctive M1 mechanics—grab-all/carry/throw, connected-group recipes and gates, and the per-action turn clock—are blocked on the upstream Rusty Tales tasks listed in [docs/feedback.md](docs/feedback.md) (Den **#11790–#11794**). The plan calls for them to land as generic primitives, not campaign workarounds.
+- `lift` picks up every adjacent liftable piece; `fling` keeps each piece on the side it was lifted from and slides it until wall, edge, or blocker.
+- Cold Snap charges one Wanderlight per step, and carrying adds another through a `road-rules:laden` condition.
+- Three connected acorns trigger a group recipe and become a sapling. Two connected acorns open the Old Gate; separating the group closes it (`tests/m1-gate-refusal.script`).
+- A lost neighbour carried next to a searcher is reunited, raising the HUD count. When both goals are met, `year-end` closes the year with a summary.
+- Movement, lifting, flinging, refusals and the year-end action are all driven by the landed per-action turn clock and `turn.after` hook.
+
+The P0 Hearthwood art is generated from its own source scripts and wired into the preview: tileset, Wayfinder class figure, per-character `directional_stills` sheets, distinct prop sprites, Hearthwood skin and the Weather/Reunited/Turns HUD. Five seeded golden transcripts and a mid-room save/load check pass under `bash scripts/check.sh`. Upstream task E (generated multi-room forest) is the only gap still pending; see [docs/feedback.md](docs/feedback.md).
 
 ![Hearthwood Storybook P0 style board](modules/road-art/source/generated/road_p0_style_board.png)
 
@@ -27,9 +33,9 @@ The distinctive M1 mechanics—grab-all/carry/throw, connected-group recipes and
 
 | Module | Rusty Tales kind | Role |
 | --- | --- | --- |
-| `road-rules` | `ruleset` | Campaign-agnostic puzzle-survival mechanics: Wayfinder/Wanderlight, actions and turns, weather costs, grid-piece behaviors, grab/carry/throw traits, group recipes, locks, charms, resources. No story, maps, or art. Currently owns the core Wayfinder/Wanderlight definitions; the board/group rules arrive with the upstream primitives. |
+| `road-rules` | `ruleset` | Campaign-agnostic puzzle-survival mechanics: Wayfinder/Wanderlight, actions and turns, weather costs, grid-piece behaviors, grab/carry/throw traits, group recipes, locks, charms, resources. No story, maps, or art. Currently owns the Wayfinder/Wanderlight core and the Cold Snap / Laden step conditions. |
 | `road-art` | `assets` | Original Hearthwood Storybook tiles, figures, object sheets, HUD/skin, FX, and audio, plus ignored `source/` generators and style profile. P0 currently ships the tile/prop/figure sheets, per-character stills, individual prop sprites, the Hearthwood skin, the Wanderlight icon, and the style board. |
-| `road-cover` | `campaign` | The Road Not Taken-shaped campaign: 15-year loop, generated forest, town/house hub, lost folk and searchers, shrine, Almanac, NPCs, year handoff, and HUD. Requires `road-rules` + `road-art`. Currently contains the static One Clearing preview. |
+| `road-cover` | `campaign` | The Road Not Taken-shaped campaign: 15-year loop, generated forest, town/house hub, lost folk and searchers, shrine, Almanac, NPCs, year handoff, and HUD. Requires `road-rules` + `road-art`. Currently contains the playable One Clearing M1 loop and its bounded board script. |
 
 The plan recommends **systems parity first**: every mechanic and behavior class gets an exemplar and a test; content breadth (the reference's 218 object types, 91 recipes, 60 custom rooms, etc.) is a separate expansion track. That keeps the bones useful to the RPG spin before we recreate a whole game's worth of content.
 
@@ -37,7 +43,7 @@ The plan recommends **systems parity first**: every mechanic and behavior class 
 
 ```text
 tales-puzzler/
-  tales.json                     workspace manifest; pairs with rusty-tales be8c4141
+  tales.json                     workspace manifest; pairs with rusty-tales 5aa28ad
   tales.mjs                      paired driver (node tales.mjs tales ... / dev)
   asset-studio.json              Asset Studio project, mounts, palette/style, catalog
   README.md, AGENTS.md, PROVENANCE.md, LICENSE
@@ -46,11 +52,11 @@ tales-puzzler/
     art-direction.md             Hearthwood Storybook direction and asset plan
     feedback.md                  upstream gap ledger (filled as tasks are confirmed)
   modules/
-    road-rules/                  Wayfinder/Wanderlight core, future board rules
+    road-rules/                  Wayfinder/Wanderlight core, cold/laden conditions
     road-art/                    P0 tiles/props/figures, generator, style, proof board
-    road-cover/                  campaign + static One Clearing preview
-  tests/                         seeded golden transcript + blocked-proof ledger
-  scripts/check.sh               validate, build, run transcripts
+    road-cover/                  playable One Clearing loop, board script, HUD/skin
+  tests/                         seeded golden transcripts + save/load check
+  scripts/check.sh               validate, build, run transcripts + save/load
   local/                         git-ignored Road Not Taken reference copy; never shipped
 ```
 
@@ -72,7 +78,7 @@ node tales.mjs tales play --campaign modules/road-cover --modules modules \
   --seed 1 --script tests/m1-clearing.script --fail-on-refusal
 ```
 
-The three modules are listed in `tales.json` under `authoring.modules` with staging `.tales/staged` and exports `exports`. The static preview is intentionally small: it proves the room, tileset, party start, journal/Almanac, and reproducible transcript while the upstream board primitives land.
+The three modules are listed in `tales.json` under `authoring.modules` with staging `.tales/staged` and exports `exports`. See [tests/README.md](tests/README.md) for what each M1 proof script covers and where the remaining upstream gap (E) is tracked.
 
 ## Attribution
 

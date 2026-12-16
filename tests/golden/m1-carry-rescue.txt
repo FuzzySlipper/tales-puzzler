@@ -1,0 +1,40 @@
+seed 1
+  The party is in One Clearing at [4, 6], facing north.
+> look
+  One Clearing [4, 6], facing north. north: open; east: open; south: wall; west: open; Objects: Lantern (look); Lost Folk (look).
+> lift
+  road-cover: {"op":"attach_object","id":"lost_folk_west"}.
+  Attached lost_folk_west at offset [-1, 0].
+  road-cover: {"op":"apply","do":{"op":"apply_condition","condition":"road-rules:laden","to":"self"}}.
+  Wayfinder is Laden.
+  Lifted 1 piece(s): Lost Folk.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":1}.
+  turns is now 1.
+> journal
+  Road We Took — One Clearing [4, 6] facing north (day 0, 0 steps)
+  Party: Wayfinder (Wayfinder 1, wanderlight 60/60, Cold Snap, Laden)
+  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=1
+  Active Quests:
+  - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
+> west
+  The party moves to [3, 6], facing west.
+  Wayfinder loses 1 wanderlight (59 left).
+  Wayfinder loses 1 wanderlight (58 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":2}.
+  turns is now 2.
+  road-cover: {"op":"destroy_object","id":"lost_folk_west"}.
+  Removed lost_folk_west (lost_folk) from [2, 6].
+  road-cover: reunited is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:reunited","value":1}.
+  reunited is now 1.
+  The lost neighbour is safely home. Reunited: 1.
+  road-cover: {"op":"apply","do":{"op":"remove_condition","condition":"road-rules:laden","to":"self"}}.
+  Wayfinder is no longer Laden.
+> journal
+  Road We Took — One Clearing [3, 6] facing west (day 0, 1 steps)
+  Party: Wayfinder (Wayfinder 1, wanderlight 58/60, Cold Snap)
+  Status: Year=1 | Weather=Cold Snap | Reunited=1 | Turns=2
+  Active Quests:
+  - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
+> look
+  One Clearing [3, 6], facing west. west: open; north: open; east: open; south: wall.

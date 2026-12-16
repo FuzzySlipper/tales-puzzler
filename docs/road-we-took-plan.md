@@ -11,9 +11,9 @@ pinned: true
 
 **Road We Took** is a faithful mechanical cover of Spry Fox's **Road Not Taken** (2014), built as a Rusty Tales game with original writing, art, audio, and interface. It is a cover in the musical sense: the mechanics and structure are learned and re-performed in our own voice, not a mod, asset rip, or data dump.
 
-The workspace pairs with `rusty-tales` at `be8c414162ea5f60af01c9117ed0a8bb69667fff` (see `tales.json`).
+The workspace pairs with `rusty-tales` at `5aa28ad394be411531dca32730005880e33f3d5b` (see `tales.json`).
 
-**Current state (2026-12-15):** the workspace and modules are scaffolded; the P0 Hearthwood art proof is generated and wired into the One Clearing preview (tileset, Wayfinder class figure, prop/character sprites, skin and thin HUD), and the static preview passes a golden transcript. The five upstream gaps are filed as Den tasks **#11790–#11794** (see [feedback.md](feedback.md)). The distinctive M1 mechanics wait on the first upstream primitives.
+**Current state (2026-12-15):** **M1 is playable.** One Clearing now has blocking board pieces, lift-all/fixed-side carry and fling, Wanderlight costs for cold and carrying, an acorn group that gates the Old Gate and a three-acorn recipe that roots a sapling, a reunion rescue, a per-action turn counter and the Hearthwood skin/HUD. Five seeded golden transcripts and a mid-room save/load check pass. Upstream tasks A–C are adapted and D is available; only E (**#11794**, generated multi-room forest) is pending. See [feedback.md](feedback.md).
 
 Three outcomes, in order:
 
@@ -62,11 +62,11 @@ The usual split, named for the game:
 
 **The cover is still a campaign `kind`.** Rusty Tales' `kind: "campaign"` is the usual "cover" module; "cover" here is our project term, not a new module kind.
 
-## 4. Fit with Rusty Tales today
+## 4. Fit with Rusty Tales at survey time
 
-Surveyed against `be8c4141`. The world, campaign, UI, art, and meta layers are largely present; the RNT core loop is not.
+Surveyed against `be8c4141`; A–D have since landed in `415b626e` and `5aa28ad3`, and M1 now uses them. The world, campaign, UI, art, and meta layers were already largely present.
 
-| Need | Fit now | Path |
+| Need | Fit at be8c4141 | Path |
 | --- | --- | --- |
 | 10×8 overhead rooms, cardinal movement, exits/teleports, 16-room composition | **Present** | Overhead tilemap areas + exits/teleport events; a world graph can live in campaign data. |
 | Campaign shell, scenes, town/house/hub, codex, menus, skins, art, audio | **Present** | Data + panels + scenes + assets; no dedicated career abstraction needed. |
@@ -78,26 +78,26 @@ Surveyed against `be8c4141`. The world, campaign, UI, art, and meta layers are l
 | Seeded 5-pass world generation with object budgets and split lock keys | **Partial** | Upstream task **E**. `generator` handles rooms, connections, terrain, fragments, scatter, and checks; it cannot place objects/actors from pools with count budgets or guarantee lock/key reachability. |
 | HUD, status, Almanac, weather/time art | **Present** | Thin campaign HUD panels read scalar script/campaign state; the board itself is rendered by the overhead area, not a custom board panel. |
 
-The five candidate upstream tasks are therefore:
+The five upstream tasks filed for these gaps, with current status:
 
-**A. Grid board occupants: move, carry, throw, collide, persist, render** (Den **#11790**). Add ruleset-agnostic, turn-based object occupancy alongside party/actors; operations for create/destroy/move and pick-up/carry/throw with path collision, landing, and multi-cell footprints; queryable object position/tags/state; saved consistently; drawn with figures. *Acceptance signal:* a seeded 10×8 fixture picks all adjacent liftable objects, carries two steps with an energy charge, throws a piece until blocked, and reloads identically.
+**A. Grid board occupants: move, carry, throw, collide, persist, render** (Den **#11790**, landed `415b626e`). Add ruleset-agnostic, turn-based object occupancy alongside party/actors; operations for create/destroy/move and pick-up/carry/throw with path collision, landing, and multi-cell footprints; queryable object position/tags/state; saved consistently; drawn with figures. *Acceptance signal:* a seeded 10×8 fixture picks all adjacent liftable objects, carries two steps with an energy charge, throws a piece until blocked, and reloads identically.
 
-**B. Group predicates, object-group recipes, and group-gated passability** (Den **#11792**). A reusable connected-group query (tag/type, minimum size, non-touching and multi-cell rules), atomic group transform/consume (catalysts preserved, priority ordered), and guards usable from doors/exits/tiles. *Acceptance signal:* three connected tagged pieces open a gate and separating them closes it; a declared group recipe merges and a partial group refuses atomically; save/load preserves the result.
+**B. Group predicates, object-group recipes, and group-gated passability** (Den **#11792**, landed `5aa28ad3`). A reusable connected-group query (tag/type, minimum size, non-touching and multi-cell rules), atomic group transform/consume (catalysts preserved, priority ordered), and guards usable from doors/exits/tiles. *Acceptance signal:* three connected tagged pieces open a gate and separating them closes it; a declared group recipe merges and a partial group refuses atomically; save/load preserves the result.
 
-**C. Per-action exploration turn clock and hook** (Den **#11791**). A persisted action-turn counter with an event/hook after each successful player action (move, pickup, throw, use, interact, custom command) and an explicit `pass`; `each_turn` conditions/items and turn-readable expressions. *Acceptance signal:* each of those actions fires exactly one turn event; actors step once per turn; look/status/refusals do not tick; save resumes on the same turn.
+**C. Per-action exploration turn clock and hook** (Den **#11791**, landed `415b626e`). A persisted action-turn counter with an event/hook after each successful player action (move, pickup, throw, use, interact, custom command) and an explicit `pass`; `each_turn` conditions/items and turn-readable expressions. *Acceptance signal:* each of those actions fires exactly one turn event; actors step once per turn; look/status/refusals do not tick; save resumes on the same turn.
 
-**D. Turn-based exploration actor behaviors** (Den **#11793**). An optional per-actor behavior state machine evaluated each turn, with guards over actor memory, nearby object tags/groups and party distance, and generic actions (move, consume/transform, push, teleport, follow/escort), plus a module hook for special choices. *Acceptance signal:* a critter consumes a tagged piece, poops a product after N turns, a pusher moves the party respecting occupancy, and a save mid-cycle resumes.
+**D. Turn-based exploration actor behaviors** (Den **#11793**, landed `5aa28ad3`). An optional per-actor behavior state machine evaluated each turn, with guards over actor memory, nearby object tags/groups and party distance, and generic actions (move, consume/transform, push, teleport, follow/escort), plus a module hook for special choices. *Acceptance signal:* a critter consumes a tagged piece, poops a product after N turns, a pusher moves the party respecting occupancy, and a save mid-cycle resumes.
 
-**E. Seeded object placement, budgets, and lock/key world generation** (Den **#11794**). Generator support for object/actor/floor-item pools with count/budget expressions and checks/placement that put each lock's required key group on a reachable side before the lock, optionally over a multi-room graph. *Acceptance signal:* seeds produce worlds within budget with every locked door's key reachable; over-budget generation fails and retries; runtime-generated rooms include objects; `tales gen sample` stays deterministic.
+**E. Seeded object placement, budgets, and lock/key world generation** (Den **#11794**, pending). Generator support for object/actor/floor-item pools with count/budget expressions and checks/placement that put each lock's required key group on a reachable side before the lock, optionally over a multi-room graph. *Acceptance signal:* seeds produce worlds within budget with every locked door's key reachable; over-budget generation fails and retries; runtime-generated rooms include objects; `tales gen sample` stays deterministic.
 
-**Order:** A + B + C unlock the first playable slice; D + E unlock the full-year campaign. File each in Den project `rusty-tales` (`rusty-goldbox`) when a spike confirms the blocker, with a ruleset-agnostic fixture and no Road Not Taken names. Do not ship A–E as large bounded-TS workarounds. Small cover-only glue (year summaries, HUD strings, hand-authored room selection) stays in `road-cover` TS and names the gap it works around if any.
+**Order:** A + B + C unlocked M1; D + E unlock M2. A–D have landed and E is pending. Small cover-only glue (multi-piece action composition, reunion, recipe orchestration, year summaries, HUD strings) stays in `road-cover` TS and names the gap it works around if any.
 
 ## 5. Milestones
 
 | Milestone | Scope | Exit criteria |
 | --- | --- | --- |
 | **M0 — bones** | Repo, pair, plan, provenance, ignore rules. | `tales.json` valid; `local/` ignored; plan reviewed. |
-| **M1 — One Clearing** | One 10×8 room; Wayfinder, a handful of original pieces (tree-like, stone, food, mote, a creature, lost folk, a searcher); grab-all/throw-side, carry energy, one group recipe, one group-gated exit, one rescue, one weather cost, year-end summary. Original P0 art. | A seeded text-only transcript proves each verb and a full room loop; save/load mid-room; A/B/C resolved upstream or explicitly scoped; determinism holds. |
+| **M1 — One Clearing** | One 10×8 room; Wayfinder, a handful of original pieces (tree-like, stone, food, mote, a creature, lost folk, a searcher); grab-all/throw-side, carry energy, one group recipe, one group-gated exit, one rescue, one weather cost, year-end summary. Original P0 art. | **Done.** Seeded transcripts prove each verb, gate refusal/open, recipe, rescue and the full room loop; save/load mid-room passes; A/B/C adapted; determinism holds. |
 | **M2 — One Year** | A generated 3×2 forest; 4 lost folk and 2–4 searchers; locks and split keys across rooms; 8–12 piece types and 8+ behaviors; several recipes; shrine; town/hub stub; Almanac entries; one charm; partial-year HUD and summary. | Generation property tests pass over many seeds; a full year script passes; D/E available; art P1 reviewed. |
 | **M3 — Career cover** | Full 15-year career; town and house hub; 6 relationship NPCs and yearly events; resources; 24 charms; 31 trophies/bans; Book/Almanac; shrine checkpoint and retirement/graveyard; all 29 behavior classes represented; all terrain families; hard/timed modes as stretch. | Systems-parity matrix green; deterministic full-career goldens; no RNT assets or text; modules validate and pack. |
 | **M4 — Shareable base** | Extension guide and examples for an RPG spin; docs and parity ledger; release-ready modules; optional content expansion pass. | A new campaign can require `road-rules` + `road-art` and ship a different cover without editing them. |
@@ -130,6 +130,7 @@ The cover's original look is **Hearthwood Storybook**: a warm, sun-dappled woodl
 
 ## 9. Immediate next steps
 
-1. Track A–E landing commits in [feedback.md](feedback.md) and re-pin `tales.json` as each lands. A, B, and C are the M1 blockers.
-2. Write the M1 proof scripts against the landed primitives (grab-all/carry/throw, group recipe and gate, rescue, per-action turn); keep the current static clearing smoke test green meanwhile.
-3. Add the first bounded campaign script only for cover glue (year/summary/HUD), naming any gap it works around; wire movable board sprites when the board primitives land.
+1. Wait for E (**#11794**) to land, verify it against a clean `rusty-tales` checkout, record the commit, and re-pin `tales.json`.
+2. Start M2: a generated 3×2 forest, split lock keys, shrine, town/hub stub, Almanac entries and the first charm. Use D for the M2 mossling/animal behavior; keep M1 as the regression slice.
+3. M1 polish that is not blocking: swap the gate tile closed/open with the group state, give the clearing a visible weather layer, and add a second objective if useful.
+4. Grow P1 art in support of M2 (the cast, town/house props, more terrain) and keep the systems-parity matrix current.

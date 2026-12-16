@@ -53,8 +53,9 @@ def main() -> int:
             "1",
             "--script",
             str(script.relative_to(ROOT)),
-            "--fail-on-refusal",
         ]
+        if not name.endswith("-refusal"):
+            command.append("--fail-on-refusal")
         result = subprocess.run(
             command,
             cwd=ROOT,

@@ -4,10 +4,10 @@ This ledger records Rusty Tales primitives that **Road We Took** needs, the Den 
 
 | Candidate | Blocker | Task | Landed | Adapted |
 | --- | --- | --- | --- | --- |
-| A | Grid occupants: move, carry, throw, collide, persist, render | Den **#11790** | — | — |
-| B | Connected-group predicates, group recipes, group-gated passability | Den **#11792** (depends on #11790) | — | — |
-| C | Per-action exploration turn clock and hook | Den **#11791** | — | — |
-| D | Turn-based exploration actor behaviors | Den **#11793** (depends on #11790, #11791) | — | — |
-| E | Seeded object placement, budgets, and lock/key world generation | Den **#11794** (depends on #11790, #11792) | — | — |
+| A | Grid occupants: move, carry, throw, collide, persist, render | Den **#11790** | `415b626e` | One Clearing board: blocking pieces, `attach_object`/`slide_object`/`destroy_object`/`spawn_object`, TS `lift`/`fling`, save/load check. |
+| B | Connected-group predicates, group recipes, group-gated passability | Den **#11792** (depends on #11790) | `5aa28ad3` | Gate cell `passable_when: has_group('acorn', 2)`; 3-acorn group recipe in `turn.after`; refusal when the group is absent. |
+| C | Per-action exploration turn clock and hook | Den **#11791** | `415b626e` | `turn_mode: "per_action"`; `turn.after` drives the HUD turn counter and reactions; refusal proof shows no turn spent. |
+| D | Turn-based exploration actor behaviors | Den **#11793** (depends on #11790, #11791) | `5aa28ad3` | Available; the M1 mossling is still a static prop. M2 will drive a `movement: "script"` actor with `actor.turn`. |
+| E | Seeded object placement, budgets, and lock/key world generation | Den **#11794** (depends on #11790, #11792) | — | Pending. Required for the generated M2 forest, not for the M1 clearing. |
 
-Task A and task C are the first upstream dependencies for the M1 proof; B unlocks grouping and locks. Add the landing commit and the module-side adaptation here when each lands, and re-pin `tales.json`.
+`tales.json` is re-pinned to `5aa28ad394be411531dca32730005880e33f3d5b` (A–D). E is the only outstanding task. M1 proof scripts now live in `tests/` and pass against the pinned pair.
