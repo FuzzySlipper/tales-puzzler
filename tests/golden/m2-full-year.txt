@@ -101,6 +101,10 @@ seed 1
   Received 1x Hearth Charm.
   road-cover: {"op":"set_variable","variable":"road-cover:charm","value":1}.
   charm is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":1}.
+  charms_owned is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:charm","value":1}.
+  charm is now 1.
   road-cover: charm_granted is now 1.
   The shrine warms your Wanderlight. A Hearth Charm settles into your pack—equip it to carry five extra points of Wanderlight.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":14}.
@@ -116,16 +120,17 @@ seed 1
 > journal
   Road We Took — Deep Forest [2, 3] facing north (day 0, 13 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 60/65, Cold Snap)
-  Wealth: Hearth Mark 0
-  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=15 | Planted=0 | Bonds=0
+  Wealth: Hearth Mark 0 | Timber 0 | Berries 0 | Herbs 0
+  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=15 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
-  Codex (5):
+  Codex (6):
   - [Almanac] The Deep Forest: Beyond the east gate the paths rearrange themselves every year. Six rooms, one locked—the flowers know where the doors are.
   - [Almanac] Forest Blossoms: Three connected blossoms make a key-group. In the Deep Forest they are found in at least two rooms before the locked gate.
   - [Almanac] Mosslings: Shy mosslings hop away from a close Wayfinder. Foragers drift toward fallen branches. Both respect walls, doors and ground.
   - [Almanac] Hearth Shrines: A forest shrine remembers the year it was warmed. Stand beside it and call 'shrine' to refill Wanderlight and receive the Hearth Charm.
   - [Almanac] The Hearth Charm: A small wooden hearth that carries five extra points of Wanderlight. Equip it from the pack at a shrine.
+  - [Almanac] Charms of Hearthwood: Twenty-four charms: Hearth Charm, Warm Roll, Sturdy Hoop, Bright Thread, Acorn Cap, Mint Sprig, Lantern Vigil, Kettle Comfort, Bent Stave, Loom Rhythm, Rain Call, Herb Wreath, Well Wishes, Seed Bread, Pale Timber, Teal Thread, Sapling Song, Herb Basket, Kettle Welcome, Baker's Measure, Gate Mender, Teal Banner, Patient Row, Wellness. Each neighbour shares four charms as your bond grows; the Hearth Charm also rests in forest shrines. Use charms to see ownership and equip Wayfinder <charm> to wear one.
 > south
   The party moves to [2, 4], facing south.
   Wayfinder loses 1 wanderlight (59 left).
@@ -205,16 +210,17 @@ seed 1
 > journal
   Road We Took — Deep Forest [4, 5] facing west (day 0, 21 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 50/65, Cold Snap)
-  Wealth: Hearth Mark 0
-  Status: Year=1 | Weather=Cold Snap | Reunited=1 | Turns=24 | Planted=0 | Bonds=0
+  Wealth: Hearth Mark 0 | Timber 0 | Berries 0 | Herbs 0
+  Status: Year=1 | Weather=Cold Snap | Reunited=1 | Turns=24 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
-  Codex (5):
+  Codex (6):
   - [Almanac] The Deep Forest: Beyond the east gate the paths rearrange themselves every year. Six rooms, one locked—the flowers know where the doors are.
   - [Almanac] Forest Blossoms: Three connected blossoms make a key-group. In the Deep Forest they are found in at least two rooms before the locked gate.
   - [Almanac] Mosslings: Shy mosslings hop away from a close Wayfinder. Foragers drift toward fallen branches. Both respect walls, doors and ground.
   - [Almanac] Hearth Shrines: A forest shrine remembers the year it was warmed. Stand beside it and call 'shrine' to refill Wanderlight and receive the Hearth Charm.
   - [Almanac] The Hearth Charm: A small wooden hearth that carries five extra points of Wanderlight. Equip it from the pack at a shrine.
+  - [Almanac] Charms of Hearthwood: Twenty-four charms: Hearth Charm, Warm Roll, Sturdy Hoop, Bright Thread, Acorn Cap, Mint Sprig, Lantern Vigil, Kettle Comfort, Bent Stave, Loom Rhythm, Rain Call, Herb Wreath, Well Wishes, Seed Bread, Pale Timber, Teal Thread, Sapling Song, Herb Basket, Kettle Welcome, Baker's Measure, Gate Mender, Teal Banner, Patient Row, Wellness. Each neighbour shares four charms as your bond grows; the Hearth Charm also rests in forest shrines. Use charms to see ownership and equip Wayfinder <charm> to wear one.
 > codex
   [Almanac | ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
   [Almanac] The Deep Forest: Beyond the east gate the paths rearrange themselves every year. Six rooms, one locked—the flowers know where the doors are.
@@ -222,6 +228,7 @@ seed 1
   [Almanac] Mosslings: Shy mosslings hop away from a close Wayfinder. Foragers drift toward fallen branches. Both respect walls, doors and ground.
   [Almanac] Hearth Shrines: A forest shrine remembers the year it was warmed. Stand beside it and call 'shrine' to refill Wanderlight and receive the Hearth Charm.
   [Almanac] The Hearth Charm: A small wooden hearth that carries five extra points of Wanderlight. Equip it from the pack at a shrine.
+  [Almanac] Charms of Hearthwood: Twenty-four charms: Hearth Charm, Warm Roll, Sturdy Hoop, Bright Thread, Acorn Cap, Mint Sprig, Lantern Vigil, Kettle Comfort, Bent Stave, Loom Rhythm, Rain Call, Herb Wreath, Well Wishes, Seed Bread, Pale Timber, Teal Thread, Sapling Song, Herb Basket, Kettle Welcome, Baker's Measure, Gate Mender, Teal Banner, Patient Row, Wellness. Each neighbour shares four charms as your bond grows; the Hearth Charm also rests in forest shrines. Use charms to see ownership and equip Wayfinder <charm> to wear one.
 > year-end
   road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"999","to":"self"}}.
   Wayfinder regains 15 wanderlight (65).
@@ -234,6 +241,13 @@ seed 1
   road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:hearth_mark","amount":"7","to":"self"}}.
   Received 7 Hearth Mark.
   Hearthwood pays 7 Hearth Mark(s) for the year's work.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:timber","amount":"1","to":"self"}}.
+  Received 1 Timber.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:berries","amount":"1","to":"self"}}.
+  Received 1 Berries.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:herbs","amount":"1","to":"self"}}.
+  Received 1 Herbs.
+  The storehouse gains 1 Timber, 1 Berries, 1 Herbs.
   Year 1 in Hearthwood closes: 1 neighbour reunited, 2 piece(s) made, 24 turns taken.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.

@@ -8,7 +8,9 @@
     "type": "slot",
     "id": "charm",
     "name": "Charm",
-    "kinds": ["charm"]
+    "kinds": [
+      "charm"
+    ]
   },
   {
     "type": "item",
@@ -18,9 +20,430 @@
     "cost": 0,
     "currency": "hearth_mark",
     "weight": 0,
-    "tags": ["charm", "hearthwood"],
+    "tags": [
+      "charm",
+      "hearthwood"
+    ],
     "modifiers": [
-      { "track": "wanderlight", "value": "5" }
+      {
+        "track": "wanderlight",
+        "value": "5"
+      }
+    ]
+  },
+  {
+    "type": "currency",
+    "id": "timber",
+    "name": "Timber"
+  },
+  {
+    "type": "currency",
+    "id": "berries",
+    "name": "Berries"
+  },
+  {
+    "type": "currency",
+    "id": "herbs",
+    "name": "Herbs"
+  },
+  {
+    "type": "item",
+    "id": "warm_roll",
+    "name": "Warm Roll",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "hearthwood",
+      "light"
+    ],
+    "modifiers": [
+      {
+        "track": "wanderlight",
+        "value": "10"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "sturdy_hoop",
+    "name": "Sturdy Hoop",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "hearthwood",
+      "light"
+    ],
+    "modifiers": [
+      {
+        "track": "wanderlight",
+        "value": "15"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "bright_thread",
+    "name": "Bright Thread",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "hearthwood",
+      "light"
+    ],
+    "modifiers": [
+      {
+        "track": "wanderlight",
+        "value": "20"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "acorn_cap",
+    "name": "Acorn Cap",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "hearthwood",
+      "light"
+    ],
+    "modifiers": [
+      {
+        "track": "wanderlight",
+        "value": "25"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "mint_sprig",
+    "name": "Mint Sprig",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "hearthwood",
+      "light"
+    ],
+    "modifiers": [
+      {
+        "track": "wanderlight",
+        "value": "30"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "lantern_vigil",
+    "name": "Lantern Vigil",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "hearthwood",
+      "vigil"
+    ],
+    "each_step": [
+      {
+        "op": "heal",
+        "to": "self",
+        "track": "wanderlight",
+        "amount": "1"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "kettle_comfort",
+    "name": "Kettle Comfort",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "hearthwood",
+      "vigil"
+    ],
+    "each_turn": [
+      {
+        "op": "heal",
+        "to": "self",
+        "track": "wanderlight",
+        "amount": "1"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "bent_stave",
+    "name": "Bent Stave",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "hearthwood",
+      "vigil"
+    ]
+  },
+  {
+    "type": "item",
+    "id": "loom_rhythm",
+    "name": "Loom Rhythm",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "hearthwood",
+      "vigil"
+    ],
+    "each_step": [
+      {
+        "op": "heal",
+        "to": "self",
+        "track": "wanderlight",
+        "amount": "2"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "rain_call",
+    "name": "Rain Call",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "hearthwood",
+      "vigil"
+    ],
+    "each_turn": [
+      {
+        "op": "heal",
+        "to": "self",
+        "track": "wanderlight",
+        "amount": "2"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "herb_wreath",
+    "name": "Herb Wreath",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "hearthwood",
+      "vigil"
+    ],
+    "each_step": [
+      {
+        "op": "heal",
+        "to": "self",
+        "track": "wanderlight",
+        "amount": "1"
+      }
+    ],
+    "each_turn": [
+      {
+        "op": "heal",
+        "to": "self",
+        "track": "wanderlight",
+        "amount": "1"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "well_wishes",
+    "name": "Well Wishes",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "hearthwood",
+      "harvest"
+    ]
+  },
+  {
+    "type": "item",
+    "id": "seed_bread",
+    "name": "Seed Bread",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "hearthwood",
+      "harvest"
+    ]
+  },
+  {
+    "type": "item",
+    "id": "pale_timber",
+    "name": "Pale Timber",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "hearthwood",
+      "harvest"
+    ]
+  },
+  {
+    "type": "item",
+    "id": "teal_thread",
+    "name": "Teal Thread",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "hearthwood",
+      "harvest"
+    ]
+  },
+  {
+    "type": "item",
+    "id": "sapling_song",
+    "name": "Sapling Song",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "hearthwood",
+      "harvest"
+    ]
+  },
+  {
+    "type": "item",
+    "id": "herb_basket",
+    "name": "Herb Basket",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "hearthwood",
+      "harvest"
+    ]
+  },
+  {
+    "type": "item",
+    "id": "kettle_welcome",
+    "name": "Kettle Welcome",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "hearthwood",
+      "hearth"
+    ]
+  },
+  {
+    "type": "item",
+    "id": "bakers_measure",
+    "name": "Baker's Measure",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "hearthwood",
+      "hearth"
+    ]
+  },
+  {
+    "type": "item",
+    "id": "gate_mender",
+    "name": "Gate Mender",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "hearthwood",
+      "hearth"
+    ]
+  },
+  {
+    "type": "item",
+    "id": "teal_banner",
+    "name": "Teal Banner",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "hearthwood",
+      "hearth"
+    ]
+  },
+  {
+    "type": "item",
+    "id": "patient_row",
+    "name": "Patient Row",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "hearthwood",
+      "hearth"
+    ]
+  },
+  {
+    "type": "item",
+    "id": "wellness",
+    "name": "Wellness",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "hearthwood",
+      "hearth"
     ]
   }
 ]

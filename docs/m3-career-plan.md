@@ -23,12 +23,12 @@ Status is tracked in the Asset Studio project **tales-puzzler** as milestones an
 
 ## M3.3 — Resources, charms and trophies
 
-- **M3.3.1 — Define resources and their acquisition/spending flows** in the ruleset and hub.
-- **M3.3.2 — Define and wire 24 charms** as global modifiers, with the charm slot and acquisition paths.
-- **M3.3.3 — Define 31 trophies and the object-ban rules** they apply.
-- **M3.3.4 — Add charm/trophy collection, equip/show text actions and proofs.**
+- **M3.3.1 — Define resources and their acquisition/spending flows** in the ruleset and hub. *(Done: Timber, Berries and Herbs currencies; year-end conversion from Wood Bundles, Berry Baskets, planted saplings and reunions; resource gifts and preferred-resource bonuses; journal wealth line and Almanac entry.)*
+- **M3.3.2 — Define and wire 24 charms** as global modifiers, with the charm slot and acquisition paths. *(Done: Hearth Charm plus 23 new charm items, granted at bond levels 1–4 by the six neighbours; engine modifiers for max/recovery charms and campaign effects for year-end, gift and upgrade charms; `m3-charms` proves the bond-4 Gate Mender path.)*
+- **M3.3.3 — Define 31 trophies and the object-ban rules** they apply. *(Done: First Stone plus 30 neighbour trophies, each mapped to a unique ban target; `ban` toggles the active object ban with one slot plus Patient Row; the Deep Forest filters banned kinds; 9 targets are live kinds today and 22 are forward-declared for M3.5.)*
+- **M3.3.4 — Add charm/trophy collection, equip/show text actions and proofs.** *(Done: `charms`, `trophies`, `ban`, `survey` text actions; HUD Charms/Trophies totals; full Almanac catalogs; `m3-collections`, `m3-charms` and `m3-bans` pass.)*
 
-**Exit:** every charm and trophy is reachable through data/scripts and is visible in the HUD/Almanac; the effects are covered by tests.
+**Exit met:** every charm and trophy is reachable through data/scripts and is visible in the HUD/Almanac; the effects are covered by tests.
 
 ## M3.4 — Almanac, shrines and legacy
 

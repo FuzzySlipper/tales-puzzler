@@ -15,12 +15,54 @@
   ],
   "skin": "road-art:hearthwood",
   "hud": [
-    { "id": "year", "label": "Year", "value": "campaign.var.year", "slot": "top" },
-    { "id": "weather", "label": "Weather", "value": "campaign.var.weather", "slot": "top" },
-    { "id": "reunited", "label": "Reunited", "value": "campaign.var.reunited", "slot": "top" },
-    { "id": "turns", "label": "Turns", "value": "campaign.var.turns", "slot": "top" },
-    { "id": "planted", "label": "Planted", "value": "campaign.var.planted", "slot": "top" },
-    { "id": "bonds", "label": "Bonds", "value": "campaign.var.bond_marlow + campaign.var.bond_tansy + campaign.var.bond_bram + campaign.var.bond_elowen + campaign.var.bond_rowan + campaign.var.bond_juniper", "slot": "top" }
+    {
+      "id": "year",
+      "label": "Year",
+      "value": "campaign.var.year",
+      "slot": "top"
+    },
+    {
+      "id": "weather",
+      "label": "Weather",
+      "value": "campaign.var.weather",
+      "slot": "top"
+    },
+    {
+      "id": "reunited",
+      "label": "Reunited",
+      "value": "campaign.var.reunited",
+      "slot": "top"
+    },
+    {
+      "id": "turns",
+      "label": "Turns",
+      "value": "campaign.var.turns",
+      "slot": "top"
+    },
+    {
+      "id": "planted",
+      "label": "Planted",
+      "value": "campaign.var.planted",
+      "slot": "top"
+    },
+    {
+      "id": "bonds",
+      "label": "Bonds",
+      "value": "campaign.var.bond_marlow + campaign.var.bond_tansy + campaign.var.bond_bram + campaign.var.bond_elowen + campaign.var.bond_rowan + campaign.var.bond_juniper",
+      "slot": "top"
+    },
+    {
+      "id": "charms",
+      "label": "Charms",
+      "value": "campaign.var.charms_owned",
+      "slot": "top"
+    },
+    {
+      "id": "trophies",
+      "label": "Trophies",
+      "value": "campaign.var.trophies_owned",
+      "slot": "top"
+    }
   ],
   "clock": {
     "mode": "turn"
@@ -130,6 +172,27 @@
       "title": "Juniper",
       "text": "Herbalist of the green, never short of a remedy or a sprig of mint.",
       "when": "campaign.var.bond_juniper > 0"
+    },
+    {
+      "id": "hearthwood_resources",
+      "category": "Almanac",
+      "title": "Hearthwood Resources",
+      "text": "Forest pieces become resources at the year's close: 1 Timber per Wood Bundle, 1 Berries per Berry Basket, and 1 Herbs per planted sapling or neighbour reunited. Give a Hearth Mark or one of these resources to a neighbour each year; a favourite resource builds extra bond. Use gift <neighbour> [timber|berries|herbs].",
+      "when": "campaign.var.year >= 2"
+    },
+    {
+      "id": "charms_of_hearthwood",
+      "category": "Almanac",
+      "title": "Charms of Hearthwood",
+      "text": "Twenty-four charms: Hearth Charm, Warm Roll, Sturdy Hoop, Bright Thread, Acorn Cap, Mint Sprig, Lantern Vigil, Kettle Comfort, Bent Stave, Loom Rhythm, Rain Call, Herb Wreath, Well Wishes, Seed Bread, Pale Timber, Teal Thread, Sapling Song, Herb Basket, Kettle Welcome, Baker's Measure, Gate Mender, Teal Banner, Patient Row, Wellness. Each neighbour shares four charms as your bond grows; the Hearth Charm also rests in forest shrines. Use charms to see ownership and equip Wayfinder <charm> to wear one.",
+      "when": "campaign.var.charms_owned > 0"
+    },
+    {
+      "id": "trophies_of_hearthwood",
+      "category": "Almanac",
+      "title": "Trophies of Hearthwood",
+      "text": "Thirty-one trophies: First Stone, Acorn Crown, Homeward Bell, Pathfinder's Knot, Cold Hearth, Wandering Lamp, Berry Bramble, Dry Bough, Clover Cup, Mushroom Ring, Fern Frond, First Leaf, Reed Whistle, Hollow Stump, Mossy Log, Pebble Trail, Rill Stone, Wind Chime, Bee Skep, Bramble Knot, Dew Cup, Moth Lantern, Frog Pond, Heron Post, Foxglove, Thistle, Briar, Nest, Hollow, Wren House, Stone Marker. Every trophy you earn can ban its forest object from future Deep Forest visits. Use trophies to see the collection and ban <trophy> to set an object ban.",
+      "when": "campaign.var.trophies_owned > 1"
     }
   ]
 }

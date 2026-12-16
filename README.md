@@ -31,7 +31,7 @@ The P0 Hearthwood art is generated from its own source scripts and wired into th
 - **Almanac and summary** — six new Almanac entries unlock as the forest, shrine, charm and village are discovered; `year-end` reports neighbours reunited, pieces made and turns taken.
 - **P1/M2 art** — wood bundle, berry basket, well, bench, cottage and Hearth Charm sprites in `modules/road-art/`; the review board is [road_p1_style_board.png](modules/road-art/source/generated/road_p1_style_board.png).
 
-The generator is checked across eight seeds for rooms, budgets, pre-lock keys, reachable exits, recipe pairs and deterministic output. Thirteen seeded golden transcripts, a mid-room/generated-area/career save/load check and the generator check pass under `bash scripts/check.sh`.
+The generator is checked across eight seeds for rooms, budgets, pre-lock keys, reachable exits, recipe pairs and deterministic output. Sixteen seeded golden transcripts, a mid-room/generated-area/career save/load check and the generator check pass under `bash scripts/check.sh`.
 
 **Runtime generation is restored.** The clearing's east gate generates the **Deep Forest** through `forest_world`; script commands and hooks survive the generated area via the `#11802` fix pinned at `5ca46115`. The eight-seed generator check still runs the generator directly.
 
@@ -42,6 +42,13 @@ The generator is checked across eight seeds for rooms, budgets, pre-lock keys, r
 **M3.2.2 — six relationship neighbours** are in: Hearthkeeper Marlow, Tansy the baker, Bram the cooper, Elowen the weaver, Rowan the seed-keeper and Juniper the herbalist now stand on the village green with original P3 stills. `talk` follows a hello → warm → yearly event path per bond, `gift <neighbour>` shares one gift a year and builds that bond, and `friends` prints the current bonds.
 
 **M3.2.3–M3.2.4 — yearly events and the gift/resource loop** are in: bonds surface as the HUD **Bonds** total and as Almanac entries, and at every year's handoff each bonded neighbour triggers their yearly event. Forest recipes now feed the hub economy: year-end pays 2 Hearth Marks, 1 per neighbour reunited and 2 per piece made, while gifts and cottage upgrades spend those marks. The `m3-yearly-events` transcript proves the HUD, Almanac, handoff events and payout.
+
+**M3.3 — resources, charms and trophies** is in:
+
+- **Resources:** Timber, Berries and Herbs are now currencies in `road-rules`. Year-end converts Wood Bundles to Timber, Berry Baskets to Berries, and planted saplings/reunions to Herbs; gifts can spend one resource for extra bond (a neighbour's favourite gives more). The journal wealth line shows all four balances.
+- **24 charms:** the Hearth Charm plus 23 new charms, granted at bond levels 1–4 by the six neighbours. They use the existing charm slot and a mix of item modifiers and campaign-global effects (max Wanderlight, step/turn recovery, year-end resources, gift/upgrade economics). `charms` lists the full collection and `equip Wayfinder <charm>` wears one.
+- **31 trophies:** First Stone plus five trophies per neighbour (30), each with a unique object-ban target. `trophies` shows ownership and bans, `ban <trophy>` sets or lifts the active object ban (one slot, plus one from Patient Row), and banned kinds are removed from generated Deep Forest visits. Nine targets map to live Deep Forest object kinds today; the other 22 are wired for the M3.5 behaviour/terrain families.
+- **HUD/Almanac and proofs:** the HUD now has **Charms** and **Trophies** totals; the Almanac lists the full charm and trophy catalogs. `m3-collections`, `m3-charms` and `m3-bans` prove acquisition, equipment, resource gifts, higher-bond rewards, free Gate Mender upgrades, and boulder ban removal.
 
 ![Hearthwood Storybook P0 style board](modules/road-art/source/generated/road_p0_style_board.png)
 
@@ -61,7 +68,7 @@ The generator is checked across eight seeds for rooms, budgets, pre-lock keys, r
 
 | Module | Rusty Tales kind | Role |
 | --- | --- | --- |
-| `road-rules` | `ruleset` | Campaign-agnostic puzzle-survival mechanics: Wayfinder/Wanderlight, actions and turns, weather costs, grid-piece behaviors, grab/carry/throw traits, group recipes, locks, charms, resources. No story, maps, or art. Currently owns the Wayfinder/Wanderlight core, Cold Snap/Laden conditions, the Hearth Mark currency, Charm slot and Hearth Charm item. |
+| `road-rules` | `ruleset` | Campaign-agnostic puzzle-survival mechanics: Wayfinder/Wanderlight, actions and turns, weather costs, grid-piece behaviors, grab/carry/throw traits, group recipes, locks, charms, resources. No story, maps, or art. Currently owns the Wayfinder/Wanderlight core, Cold Snap/Laden conditions, Hearth Mark/Timber/Berries/Herbs currencies, the Charm slot and 24 charm items. |
 | `road-art` | `assets` | Original Hearthwood Storybook tiles, figures, object sheets, HUD/skin, FX, and audio, plus ignored `source/` generators and style profile. Ships P0 sheets and stills, P1/M2 recipe/village/charm sprites, the P2 interior tileset/furniture, and the P3 six-neighbour cast with proof boards. |
 | `road-cover` | `campaign` | The Road Not Taken-shaped campaign: 15-year loop, generated forest, town/house hub, lost folk and searchers, shrine, Almanac, NPCs, year handoff, and HUD. Requires `road-rules` + `road-art`. Currently contains One Clearing, the generated Deep Forest, Hearthwood Village, the Wayfinder's Cottage, the forest generator/events and the bounded campaign script. |
 

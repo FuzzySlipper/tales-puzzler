@@ -173,5 +173,250 @@
     "value_type": "number",
     "initial": "0",
     "description": "The last year Juniper accepted a gift."
+  },
+  {
+    "type": "variable",
+    "id": "charms_owned",
+    "value_type": "number",
+    "initial": "0",
+    "description": "How many distinct charms the Wayfinder has collected."
+  },
+  {
+    "type": "variable",
+    "id": "trophies_owned",
+    "value_type": "number",
+    "initial": "1",
+    "description": "How many Hearthwood trophies have been earned."
+  },
+  {
+    "type": "variable",
+    "id": "bans",
+    "value_type": "text",
+    "initial": "''",
+    "description": "Comma-separated object kinds currently banned from the Deep Forest."
+  },
+  {
+    "type": "variable",
+    "id": "ban_count",
+    "value_type": "number",
+    "initial": "0",
+    "description": "How many object bans are active."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_first_stone",
+    "value_type": "number",
+    "initial": "1",
+    "description": "Trophy: First Stone (bans boulder; Starting trophy)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_acorn_crown",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Acorn Crown (bans acorn; Marlow bond 1)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_homeward_bell",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Homeward Bell (bans lost_folk; Marlow bond 2)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_pathfinders_knot",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Pathfinder's Knot (bans searcher; Marlow bond 3)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_cold_hearth",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Cold Hearth (bans shrine; Marlow bond 4)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_wandering_lamp",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Wandering Lamp (bans lantern; Marlow bond 5)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_berry_bramble",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Berry Bramble (bans berry_bush; Tansy bond 1)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_dry_bough",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Dry Bough (bans fallen_branch; Tansy bond 2)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_clover_cup",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Clover Cup (bans clover_patch; Tansy bond 3)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_mushroom_ring",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Mushroom Ring (bans mushroom_ring; Tansy bond 4)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_fern_frond",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Fern Frond (bans fern_clump; Tansy bond 5)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_first_leaf",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: First Leaf (bans sapling; Bram bond 1)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_reed_whistle",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Reed Whistle (bans reed_clump; Bram bond 2)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_hollow_stump",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Hollow Stump (bans hollow_stump; Bram bond 3)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_mossy_log",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Mossy Log (bans mossy_log; Bram bond 4)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_pebble_trail",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Pebble Trail (bans pebble_trail; Bram bond 5)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_rill_stone",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Rill Stone (bans rill_stone; Elowen bond 1)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_wind_chime",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Wind Chime (bans wind_chime; Elowen bond 2)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_bee_skep",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Bee Skep (bans bee_skep; Elowen bond 3)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_bramble_knot",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Bramble Knot (bans bramble_knot; Elowen bond 4)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_dew_cup",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Dew Cup (bans dew_cup; Elowen bond 5)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_moth_lantern",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Moth Lantern (bans moth_lantern; Rowan bond 1)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_frog_pond",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Frog Pond (bans frog_pond; Rowan bond 2)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_heron_post",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Heron Post (bans heron_post; Rowan bond 3)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_foxglove",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Foxglove (bans foxglove; Rowan bond 4)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_thistle",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Thistle (bans thistle; Rowan bond 5)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_briar",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Briar (bans briar; Juniper bond 1)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_nest",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Nest (bans nest; Juniper bond 2)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_hollow",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Hollow (bans hollow; Juniper bond 3)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_wren_house",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Wren House (bans wren_house; Juniper bond 4)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_stone_marker",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Stone Marker (bans stone_marker; Juniper bond 5)."
   }
 ]

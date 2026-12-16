@@ -29,16 +29,238 @@ interface Neighbour {
     key: string;
     name: string;
     aliases: string[];
+    preferred: string;
 }
 
 const NEIGHBOURS: Neighbour[] = [
-    { key: "marlow", name: "Hearthkeeper Marlow", aliases: ["marlow", "hearthkeeper"] },
-    { key: "tansy", name: "Tansy", aliases: ["tansy"] },
-    { key: "bram", name: "Bram", aliases: ["bram"] },
-    { key: "elowen", name: "Elowen", aliases: ["elowen"] },
-    { key: "rowan", name: "Rowan", aliases: ["rowan"] },
-    { key: "juniper", name: "Juniper", aliases: ["juniper"] }
+    { key: "marlow", name: "Hearthkeeper Marlow", aliases: ["marlow", "hearthkeeper"], preferred: "herbs" },
+    { key: "tansy", name: "Tansy", aliases: ["tansy"], preferred: "berries" },
+    { key: "bram", name: "Bram", aliases: ["bram"], preferred: "timber" },
+    { key: "elowen", name: "Elowen", aliases: ["elowen"], preferred: "berries" },
+    { key: "rowan", name: "Rowan", aliases: ["rowan"], preferred: "timber" },
+    { key: "juniper", name: "Juniper", aliases: ["juniper"], preferred: "herbs" }
 ];
+
+interface CharmInfo {
+    id: string;
+    name: string;
+    source: string;
+    effect: string;
+}
+
+interface TrophyInfo {
+    id: string;
+    name: string;
+    ban: string;
+    source: string;
+}
+
+const CHARM_INFO: CharmInfo[] = [
+    { id: "road-rules:hearth_charm", name: "Hearth Charm", source: "Marlow bond 1 or forest shrine", effect: "+5 max Wanderlight" },
+    { id: "road-rules:lantern_vigil", name: "Lantern Vigil", source: "Marlow bond 2", effect: "each step, recover 1 Wanderlight" },
+    { id: "road-rules:well_wishes", name: "Well Wishes", source: "Marlow bond 3", effect: "year-end: +1 Hearth Mark" },
+    { id: "road-rules:kettle_welcome", name: "Kettle Welcome", source: "Marlow bond 4", effect: "gifts build +1 extra bond" },
+    { id: "road-rules:warm_roll", name: "Warm Roll", source: "Tansy bond 1", effect: "+10 max Wanderlight" },
+    { id: "road-rules:kettle_comfort", name: "Kettle Comfort", source: "Tansy bond 2", effect: "each turn, recover 1 Wanderlight" },
+    { id: "road-rules:seed_bread", name: "Seed Bread", source: "Tansy bond 3", effect: "year-end: +2 Hearth Marks" },
+    { id: "road-rules:bakers_measure", name: "Baker's Measure", source: "Tansy bond 4", effect: "Hearth Mark gifts cost 0" },
+    { id: "road-rules:sturdy_hoop", name: "Sturdy Hoop", source: "Bram bond 1", effect: "+15 max Wanderlight" },
+    { id: "road-rules:bent_stave", name: "Bent Stave", source: "Bram bond 2", effect: "carrying no longer applies Laden" },
+    { id: "road-rules:pale_timber", name: "Pale Timber", source: "Bram bond 3", effect: "year-end: +1 Timber" },
+    { id: "road-rules:gate_mender", name: "Gate Mender", source: "Bram bond 4", effect: "cottage upgrades cost 0 Hearth Marks" },
+    { id: "road-rules:bright_thread", name: "Bright Thread", source: "Elowen bond 1", effect: "+20 max Wanderlight" },
+    { id: "road-rules:loom_rhythm", name: "Loom Rhythm", source: "Elowen bond 2", effect: "each step, recover 2 Wanderlight" },
+    { id: "road-rules:teal_thread", name: "Teal Thread", source: "Elowen bond 3", effect: "year-end: +1 Berries" },
+    { id: "road-rules:teal_banner", name: "Teal Banner", source: "Elowen bond 4", effect: "resource gifts build +1 extra bond" },
+    { id: "road-rules:acorn_cap", name: "Acorn Cap", source: "Rowan bond 1", effect: "+25 max Wanderlight" },
+    { id: "road-rules:rain_call", name: "Rain Call", source: "Rowan bond 2", effect: "each turn, recover 2 Wanderlight" },
+    { id: "road-rules:sapling_song", name: "Sapling Song", source: "Rowan bond 3", effect: "year-end: +1 Herbs" },
+    { id: "road-rules:patient_row", name: "Patient Row", source: "Rowan bond 4", effect: "+1 object-ban slot" },
+    { id: "road-rules:mint_sprig", name: "Mint Sprig", source: "Juniper bond 1", effect: "+30 max Wanderlight" },
+    { id: "road-rules:herb_wreath", name: "Herb Wreath", source: "Juniper bond 2", effect: "each step and turn, recover 1 Wanderlight" },
+    { id: "road-rules:herb_basket", name: "Herb Basket", source: "Juniper bond 3", effect: "year-end: +1 Berries and +1 Herbs" },
+    { id: "road-rules:wellness", name: "Wellness", source: "Juniper bond 4", effect: "preferred-resource gifts build +1 extra bond" }
+];
+
+const TROPHY_INFO: TrophyInfo[] = [
+    { id: "first_stone", name: "First Stone", ban: "boulder", source: "Starting trophy" },
+    { id: "acorn_crown", name: "Acorn Crown", ban: "acorn", source: "Marlow bond 1" },
+    { id: "homeward_bell", name: "Homeward Bell", ban: "lost_folk", source: "Marlow bond 2" },
+    { id: "pathfinders_knot", name: "Pathfinder's Knot", ban: "searcher", source: "Marlow bond 3" },
+    { id: "cold_hearth", name: "Cold Hearth", ban: "shrine", source: "Marlow bond 4" },
+    { id: "wandering_lamp", name: "Wandering Lamp", ban: "lantern", source: "Marlow bond 5" },
+    { id: "berry_bramble", name: "Berry Bramble", ban: "berry_bush", source: "Tansy bond 1" },
+    { id: "dry_bough", name: "Dry Bough", ban: "fallen_branch", source: "Tansy bond 2" },
+    { id: "clover_cup", name: "Clover Cup", ban: "clover_patch", source: "Tansy bond 3" },
+    { id: "mushroom_ring", name: "Mushroom Ring", ban: "mushroom_ring", source: "Tansy bond 4" },
+    { id: "fern_frond", name: "Fern Frond", ban: "fern_clump", source: "Tansy bond 5" },
+    { id: "first_leaf", name: "First Leaf", ban: "sapling", source: "Bram bond 1" },
+    { id: "reed_whistle", name: "Reed Whistle", ban: "reed_clump", source: "Bram bond 2" },
+    { id: "hollow_stump", name: "Hollow Stump", ban: "hollow_stump", source: "Bram bond 3" },
+    { id: "mossy_log", name: "Mossy Log", ban: "mossy_log", source: "Bram bond 4" },
+    { id: "pebble_trail", name: "Pebble Trail", ban: "pebble_trail", source: "Bram bond 5" },
+    { id: "rill_stone", name: "Rill Stone", ban: "rill_stone", source: "Elowen bond 1" },
+    { id: "wind_chime", name: "Wind Chime", ban: "wind_chime", source: "Elowen bond 2" },
+    { id: "bee_skep", name: "Bee Skep", ban: "bee_skep", source: "Elowen bond 3" },
+    { id: "bramble_knot", name: "Bramble Knot", ban: "bramble_knot", source: "Elowen bond 4" },
+    { id: "dew_cup", name: "Dew Cup", ban: "dew_cup", source: "Elowen bond 5" },
+    { id: "moth_lantern", name: "Moth Lantern", ban: "moth_lantern", source: "Rowan bond 1" },
+    { id: "frog_pond", name: "Frog Pond", ban: "frog_pond", source: "Rowan bond 2" },
+    { id: "heron_post", name: "Heron Post", ban: "heron_post", source: "Rowan bond 3" },
+    { id: "foxglove", name: "Foxglove", ban: "foxglove", source: "Rowan bond 4" },
+    { id: "thistle", name: "Thistle", ban: "thistle", source: "Rowan bond 5" },
+    { id: "briar", name: "Briar", ban: "briar", source: "Juniper bond 1" },
+    { id: "nest", name: "Nest", ban: "nest", source: "Juniper bond 2" },
+    { id: "hollow", name: "Hollow", ban: "hollow", source: "Juniper bond 3" },
+    { id: "wren_house", name: "Wren House", ban: "wren_house", source: "Juniper bond 4" },
+    { id: "stone_marker", name: "Stone Marker", ban: "stone_marker", source: "Juniper bond 5" }
+];
+
+const CHARM_GRANTS: Record<string, Array<string | null>> = {
+    marlow: [null, "road-rules:hearth_charm", "road-rules:lantern_vigil", "road-rules:well_wishes", "road-rules:kettle_welcome"],
+    tansy: [null, "road-rules:warm_roll", "road-rules:kettle_comfort", "road-rules:seed_bread", "road-rules:bakers_measure"],
+    bram: [null, "road-rules:sturdy_hoop", "road-rules:bent_stave", "road-rules:pale_timber", "road-rules:gate_mender"],
+    elowen: [null, "road-rules:bright_thread", "road-rules:loom_rhythm", "road-rules:teal_thread", "road-rules:teal_banner"],
+    rowan: [null, "road-rules:acorn_cap", "road-rules:rain_call", "road-rules:sapling_song", "road-rules:patient_row"],
+    juniper: [null, "road-rules:mint_sprig", "road-rules:herb_wreath", "road-rules:herb_basket", "road-rules:wellness"]
+};
+
+const TROPHY_GRANTS: Record<string, Array<string | null>> = {
+    marlow: [null, "acorn_crown", "homeward_bell", "pathfinders_knot", "cold_hearth", "wandering_lamp"],
+    tansy: [null, "berry_bramble", "dry_bough", "clover_cup", "mushroom_ring", "fern_frond"],
+    bram: [null, "first_leaf", "reed_whistle", "hollow_stump", "mossy_log", "pebble_trail"],
+    elowen: [null, "rill_stone", "wind_chime", "bee_skep", "bramble_knot", "dew_cup"],
+    rowan: [null, "moth_lantern", "frog_pond", "heron_post", "foxglove", "thistle"],
+    juniper: [null, "briar", "nest", "hollow", "wren_house", "stone_marker"]
+};
+
+function ownedItemIds(): string[] {
+    const ids: string[] = [];
+    const pack = slice("pack");
+    for (const item of pack.items) {
+        ids.push(item.id);
+    }
+    for (const key of Object.keys(pack.by_member)) {
+        for (const item of pack.by_member[key] ?? []) {
+            ids.push(item.id);
+        }
+    }
+    for (const member of slice("party")) {
+        for (const item of member.pack) {
+            ids.push(item.id);
+        }
+        for (const item of member.equipment) {
+            ids.push(item.id);
+        }
+    }
+    return ids;
+}
+
+function equippedCharmId(): string | null {
+    for (const member of slice("party")) {
+        for (const item of member.equipment) {
+            const charm = CHARM_INFO.find((candidate) => candidate.id === item.id);
+            if (charm) {
+                return charm.id;
+            }
+        }
+    }
+    return null;
+}
+
+function isCharmEquipped(id: string): boolean {
+    return equippedCharmId() === id;
+}
+
+function charmName(id: string): string {
+    return CHARM_INFO.find((charm) => charm.id === id)?.name ?? id;
+}
+
+function trophyName(id: string): string {
+    return TROPHY_INFO.find((trophy) => trophy.id === id)?.name ?? id;
+}
+
+function resourceLabel(resource: string): string {
+    if (resource === "timber") return "Timber";
+    if (resource === "berries") return "Berries";
+    if (resource === "herbs") return "Herbs";
+    return "Hearth Mark";
+}
+
+function grantCharm(id: string): boolean {
+    if (ownedItemIds().indexOf(id) >= 0) {
+        return false;
+    }
+    op({
+        op: "apply",
+        do: {
+            op: "give_item",
+            item: id as Ids["item"],
+            count: "1",
+            to: "self"
+        }
+    });
+    if (id === "road-rules:hearth_charm") {
+        op({ op: "set_variable", variable: "road-cover:charm", value: 1 });
+    }
+    return true;
+}
+
+function grantTrophy(id: string): boolean {
+    if (Number(expr("campaign.var.trophy_" + id)) > 0) {
+        return false;
+    }
+    op({
+        op: "set_variable",
+        variable: ("road-cover:trophy_" + id) as Ids["variable"],
+        value: 1
+    });
+    return true;
+}
+
+function grantBondRewards(npc: Neighbour, from: number, to: number): void {
+    const beforeCharms = Number(expr("campaign.var.charms_owned"));
+    const beforeTrophies = Number(expr("campaign.var.trophies_owned"));
+    let gainedCharms = 0;
+    let gainedTrophies = 0;
+    for (let level = from + 1; level <= to; level++) {
+        const charmId = CHARM_GRANTS[npc.key]?.[level];
+        if (charmId) {
+            const info = CHARM_INFO.find((charm) => charm.id === charmId);
+            if (grantCharm(charmId)) {
+                gainedCharms += 1;
+                say(npc.name + " shares the " + (info?.name ?? "charm") + " charm.");
+            }
+        }
+        const trophyId = TROPHY_GRANTS[npc.key]?.[level];
+        if (trophyId) {
+            const info = TROPHY_INFO.find((trophy) => trophy.id === trophyId);
+            if (grantTrophy(trophyId)) {
+                gainedTrophies += 1;
+                say(npc.name + " gives you the " + (info?.name ?? "trophy") + " trophy.");
+            }
+        }
+    }
+    if (gainedCharms > 0) {
+        op({ op: "set_variable", variable: "road-cover:charms_owned", value: beforeCharms + gainedCharms });
+    }
+    if (gainedTrophies > 0) {
+        op({ op: "set_variable", variable: "road-cover:trophies_owned", value: beforeTrophies + gainedTrophies });
+    }
+}
+
+function banTargets(): string[] {
+    const raw = String(expr("campaign.var.bans"));
+    return raw.split(",").map((entry) => entry.trim()).filter((entry) => entry.length > 0);
+}
+
+function banLimit(): number {
+    return 1 + (isCharmEquipped("road-rules:patient_row") ? 1 : 0);
+}
+
+function trophyOwned(id: string): boolean {
+    return Number(expr("campaign.var.trophy_" + id)) > 0;
+}
 
 command("lift", (_words, _state) => {
     const b = slice("board");
@@ -55,10 +277,12 @@ command("lift", (_words, _state) => {
     for (const piece of pickable) {
         op({ op: "attach_object", id: piece.id });
     }
-    op({
-        op: "apply",
-        do: { op: "apply_condition", condition: LADEN, to: "self" }
-    });
+    if (!isCharmEquipped("road-rules:bent_stave")) {
+        op({
+            op: "apply",
+            do: { op: "apply_condition", condition: LADEN, to: "self" }
+        });
+    }
     say("Lifted " + String(pickable.length) + " piece(s): " + pickable.map((p) => p.name).join(", ") + ".");
     return;
 });
@@ -119,7 +343,9 @@ command("year-end", (_words, state) => {
         variable: "road-cover:career_made",
         value: careerMade
     });
-    const marks = 2 + state.reunited + 2 * made;
+    let marks = 2 + state.reunited + 2 * made;
+    if (isCharmEquipped("road-rules:well_wishes")) marks += 1;
+    if (isCharmEquipped("road-rules:seed_bread")) marks += 2;
     op({
         op: "apply",
         do: {
@@ -130,6 +356,53 @@ command("year-end", (_words, state) => {
         }
     });
     say("Hearthwood pays " + String(marks) + " Hearth Mark(s) for the year's work.");
+    const timber = state.wood_bundles + (isCharmEquipped("road-rules:pale_timber") ? 1 : 0);
+    const berries = state.berry_baskets
+        + (isCharmEquipped("road-rules:teal_thread") ? 1 : 0)
+        + (isCharmEquipped("road-rules:herb_basket") ? 1 : 0);
+    const herbs = state.planted + state.reunited
+        + (isCharmEquipped("road-rules:sapling_song") ? 1 : 0)
+        + (isCharmEquipped("road-rules:herb_basket") ? 1 : 0);
+    if (timber > 0) {
+        op({
+            op: "apply",
+            do: {
+                op: "give_currency",
+                currency: "road-rules:timber",
+                amount: String(timber),
+                to: "self"
+            }
+        });
+    }
+    if (berries > 0) {
+        op({
+            op: "apply",
+            do: {
+                op: "give_currency",
+                currency: "road-rules:berries",
+                amount: String(berries),
+                to: "self"
+            }
+        });
+    }
+    if (herbs > 0) {
+        op({
+            op: "apply",
+            do: {
+                op: "give_currency",
+                currency: "road-rules:herbs",
+                amount: String(herbs),
+                to: "self"
+            }
+        });
+    }
+    const storehouse: string[] = [];
+    if (timber > 0) storehouse.push(String(timber) + " Timber");
+    if (berries > 0) storehouse.push(String(berries) + " Berries");
+    if (herbs > 0) storehouse.push(String(herbs) + " Herbs");
+    if (storehouse.length > 0) {
+        say("The storehouse gains " + storehouse.join(", ") + ".");
+    }
     say("Year " + String(year) + " in Hearthwood closes: "
         + String(state.reunited) + " neighbour reunited, "
         + String(made) + " piece(s) made, "
@@ -227,22 +500,22 @@ command("shrine", (_words, state) => {
         value: expr("campaign.var.year")
     });
     if (state.charm_granted < 1) {
-        op({
-            op: "apply",
-            do: {
-                op: "give_item",
-                item: "road-rules:hearth_charm",
-                count: "1",
-                to: "self"
-            }
-        });
+        const gained = grantCharm("road-rules:hearth_charm");
+        if (gained) {
+            const count = Number(expr("campaign.var.charms_owned")) + 1;
+            op({ op: "set_variable", variable: "road-cover:charms_owned", value: count });
+        }
         op({
             op: "set_variable",
             variable: "road-cover:charm",
             value: 1
         });
         set("charm_granted", 1);
-        say("The shrine warms your Wanderlight. A Hearth Charm settles into your pack—equip it to carry five extra points of Wanderlight.");
+        if (gained) {
+            say("The shrine warms your Wanderlight. A Hearth Charm settles into your pack—equip it to carry five extra points of Wanderlight.");
+        } else {
+            say("The shrine warms your Wanderlight. The Hearth Charm is already known to you.");
+        }
     } else {
         say("The shrine remembers Year " + String(expr("campaign.var.year")) + " and warms your Wanderlight.");
     }
@@ -259,22 +532,27 @@ command("home-upgrade", (_words, _state) => {
     if (level >= costs.length) {
         return "The cottage is as complete as the Wayfinder needs.";
     }
-    const cost = costs[level];
+    let cost = costs[level];
     if (cost === undefined) {
         return "The cottage is as complete as the Wayfinder needs.";
     }
+    if (isCharmEquipped("road-rules:gate_mender")) {
+        cost = 0;
+    }
     const marks = slice("balances").totals["hearth_mark"] ?? 0;
-    if (marks < cost) {
+    if (cost > 0 && marks < cost) {
         return "The next improvement costs " + String(cost) + " Hearth Mark(s); you have " + String(marks) + ".";
     }
-    op({
-        op: "apply",
-        do: {
-            op: "take_currency",
-            currency: "road-rules:hearth_mark",
-            amount: String(cost)
-        }
-    });
+    if (cost > 0) {
+        op({
+            op: "apply",
+            do: {
+                op: "take_currency",
+                currency: "road-rules:hearth_mark",
+                amount: String(cost)
+            }
+        });
+    }
     const next = level + 1;
     op({
         op: "set_variable",
@@ -295,9 +573,13 @@ command("gift", (words, _state) => {
     if (!b) {
         return "there is no board here.";
     }
-    const who = words.join(" ").trim().toLowerCase();
-    if (!who || who === "gift") {
-        return "gift <neighbour> — try gift tansy.";
+    let args = words.map((word) => word.toLowerCase());
+    if (args[0] === "gift") {
+        args = args.slice(1);
+    }
+    const who = args.join(" ").trim();
+    if (!who) {
+        return "gift <neighbour> [timber|berries|herbs] — try gift tansy.";
     }
     const npc = NEIGHBOURS.find((candidate) =>
         candidate.aliases.some((alias) => who.indexOf(alias) >= 0));
@@ -320,24 +602,71 @@ command("gift", (words, _state) => {
     if (bond >= 5) {
         return npc.name + " already holds you close.";
     }
-    const marks = slice("balances").totals["hearth_mark"] ?? 0;
-    if (marks < 1) {
-        return "A gift takes a Hearth Mark; you have none.";
+    let resource = "mark";
+    if (args.some((word) => word === "timber" || word === "wood")) {
+        resource = "timber";
+    } else if (args.some((word) => word === "berries" || word === "berry")) {
+        resource = "berries";
+    } else if (args.some((word) => word === "herbs" || word === "herb")) {
+        resource = "herbs";
     }
-    op({
-        op: "apply",
-        do: {
-            op: "take_currency",
-            currency: "road-rules:hearth_mark",
-            amount: "1"
+    const markFree = isCharmEquipped("road-rules:bakers_measure");
+    if (resource === "mark") {
+        const cost = markFree ? 0 : 1;
+        if (cost > 0) {
+            const marks = slice("balances").totals["hearth_mark"] ?? 0;
+            if (marks < cost) {
+                return "A Hearth Mark gift costs 1 Hearth Mark; you have none.";
+            }
+            op({
+                op: "apply",
+                do: {
+                    op: "take_currency",
+                    currency: "road-rules:hearth_mark",
+                    amount: "1"
+                }
+            });
         }
-    });
-    const next = Math.min(bond + 1, 5);
+    } else {
+        const have = slice("balances").totals[resource] ?? 0;
+        if (have < 1) {
+            return "A " + resourceLabel(resource) + " gift takes 1; you have none.";
+        }
+        op({
+            op: "apply",
+            do: {
+                op: "take_currency",
+                currency: ("road-rules:" + resource) as Ids["currency"],
+                amount: "1"
+            }
+        });
+    }
+    let gain = 1;
+    if (resource !== "mark" && resource === npc.preferred) {
+        gain += 1;
+    }
+    if (isCharmEquipped("road-rules:kettle_welcome")) {
+        gain += 1;
+    }
+    if (resource !== "mark" && isCharmEquipped("road-rules:teal_banner")) {
+        gain += 1;
+    }
+    if (resource !== "mark" && resource === npc.preferred && isCharmEquipped("road-rules:wellness")) {
+        gain += 1;
+    }
+    const next = Math.min(bond + gain, 5);
     const giftVar = ("road-cover:gift_" + npc.key) as Ids["variable"];
     const bondVar = ("road-cover:bond_" + npc.key) as Ids["variable"];
     op({ op: "set_variable", variable: giftVar, value: year });
     op({ op: "set_variable", variable: bondVar, value: next });
-    say("You give " + npc.name + " a Hearth Mark and share a moment. Bond " + String(next) + ".");
+    if (resource === "mark" && markFree) {
+        say("You give " + npc.name + " a gift of time and share a moment. Bond " + String(next) + ".");
+    } else if (resource === "mark") {
+        say("You give " + npc.name + " a Hearth Mark and share a moment. Bond " + String(next) + ".");
+    } else {
+        say("You give " + npc.name + " some " + resourceLabel(resource) + " and share a moment. Bond " + String(next) + ".");
+    }
+    grantBondRewards(npc, bond, next);
     return;
 });
 
@@ -353,6 +682,106 @@ command("friends", (_words, _state) => {
     const bonds = rows.map(([label, key]) =>
         label + " " + String(expr("campaign.var.bond_" + key)));
     say("Hearthwood bonds — " + bonds.join(" · "));
+    return;
+});
+
+command("charms", (_words, _state) => {
+    const owned = ownedItemIds();
+    const equipped = equippedCharmId();
+    let count = 0;
+    for (const info of CHARM_INFO) {
+        if (owned.indexOf(info.id) >= 0) {
+            count += 1;
+        }
+    }
+    say("Charms " + String(count) + "/" + String(CHARM_INFO.length) + " — equipped: "
+        + (equipped ? charmName(equipped) : "none") + ".");
+    for (const info of CHARM_INFO) {
+        const label = info.id === equipped ? "[equipped]" : owned.indexOf(info.id) >= 0 ? "[owned]" : "[locked]";
+        say(label + " " + info.name + " — " + info.effect + " (" + info.source + ")");
+    }
+    return;
+});
+
+command("trophies", (_words, _state) => {
+    const active = banTargets();
+    let count = 0;
+    for (const info of TROPHY_INFO) {
+        if (trophyOwned(info.id)) {
+            count += 1;
+        }
+    }
+    say("Trophies " + String(count) + "/" + String(TROPHY_INFO.length) + " — object bans "
+        + String(active.length) + "/" + String(banLimit())
+        + (active.length > 0 ? " (" + active.join(", ") + ")" : "") + ".");
+    for (const info of TROPHY_INFO) {
+        const owned = trophyOwned(info.id);
+        const banned = active.indexOf(info.ban) >= 0;
+        say((owned ? "[owned] " : "[locked] ") + info.name + " — bans " + info.ban
+            + (banned ? " [banned]" : "") + " (" + info.source + ")");
+    }
+    return;
+});
+
+command("ban", (words, _state) => {
+    let args = words.map((word) => word.toLowerCase());
+    if (args[0] === "ban") {
+        args = args.slice(1);
+    }
+    const query = args.join(" ").trim();
+    if (!query) {
+        return "ban <trophy> — try ban first stone.";
+    }
+    const idQuery = query.split(" ").join("_");
+    const trophy = TROPHY_INFO.find((candidate) =>
+        candidate.id === query
+        || candidate.id === idQuery
+        || candidate.name.toLowerCase() === query
+        || query.indexOf(candidate.name.toLowerCase()) >= 0);
+    if (!trophy) {
+        return "No Hearthwood trophy goes by that name.";
+    }
+    if (!trophyOwned(trophy.id)) {
+        return "The " + trophy.name + " trophy has not been earned yet.";
+    }
+    const active = banTargets();
+    const index = active.indexOf(trophy.ban);
+    if (index >= 0) {
+        const remaining = active.filter((target) => target !== trophy.ban);
+        op({ op: "set_variable", variable: "road-cover:bans", value: remaining.join(",") });
+        op({ op: "set_variable", variable: "road-cover:ban_count", value: remaining.length });
+        say("The ban on " + trophy.ban + " is lifted.");
+        return;
+    }
+    if (active.length >= banLimit()) {
+        return "All object-ban slots are full (" + String(banLimit()) + "); lift an active ban first.";
+    }
+    const nextBans = active.concat([trophy.ban]);
+    op({ op: "set_variable", variable: "road-cover:bans", value: nextBans.join(",") });
+    op({ op: "set_variable", variable: "road-cover:ban_count", value: nextBans.length });
+    say("The " + trophy.name + " trophy now bans " + trophy.ban + " from future Deep Forest visits.");
+    return;
+});
+
+command("survey", (_words, _state) => {
+    const b = slice("board");
+    if (!b) {
+        return "there is no board here.";
+    }
+    const objects: Record<string, number> = {};
+    for (const object of b.objects) {
+        objects[object.kind] = (objects[object.kind] ?? 0) + 1;
+    }
+    const parties: Record<string, number> = {};
+    for (const actor of b.actors) {
+        parties[actor.name] = (parties[actor.name] ?? 0) + 1;
+    }
+    const objectText = Object.keys(objects).sort().map((kind) =>
+        kind + " " + String(objects[kind])).join(", ");
+    const actorText = Object.keys(parties).sort().map((name) =>
+        name + " " + String(parties[name])).join(", ");
+    say("Survey — " + b.area + ": objects " + (objectText || "none")
+        + "; actors " + (actorText || "none") + ".");
     return;
 });
 
@@ -407,6 +836,22 @@ on("turn.after", (event, state) => {
     }
     if (b.area.indexOf("deep_forest") >= 0) {
         op({ op: "set_variable", variable: "road-cover:deep_forest", value: 1 });
+        const banned = banTargets();
+        if (banned.length > 0) {
+            let removed = false;
+            for (const piece of b.objects) {
+                if (!piece.attached && banned.indexOf(piece.kind) >= 0) {
+                    op({ op: "destroy_object", id: piece.id });
+                    removed = true;
+                }
+            }
+            if (removed) {
+                const fresh = slice("board");
+                if (fresh) {
+                    b = fresh;
+                }
+            }
+        }
     }
     if (b.area.indexOf("hearthwood_village") >= 0) {
         op({ op: "set_variable", variable: "road-cover:village", value: 1 });
