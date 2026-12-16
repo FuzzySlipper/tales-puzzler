@@ -223,6 +223,29 @@ seed 1
   [Almanac] Hearth Shrines: A forest shrine remembers the year it was warmed. Stand beside it and call 'shrine' to refill Wanderlight and receive the Hearth Charm.
   [Almanac] The Hearth Charm: A small wooden hearth that carries five extra points of Wanderlight. Equip it from the pack at a shrine.
 > year-end
+  road-cover: career_reunited is now 1.
+  road-cover: career_made is now 2.
+  road-cover: {"op":"set_variable","variable":"road-cover:career_reunited","value":1}.
+  career_reunited is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:career_made","value":2}.
+  career_made is now 2.
   Year 1 in Hearthwood closes: 1 neighbour reunited, 2 piece(s) made, 24 turns taken.
-  road-cover: {"op":"event","event":{"kind":"end","text":"The first clearing is whole. The road goes on."}}.
-  The adventure ends. The first clearing is whole. The road goes on.
+  road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
+  The party is in Hearthwood Village at [8, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:year","value":2}.
+  year is now 2.
+  road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_2"}.
+  forest_instance is now year_2.
+  road-cover: reunited is now 0.
+  road-cover: planted is now 0.
+  road-cover: wood_bundles is now 0.
+  road-cover: berry_baskets is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:reunited","value":0}.
+  reunited is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
+  planted is now 0.
+  The year turns. Year 2 opens in Hearthwood Village.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":25}.
+  turns is now 25.
+  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
+  village is now 1.

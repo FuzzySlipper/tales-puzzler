@@ -61,5 +61,26 @@
     "value_type": "number",
     "initial": "0",
     "description": "Set to 1 once the Hearth Charm has been found."
+  },
+  {
+    "type": "variable",
+    "id": "career_reunited",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Lost folk reunited across the Wayfinder's whole career."
+  },
+  {
+    "type": "variable",
+    "id": "career_made",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Pieces crafted or planted across the Wayfinder's whole career."
+  },
+  {
+    "type": "variable",
+    "id": "forest_instance",
+    "value_type": "text",
+    "initial": "'year_1'",
+    "description": "The generator instance key for this year's Deep Forest."
   }
 ]

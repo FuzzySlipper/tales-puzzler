@@ -1,0 +1,55 @@
+# M3 — Career cover: scope, milestones and task breakdown
+
+**Goal:** turn the one-year Road We Took slice into a full 15-year career cover with the hub, relationships, resources, collections, legacy systems and behaviour/terrain parity the plan calls for. Systems parity stays the rule: each mechanic needs an original exemplar, a deterministic proof, and a text-command path. No copied Road Not Taken assets, data, names or verbatim text enter the repository.
+
+Status is tracked in the Asset Studio project **tales-puzzler** as milestones and tasks; this document is the scope reference they link to. Local repo docs remain the narrative and provenance record. Upstream gaps continue to go to Den project `rusty-tales` (see [feedback.md](feedback.md)).
+
+## M3.1 — Career shell and year handoff
+
+- **M3.1.1 — Design the 15-year career state model and handoff.** Define per-year vs persistent state, the 15-year end condition, the hub/year handoff, dynamic yearly forest instances and save/load expectations. *(Done: this plan and the task breakdown.)*
+- **M3.1.2 — Implement year rollover, resets and dynamic yearly forest.** `year-end` advances the year, accumulates career totals, resets per-year counters, and opens the next year in Hearthwood Village; a new forest instance is keyed by the year. Year 15 ends the career with a summary. *(Done: `m3-year-rollover` and regenerated M1/M2 full-loop goldens prove the handoff.)*
+- **M3.1.3 — Add a full-career script and save/load proof.** A deterministic 15-year script reaches the finale; a save loaded mid-career resumes the same year and generated forest. *(Planned.)*
+
+**Exit:** a 15-year run can be scripted without hand edits, year state is coherent, and save/load preserves it.
+
+## M3.2 — Hearthwood year: town, house and relationships
+
+- **M3.2.1 — Expand Hearthwood Village into the town hub** with the Wayfinder's cottage, house upgrades and the season's hub loop.
+- **M3.2.2 — Add six relationship NPCs** with talk, gift and yearly-event paths, and a relationship readout.
+- **M3.2.3 — Add yearly events** tied to relationships, resources and the year handoff.
+- **M3.2.4 — Add gift/resource hooks** that connect the town to the forest's pieces and recipes.
+
+**Exit:** the year opens and closes in a readable hub; six relationships and their events have deterministic proofs.
+
+## M3.3 — Resources, charms and trophies
+
+- **M3.3.1 — Define resources and their acquisition/spending flows** in the ruleset and hub.
+- **M3.3.2 — Define and wire 24 charms** as global modifiers, with the charm slot and acquisition paths.
+- **M3.3.3 — Define 31 trophies and the object-ban rules** they apply.
+- **M3.3.4 — Add charm/trophy collection, equip/show text actions and proofs.**
+
+**Exit:** every charm and trophy is reachable through data/scripts and is visible in the HUD/Almanac; the effects are covered by tests.
+
+## M3.4 — Almanac, shrines and legacy
+
+- **M3.4.1 — Expand the Wayfinder's Almanac / Book of Secrets** with discovery rules and M3 entries.
+- **M3.4.2 — Make shrines true checkpoints** with restore, return and failure handling.
+- **M3.4.3 — Add retirement, the graveyard and the end-of-career epilogue**, including the 15-year finale and an early-retire path.
+
+**Exit:** discovery, checkpoints and retirement have text actions, visible state and deterministic tests.
+
+## M3.5 — Behaviour and terrain parity
+
+- **M3.5.1 — Build the 29-behaviour parity matrix** with one original exemplar and proof per behaviour class.
+- **M3.5.2 — Add the remaining behaviour exemplars** to the Deep Forest, village and test fixtures.
+- **M3.5.3 — Add all terrain families and their P2 art/audio coverage**, keeping the locked style and provenance rules.
+
+**Exit:** the matrix is green for all 29 classes and all terrain families; the generated world uses an original exemplar for each.
+
+## M3.6 — Certification and stretch
+
+- **M3.6.1 — Run full-career determinism, save/load, pack validation and provenance audit.**
+- **M3.6.2 — Publish the M3 proof boards and parity matrix.**
+- **M3.6.3 — Hard and timed modes (stretch)** if the core M3 exit is green without compromising it.
+
+**Exit:** systems-parity matrix green; deterministic full-career goldens; modules validate and pack; no reference material; documentation and Asset Studio tasks reflect the accepted state.

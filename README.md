@@ -31,15 +31,18 @@ The P0 Hearthwood art is generated from its own source scripts and wired into th
 - **Almanac and summary** — six new Almanac entries unlock as the forest, shrine, charm and village are discovered; `year-end` reports neighbours reunited, pieces made and turns taken.
 - **P1/M2 art** — wood bundle, berry basket, well, bench, cottage and Hearth Charm sprites in `modules/road-art/`; the review board is [road_p1_style_board.png](modules/road-art/source/generated/road_p1_style_board.png).
 
-The generator is checked across eight seeds for rooms, budgets, pre-lock keys, reachable exits, recipe pairs and deterministic output. Eight seeded golden transcripts, a mid-room save/load check and the generator check pass under `bash scripts/check.sh`.
+The generator is checked across eight seeds for rooms, budgets, pre-lock keys, reachable exits, recipe pairs and deterministic output. Nine seeded golden transcripts, a mid-room/generated-area save/load check and the generator check pass under `bash scripts/check.sh`.
 
 **Runtime generation is restored.** The clearing's east gate generates the **Deep Forest** through `forest_world`; script commands and hooks survive the generated area via the `#11802` fix pinned at `5ca46115`. The eight-seed generator check still runs the generator directly.
+
+**M3 has begun.** `year-end` now closes a year, accumulates career totals, resets per-year counters, opens the next year in Hearthwood Village and keys each year's forest instance (`year_1`, `year_2`, …). The M3 scope and task breakdown are in [docs/m3-career-plan.md](docs/m3-career-plan.md) and are tracked in Asset Studio as milestones **M3.1–M3.6** and their tasks.
 
 ![Hearthwood Storybook P0 style board](modules/road-art/source/generated/road_p0_style_board.png)
 
 ![Hearthwood Storybook P1/M2 sprite batch](modules/road-art/source/generated/road_p1_style_board.png)
 
 - [Adaptation plan](docs/road-we-took-plan.md) — the tune, the three-module split, Rusty Tales fit, candidate upstream tasks, milestones, and verification.
+- [M3 career plan](docs/m3-career-plan.md) — M3 scope, six milestones and task breakdown, also tracked in Asset Studio.
 - [Art & audio direction](docs/art-direction.md) — the original **Hearthwood Storybook** look and the Asset Studio pipeline.
 - [Provenance](PROVENANCE.md) — attribution, licensing, and the no-copied-material boundary.
 - [Agent guidance](AGENTS.md) — rules for working in this workspace.

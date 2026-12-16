@@ -83,14 +83,70 @@ command("year-end", (_words, state) => {
     if (made < 1) {
         return "Nothing has been made from the forest's pieces yet.";
     }
-    say("Year 1 in Hearthwood closes: "
+    const year = Number(expr("campaign.var.year"));
+    const careerReunited = state.career_reunited + state.reunited;
+    const careerMade = state.career_made + made;
+    set("career_reunited", careerReunited);
+    set("career_made", careerMade);
+    op({
+        op: "set_variable",
+        variable: "road-cover:career_reunited",
+        value: careerReunited
+    });
+    op({
+        op: "set_variable",
+        variable: "road-cover:career_made",
+        value: careerMade
+    });
+    say("Year " + String(year) + " in Hearthwood closes: "
         + String(state.reunited) + " neighbour reunited, "
         + String(made) + " piece(s) made, "
         + String(b.turns) + " turns taken.");
+    if (year >= 15) {
+        op({
+            op: "event",
+            event: {
+                kind: "end",
+                text: "Fifteen years in Hearthwood close: "
+                    + String(careerReunited) + " neighbours home, "
+                    + String(careerMade) + " pieces made. The road goes on."
+            }
+        });
+        return;
+    }
     op({
         op: "event",
-        event: { kind: "end", text: "The first clearing is whole. The road goes on." }
+        event: {
+            kind: "teleport",
+            area: "road-cover:hearthwood_village",
+            entry: "start"
+        }
     });
+    op({
+        op: "set_variable",
+        variable: "road-cover:year",
+        value: year + 1
+    });
+    op({
+        op: "set_variable",
+        variable: "road-cover:forest_instance",
+        value: "year_" + String(year + 1)
+    });
+    set("reunited", 0);
+    set("planted", 0);
+    set("wood_bundles", 0);
+    set("berry_baskets", 0);
+    op({
+        op: "set_variable",
+        variable: "road-cover:reunited",
+        value: 0
+    });
+    op({
+        op: "set_variable",
+        variable: "road-cover:planted",
+        value: 0
+    });
+    say("The year turns. Year " + String(year + 1) + " opens in Hearthwood Village.");
     return;
 });
 

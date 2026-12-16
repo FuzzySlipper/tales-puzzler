@@ -25,6 +25,7 @@ Read [README.md](README.md) and [the adaptation plan](docs/road-we-took-plan.md)
 - Confirm the gap with a small ruleset-agnostic spike, then file a narrow task in Den project `rusty-tales` (`rusty-goldbox`) with a tiny fixture and acceptance criteria. Do not put Road Not Taken names in the task.
 - Record the task ID, blocked slice, landing commit, and adaptation in `docs/feedback.md`; re-pin `tales.json` when a landed fix is used.
 - Bounded TS is for campaign-only glue that names its gap. It is not a place to hide a missing generic mechanism. A failing mechanic needs a task, not a 500-line workaround.
+- **M3 tracking lives in Asset Studio.** Milestones M3.1–M3.6 and their tasks are in the project's SQLite PM store (`studio task ... --dir .`); the scope reference is [docs/m3-career-plan.md](docs/m3-career-plan.md). Update task status/comments as work lands so Lore can follow progress in the hub.
 
 ## Data and authoring rules
 

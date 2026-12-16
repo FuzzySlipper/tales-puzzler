@@ -4,9 +4,9 @@
     "id": "enter_forest",
     "kind": "teleport",
     "generator": "forest_world",
-    "instance": "'year_1'",
+    "instance": "campaign.var.forest_instance",
     "params": {
-      "year": "1"
+      "year": "campaign.var.year"
     },
     "entry": "entry"
   },
