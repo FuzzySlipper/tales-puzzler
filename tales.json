@@ -1,0 +1,10 @@
+{
+  "modules": [
+    "modules",
+    "../rusty-tales/modules"
+  ],
+  "tales": {
+    "repository": "git@github.com:FuzzySlipper/rusty-tales.git",
+    "commit": "be8c414162ea5f60af01c9117ed0a8bb69667fff"
+  }
+}

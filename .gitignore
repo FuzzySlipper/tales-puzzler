@@ -1,0 +1,38 @@
+# Road Not Taken reference copy, raw extracts, and local research.
+# The game binaries/configs and anything extracted verbatim stay local and are
+# never published. Authored/derived project files under modules/ are tracked.
+/local/
+
+# Rusty Tales workspace runtime, staging, and exports
+.tales/
+.runtime/
+.asset-studio/
+exports/
+modules/*/scripts/out/
+*.rpak
+*.save.json
+
+# Asset Studio authoring scratch. Runtime art/audio under modules/*-art/ is tracked.
+modules/*/source/imggen/*/runs/
+modules/*/source/concepts/drafts/
+modules/*/source/generated/drafts/
+modules/*/source/audio/raw/
+modules/*/source/audio/takes/
+
+# Local build/tooling output
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+bin/
+obj/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
