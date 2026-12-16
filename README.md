@@ -33,7 +33,7 @@ The P0 Hearthwood art is generated from its own source scripts and wired into th
 
 The generator is checked across eight seeds for rooms, budgets, pre-lock keys, reachable exits, recipe pairs and deterministic output. Eight seeded golden transcripts, a mid-room save/load check and the generator check pass under `bash scripts/check.sh`.
 
-**Known upstream gap:** runtime generated areas currently lose module script commands and hooks (`#11802`). To keep M2 playable, the checked-in **Deep Forest** is the seed-1 `forest_world` bake in `modules/road-cover/areas/deep_forest.json`, while `tales gen run/sample` still exercises the generator. The clearing's generator-backed teleport will return once the upstream fix lands. See [docs/feedback.md](docs/feedback.md).
+**Runtime generation is restored.** The clearing's east gate generates the **Deep Forest** through `forest_world`; script commands and hooks survive the generated area via the `#11802` fix pinned at `5ca46115`. The eight-seed generator check still runs the generator directly.
 
 ![Hearthwood Storybook P0 style board](modules/road-art/source/generated/road_p0_style_board.png)
 
@@ -50,7 +50,7 @@ The generator is checked across eight seeds for rooms, budgets, pre-lock keys, r
 | --- | --- | --- |
 | `road-rules` | `ruleset` | Campaign-agnostic puzzle-survival mechanics: Wayfinder/Wanderlight, actions and turns, weather costs, grid-piece behaviors, grab/carry/throw traits, group recipes, locks, charms, resources. No story, maps, or art. Currently owns the Wayfinder/Wanderlight core, Cold Snap/Laden conditions, the Hearth Mark currency, Charm slot and Hearth Charm item. |
 | `road-art` | `assets` | Original Hearthwood Storybook tiles, figures, object sheets, HUD/skin, FX, and audio, plus ignored `source/` generators and style profile. Ships P0 sheets and stills plus the P1/M2 recipe, village and charm sprites and their proof board. |
-| `road-cover` | `campaign` | The Road Not Taken-shaped campaign: 15-year loop, generated forest, town/house hub, lost folk and searchers, shrine, Almanac, NPCs, year handoff, and HUD. Requires `road-rules` + `road-art`. Currently contains One Clearing, the Deep Forest bake, Hearthwood Village, the forest generator/events and the bounded campaign script. |
+| `road-cover` | `campaign` | The Road Not Taken-shaped campaign: 15-year loop, generated forest, town/house hub, lost folk and searchers, shrine, Almanac, NPCs, year handoff, and HUD. Requires `road-rules` + `road-art`. Currently contains One Clearing, the generated Deep Forest, Hearthwood Village, the forest generator/events and the bounded campaign script. |
 
 The plan recommends **systems parity first**: every mechanic and behavior class gets an exemplar and a test; content breadth (the reference's 218 object types, 91 recipes, 60 custom rooms, etc.) is a separate expansion track. That keeps the bones useful to the RPG spin before we recreate a whole game's worth of content.
 
@@ -58,7 +58,7 @@ The plan recommends **systems parity first**: every mechanic and behavior class 
 
 ```text
 tales-puzzler/
-  tales.json                     workspace manifest; pairs with rusty-tales 37428c6
+  tales.json                     workspace manifest; pairs with rusty-tales 5ca46115
   tales.mjs                      paired driver (node tales.mjs tales ... / dev)
   asset-studio.json              Asset Studio project, mounts, palette/style, catalog
   README.md, AGENTS.md, PROVENANCE.md, LICENSE
@@ -70,7 +70,7 @@ tales-puzzler/
   modules/
     road-rules/                  Wayfinder/Wanderlight, cold/laden, Hearth Charm and slot
     road-art/                    P0 tiles/props/figures, P1/M2 sprites, generators, proofs
-    road-cover/                  One Clearing, Deep Forest bake, Hearthwood Village, script
+    road-cover/                  One Clearing, generated Deep Forest, Hearthwood Village, script
   tests/                         eight golden transcripts + save/load + generator checks
   scripts/check.sh               validate, build, run transcripts + save/load + generation
   local/                         git-ignored Road Not Taken reference copy; never shipped

@@ -1,9 +1,0 @@
-{
-  "generator": "road-cover:forest_world",
-  "seed": 1,
-  "instance": "year_1",
-  "params": {
-    "year": 1
-  },
-  "out": "areas/deep_forest.json"
-}

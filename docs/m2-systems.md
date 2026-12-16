@@ -6,7 +6,7 @@ M2 closes the one-year loop on top of the M1 board. The goal is systems parity: 
 
 | M2 item | Where it lives | Proof |
 | --- | --- | --- |
-| Generated 3×2 forest | `modules/road-cover/generators/forest_world.json`; baked seed 1 in `areas/deep_forest.json` | `tales gen sample` / `gen run` in `tests/generator_check.py` |
+| Generated 3×2 forest | `modules/road-cover/generators/forest_world.json`; runtime `enter_forest` teleport | `tests/m2-enter-forest.script`, `tales gen sample` / `gen run` in `tests/generator_check.py` |
 | Four lost folk and two searchers | Generator `populate` pool and emitted objects | `generator_check.py`; `m2-full-year.script` |
 | Locks and split keys across rooms | `locked_door_fields.open_when: has_group('flower', 3)`; `require.key_group` requires 3 flowers across 2 regions before the locked exit | `generator_check.py` checks actual blocking-object reachability and that the exit is behind the lock; M1 `m1-gate-refusal`/`m1-acorns-gate` proves the same group-gate primitive |
 | 8–12 piece types and 8+ behaviors | Generated object kinds plus `clearing.ts` hooks | Table below |
@@ -37,6 +37,6 @@ The milestone asks for at least eight behavior exemplars. These are the concrete
 
 This is deliberately a behavior spread, not the reference's full 29-class catalogue; M3 expands that matrix.
 
-## Known blocker outside M2's content
+## Runtime generation
 
-After the first runtime generator teleport, Rusty Tales currently drops module script commands and hooks for the rest of the run. The cause and acceptance are filed as Den **#11802**. Until it is fixed, `events/forest.json` teleports to the seed-1 bake `areas/deep_forest.json`; `forest_world` and `tests/generator_check.py` still exercise runtime generation. The bake is a generated artifact, not hand-copied data, and will be replaced by the generator event when the upstream fix lands.
+The first runtime generator teleport used to drop module script commands and hooks for the rest of the run. Den **#11802** fixed `RuleSet.With` to preserve the loaded scripts and NPCs, and `tales-puzzler` pins that fix at `5ca46115`. `enter_forest` now uses the generator directly; the baked fallback is gone.

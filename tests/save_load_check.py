@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify a mid-room save/load round trip preserves carrying and turn state."""
+"""Verify save/load preserves carrying, turns, generated areas and script commands."""
 from __future__ import annotations
 
 import os
@@ -54,11 +54,20 @@ def main() -> int:
         first = work / "first.script"
         second = work / "second.script"
         save = work / "mid.save.json"
+        enter_forest = work / "enter-forest.script"
+        resume_forest = work / "resume-forest.script"
+        forest_save = work / "forest.save.json"
         first.write_text("east\nlift\n")
         second.write_text("journal\nfling\njournal\n")
+        enter_forest.write_text(
+            "north\nnorth\nnorth\neast\neast\neast\nsouth\neast\neast\n"
+        )
+        resume_forest.write_text("west\nwest\nwest\nnorth\nshrine\njournal\n")
 
         run(base, first, "--save", str(save))
         resumed = run(base, second, "--load", str(save))
+        entered = run(base, enter_forest, "--save", str(forest_save))
+        forest_resumed = run(base, resume_forest, "--load", str(forest_save))
 
     required = [
         "wanderlight 59/60, Cold Snap, Laden",
@@ -73,7 +82,22 @@ def main() -> int:
         for line in missing:
             print(f"  {line}", file=sys.stderr)
         return 1
-    print("ok m1 save/load preserves carried state, conditions and turns")
+    forest_required = [
+        "Two fallen branches are bound into a Wood Bundle.",
+        "Two berry bushes are gathered into a Berry Basket.",
+        "The shrine warms your Wanderlight. A Hearth Charm settles into your pack",
+        "Road We Took — Deep Forest [2, 3] facing north",
+        "wanderlight 60/60, Cold Snap",
+        "Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=14 | Planted=0",
+        "Hearth Shrines",
+    ]
+    missing = [line for line in forest_required if line not in entered + forest_resumed]
+    if missing:
+        print("forest save/load check missing expected state:", file=sys.stderr)
+        for line in missing:
+            print(f"  {line}", file=sys.stderr)
+        return 1
+    print("ok save/load preserves carrying, turns, generated areas and script commands")
     return 0
 
 

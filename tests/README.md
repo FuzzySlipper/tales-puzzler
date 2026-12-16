@@ -22,8 +22,8 @@ python3 tests/run_tests.py --update   # only after reviewing intentional changes
 
 Scripts ending in `-refusal` intentionally contain a refused command and are run without `--fail-on-refusal`; all other transcripts run with it. Golden output lives in `tests/golden/`.
 
-`tests/save_load_check.py` runs a mid-room save/load round trip and checks that position, carried state, the Laden condition, turn count and subsequent flinging all survive.
+`tests/save_load_check.py` runs two save/load round trips: a mid-clearing carry/turn check, and entering the generated Deep Forest, saving, reloading and still running `shrine`/hooks there. It checks position, carried state, conditions, turns, generated-area state and script commands.
 
 `tests/generator_check.py` checks `forest_world` over seeds 1..8 twice for identical output, six rooms, required counts, recipe pairs and budgets, then runs each seed's generator output and verifies with real blocking-object reachability that the key flowers and lost folk are reachable before the lock and the exit is behind it.
 
-M2's content is in and the suite above passes. The one remaining blocker is upstream Den **#11802**: runtime-generated areas lose module script commands/hooks, so `enter_forest` currently teleports to the generated seed-1 bake `modules/road-cover/areas/deep_forest.json`. `forest_world` and this check stay live until the fix lands.
+M2's content is in and the suite above passes. `enter_forest` is generator-backed again; Rusty Tales **#11802** (scripts and hooks preserved when a runtime area is added) is pinned at `5ca46115`.
