@@ -15,7 +15,7 @@ Status is tracked in the Asset Studio project **tales-puzzler** as milestones an
 ## M3.2 — Hearthwood year: town, house and relationships
 
 - **M3.2.1 — Expand Hearthwood Village into the town hub** with the Wayfinder's cottage, house upgrades and the season's hub loop. *(Done: enterable cottage interior, P2 interior tiles/furniture, Hearth Mark year-end income, three Hearth Mark upgrades with visible hearth/guest bed/shelf, and `m3-home-hub` proof.)*
-- **M3.2.2 — Add six relationship NPCs** with talk, gift and yearly-event paths, and a relationship readout.
+- **M3.2.2 — Add six relationship NPCs** with talk, gift and yearly-event paths, and a relationship readout. *(Done: Marlow, Tansy, Bram, Elowen, Rowan and Juniper on the green with P3 stills, hello/warm/yearly talk branches, once-a-year `gift <neighbour>`, persistent bonds and a `friends` readout; `m3-relationships` proves all six.)*
 - **M3.2.3 — Add yearly events** tied to relationships, resources and the year handoff.
 - **M3.2.4 — Add gift/resource hooks** that connect the town to the forest's pieces and recipes.
 

@@ -8,6 +8,7 @@ python3 modules/road-art/source/generated/derive_p0_frames.py
 python3 modules/road-art/source/generated/generate_p0_ui.py
 python3 modules/road-art/source/generated/generate_p1.py
 python3 modules/road-art/source/generated/generate_p2.py
+python3 modules/road-art/source/generated/generate_p3.py
 ```
 
 - `generate_p0.py` draws the original sheets and the review board.
@@ -15,5 +16,6 @@ python3 modules/road-art/source/generated/generate_p2.py
 - `generate_p0_ui.py` draws the Hearthwood panel, frame, button and Wanderlight icon.
 - `generate_p1.py` draws the P1/M2 recipe outputs (wood bundle, berry basket), village hub props (well, bench, cottage), Hearth Charm icon and `road_p1_style_board.png`.
 - `generate_p2.py` draws the P2 interior tiles (oak floor, plaster walls, rug, door) and furniture props (bed, hearth, table, shelf), plus the Wayfinder's Cottage mockup on `road_p2_style_board.png`.
+- `generate_p3.py` draws the six P3 relationship-neighbour stills from the original P0 searcher silhouette with role palettes, plus the cast board `road_p3_style_board.png`.
 
 All three use fixed integer hashes/seeds and the locked Hearthwood palette. No reference game media is read.

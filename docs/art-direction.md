@@ -47,6 +47,8 @@ Sun-dappled woodland commons: mossy greens, honey light, berry reds, plum shadow
 
 **M3/P2 interior batch delivered and reviewed (2026-12-16):** `generate_p2.py` adds the Wayfinder's Cottage interior: six 32×32 tiles (oak floor, plaster/timber walls, woven rug, cottage door) and four furniture props (bed, hearth, table, shelf), plus a 10×8 home mockup on `road_p2_style_board.png`. The cottage uses the same palette and review rules; seasonal/town exterior breadth remains later.
 
+**M3/P3 neighbour batch delivered and reviewed (2026-12-16):** `generate_p3.py` adds six relationship-NPC directional still sheets (Hearthkeeper Marlow, Tansy, Bram, Elowen, Rowan and Juniper), using the original P0 searcher silhouette with role-specific shirt/hat palettes, and `road_p3_style_board.png` as the cast contact sheet. Names, roles and dialogue are original; fuller cast silhouettes/portraits remain P2/P4 work.
+
 **P2 — breadth and polish**
 
 - Remaining terrain/weather overlays and seasonal variants; additional creature and piece sets; animated water/weather; portraits and illustrated Almanac entries; additional music loops; controller/UI iconography and accessibility states.

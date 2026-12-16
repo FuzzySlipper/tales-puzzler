@@ -89,5 +89,89 @@
     "value_type": "number",
     "initial": "0",
     "description": "The Wayfinder's Cottage improvement level (0–3)."
+  },
+  {
+    "type": "variable",
+    "id": "bond_marlow",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Hearthkeeper Marlow's bond with the Wayfinder."
+  },
+  {
+    "type": "variable",
+    "id": "bond_tansy",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Tansy's bond with the Wayfinder."
+  },
+  {
+    "type": "variable",
+    "id": "bond_bram",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Bram's bond with the Wayfinder."
+  },
+  {
+    "type": "variable",
+    "id": "bond_elowen",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Elowen's bond with the Wayfinder."
+  },
+  {
+    "type": "variable",
+    "id": "bond_rowan",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Rowan's bond with the Wayfinder."
+  },
+  {
+    "type": "variable",
+    "id": "bond_juniper",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Juniper's bond with the Wayfinder."
+  },
+  {
+    "type": "variable",
+    "id": "gift_marlow",
+    "value_type": "number",
+    "initial": "0",
+    "description": "The last year Marlow accepted a gift."
+  },
+  {
+    "type": "variable",
+    "id": "gift_tansy",
+    "value_type": "number",
+    "initial": "0",
+    "description": "The last year Tansy accepted a gift."
+  },
+  {
+    "type": "variable",
+    "id": "gift_bram",
+    "value_type": "number",
+    "initial": "0",
+    "description": "The last year Bram accepted a gift."
+  },
+  {
+    "type": "variable",
+    "id": "gift_elowen",
+    "value_type": "number",
+    "initial": "0",
+    "description": "The last year Elowen accepted a gift."
+  },
+  {
+    "type": "variable",
+    "id": "gift_rowan",
+    "value_type": "number",
+    "initial": "0",
+    "description": "The last year Rowan accepted a gift."
+  },
+  {
+    "type": "variable",
+    "id": "gift_juniper",
+    "value_type": "number",
+    "initial": "0",
+    "description": "The last year Juniper accepted a gift."
   }
 ]

@@ -25,6 +25,21 @@ function isLiftable(object: BoardPiece, partyX: number, partyY: number): boolean
         && Math.abs(object.x - partyX) + Math.abs(object.y - partyY) === 1;
 }
 
+interface Neighbour {
+    key: string;
+    name: string;
+    aliases: string[];
+}
+
+const NEIGHBOURS: Neighbour[] = [
+    { key: "marlow", name: "Hearthkeeper Marlow", aliases: ["marlow", "hearthkeeper"] },
+    { key: "tansy", name: "Tansy", aliases: ["tansy"] },
+    { key: "bram", name: "Bram", aliases: ["bram"] },
+    { key: "elowen", name: "Elowen", aliases: ["elowen"] },
+    { key: "rowan", name: "Rowan", aliases: ["rowan"] },
+    { key: "juniper", name: "Juniper", aliases: ["juniper"] }
+];
+
 command("lift", (_words, _state) => {
     const b = slice("board");
     if (!b) {
@@ -254,6 +269,60 @@ command("home-upgrade", (_words, _state) => {
         "A Hearthwood Shelf appears, filled with field notes and stories."
     ];
     say(upgrades[level] ?? "The cottage is improved.");
+    return;
+});
+
+command("gift", (words, _state) => {
+    const b = slice("board");
+    if (!b) {
+        return "there is no board here.";
+    }
+    const who = words.join(" ").trim().toLowerCase();
+    if (!who || who === "gift") {
+        return "gift <neighbour> — try gift tansy.";
+    }
+    const npc = NEIGHBOURS.find((candidate) =>
+        candidate.aliases.some((alias) => who.indexOf(alias) >= 0));
+    if (!npc) {
+        return "No neighbour in Hearthwood goes by that name.";
+    }
+    const actor = b.actors.find((candidate) => candidate.name === npc.name);
+    if (!actor) {
+        return npc.name + " is not here.";
+    }
+    if (Math.abs(actor.x - b.party.x) + Math.abs(actor.y - b.party.y) !== 1) {
+        return npc.name + " is not close enough for a gift.";
+    }
+    const year = Number(expr("campaign.var.year"));
+    const last = Number(expr("campaign.var.gift_" + npc.key));
+    if (last === year) {
+        return npc.name + " has already accepted a gift this year.";
+    }
+    const bond = Number(expr("campaign.var.bond_" + npc.key));
+    if (bond >= 5) {
+        return npc.name + " already holds you close.";
+    }
+    const next = Math.min(bond + 1, 5);
+    const giftVar = ("road-cover:gift_" + npc.key) as Ids["variable"];
+    const bondVar = ("road-cover:bond_" + npc.key) as Ids["variable"];
+    op({ op: "set_variable", variable: giftVar, value: year });
+    op({ op: "set_variable", variable: bondVar, value: next });
+    say("You share a gift of time with " + npc.name + ". Bond " + String(next) + ".");
+    return;
+});
+
+command("friends", (_words, _state) => {
+    const rows = [
+        ["Marlow", "marlow"],
+        ["Tansy", "tansy"],
+        ["Bram", "bram"],
+        ["Elowen", "elowen"],
+        ["Rowan", "rowan"],
+        ["Juniper", "juniper"]
+    ];
+    const bonds = rows.map(([label, key]) =>
+        label + " " + String(expr("campaign.var.bond_" + key)));
+    say("Hearthwood bonds — " + bonds.join(" · "));
     return;
 });
 

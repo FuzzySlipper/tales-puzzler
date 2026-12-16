@@ -109,6 +109,108 @@
   },
   {
     "type": "asset",
+    "id": "marlow_stills",
+    "media": "sheet",
+    "file": "sprites/marlow_stills.png",
+    "sampling": "nearest",
+    "frame_size": [32, 48],
+    "frame_count": 8,
+    "faces": "right",
+    "anchor": [16, 47],
+    "height": 1.10,
+    "figure": { "kind": "directional_stills", "views": 4 },
+    "animations": {
+      "idle": { "frames": [0], "fps": 1, "loop": true },
+      "walk": { "frames": [0, 1], "fps": 4, "loop": true }
+    }
+  },
+  {
+    "type": "asset",
+    "id": "tansy_stills",
+    "media": "sheet",
+    "file": "sprites/tansy_stills.png",
+    "sampling": "nearest",
+    "frame_size": [32, 48],
+    "frame_count": 8,
+    "faces": "right",
+    "anchor": [16, 47],
+    "height": 0.98,
+    "figure": { "kind": "directional_stills", "views": 4 },
+    "animations": {
+      "idle": { "frames": [0], "fps": 1, "loop": true },
+      "walk": { "frames": [0, 1], "fps": 4, "loop": true }
+    }
+  },
+  {
+    "type": "asset",
+    "id": "bram_stills",
+    "media": "sheet",
+    "file": "sprites/bram_stills.png",
+    "sampling": "nearest",
+    "frame_size": [32, 48],
+    "frame_count": 8,
+    "faces": "right",
+    "anchor": [16, 47],
+    "height": 1.12,
+    "figure": { "kind": "directional_stills", "views": 4 },
+    "animations": {
+      "idle": { "frames": [0], "fps": 1, "loop": true },
+      "walk": { "frames": [0, 1], "fps": 4, "loop": true }
+    }
+  },
+  {
+    "type": "asset",
+    "id": "elowen_stills",
+    "media": "sheet",
+    "file": "sprites/elowen_stills.png",
+    "sampling": "nearest",
+    "frame_size": [32, 48],
+    "frame_count": 8,
+    "faces": "right",
+    "anchor": [16, 47],
+    "height": 1.05,
+    "figure": { "kind": "directional_stills", "views": 4 },
+    "animations": {
+      "idle": { "frames": [0], "fps": 1, "loop": true },
+      "walk": { "frames": [0, 1], "fps": 4, "loop": true }
+    }
+  },
+  {
+    "type": "asset",
+    "id": "rowan_stills",
+    "media": "sheet",
+    "file": "sprites/rowan_stills.png",
+    "sampling": "nearest",
+    "frame_size": [32, 48],
+    "frame_count": 8,
+    "faces": "right",
+    "anchor": [16, 47],
+    "height": 1.12,
+    "figure": { "kind": "directional_stills", "views": 4 },
+    "animations": {
+      "idle": { "frames": [0], "fps": 1, "loop": true },
+      "walk": { "frames": [0, 1], "fps": 4, "loop": true }
+    }
+  },
+  {
+    "type": "asset",
+    "id": "juniper_stills",
+    "media": "sheet",
+    "file": "sprites/juniper_stills.png",
+    "sampling": "nearest",
+    "frame_size": [32, 48],
+    "frame_count": 8,
+    "faces": "right",
+    "anchor": [16, 47],
+    "height": 1.02,
+    "figure": { "kind": "directional_stills", "views": 4 },
+    "animations": {
+      "idle": { "frames": [0], "fps": 1, "loop": true },
+      "walk": { "frames": [0, 1], "fps": 4, "loop": true }
+    }
+  },
+  {
+    "type": "asset",
     "id": "critter_stills",
     "media": "sheet",
     "file": "sprites/critter_stills.png",

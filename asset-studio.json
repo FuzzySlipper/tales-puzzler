@@ -82,9 +82,9 @@
     "categories": [
       { "id": "tiles", "label": "Hearthwood Tiles (P0/P2)", "runtime": "modules/road-art/tiles" },
       { "id": "props", "label": "Hearthwood Props (P0/P1/P2)", "runtime": "modules/road-art/objects" },
-      { "id": "figures", "label": "Hearthwood Figures (P0)", "runtime": "modules/road-art/sprites" },
+      { "id": "figures", "label": "Hearthwood Figures (P0/P3)", "runtime": "modules/road-art/sprites" },
       { "id": "ui", "label": "Hearthwood Interface (P0/P1)", "runtime": "modules/road-art/ui" },
-      { "id": "proofs", "label": "Generated Proof Boards (P0/P1/P2)", "runtime": "modules/road-art/source/generated", "extensions": [".png"] },
+      { "id": "proofs", "label": "Generated Proof Boards (P0/P1/P2/P3)", "runtime": "modules/road-art/source/generated", "extensions": [".png"] },
       { "id": "rules", "label": "Ruleset (road-rules)", "runtime": "modules/road-rules", "extensions": [".json", ".ts"] },
       { "id": "campaign", "label": "Campaign (road-cover)", "runtime": "modules/road-cover", "extensions": [".json", ".ts"] }
     ]

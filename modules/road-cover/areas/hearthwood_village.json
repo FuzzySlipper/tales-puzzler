@@ -146,9 +146,49 @@
       "id": "hearthkeeper",
       "name": "Hearthkeeper Marlow",
       "at": [4, 5],
-      "sprite": "road-art:searcher_stills",
+      "sprite": "road-art:marlow_stills",
       "movement": "still",
-      "event": "village_greeting"
+      "event": "marlow_talk"
+    },
+    {
+      "id": "tansy",
+      "name": "Tansy",
+      "at": [4, 3],
+      "sprite": "road-art:tansy_stills",
+      "movement": "still",
+      "event": "tansy_talk"
+    },
+    {
+      "id": "bram",
+      "name": "Bram",
+      "at": [2, 5],
+      "sprite": "road-art:bram_stills",
+      "movement": "still",
+      "event": "bram_talk"
+    },
+    {
+      "id": "elowen",
+      "name": "Elowen",
+      "at": [8, 2],
+      "sprite": "road-art:elowen_stills",
+      "movement": "still",
+      "event": "elowen_talk"
+    },
+    {
+      "id": "rowan",
+      "name": "Rowan",
+      "at": [8, 5],
+      "sprite": "road-art:rowan_stills",
+      "movement": "still",
+      "event": "rowan_talk"
+    },
+    {
+      "id": "juniper",
+      "name": "Juniper",
+      "at": [1, 4],
+      "sprite": "road-art:juniper_stills",
+      "movement": "still",
+      "event": "juniper_talk"
     }
   ]
 }

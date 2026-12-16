@@ -1,0 +1,170 @@
+[
+  {
+    "type": "event",
+    "id": "marlow_talk",
+    "kind": "branch",
+    "branches": [
+      { "when": "campaign.var.year >= 2 and campaign.var.bond_marlow >= 1", "next": "marlow_yearly" },
+      { "when": "campaign.var.bond_marlow >= 1", "next": "marlow_warm" }
+    ],
+    "otherwise": "marlow_hello"
+  },
+  {
+    "type": "event",
+    "id": "marlow_hello",
+    "kind": "text",
+    "text": "Hearthkeeper Marlow looks up from the well. “The forest is letting its flowers wander again. Bring our people home, Wayfinder, and the green will keep a lantern lit for you.”"
+  },
+  {
+    "type": "event",
+    "id": "marlow_warm",
+    "kind": "text",
+    "text": "Marlow nods as you pass. “The kettle is on at the hearth. You have only to knock.”"
+  },
+  {
+    "type": "event",
+    "id": "marlow_yearly",
+    "kind": "text",
+    "text": "Marlow has set a lantern on every windowsill. “A year turns easier when someone remembers the way back.”"
+  },
+  {
+    "type": "event",
+    "id": "tansy_talk",
+    "kind": "branch",
+    "branches": [
+      { "when": "campaign.var.year >= 2 and campaign.var.bond_tansy >= 1", "next": "tansy_yearly" },
+      { "when": "campaign.var.bond_tansy >= 1", "next": "tansy_warm" }
+    ],
+    "otherwise": "tansy_hello"
+  },
+  {
+    "type": "event",
+    "id": "tansy_hello",
+    "kind": "text",
+    "text": "Tansy dusts flour from her sleeves. “You look like someone who has been walking since dawn. The rolls are still warm.”"
+  },
+  {
+    "type": "event",
+    "id": "tansy_warm",
+    "kind": "text",
+    "text": "Tansy tucks a small honey roll into your pack. “For the road. No, no arguing.”"
+  },
+  {
+    "type": "event",
+    "id": "tansy_yearly",
+    "kind": "text",
+    "text": "Tansy has baked a ring of seed-bread for the green. “One for every neighbour still on the path,” she says."
+  },
+  {
+    "type": "event",
+    "id": "bram_talk",
+    "kind": "branch",
+    "branches": [
+      { "when": "campaign.var.year >= 2 and campaign.var.bond_bram >= 1", "next": "bram_yearly" },
+      { "when": "campaign.var.bond_bram >= 1", "next": "bram_warm" }
+    ],
+    "otherwise": "bram_hello"
+  },
+  {
+    "type": "event",
+    "id": "bram_hello",
+    "kind": "text",
+    "text": "Bram taps a barrel stave into place. “The forest gives wood; the green gives it a use. Bring us back a story.”"
+  },
+  {
+    "type": "event",
+    "id": "bram_warm",
+    "kind": "text",
+    "text": "Bram shows you a hoop he has bent by hand. “Holds a barrel. Might hold a secret too, if it’s a small one.”"
+  },
+  {
+    "type": "event",
+    "id": "bram_yearly",
+    "kind": "text",
+    "text": "Bram has mended the green’s benches and gate. “A year of honest woodwork,” he says, wiping his hands."
+  },
+  {
+    "type": "event",
+    "id": "elowen_talk",
+    "kind": "branch",
+    "branches": [
+      { "when": "campaign.var.year >= 2 and campaign.var.bond_elowen >= 1", "next": "elowen_yearly" },
+      { "when": "campaign.var.bond_elowen >= 1", "next": "elowen_warm" }
+    ],
+    "otherwise": "elowen_hello"
+  },
+  {
+    "type": "event",
+    "id": "elowen_hello",
+    "kind": "text",
+    "text": "Elowen works at a loom on the green. “Every thread needs a neighbour to hold its other end. That is the whole craft.”"
+  },
+  {
+    "type": "event",
+    "id": "elowen_warm",
+    "kind": "text",
+    "text": "Elowen ties a bright thread around your wrist. “A reminder that you have a way home.”"
+  },
+  {
+    "type": "event",
+    "id": "elowen_yearly",
+    "kind": "text",
+    "text": "Elowen has woven a long teal banner for the year’s end. “For the ones who came back,” she says."
+  },
+  {
+    "type": "event",
+    "id": "rowan_talk",
+    "kind": "branch",
+    "branches": [
+      { "when": "campaign.var.year >= 2 and campaign.var.bond_rowan >= 1", "next": "rowan_yearly" },
+      { "when": "campaign.var.bond_rowan >= 1", "next": "rowan_warm" }
+    ],
+    "otherwise": "rowan_hello"
+  },
+  {
+    "type": "event",
+    "id": "rowan_hello",
+    "kind": "text",
+    "text": "Rowan leans on a seed-staff. “Half of growing is knowing when to let a thing rest. The other half is rain.”"
+  },
+  {
+    "type": "event",
+    "id": "rowan_warm",
+    "kind": "text",
+    "text": "Rowan shares a handful of acorn caps. “For luck. Or for planting. Both work.”"
+  },
+  {
+    "type": "event",
+    "id": "rowan_yearly",
+    "kind": "text",
+    "text": "Rowan counts the year’s saplings on his fingers. “A good row,” he says. “A good year.”"
+  },
+  {
+    "type": "event",
+    "id": "juniper_talk",
+    "kind": "branch",
+    "branches": [
+      { "when": "campaign.var.year >= 2 and campaign.var.bond_juniper >= 1", "next": "juniper_yearly" },
+      { "when": "campaign.var.bond_juniper >= 1", "next": "juniper_warm" }
+    ],
+    "otherwise": "juniper_hello"
+  },
+  {
+    "type": "event",
+    "id": "juniper_hello",
+    "kind": "text",
+    "text": "Juniper sorts leaves into little paper bundles. “The forest is a hundred small remedies if you know where to look.”"
+  },
+  {
+    "type": "event",
+    "id": "juniper_warm",
+    "kind": "text",
+    "text": "Juniper presses a sprig of mint into your hand. “For the road’s dust.”"
+  },
+  {
+    "type": "event",
+    "id": "juniper_yearly",
+    "kind": "text",
+    "text": "Juniper hangs a wreath of herbs over the well. “Let the new year smell of growing things,” she says."
+  }
+]

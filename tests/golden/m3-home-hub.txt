@@ -475,4 +475,4 @@ seed 1
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
   village is now 1.
 > look
-  Hearthwood Village [8, 4], facing west. west: open; north: open; east: door; south: open.
+  Hearthwood Village [8, 4], facing west. west: open; north: open; east: door; south: open; Nearby: Rowan (south) (use talk).
