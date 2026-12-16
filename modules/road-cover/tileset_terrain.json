@@ -1,0 +1,195 @@
+{
+  "type": "tileset",
+  "id": "deep_forest_terrain",
+  "name": "Deep Forest Terrain",
+  "sheet": "road-art:road_tiles_p4",
+  "tiles": {
+    ".": {
+      "name": "Meadow",
+      "variants": [
+        0,
+        1,
+        12,
+        13
+      ],
+      "passable": true,
+      "color": "#A9C97E",
+      "tile_when": [
+        {
+          "when": "campaign.var.terrain_family == 'Amberfall'",
+          "tile": 16
+        },
+        {
+          "when": "campaign.var.terrain_family == 'Duskwood'",
+          "tile": 32
+        },
+        {
+          "when": "campaign.var.terrain_family == 'Frostmere'",
+          "tile": 48
+        },
+        {
+          "when": "campaign.var.terrain_family == 'Icehollow'",
+          "tile": 64
+        },
+        {
+          "when": "campaign.var.terrain_family == 'Weaver'",
+          "tile": 80
+        }
+      ]
+    },
+    "f": {
+      "name": "Forest Floor",
+      "variants": [
+        2,
+        3
+      ],
+      "passable": true,
+      "color": "#6E9B66",
+      "tile_when": [
+        {
+          "when": "campaign.var.terrain_family == 'Amberfall'",
+          "tile": 18
+        },
+        {
+          "when": "campaign.var.terrain_family == 'Duskwood'",
+          "tile": 34
+        },
+        {
+          "when": "campaign.var.terrain_family == 'Frostmere'",
+          "tile": 50
+        },
+        {
+          "when": "campaign.var.terrain_family == 'Icehollow'",
+          "tile": 66
+        },
+        {
+          "when": "campaign.var.terrain_family == 'Weaver'",
+          "tile": 82
+        }
+      ]
+    },
+    "p": {
+      "name": "Dirt Path",
+      "variants": [
+        4,
+        5
+      ],
+      "passable": true,
+      "color": "#D9A45B",
+      "tile_when": [
+        {
+          "when": "campaign.var.terrain_family == 'Amberfall'",
+          "tile": 20
+        },
+        {
+          "when": "campaign.var.terrain_family == 'Duskwood'",
+          "tile": 36
+        },
+        {
+          "when": "campaign.var.terrain_family == 'Frostmere'",
+          "tile": 52
+        },
+        {
+          "when": "campaign.var.terrain_family == 'Icehollow'",
+          "tile": 68
+        },
+        {
+          "when": "campaign.var.terrain_family == 'Weaver'",
+          "tile": 84
+        }
+      ]
+    },
+    "w": {
+      "name": "Stream",
+      "variants": [
+        6,
+        7
+      ],
+      "passable": false,
+      "color": "#7EC8C4",
+      "tile_when": [
+        {
+          "when": "campaign.var.terrain_family == 'Amberfall'",
+          "tile": 22
+        },
+        {
+          "when": "campaign.var.terrain_family == 'Duskwood'",
+          "tile": 38
+        },
+        {
+          "when": "campaign.var.terrain_family == 'Frostmere'",
+          "tile": 54
+        },
+        {
+          "when": "campaign.var.terrain_family == 'Icehollow'",
+          "tile": 70
+        },
+        {
+          "when": "campaign.var.terrain_family == 'Weaver'",
+          "tile": 86
+        }
+      ]
+    },
+    "#": {
+      "name": "Hedge",
+      "variants": [
+        8,
+        9
+      ],
+      "passable": false,
+      "blocks_sight": true,
+      "color": "#355C46",
+      "tile_when": [
+        {
+          "when": "campaign.var.terrain_family == 'Amberfall'",
+          "tile": 24
+        },
+        {
+          "when": "campaign.var.terrain_family == 'Duskwood'",
+          "tile": 40
+        },
+        {
+          "when": "campaign.var.terrain_family == 'Frostmere'",
+          "tile": 56
+        },
+        {
+          "when": "campaign.var.terrain_family == 'Icehollow'",
+          "tile": 72
+        },
+        {
+          "when": "campaign.var.terrain_family == 'Weaver'",
+          "tile": 88
+        }
+      ]
+    },
+    "g": {
+      "name": "Old Gate",
+      "tile": 11,
+      "passable": true,
+      "door": true,
+      "color": "#F2B84B",
+      "tile_when": [
+        {
+          "when": "campaign.var.terrain_family == 'Amberfall'",
+          "tile": 27
+        },
+        {
+          "when": "campaign.var.terrain_family == 'Duskwood'",
+          "tile": 43
+        },
+        {
+          "when": "campaign.var.terrain_family == 'Frostmere'",
+          "tile": 59
+        },
+        {
+          "when": "campaign.var.terrain_family == 'Icehollow'",
+          "tile": 75
+        },
+        {
+          "when": "campaign.var.terrain_family == 'Weaver'",
+          "tile": 91
+        }
+      ]
+    }
+  }
+}

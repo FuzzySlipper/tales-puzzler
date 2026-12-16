@@ -35,7 +35,7 @@ The generator is checked across eight seeds for rooms, budgets, pre-lock keys, r
 
 **Runtime generation is restored.** The clearing's east gate generates the **Deep Forest** through `forest_world`; script commands and hooks survive the generated area via the `#11802` fix pinned at `5ca46115`. The eight-seed generator check still runs the generator directly.
 
-**M3 is underway — M3.1–M3.4 are complete.** `year-end` closes a year, accumulates career totals, resets per-year counters, restores Wanderlight, opens the next year in Hearthwood Village and keys each year's forest instance (`year_1`, `year_2`, …). `m3-full-career` reaches the year-15 finale and the save/load check resumes mid-career into year 3. The M3 scope and task breakdown are in [docs/m3-career-plan.md](docs/m3-career-plan.md) and are tracked in Asset Studio as milestones **M3.1–M3.6** and their tasks.
+**M3 is underway — M3.1–M3.5 are complete.** `year-end` closes a year, accumulates career totals, resets per-year counters, restores Wanderlight, opens the next year in Hearthwood Village and keys each year's forest instance (`year_1`, `year_2`, …). `m3-full-career` reaches the year-15 finale and the save/load check resumes mid-career into year 3. The M3 scope and task breakdown are in [docs/m3-career-plan.md](docs/m3-career-plan.md) and are tracked in Asset Studio as milestones **M3.1–M3.6** and their tasks.
 
 **M3.2.1 — the town/house hub** is in: the Wayfinder's Cottage can be entered from the village green, its interior is built from the P2 Hearthwood interior tileset, and three Hearth Mark upgrades add a hearth, a guest bed and a Hearthwood Shelf. Year-end pays Hearth Marks for the year's work, and the cottage interior has readable look/verb text actions.
 
@@ -56,6 +56,12 @@ The generator is checked across eight seeds for rooms, budgets, pre-lock keys, r
 - **Shrine checkpoints:** generated forests now expose a `shrine` entry at the warmed feature. A fall restores Wanderlight, clears carrying and reapplies the weather, returns to that year's shrine (or Hearthwood Village if none/old), costs one Hearth Mark and increments Falls. The engine's each-step respawn overwrite is tracked as Den **#11808**, with a documented `turn.after` workaround.
 - **Retirement and graveyard:** the Hearthwood Graveyard is a new visitable area off the village green with old stones, a blank newest stone, flowers and a sign. `graveyard` reads the projected/current stone, `retire` lays down the lantern early in the village or cottage, and both early retirement and the year-15 finale carve the same record in the epilogue. Proofs: `m3-checkpoints`, `m3-graveyard` and `m3-retire`.
 
+**M3.5 — behaviour and terrain parity** is in:
+
+- **29-class matrix:** [m35-parity.md](docs/m35-parity.md) documents 29 original Hearthwood behaviour classes with an exemplar, fixture and proof each, plus a calibration index mapping the reference's 29 object-behavior flags. The classes cover lift/carry/fling, weather and loading, group recipes and locks, rescue, actor turns, shrines, charms, gifts and bonds, economy, bans, discovery, legacy, terrain and presentation.
+- **Six terrain families:** Hearthwood, Amberfall, Duskwood, Frostmere, Icehollow and Weaver are selected by year. The generated Deep Forest uses `deep_forest_terrain` with `tile_when` on `campaign.var.terrain_family`; `terrain` and the HUD show the active family. `m3-full-career` now prints the family before every year-end and exercises all six.
+- **P4 art and audio:** `generate_p4.py` builds a 96-frame atlas from the original P0 tiles with six locked-palette remaps; `generate_audio.py` builds six deterministic four-second ambient loops. The loops are grouped as `road-art:terrain_ambience` and used as the generated forest ambience. Review boards: [road_p4_style_board.png](modules/road-art/source/generated/road_p4_style_board.png) and [road_p4_audio_board.png](modules/road-art/source/generated/road_p4_audio_board.png). `tests/terrain_check.py` verifies the atlas, conditions, bank and every WAV.
+
 ![Hearthwood Storybook P0 style board](modules/road-art/source/generated/road_p0_style_board.png)
 
 ![Hearthwood Storybook P1/M2 sprite batch](modules/road-art/source/generated/road_p1_style_board.png)
@@ -64,8 +70,13 @@ The generator is checked across eight seeds for rooms, budgets, pre-lock keys, r
 
 ![Hearthwood Storybook P3 neighbour cast](modules/road-art/source/generated/road_p3_style_board.png)
 
+![Hearthwood Storybook P4 terrain families](modules/road-art/source/generated/road_p4_style_board.png)
+
+![Hearthwood Storybook P4 terrain ambience](modules/road-art/source/generated/road_p4_audio_board.png)
+
 - [Adaptation plan](docs/road-we-took-plan.md) — the tune, the three-module split, Rusty Tales fit, candidate upstream tasks, milestones, and verification.
 - [M3 career plan](docs/m3-career-plan.md) — M3 scope, six milestones and task breakdown, also tracked in Asset Studio.
+- [M3.5 parity matrix](docs/m35-parity.md) — the 29 behaviour classes, exemplars and proofs, plus the terrain/audio map.
 - [Art & audio direction](docs/art-direction.md) — the original **Hearthwood Storybook** look and the Asset Studio pipeline.
 - [Provenance](PROVENANCE.md) — attribution, licensing, and the no-copied-material boundary.
 - [Agent guidance](AGENTS.md) — rules for working in this workspace.
@@ -75,7 +86,7 @@ The generator is checked across eight seeds for rooms, budgets, pre-lock keys, r
 | Module | Rusty Tales kind | Role |
 | --- | --- | --- |
 | `road-rules` | `ruleset` | Campaign-agnostic puzzle-survival mechanics: Wayfinder/Wanderlight, actions and turns, weather costs, grid-piece behaviors, grab/carry/throw traits, group recipes, locks, charms, resources. No story, maps, or art. Currently owns the Wayfinder/Wanderlight core, Cold Snap/Laden conditions, Hearth Mark/Timber/Berries/Herbs currencies, the Charm slot and 24 charm items. |
-| `road-art` | `assets` | Original Hearthwood Storybook tiles, figures, object sheets, HUD/skin, FX, and audio, plus ignored `source/` generators and style profile. Ships P0 sheets and stills, P1/M2 recipe/village/charm sprites, the P2 interior tileset/furniture, and the P3 six-neighbour cast with proof boards. |
+| `road-art` | `assets` | Original Hearthwood Storybook tiles, figures, object sheets, HUD/skin, FX, and audio, plus `source/` generators and style profile. Ships P0 sheets and stills, P1/M2 recipe/village/charm sprites, the P2 interior tileset/furniture, the P3 six-neighbour cast, the P4 six-terrain atlas and six ambient loops, with proof boards. |
 | `road-cover` | `campaign` | The Road Not Taken-shaped campaign: 15-year loop, generated forest, town/house hub, lost folk and searchers, shrine, Almanac, NPCs, year handoff, and HUD. Requires `road-rules` + `road-art`. Currently contains One Clearing, the generated Deep Forest, Hearthwood Village, the Wayfinder's Cottage, Hearthwood Graveyard, the forest generator/events and the bounded campaign script. |
 
 The plan recommends **systems parity first**: every mechanic and behavior class gets an exemplar and a test; content breadth (the reference's 218 object types, 91 recipes, 60 custom rooms, etc.) is a separate expansion track. That keeps the bones useful to the RPG spin before we recreate a whole game's worth of content.

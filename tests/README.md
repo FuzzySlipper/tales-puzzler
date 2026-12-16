@@ -23,6 +23,7 @@ The tests directory holds deterministic `tales play` scripts for the **Road We T
 - `m3-checkpoints.script` — warms the year-1 forest shrine, drains Wanderlight to zero, returns to the shrine with 60/60 and Cold Snap preserved, and moves again after the fall.
 - `m3-graveyard.script` — walks the village path into the graveyard, inspects the newest stone, reads the graveyard state, leaves, and shows the Almanac discovery entry.
 - `m3-retire.script` — closes year 1, retires early from the village, and inspects the carved graveyard record and post-end Almanac.
+- `m3-full-career.script` — the 15-year proof now calls `terrain` before each year-end, covering all six terrain families and the finale.
 
 Run:
 
@@ -36,5 +37,7 @@ Scripts ending in `-refusal` intentionally contain a refused command and are run
 `tests/save_load_check.py` runs three save/load round trips: a mid-clearing carry/turn check, entering the generated Deep Forest and reloading to use `shrine`/hooks, and a mid-career year-2 forest save resumed to year 3. It checks position, carried state, conditions, turns, generated-area state, script commands and year progression.
 
 `tests/generator_check.py` checks `forest_world` over seeds 1..8 twice for identical output, six rooms, required counts, recipe pairs and budgets, then runs each seed's generator output and verifies with real blocking-object reachability that the key flowers and lost folk are reachable before the lock and the exit is behind it.
+
+`tests/terrain_check.py` verifies the P4 terrain sheet, all six family `tile_when` conditions, the forest generator's tileset/ambient wiring, the six-clip ambient bank and every four-second WAV.
 
 M2's content is in and the suite above passes. `enter_forest` is generator-backed again; Rusty Tales **#11802** (scripts and hooks preserved when a runtime area is added) is pinned at `5ca46115`. `year-end` advances the year and per-year forest instance, restores Wanderlight, pays Hearth Marks and requires a made piece rather than a reunion; the M3 task/milestone tracker lives in Asset Studio. The 8-seed generator check now also verifies each generated Deep Forest has a reachable shrine checkpoint entry. Den **#11808** tracks an each-step respawn overwrite; the campaign's `turn.after` workaround is documented in [feedback.md](../docs/feedback.md).

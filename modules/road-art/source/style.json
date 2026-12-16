@@ -32,16 +32,39 @@
       "parchment": "#F3E2C0"
     },
     "ramps": {
-      "foliage": ["#355C46", "#6E9B66", "#A9C97E", "#F6E5B4"],
-      "wood": ["#3B2A2A", "#C96F4A", "#D9A45B", "#F6E5B4"],
-      "lock_glow": ["#7EC8C4", "#A9C97E", "#F2B84B", "#F6E5B4"],
-      "water": ["#355C46", "#8B98A6", "#7EC8C4", "#F6E5B4"]
+      "foliage": [
+        "#355C46",
+        "#6E9B66",
+        "#A9C97E",
+        "#F6E5B4"
+      ],
+      "wood": [
+        "#3B2A2A",
+        "#C96F4A",
+        "#D9A45B",
+        "#F6E5B4"
+      ],
+      "lock_glow": [
+        "#7EC8C4",
+        "#A9C97E",
+        "#F2B84B",
+        "#F6E5B4"
+      ],
+      "water": [
+        "#355C46",
+        "#8B98A6",
+        "#7EC8C4",
+        "#F6E5B4"
+      ]
     }
   },
   "lighting": {
     "mood": "sun-dappled woodland commons",
     "temperature": "warm",
-    "ambient_range": [0.4, 0.95],
+    "ambient_range": [
+      0.4,
+      0.95
+    ],
     "bloom": {
       "enabled": false
     }
@@ -57,6 +80,7 @@
     "One-pixel dark-ink outline on figures, props and raised terrain; flat ground tiles stay seamless and keep their ink accents inside the motif.",
     "Figures use a bottom-centre anchor [16, 47], four directions (south, east, north, west) and two states (idle, step); west frames mirror east.",
     "Silhouette and role must read at 32 px before detail: meadow/forest/path/stream/hedge/gate/bridge/step each read differently, and props stay mechanically distinct.",
-    "No Road Not Taken pixels, names, logos, lettering or interface layouts; every design here is original Hearthwood material."
+    "No Road Not Taken pixels, names, logos, lettering or interface layouts; every design here is original Hearthwood material.",
+    "P4 terrain families live in source/terrain_families.json (palette remaps inside the locked 13 colours); six four-second WAV ambience loops live in audio/ and are grouped by road-art:terrain_ambience."
   ]
 }

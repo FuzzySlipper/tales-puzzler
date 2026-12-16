@@ -40,11 +40,11 @@ Status is tracked in the Asset Studio project **tales-puzzler** as milestones an
 
 ## M3.5 — Behaviour and terrain parity
 
-- **M3.5.1 — Build the 29-behaviour parity matrix** with one original exemplar and proof per behaviour class.
-- **M3.5.2 — Add the remaining behaviour exemplars** to the Deep Forest, village and test fixtures.
-- **M3.5.3 — Add all terrain families and their P2 art/audio coverage**, keeping the locked style and provenance rules.
+- **M3.5.1 — Build the 29-behaviour parity matrix** with one original exemplar and proof per behaviour class. *(Done: [m35-parity.md](m35-parity.md) lists 29 original classes with exemplars, fixtures and proofs, plus a calibration index for the reference's 29 flags.)*
+- **M3.5.2 — Add the remaining behaviour exemplars** to the Deep Forest, village and test fixtures. *(Done: the matrix covers board physics, generated forest pieces and actors, village relationships and hub systems, graveyard/legacy, and the new terrain-family rotation; all proofs are in the suite.)*
+- **M3.5.3 — Add all terrain families and their P2 art/audio coverage**, keeping the locked style and provenance rules. *(Done: P4 atlas with Hearthwood, Amberfall, Duskwood, Frostmere, Icehollow and Weaver; `deep_forest_terrain` `tile_when` selection; six ambient WAV loops in `terrain_ambience`; `terrain` command, HUD and `m3-full-career` proof; `terrain_check.py`.)*
 
-**Exit:** the matrix is green for all 29 classes and all terrain families; the generated world uses an original exemplar for each.
+**Exit met:** the matrix is green for all 29 classes and all terrain families; the generated Deep Forest uses the new terrain/audio exemplars and the campaign uses the rest.
 
 ## M3.6 — Certification and stretch
 

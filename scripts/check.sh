@@ -29,3 +29,6 @@ python3 tests/save_load_check.py
 
 echo "== generated forest =="
 python3 tests/generator_check.py
+
+echo "== terrain families and audio =="
+python3 tests/terrain_check.py

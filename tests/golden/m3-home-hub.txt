@@ -128,7 +128,7 @@ seed 1
   Road We Took — Deep Forest [2, 3] facing north (day 0, 13 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 60/65, Cold Snap)
   Wealth: Hearth Mark 0 | Timber 0 | Berries 0 | Herbs 0
-  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=15 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1 | Falls=0
+  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=15 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1 | Falls=0 | Terrain=Hearthwood
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
   Codex (8):
@@ -220,7 +220,7 @@ seed 1
   Road We Took — Deep Forest [4, 5] facing west (day 0, 21 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 50/65, Cold Snap)
   Wealth: Hearth Mark 0 | Timber 0 | Berries 0 | Herbs 0
-  Status: Year=1 | Weather=Cold Snap | Reunited=1 | Turns=24 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1 | Falls=0
+  Status: Year=1 | Weather=Cold Snap | Reunited=1 | Turns=24 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1 | Falls=0 | Terrain=Hearthwood
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
   Codex (8):
@@ -268,6 +268,8 @@ seed 1
   year is now 2.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_2"}.
   forest_instance is now year_2.
+  road-cover: {"op":"set_variable","variable":"road-cover:terrain_family","value":"Hearthwood"}.
+  terrain_family is now Hearthwood.
   road-cover: reunited is now 0.
   road-cover: planted is now 0.
   road-cover: wood_bundles is now 0.
@@ -276,7 +278,7 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
-  The year turns. Year 2 opens in Hearthwood Village.
+  The year turns. Year 2 opens in Hearthwood Village. The Deep Forest turns to Hearthwood.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":25}.
   turns is now 25.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -371,10 +373,10 @@ seed 1
   Road We Took — Wayfinder's Cottage [4, 6] facing north (day 0, 29 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 57/65, Cold Snap)
   Wealth: Hearth Mark 4 | Timber 1 | Berries 1 | Herbs 1
-  Status: Year=2 | Weather=Cold Snap | Reunited=0 | Turns=37 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1 | Falls=0
+  Status: Year=2 | Weather=Cold Snap | Reunited=0 | Turns=37 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1 | Falls=0 | Terrain=Hearthwood
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
-  Codex (13):
+  Codex (14):
   - [Almanac] The Deep Forest: Beyond the east gate the paths rearrange themselves every year. Six rooms, one locked—the flowers know where the doors are.
   - [Almanac] Forest Blossoms: Three connected blossoms make a key-group. In the Deep Forest they are found in at least two rooms before the locked gate.
   - [Almanac] Mosslings: Shy mosslings hop away from a close Wayfinder. Foragers drift toward fallen branches. Both respect walls, doors and ground.
@@ -388,6 +390,7 @@ seed 1
   - [Almanac] The Wayfinder's Almanac: This book fills as you walk: places you enter, people you befriend, charms you collect, trophies you earn, shrines you warm and roads you lay down are written here. Use codex <title> or journal to read it.
   - [Almanac] The Long Road: A Wayfinder may serve up to fifteen years. While in Hearthwood Village or your cottage, use retire to lay down the lantern early. The village carves a stone in the Hearthwood Graveyard.
   - [Almanac] Shrine Checkpoints: A warmed forest shrine is a checkpoint for that year. If your Wanderlight fails, you return to the last shrine with Wanderlight restored, carrying cleared and the weather reapplied, at a cost of one Hearth Mark. Without a current shrine, the road returns you to Hearthwood Village.
+  - [Almanac] The Six Terrains: The Deep Forest turns through six terrain families as the years pass: Hearthwood, Amberfall, Duskwood, Frostmere, Icehollow and Weaver. The Wayfinder's year tells which face the forest wears; use terrain to read it.
 > north
   The party moves to [4, 5], facing north.
   Wayfinder loses 1 wanderlight (56 left).
@@ -453,10 +456,10 @@ seed 1
   Road We Took — Wayfinder's Cottage [7, 2] facing north (day 0, 40 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 46/65, Cold Snap)
   Wealth: Hearth Mark 4 | Timber 1 | Berries 1 | Herbs 1
-  Status: Year=2 | Weather=Cold Snap | Reunited=0 | Turns=48 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1 | Falls=0
+  Status: Year=2 | Weather=Cold Snap | Reunited=0 | Turns=48 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1 | Falls=0 | Terrain=Hearthwood
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
-  Codex (13):
+  Codex (14):
   - [Almanac] The Deep Forest: Beyond the east gate the paths rearrange themselves every year. Six rooms, one locked—the flowers know where the doors are.
   - [Almanac] Forest Blossoms: Three connected blossoms make a key-group. In the Deep Forest they are found in at least two rooms before the locked gate.
   - [Almanac] Mosslings: Shy mosslings hop away from a close Wayfinder. Foragers drift toward fallen branches. Both respect walls, doors and ground.
@@ -470,6 +473,7 @@ seed 1
   - [Almanac] The Wayfinder's Almanac: This book fills as you walk: places you enter, people you befriend, charms you collect, trophies you earn, shrines you warm and roads you lay down are written here. Use codex <title> or journal to read it.
   - [Almanac] The Long Road: A Wayfinder may serve up to fifteen years. While in Hearthwood Village or your cottage, use retire to lay down the lantern early. The village carves a stone in the Hearthwood Graveyard.
   - [Almanac] Shrine Checkpoints: A warmed forest shrine is a checkpoint for that year. If your Wanderlight fails, you return to the last shrine with Wanderlight restored, carrying cleared and the weather reapplied, at a cost of one Hearth Mark. Without a current shrine, the road returns you to Hearthwood Village.
+  - [Almanac] The Six Terrains: The Deep Forest turns through six terrain families as the years pass: Hearthwood, Amberfall, Duskwood, Frostmere, Icehollow and Weaver. The Wayfinder's year tells which face the forest wears; use terrain to read it.
 > south
   The party moves to [7, 3], facing south.
   Wayfinder loses 1 wanderlight (45 left).

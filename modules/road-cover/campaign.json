@@ -68,6 +68,12 @@
       "label": "Falls",
       "value": "campaign.var.failures",
       "slot": "top"
+    },
+    {
+      "id": "terrain",
+      "label": "Terrain",
+      "value": "campaign.var.terrain_family",
+      "slot": "top"
     }
   ],
   "clock": {
@@ -233,6 +239,13 @@
       "title": "The Wayfinder's Rest",
       "text": "A finished road ends in an epilogue and a stone in the Hearthwood Graveyard. The years served, neighbours brought home, pieces made and falls remembered are carved there.",
       "when": "campaign.var.retired > 0"
+    },
+    {
+      "id": "six_terrains",
+      "category": "Almanac",
+      "title": "The Six Terrains",
+      "text": "The Deep Forest turns through six terrain families as the years pass: Hearthwood, Amberfall, Duskwood, Frostmere, Icehollow and Weaver. The Wayfinder's year tells which face the forest wears; use terrain to read it.",
+      "when": "campaign.var.year >= 2"
     }
   ]
 }

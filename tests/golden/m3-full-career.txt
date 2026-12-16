@@ -128,7 +128,7 @@ seed 1
   Road We Took — Deep Forest [2, 3] facing north (day 0, 13 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 60/65, Cold Snap)
   Wealth: Hearth Mark 0 | Timber 0 | Berries 0 | Herbs 0
-  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=15 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1 | Falls=0
+  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=15 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1 | Falls=0 | Terrain=Hearthwood
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
   Codex (8):
@@ -220,7 +220,7 @@ seed 1
   Road We Took — Deep Forest [4, 5] facing west (day 0, 21 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 50/65, Cold Snap)
   Wealth: Hearth Mark 0 | Timber 0 | Berries 0 | Herbs 0
-  Status: Year=1 | Weather=Cold Snap | Reunited=1 | Turns=24 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1 | Falls=0
+  Status: Year=1 | Weather=Cold Snap | Reunited=1 | Turns=24 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1 | Falls=0 | Terrain=Hearthwood
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
   Codex (8):
@@ -242,6 +242,8 @@ seed 1
   [Almanac] Charms of Hearthwood: Twenty-four charms: Hearth Charm, Warm Roll, Sturdy Hoop, Bright Thread, Acorn Cap, Mint Sprig, Lantern Vigil, Kettle Comfort, Bent Stave, Loom Rhythm, Rain Call, Herb Wreath, Well Wishes, Seed Bread, Pale Timber, Teal Thread, Sapling Song, Herb Basket, Kettle Welcome, Baker's Measure, Gate Mender, Teal Banner, Patient Row, Wellness. Each neighbour shares four charms as your bond grows; the Hearth Charm also rests in forest shrines. Use charms to see ownership and equip Wayfinder <charm> to wear one.
   [Almanac] The Wayfinder's Almanac: This book fills as you walk: places you enter, people you befriend, charms you collect, trophies you earn, shrines you warm and roads you lay down are written here. Use codex <title> or journal to read it.
   [Almanac] Shrine Checkpoints: A warmed forest shrine is a checkpoint for that year. If your Wanderlight fails, you return to the last shrine with Wanderlight restored, carrying cleared and the weather reapplied, at a cost of one Hearth Mark. Without a current shrine, the road returns you to Hearthwood Village.
+> terrain
+  Terrain — Hearthwood — sun-dappled Hearthwood woodland (years 1-2; amb_hearthwood).
 > year-end
   road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"999","to":"self"}}.
   Wayfinder regains 15 wanderlight (65).
@@ -268,6 +270,8 @@ seed 1
   year is now 2.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_2"}.
   forest_instance is now year_2.
+  road-cover: {"op":"set_variable","variable":"road-cover:terrain_family","value":"Hearthwood"}.
+  terrain_family is now Hearthwood.
   road-cover: reunited is now 0.
   road-cover: planted is now 0.
   road-cover: wood_bundles is now 0.
@@ -276,7 +280,7 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
-  The year turns. Year 2 opens in Hearthwood Village.
+  The year turns. Year 2 opens in Hearthwood Village. The Deep Forest turns to Hearthwood.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":25}.
   turns is now 25.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -352,6 +356,8 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [15, 9].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+> terrain
+  Terrain — Hearthwood — sun-dappled Hearthwood woodland (years 1-2; amb_hearthwood).
 > year-end
   road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"999","to":"self"}}.
   Wayfinder regains 10 wanderlight (65).
@@ -376,6 +382,8 @@ seed 1
   year is now 3.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_3"}.
   forest_instance is now year_3.
+  road-cover: {"op":"set_variable","variable":"road-cover:terrain_family","value":"Amberfall"}.
+  terrain_family is now Amberfall.
   road-cover: reunited is now 0.
   road-cover: planted is now 0.
   road-cover: wood_bundles is now 0.
@@ -384,7 +392,7 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
-  The year turns. Year 3 opens in Hearthwood Village.
+  The year turns. Year 3 opens in Hearthwood Village. The Deep Forest turns to Amberfall.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":36}.
   turns is now 36.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -460,6 +468,8 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [2, 12].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+> terrain
+  Terrain — Amberfall — warm autumn leaf-fall (years 3-5; amb_amberfall).
 > year-end
   road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"999","to":"self"}}.
   Wayfinder regains 10 wanderlight (65).
@@ -484,6 +494,8 @@ seed 1
   year is now 4.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_4"}.
   forest_instance is now year_4.
+  road-cover: {"op":"set_variable","variable":"road-cover:terrain_family","value":"Amberfall"}.
+  terrain_family is now Amberfall.
   road-cover: reunited is now 0.
   road-cover: planted is now 0.
   road-cover: wood_bundles is now 0.
@@ -492,7 +504,7 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
-  The year turns. Year 4 opens in Hearthwood Village.
+  The year turns. Year 4 opens in Hearthwood Village. The Deep Forest turns to Amberfall.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":47}.
   turns is now 47.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -567,6 +579,8 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [6, 3].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+> terrain
+  Terrain — Amberfall — warm autumn leaf-fall (years 3-5; amb_amberfall).
 > year-end
   road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"999","to":"self"}}.
   Wayfinder regains 10 wanderlight (65).
@@ -591,6 +605,8 @@ seed 1
   year is now 5.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_5"}.
   forest_instance is now year_5.
+  road-cover: {"op":"set_variable","variable":"road-cover:terrain_family","value":"Amberfall"}.
+  terrain_family is now Amberfall.
   road-cover: reunited is now 0.
   road-cover: planted is now 0.
   road-cover: wood_bundles is now 0.
@@ -599,7 +615,7 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
-  The year turns. Year 5 opens in Hearthwood Village.
+  The year turns. Year 5 opens in Hearthwood Village. The Deep Forest turns to Amberfall.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":58}.
   turns is now 58.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -674,6 +690,8 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [11, 12].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+> terrain
+  Terrain — Amberfall — warm autumn leaf-fall (years 3-5; amb_amberfall).
 > year-end
   road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"999","to":"self"}}.
   Wayfinder regains 10 wanderlight (65).
@@ -698,6 +716,8 @@ seed 1
   year is now 6.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_6"}.
   forest_instance is now year_6.
+  road-cover: {"op":"set_variable","variable":"road-cover:terrain_family","value":"Duskwood"}.
+  terrain_family is now Duskwood.
   road-cover: reunited is now 0.
   road-cover: planted is now 0.
   road-cover: wood_bundles is now 0.
@@ -706,7 +726,7 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
-  The year turns. Year 6 opens in Hearthwood Village.
+  The year turns. Year 6 opens in Hearthwood Village. The Deep Forest turns to Duskwood.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":69}.
   turns is now 69.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -781,6 +801,8 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [2, 9].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+> terrain
+  Terrain — Duskwood — deep blue-violet dusk with pale stones (years 6-8; amb_duskwood).
 > year-end
   road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"999","to":"self"}}.
   Wayfinder regains 10 wanderlight (65).
@@ -805,6 +827,8 @@ seed 1
   year is now 7.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_7"}.
   forest_instance is now year_7.
+  road-cover: {"op":"set_variable","variable":"road-cover:terrain_family","value":"Duskwood"}.
+  terrain_family is now Duskwood.
   road-cover: reunited is now 0.
   road-cover: planted is now 0.
   road-cover: wood_bundles is now 0.
@@ -813,7 +837,7 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
-  The year turns. Year 7 opens in Hearthwood Village.
+  The year turns. Year 7 opens in Hearthwood Village. The Deep Forest turns to Duskwood.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":80}.
   turns is now 80.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -889,6 +913,8 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [16, 3].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+> terrain
+  Terrain — Duskwood — deep blue-violet dusk with pale stones (years 6-8; amb_duskwood).
 > year-end
   road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"999","to":"self"}}.
   Wayfinder regains 10 wanderlight (65).
@@ -913,6 +939,8 @@ seed 1
   year is now 8.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_8"}.
   forest_instance is now year_8.
+  road-cover: {"op":"set_variable","variable":"road-cover:terrain_family","value":"Duskwood"}.
+  terrain_family is now Duskwood.
   road-cover: reunited is now 0.
   road-cover: planted is now 0.
   road-cover: wood_bundles is now 0.
@@ -921,7 +949,7 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
-  The year turns. Year 8 opens in Hearthwood Village.
+  The year turns. Year 8 opens in Hearthwood Village. The Deep Forest turns to Duskwood.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":91}.
   turns is now 91.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -996,6 +1024,8 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [19, 3].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+> terrain
+  Terrain — Duskwood — deep blue-violet dusk with pale stones (years 6-8; amb_duskwood).
 > year-end
   road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"999","to":"self"}}.
   Wayfinder regains 10 wanderlight (65).
@@ -1020,6 +1050,8 @@ seed 1
   year is now 9.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_9"}.
   forest_instance is now year_9.
+  road-cover: {"op":"set_variable","variable":"road-cover:terrain_family","value":"Frostmere"}.
+  terrain_family is now Frostmere.
   road-cover: reunited is now 0.
   road-cover: planted is now 0.
   road-cover: wood_bundles is now 0.
@@ -1028,7 +1060,7 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
-  The year turns. Year 9 opens in Hearthwood Village.
+  The year turns. Year 9 opens in Hearthwood Village. The Deep Forest turns to Frostmere.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":102}.
   turns is now 102.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -1103,6 +1135,8 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [13, 4].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+> terrain
+  Terrain — Frostmere — pale frost and teal meltwater (years 9-11; amb_frostmere).
 > year-end
   road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"999","to":"self"}}.
   Wayfinder regains 10 wanderlight (65).
@@ -1127,6 +1161,8 @@ seed 1
   year is now 10.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_10"}.
   forest_instance is now year_10.
+  road-cover: {"op":"set_variable","variable":"road-cover:terrain_family","value":"Frostmere"}.
+  terrain_family is now Frostmere.
   road-cover: reunited is now 0.
   road-cover: planted is now 0.
   road-cover: wood_bundles is now 0.
@@ -1135,7 +1171,7 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
-  The year turns. Year 10 opens in Hearthwood Village.
+  The year turns. Year 10 opens in Hearthwood Village. The Deep Forest turns to Frostmere.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":113}.
   turns is now 113.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -1210,6 +1246,8 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [13, 12].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+> terrain
+  Terrain — Frostmere — pale frost and teal meltwater (years 9-11; amb_frostmere).
 > year-end
   road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"999","to":"self"}}.
   Wayfinder regains 10 wanderlight (65).
@@ -1234,6 +1272,8 @@ seed 1
   year is now 11.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_11"}.
   forest_instance is now year_11.
+  road-cover: {"op":"set_variable","variable":"road-cover:terrain_family","value":"Frostmere"}.
+  terrain_family is now Frostmere.
   road-cover: reunited is now 0.
   road-cover: planted is now 0.
   road-cover: wood_bundles is now 0.
@@ -1242,7 +1282,7 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
-  The year turns. Year 11 opens in Hearthwood Village.
+  The year turns. Year 11 opens in Hearthwood Village. The Deep Forest turns to Frostmere.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":124}.
   turns is now 124.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -1317,6 +1357,8 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [12, 1].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+> terrain
+  Terrain — Frostmere — pale frost and teal meltwater (years 9-11; amb_frostmere).
 > year-end
   road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"999","to":"self"}}.
   Wayfinder regains 10 wanderlight (65).
@@ -1341,6 +1383,8 @@ seed 1
   year is now 12.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_12"}.
   forest_instance is now year_12.
+  road-cover: {"op":"set_variable","variable":"road-cover:terrain_family","value":"Icehollow"}.
+  terrain_family is now Icehollow.
   road-cover: reunited is now 0.
   road-cover: planted is now 0.
   road-cover: wood_bundles is now 0.
@@ -1349,7 +1393,7 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
-  The year turns. Year 12 opens in Hearthwood Village.
+  The year turns. Year 12 opens in Hearthwood Village. The Deep Forest turns to Icehollow.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":135}.
   turns is now 135.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -1424,6 +1468,8 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [15, 12].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+> terrain
+  Terrain — Icehollow — blue-grey cave ice and plum shadow (years 12-14; amb_icehollow).
 > year-end
   road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"999","to":"self"}}.
   Wayfinder regains 10 wanderlight (65).
@@ -1448,6 +1494,8 @@ seed 1
   year is now 13.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_13"}.
   forest_instance is now year_13.
+  road-cover: {"op":"set_variable","variable":"road-cover:terrain_family","value":"Icehollow"}.
+  terrain_family is now Icehollow.
   road-cover: reunited is now 0.
   road-cover: planted is now 0.
   road-cover: wood_bundles is now 0.
@@ -1456,7 +1504,7 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
-  The year turns. Year 13 opens in Hearthwood Village.
+  The year turns. Year 13 opens in Hearthwood Village. The Deep Forest turns to Icehollow.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":146}.
   turns is now 146.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -1531,6 +1579,8 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [13, 4].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+> terrain
+  Terrain — Icehollow — blue-grey cave ice and plum shadow (years 12-14; amb_icehollow).
 > year-end
   road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"999","to":"self"}}.
   Wayfinder regains 10 wanderlight (65).
@@ -1555,6 +1605,8 @@ seed 1
   year is now 14.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_14"}.
   forest_instance is now year_14.
+  road-cover: {"op":"set_variable","variable":"road-cover:terrain_family","value":"Icehollow"}.
+  terrain_family is now Icehollow.
   road-cover: reunited is now 0.
   road-cover: planted is now 0.
   road-cover: wood_bundles is now 0.
@@ -1563,7 +1615,7 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
-  The year turns. Year 14 opens in Hearthwood Village.
+  The year turns. Year 14 opens in Hearthwood Village. The Deep Forest turns to Icehollow.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":157}.
   turns is now 157.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -1639,6 +1691,8 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [22, 4].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+> terrain
+  Terrain — Icehollow — blue-grey cave ice and plum shadow (years 12-14; amb_icehollow).
 > year-end
   road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"999","to":"self"}}.
   Wayfinder regains 10 wanderlight (65).
@@ -1663,6 +1717,8 @@ seed 1
   year is now 15.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_15"}.
   forest_instance is now year_15.
+  road-cover: {"op":"set_variable","variable":"road-cover:terrain_family","value":"Weaver"}.
+  terrain_family is now Weaver.
   road-cover: reunited is now 0.
   road-cover: planted is now 0.
   road-cover: wood_bundles is now 0.
@@ -1671,7 +1727,7 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
-  The year turns. Year 15 opens in Hearthwood Village.
+  The year turns. Year 15 opens in Hearthwood Village. The Deep Forest turns to Weaver.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":168}.
   turns is now 168.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -1746,6 +1802,8 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [20, 2].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+> terrain
+  Terrain — Weaver — berry-violet weaver lair with teal threads (year 15; amb_weaver).
 > year-end
   road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"999","to":"self"}}.
   Wayfinder regains 10 wanderlight (65).

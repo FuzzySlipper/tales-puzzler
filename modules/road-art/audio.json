@@ -1,0 +1,25 @@
+[
+  {
+    "type": "sound_bank",
+    "id": "terrain_ambience",
+    "name": "Hearthwood Terrain Ambience",
+    "clips": [
+      "amb_hearthwood",
+      "amb_amberfall",
+      "amb_duskwood",
+      "amb_frostmere",
+      "amb_icehollow",
+      "amb_weaver"
+    ],
+    "volume": [
+      0.75,
+      1.0
+    ],
+    "pitch": [
+      0.98,
+      1.02
+    ],
+    "bus": "ambient",
+    "cooldown_ms": 60000
+  }
+]

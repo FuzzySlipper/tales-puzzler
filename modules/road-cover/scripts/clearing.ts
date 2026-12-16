@@ -262,6 +262,24 @@ function trophyOwned(id: string): boolean {
     return Number(expr("campaign.var.trophy_" + id)) > 0;
 }
 
+const TERRAIN_NOTES: Record<string, string> = {
+    Hearthwood: "sun-dappled Hearthwood woodland (years 1-2; amb_hearthwood)",
+    Amberfall: "warm autumn leaf-fall (years 3-5; amb_amberfall)",
+    Duskwood: "deep blue-violet dusk with pale stones (years 6-8; amb_duskwood)",
+    Frostmere: "pale frost and teal meltwater (years 9-11; amb_frostmere)",
+    Icehollow: "blue-grey cave ice and plum shadow (years 12-14; amb_icehollow)",
+    Weaver: "berry-violet weaver lair with teal threads (year 15; amb_weaver)"
+};
+
+function terrainFamilyForYear(year: number): string {
+    if (year <= 2) return "Hearthwood";
+    if (year <= 5) return "Amberfall";
+    if (year <= 8) return "Duskwood";
+    if (year <= 11) return "Frostmere";
+    if (year <= 14) return "Icehollow";
+    return "Weaver";
+}
+
 function finishCareer(early: boolean, yearsServed: number, reunited: number, made: number): void {
     const failures = Number(expr("campaign.var.failures"));
     const yearWord = yearsServed === 1 ? "year" : "years";
@@ -467,6 +485,12 @@ command("year-end", (_words, state) => {
         variable: "road-cover:forest_instance",
         value: "year_" + String(year + 1)
     });
+    const nextTerrain = terrainFamilyForYear(year + 1);
+    op({
+        op: "set_variable",
+        variable: "road-cover:terrain_family",
+        value: nextTerrain
+    });
     set("reunited", 0);
     set("planted", 0);
     set("wood_bundles", 0);
@@ -481,7 +505,7 @@ command("year-end", (_words, state) => {
         variable: "road-cover:planted",
         value: 0
     });
-    say("The year turns. Year " + String(year + 1) + " opens in Hearthwood Village.");
+    say("The year turns. Year " + String(year + 1) + " opens in Hearthwood Village. The Deep Forest turns to " + nextTerrain + ".");
     return;
 });
 
@@ -861,6 +885,12 @@ command("retire", (_words, _state) => {
     const reunited = Number(expr("campaign.var.career_reunited"));
     const made = Number(expr("campaign.var.career_made"));
     finishCareer(true, year - 1, reunited, made);
+    return;
+});
+
+command("terrain", (_words, _state) => {
+    const family = String(expr("campaign.var.terrain_family"));
+    say("Terrain — " + family + " — " + (TERRAIN_NOTES[family] ?? "unknown forest face") + ".");
     return;
 });
 

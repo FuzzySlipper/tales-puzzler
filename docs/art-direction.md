@@ -49,6 +49,8 @@ Sun-dappled woodland commons: mossy greens, honey light, berry reds, plum shadow
 
 **M3/P3 neighbour batch delivered and reviewed (2026-12-16):** `generate_p3.py` adds six relationship-NPC directional still sheets (Hearthkeeper Marlow, Tansy, Bram, Elowen, Rowan and Juniper), using the original P0 searcher silhouette with role-specific shirt/hat palettes, and `road_p3_style_board.png` as the cast contact sheet. Names, roles and dialogue are original; fuller cast silhouettes/portraits remain P2/P4 work.
 
+**M3.5/P4 terrain and ambience batch delivered and reviewed (2026-12-16):** `generate_p4.py` remaps the original P0 tile drawings inside the locked thirteen-colour palette into six terrain-family blocks on `road_tiles_p4.png` (Hearthwood, Amberfall, Duskwood, Frostmere, Icehollow, Weaver), with the remap profile in `source/terrain_families.json` and a review board on `road_p4_style_board.png`. `generate_audio.py` generates six original deterministic four-second ambient loops (`audio/amb_*.wav`) and the waveform board `road_p4_audio_board.png`; the forest uses the `terrain_ambience` bank. All six family blocks remain generated and reviewable; the style profile itself keeps only its allowed fields.
+
 **P2 — breadth and polish**
 
 - Remaining terrain/weather overlays and seasonal variants; additional creature and piece sets; animated water/weather; portraits and illustrated Almanac entries; additional music loops; controller/UI iconography and accessibility states.

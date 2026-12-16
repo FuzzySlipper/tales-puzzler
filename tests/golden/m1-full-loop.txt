@@ -168,6 +168,8 @@ seed 1
   year is now 2.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_2"}.
   forest_instance is now year_2.
+  road-cover: {"op":"set_variable","variable":"road-cover:terrain_family","value":"Hearthwood"}.
+  terrain_family is now Hearthwood.
   road-cover: reunited is now 0.
   road-cover: planted is now 0.
   road-cover: wood_bundles is now 0.
@@ -176,7 +178,7 @@ seed 1
   reunited is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
   planted is now 0.
-  The year turns. Year 2 opens in Hearthwood Village.
+  The year turns. Year 2 opens in Hearthwood Village. The Deep Forest turns to Hearthwood.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":23}.
   turns is now 23.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.

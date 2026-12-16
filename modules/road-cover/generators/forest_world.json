@@ -196,7 +196,7 @@
   "emit": {
     "view": "overhead",
     "id": "deep_forest",
-    "tileset": "hearthwood_clearing",
+    "tileset": "deep_forest_terrain",
     "door": "g",
     "area": {
       "name": "Deep Forest",
@@ -204,6 +204,13 @@
       "board": {
         "objects_block": true,
         "carry_across_areas": true
+      },
+      "atmosphere": {
+        "ambient": {
+          "sound": "road-art:terrain_ambience",
+          "volume": 0.4,
+          "pitch": 1.0
+        }
       }
     },
     "entries": {
