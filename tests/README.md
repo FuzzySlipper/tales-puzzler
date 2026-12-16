@@ -8,7 +8,7 @@ The tests directory holds deterministic `tales play` scripts for the **Road We T
 - `m1-carry-rescue.script` — lift the lost neighbour, pay the Cold Snap + Laden step costs, and reunite them with the searcher.
 - `m1-acorns-gate.script` — lift all adjacent pieces, fling on the fixed pickup side, open the Old Gate with a two-acorn group, then bring the third acorn in to root a sapling.
 - `m1-gate-refusal.script` — proves the Old Gate blocks the party while the acorn group is absent and that the refusal spends no turn.
-- `m1-full-loop.script` — rescue, gate, recipe, and the `year-end` summary/end.
+- `m1-full-loop.script` — rescue, gate, recipe, the `year-end` summary and the handoff to year 2 in Hearthwood Village.
 - `m2-enter-forest.script` — walk east from One Clearing into the generated Deep Forest and inspect the entry room, journal and map.
 - `m2-full-year.script` — enter the Deep Forest, trigger the branch/berry recipes, warm the shrine, equip the Hearth Charm, rescue a lost neighbour, read the Almanac and close the year.
 - `m2-village.script` — walk west to Hearthwood Village, talk to Hearthkeeper Marlow, then return to the clearing.
