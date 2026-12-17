@@ -195,7 +195,28 @@ def main() -> int:
                 print(output, file=sys.stderr)
                 raise SystemExit(f"weather check: shrine restore missing expected output: {expected}")
 
-    print("ok weather/energy: four weather states, carrying math, cues, save/load and shrine reserve")
+        freeze_save = copy.deepcopy(template)
+        edit_party(
+            freeze_save,
+            conditions=["road-rules:blizzard", "road-rules:blizzard_step"],
+            energy=1,
+            weather="Blizzard",
+        )
+        freeze_path = work / "blizzard-freeze.save.json"
+        freeze_path.write_text(json.dumps(freeze_save, indent=2))
+        freeze_probe = work / "freeze.script"
+        freeze_probe.write_text("east\njournal\n")
+        output = run(base, freeze_probe, "--load", str(freeze_path))
+        for expected in (
+            "You wake on the green in Hearthwood Village.",
+            "wanderlight 60/400, Blizzard, Blizzard Bite)",
+            "Falls=1",
+        ):
+            if expected not in output:
+                print(output, file=sys.stderr)
+                raise SystemExit(f"weather check: Blizzard freeze/restore missing expected output: {expected}")
+
+    print("ok weather/energy: four weather states, carrying math, cues, save/load, shrine reserve and post-respawn restore")
     return 0
 
 

@@ -33,7 +33,7 @@ The P0 Hearthwood art is generated from its own source scripts and wired into th
 
 The generator is checked across eight seeds for rooms, budgets, pre-lock keys, reachable exits, recipe pairs, shrine checkpoint entries and deterministic output. Nineteen seeded golden transcripts, a mid-room/generated-area/career save/load check, the four-state weather/energy fixture check and the generator check pass under `bash scripts/check.sh`.
 
-**Runtime generation is restored.** The clearing's east gate generates the **Deep Forest** through `forest_world`; script commands and hooks survive the generated area via the `#11802` fix pinned at `5ca46115`. The eight-seed generator check still runs the generator directly.
+**Runtime generation is restored.** The clearing's east gate generates the **Deep Forest** through `forest_world`; script commands and hooks survive the generated area via the `#11802` fix, and the workspace is pinned to `7f0280e8`. The eight-seed generator check still runs the generator directly.
 
 **M3.1–M3.6.2 and M3.7 are complete; M3.6.3 hard/timed modes are deferred while M3.8–M3.10 and M4 remain planned in Asset Studio.** `year-end` closes a year, accumulates career totals, resets per-year counters, opens the next year in Hearthwood Village with a 60-point village reserve plus half of unspent Wanderlight, advances the weather, and keys each year's forest instance (`year_1`, `year_2`, …). `m3-full-career` reaches the year-15 finale and the save/load check resumes mid-career into year 3. The M3 scope and task breakdown are in [docs/m3-career-plan.md](docs/m3-career-plan.md) and are tracked in Asset Studio as milestones **M3.1–M3.10** plus **M4** and their tasks.
 
@@ -53,7 +53,7 @@ The generator is checked across eight seeds for rooms, budgets, pre-lock keys, r
 **M3.4 — Almanac, checkpoints and legacy** is in:
 
 - **Almanac discovery:** new entries cover the Almanac itself, the long road and retirement, shrine checkpoints, the Hearthwood Graveyard and the Wayfinder's Rest; each appears through its own discovery condition. The HUD adds **Falls**.
-- **Shrine checkpoints:** generated forests now expose a `shrine` entry at the warmed feature. A fall returns the Wayfinder with the shrine's 60-point reserve, clears carrying and reapplies the weather, returns to that year's shrine (or Hearthwood Village if none/old), costs one Hearth Mark and increments Falls. The engine's each-step respawn overwrite is tracked as Den **#11808**, with a documented `turn.after` workaround.
+- **Shrine checkpoints:** generated forests now expose a `shrine` entry at the warmed feature. A fall returns the Wayfinder with the shrine's 60-point reserve, clears carrying and reapplies the weather, returns to that year's shrine (or Hearthwood Village if none/old), costs one Hearth Mark and increments Falls. The earlier each-step respawn overwrite was Den **#11808**; the upstream fix (`be1002ef`) now lets restoration run from `party.defeated` without a per-turn workaround.
 - **Retirement and graveyard:** the Hearthwood Graveyard is a new visitable area off the village green with old stones, a blank newest stone, flowers and a sign. `graveyard` reads the projected/current stone, `retire` lays down the lantern early in the village or cottage, and both early retirement and the year-15 finale carve the same record in the epilogue. Proofs: `m3-checkpoints`, `m3-graveyard` and `m3-retire`.
 
 **M3.5 — behaviour and terrain parity** is in:
@@ -64,7 +64,7 @@ The generator is checked across eight seeds for rooms, budgets, pre-lock keys, r
 
 **M3.6.1–M3.6.2 — certification and publication** are in:
 
-- **Gate set:** [m3-certification.md](docs/m3-certification.md) records the accepted results: module validation/build, 19/19 goldens, full-career determinism (byte-identical; M3.7 refreshed the transcript and hash to 1,826 lines / `5e7e5ae9…`), save/load, 8-seed forest check, terrain/audio check, all three module packs, and provenance audit.
+- **Gate set:** [m3-certification.md](docs/m3-certification.md) records the accepted results: module validation/build, 19/19 goldens, full-career determinism (byte-identical; M3.7/prep refreshed the transcript and hash to 1,798 lines / `f0f08701…`), save/load, 8-seed forest check, terrain/audio check, all three module packs, and provenance audit.
 - **Provenance:** `tests/provenance_check.py` now runs in `scripts/check.sh`; Asset Studio catalog reports 0 unprovenanced records and 0 dangling provenance paths, with 55 runtime assets and 8 proof boards after M3.7.
 - **Publication:** the P2/P3/P4 proof boards and the generated 29-class parity board were posted to the [Workbench feed](http://192.168.1.10:8960/feed/feed-20261216161222618-f53c494d); the matrix and certification report are visible in Asset Studio project docs. **M3.6.3** is deferred until after the parity milestones.
 
@@ -72,7 +72,9 @@ The generator is checked across eight seeds for rooms, budgets, pre-lock keys, r
 
 - **Four weather states:** Cold Snap (normal), Still Air (peaceful), Deep Snow and the special Blizzard. Weather advances with the forest's year/terrain face; `weather` reports the current costs and the next year's turn. Carrying and blizzard use `laden`, `heavy_load` and `blizzard_step` so the per-step numbers match the calibration table.
 - **Wanderlight economy:** base maximum 400, start 60, rescue +15 plus the equipped charm's rescue warmth, shrine reserve 60, freezing at 0, and each new year's 60-point village reserve plus 50% of unspent Wanderlight. The six bond-1 charms now add rescue warmth instead of exceeding the 400 cap.
-- **Presentation and audio:** four original 32px weather icons drive a dynamic weather tile in the center HUD; a `wayfinder_vitality_hud` meter shows live Wanderlight; four short generated weather cue clips are bound to the weather conditions. `tests/weather_check.py` proves the four states, carrying math, save/load, cues and shrine recovery, and `m3-checkpoints` proves freezing/respawn. The refreshed full-career transcript is 1,826 lines and hashes to `5e7e5ae9…`.
+- **Presentation and audio:** four original 32px weather icons drive a dynamic weather tile in the center HUD; a `wayfinder_vitality_hud` meter shows live Wanderlight; four short generated weather cue clips are bound to the weather conditions. `tests/weather_check.py` proves the four states, carrying math, save/load, cues and shrine recovery, and `m3-checkpoints` proves freezing/respawn.
+
+**M3.8 prep — upstream `7f0280e8` and split scripts:** the workspace now pins `7f0280e8`. The `#11808` respawn workaround is retired: restoration runs from the post-respawn `party.defeated` event and `set_track`, with no `pending_restore` turn hook. Area-entry flags and banned-object pruning use `area.entered` instead of per-turn scans, hot campaign-variable reads use `read("vars.*")`, and the campaign TypeScript is split into [catalogs.ts](modules/road-cover/scripts/catalogs.ts), [weather_energy.ts](modules/road-cover/scripts/weather_energy.ts), [recipes.ts](modules/road-cover/scripts/recipes.ts), [behaviors.ts](modules/road-cover/scripts/behaviors.ts), [board_actions.ts](modules/road-cover/scripts/board_actions.ts), [village_meta.ts](modules/road-cover/scripts/village_meta.ts) and [actors.ts](modules/road-cover/scripts/actors.ts). One `board_groups("", 2)` query now feeds all three connected-group recipes. The gate set is still green: **19/19** goldens, **1,798**-line full-career transcript (`f0f08701…`), 55 runtime assets, 69 campaign variables and 0 graph issues.
 
 **Next parity path (milestones 8–11):** M3.8 content breadth parity, M3.9 literal 29/29 reactive behavior parity, M3.10 NPC leveling/awards plus simple replaceable generated SFX, then M4 shareable base. M3.6.3 hard/timed modes remain deferred under M3.6. Scope and exit criteria: [m3-parity-plan.md](docs/m3-parity-plan.md).
 
@@ -121,7 +123,7 @@ The plan recommends **systems parity first**: every mechanic and behavior class 
 
 ```text
 tales-puzzler/
-  tales.json                     workspace manifest; pairs with rusty-tales 5ca46115
+  tales.json                     workspace manifest; pairs with rusty-tales 7f0280e8
   tales.mjs                      paired driver (node tales.mjs tales ... / dev)
   asset-studio.json              Asset Studio project, mounts, palette/style, catalog
   README.md, AGENTS.md, PROVENANCE.md, LICENSE

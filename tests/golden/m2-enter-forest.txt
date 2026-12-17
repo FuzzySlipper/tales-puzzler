@@ -35,10 +35,10 @@ seed 1
 > east
   The party moves to [9, 4], facing east.
   The party is in Deep Forest at [5, 4], facing north.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":9}.
-  turns is now 9.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":9}.
+  turns is now 9.
   road-cover: {"op":"destroy_object","id":"fallen_branch_2"}.
   Removed fallen_branch_2 (fallen_branch) from [20, 2].
   road-cover: {"op":"destroy_object","id":"fallen_branch_3"}.

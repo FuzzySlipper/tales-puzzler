@@ -10,7 +10,7 @@ This ledger records Rusty Tales primitives that **Road We Took** needs, the Den 
 | D | Turn-based exploration actor behaviors | Den **#11793** (depends on #11790, #11791) | `5aa28ad3` | Deep Forest emits Mossling actors with `movement: "script"`, `acts_every_turns: 2` and `initial_state: "shy"`; `actor.turn` moves them away when the Wayfinder gets close. |
 | E | Seeded object placement, budgets, and lock/key world generation | Den **#11794** (depends on #11790, #11792) | `feaf87af` | `forest_world` generator: 3×2 `room_grid`, weighted `populate` pool, 3-flower `key_group` spread across 2 rooms before a locked gate, emitted objects/actors, entry/exit, and an 8-seed playability check. |
 
-`tales.json` is re-pinned to `5ca46115c190cacbd63d683e498728692cc38e6b`, which contains all five tasks and the `#11802` fix. All filed gaps are now adapted; new gaps should be filed as they are found.
+`tales.json` is re-pinned to `7f0280e8c7556190c6e2022c86eb5102afffe893`, which contains all five tasks, the `#11802` and `#11808` fixes, and the M3.8–M3.10 primitives. All filed gaps are adapted; new gaps should be filed as they are found.
 
 ## Follow-up gap found during M2
 
@@ -22,4 +22,14 @@ This ledger records Rusty Tales primitives that **Road We Took** needs, the Den 
 
 | Gap | Task | Landed | Current adaptation |
 | --- | --- | --- | --- |
-| A `party.defeat` respawn triggered by an `each_step`/`each_turn` damage operation is restored by `PartyStatus.TryRespawn` and then overwritten to 0 by the trailing `Sync(character, creature)` in `SceneOperations.Apply`; the party remains at 0 at the checkpoint. | Den **#11808** | Pending | Workaround: `party.defeat` sets `pending_restore`; `turn.after` finishes the heal and weather/carrying cleanup after the triggering operation. The deterministic checkpoint proof (`m3-checkpoints`) passes and can be simplified once #11808 lands. |
+| A `party.defeat` respawn triggered by an `each_step`/`each_turn` damage operation is restored by `PartyStatus.TryRespawn` and then overwritten to 0 by the trailing `Sync(character, creature)` in `SceneOperations.Apply`; the party remains at 0 at the checkpoint. | Den **#11808** | `be1002ef` | Fixed. The campaign restores the 60-point reserve, weather marker and carrying conditions from the post-respawn `party.defeated` event with `set_track`; `pending_restore` and its `turn.after` workaround are gone. `m3-checkpoints` still proves freeze, shrine return, weather and continued movement. |
+
+## M3.8 prep: primitives adopted or queued from 7f0280e8
+
+| Primitive | Use in `tales-puzzler` |
+| --- | --- |
+| `set_track` | `setWanderlight` now sets the track directly; it replaces the manual heal/damage delta branch and automatically participates in non-combat defeat checks. |
+| `party.defeated` + `#11808` fix | Checkpoint energy and weather/carry restoration run after the upstream respawn, so the old `pending_restore`/`turn.after` completion hook is retired. |
+| `area.entered` | Deep Forest/village/graveyard discovery flags and banned-object pruning run once on entry instead of every turn; ban changes prune the current forest immediately. |
+| `read("vars.*")` | Static and dynamic campaign-variable reads in the campaign scripts use the typed direct reader instead of repeated expression parsing; only the `rescue_warmth` derived-stat expression remains. |
+| `board.object_slid`, in-place `set_object_state`, `script_state`/`script_number`/`script_flag`, signals, `play_sound`/`spawn_fx`, area-object verbs | Queued for M3.8–M3.10. Existing `ui_*` mirrors stay for now because the custom board panel reads script state while campaign variables remain the canonical rules/event state; new award/secret state will use compact script-state fields once those systems exist. |

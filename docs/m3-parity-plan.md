@@ -8,7 +8,7 @@ summary: Scope for the post-M3.6 parity path — weather/energy, content breadth
 
 # M3.7–M3.10 — Post-certification parity plan
 
-**Status:** M3.1–M3.6.2 and **M3.7** are complete; **M3.6.3 hard/timed modes are deliberately deferred** and remain the one open M3.6 task. M3.8–M3.10 are the remaining parity path for gaps 3 and 4 from the feature comparison, plus the limited gap-5 work requested: NPC leveling/awards and simple replaceable generated sound effects. **M4 comes after these milestones.**
+**Status:** M3.1–M3.6.2 and **M3.7** are complete; M3.8 prep (upstream `7f0280e8` re-pin, `#11808` retirement, `area.entered`, script split, recipe indexing and `read("vars.*")`) is complete; **M3.6.3 hard/timed modes are deliberately deferred** and remain the one open M3.6 task. M3.8–M3.10 are the remaining parity path for gaps 3 and 4 from the feature comparison, plus the limited gap-5 work requested: NPC leveling/awards and simple replaceable generated sound effects. **M4 comes after these milestones.**
 
 The reference counts below are calibration targets only. Every new object, recipe, room, NPC, award, state or sound is authored as original Hearthwood content; no reference config, text, art or audio is copied.
 
@@ -34,6 +34,8 @@ The reference counts below are calibration targets only. Every new object, recip
 **Recorded:** complete. Weather states, carry costs, rescue warmth, 400 cap, shrine reserve, new-year base + 50% carryover, freezing, HUD weather tile, energy meter and weather cue audio are in place. Proofs: [m3-weather-energy.md](m3-weather-energy.md), `tests/weather_check.py`, `m3-checkpoints`, `m3-year-rollover`, `m3-full-career` and `save_load_check.py`.
 
 ## M3.8 — Content breadth parity
+
+**Prep complete:** the workspace is pinned to Rusty Tales `7f0280e8`. The `#11808` workaround is retired in favour of post-respawn `party.defeated` restoration with `set_track`; area discovery/pruning is on `area.entered`; campaign scripts are split by responsibility under `modules/road-cover/scripts/`; all three group recipes share one `board_groups("", 2)` query; and hot variable reads use `read("vars.*")`. The `scripts/check.sh` gate set is green. The breadth work below remains to be started.
 
 1. **M3.8.1 — Coverage ledger.** Map the reference calibration counts/functional classes to original Hearthwood equivalents: 218 object types (including 21 placeholder equivalents), 91 formula classes, 60 authored room equivalents, 122 secret/discovery entries, 42 effect entries and 3×3 generated worlds.
 2. **M3.8.2 — Objects and crafting.** Author/complete the original object catalog and all 91 formula classes, with data-first definitions and bounded scripts only where needed.

@@ -21,7 +21,7 @@ Read [README.md](README.md) and [the adaptation plan](docs/road-we-took-plan.md)
 
 ## When Rusty Tales is missing a primitive
 
-- A–E (#11790–#11794) have landed and are adapted (see [docs/feedback.md](docs/feedback.md)). The M1 clearing uses A–C; `forest_world` and the Mossling actors use D–E. A later gap, **#11802** (scripts and hooks dropped after runtime generation), landed in `5ca46115` and is adapted; `enter_forest` is generator-backed. File a new narrow task if a further generic gap appears.
+- A–E (#11790–#11794) have landed and are adapted (see [docs/feedback.md](docs/feedback.md)). The M1 clearing uses A–C; `forest_world` and the Mossling actors use D–E. A later gap, **#11802** (scripts and hooks dropped after runtime generation), landed in `5ca46115` and is adapted; `enter_forest` is generator-backed. The workspace is pinned to `7f0280e8`, which includes the #11802 fix, the #11808 respawn fix and the M3.8/M3.9/M3.10 primitives; see [docs/feedback.md](docs/feedback.md). File a new narrow task if a further generic gap appears.
 - Confirm the gap with a small ruleset-agnostic spike, then file a narrow task in Den project `rusty-tales` (`rusty-goldbox`) with a tiny fixture and acceptance criteria. Do not put Road Not Taken names in the task.
 - Record the task ID, blocked slice, landing commit, and adaptation in `docs/feedback.md`; re-pin `tales.json` when a landed fix is used.
 - Bounded TS is for campaign-only glue that names its gap. It is not a place to hide a missing generic mechanism. A failing mechanic needs a task, not a 500-line workaround.

@@ -477,13 +477,6 @@
   },
   {
     "type": "variable",
-    "id": "pending_restore",
-    "value_type": "number",
-    "initial": "0",
-    "description": "Set by a party.defeat respawn and consumed by turn.after to finish restoring the party."
-  },
-  {
-    "type": "variable",
     "id": "terrain_family",
     "value_type": "text",
     "initial": "'Hearthwood'",

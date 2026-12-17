@@ -31,46 +31,34 @@ seed 1
 > west
   The party moves to [0, 4], facing west.
   The party is in Hearthwood Village at [8, 4], facing west.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":8}.
-  turns is now 8.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
   village is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":8}.
+  turns is now 8.
 > west
   The party moves to [7, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":9}.
   turns is now 9.
-  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
-  village is now 1.
 > west
   The party moves to [6, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":10}.
   turns is now 10.
-  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
-  village is now 1.
 > west
   The party moves to [5, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":11}.
   turns is now 11.
-  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
-  village is now 1.
 > north
   The party moves to [5, 3], facing north.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":12}.
   turns is now 12.
-  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
-  village is now 1.
 > north
   The party moves to [5, 2], facing north.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":13}.
   turns is now 13.
-  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
-  village is now 1.
 > west
   The party moves to [4, 2], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":14}.
   turns is now 14.
-  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
-  village is now 1.
 > look
   Hearthwood Village [4, 2], facing west. west: open; north: open; east: open; south: open; Nearby: Tansy (south) (use talk); Objects: Graveyard Path (look, enter).
 > checkpoint
@@ -79,10 +67,10 @@ seed 1
   Hearthwood Graveyard — the newest stone is still blank. It would read: 0 year(s), 0 neighbour(s) home, 0 piece(s) made, 0 fall(s).
 > enter graveyard
   The party is in Hearthwood Graveyard at [4, 6], facing north.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":15}.
-  turns is now 15.
   road-cover: {"op":"set_variable","variable":"road-cover:graveyard_visited","value":1}.
   graveyard_visited is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":15}.
+  turns is now 15.
 > look
   Hearthwood Graveyard [4, 6], facing north. north: open; east: open; south: door; west: open.
 > north
@@ -127,9 +115,9 @@ seed 1
 > south
   The party moves to [4, 7], facing south.
   The party is in Hearthwood Village at [8, 4], facing west.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":22}.
-  turns is now 22.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
   village is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":22}.
+  turns is now 22.
 > look
   Hearthwood Village [8, 4], facing west. west: open; north: open; east: door; south: open; Nearby: Rowan (south) (use talk).

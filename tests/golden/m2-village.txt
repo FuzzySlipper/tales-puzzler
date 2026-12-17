@@ -31,40 +31,30 @@ seed 1
 > west
   The party moves to [0, 4], facing west.
   The party is in Hearthwood Village at [8, 4], facing west.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":8}.
-  turns is now 8.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
   village is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":8}.
+  turns is now 8.
 > west
   The party moves to [7, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":9}.
   turns is now 9.
-  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
-  village is now 1.
 > west
   The party moves to [6, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":10}.
   turns is now 10.
-  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
-  village is now 1.
 > west
   The party moves to [5, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":11}.
   turns is now 11.
-  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
-  village is now 1.
 > south
   The party moves to [5, 5], facing south.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":12}.
   turns is now 12.
-  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
-  village is now 1.
 > talk Hearthkeeper Marlow
   Hearthkeeper Marlow looks up from the well. “The forest is letting its flowers wander again. Bring our people home, Wayfinder, and the green will keep a lantern lit for you.”
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":13}.
   turns is now 13.
-  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
-  village is now 1.
 > journal
   Road We Took — Hearthwood Village [5, 5] facing west (day 0, 12 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 60/400, Cold Snap)
@@ -90,26 +80,18 @@ Legend: @=Party at [5, 5] facing west | #=Hedge (blocked) | .=Meadow | g=Old Gat
   The party moves to [5, 4], facing north.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":14}.
   turns is now 14.
-  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
-  village is now 1.
 > east
   The party moves to [6, 4], facing east.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":15}.
   turns is now 15.
-  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
-  village is now 1.
 > east
   The party moves to [7, 4], facing east.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":16}.
   turns is now 16.
-  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
-  village is now 1.
 > east
   The party moves to [8, 4], facing east.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":17}.
   turns is now 17.
-  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
-  village is now 1.
 > east
   The party moves to [9, 4], facing east.
   The party is in One Clearing at [4, 6], facing north.

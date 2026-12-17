@@ -149,6 +149,8 @@ seed 1
   Year 1 in Hearthwood closes: 1 neighbour reunited, 1 piece(s) made, 22 turns taken.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
+  village is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:year","value":2}.
   year is now 2.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_2"}.
@@ -167,11 +169,9 @@ seed 1
   road-cover: ui_terrain is now Hearthwood.
   road-cover: ui_reunited is now 0.
   road-cover: ui_planted is now 0.
-  road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"23","to":"self"}}.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"97","to":"self"}]}.
   Wayfinder regains 23 wanderlight (97).
   The new year begins with 97 Wanderlight: the village's 60-point reserve plus half of your unspent 37.
   The year turns. Year 2 opens in Hearthwood Village. The Deep Forest turns to Hearthwood.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":23}.
   turns is now 23.
-  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
-  village is now 1.

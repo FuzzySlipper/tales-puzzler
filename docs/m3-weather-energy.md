@@ -33,7 +33,7 @@ Weather advances with the Deep Forest's year/terrain face at `year-end`. The `we
 - **Start / cap:** the Wayfinder begins at 60/400. The base maximum is 400; the six bond-1 charms were moved from max bonuses to `rescue_warmth`, so no charm raises the 400 cap.
 - **Weather walking/carrying costs:** as in the table above.
 - **Rescue:** a reunion restores 15 Wanderlight plus the equipped charm's `rescue_warmth` (Hearth Charm +5, Warm Roll +10, Sturdy Hoop +15, Bright Thread +20, Acorn Cap +25, Mint Sprig +30).
-- **Shrine:** warming a shrine restores at least the 60-point shrine reserve. A fall returns the Wayfinder with the 60-point reserve, clears carrying cost conditions and reapplies the current weather and its energy conditions. The known upstream respawn overwrite **#11808** still needs the campaign's `turn.after` completion hook.
+- **Shrine:** warming a shrine restores at least the 60-point shrine reserve. A fall returns the Wayfinder with the 60-point reserve, clears carrying cost conditions and reapplies the current weather and its energy conditions. The earlier upstream respawn overwrite **#11808** is fixed at `be1002ef`; restoration now runs from the post-respawn `party.defeated` event with `set_track`, not a per-turn workaround.
 - **Year-end:** the new year opens in Hearthwood Village with a 60-point village reserve plus half of unspent Wanderlight (rounded down). Closing energy is read after the year's work; the year-15 finale does not open a further year.
 - **Freezing:** reaching 0 Wanderlight is the failure state. The existing party-defeat flow returns to the last shrine (or the village), charges a Hearth Mark when one is available, increments Falls and reapplies weather/carry state.
 
@@ -46,7 +46,7 @@ Weather advances with the Deep Forest's year/terrain face at `year-end`. The `we
 
 ## Proofs
 
-- `tests/weather_check.py` — static asset/cue/charm checks plus save fixtures for all four weather states. Each fixture exercises `weather`, walking without a load, lifting a piece, then walking while carrying; it asserts the displayed costs, final energy and conditions. It also loads a low-energy shrine save and proves the 20 → 60 restoration.
+- `tests/weather_check.py` — static asset/cue/charm checks plus save fixtures for all four weather states. Each fixture exercises `weather`, walking without a load, lifting a piece, then walking while carrying; it asserts the displayed costs, final energy and conditions. It also loads a low-energy shrine save and proves the 20 → 60 restoration, and a 1-energy Blizzard save to prove the upstream #11808 fix, post-respawn 60/400 and weather/energy reapplication.
 - `tests/golden/m3-full-career.txt` — calls `weather` before every `year-end` and traverses Cold Snap, Still Air, Deep Snow and Blizzard; it reaches the year-15 finale.
 - `tests/golden/m3-checkpoints.txt` — warms the year-1 shrine, carries a Lost Folk for 60 normal-weather steps, freezes at 0, and returns to the shrine at 60/400 with Cold Snap reapplied.
 - `tests/golden/m1-carry-rescue.txt` — proves the normal-weather carry cost (60 → 59) and the +15 rescue (→ 74) without a rescue charm.

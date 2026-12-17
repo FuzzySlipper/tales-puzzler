@@ -16,7 +16,13 @@
   ],
   "scripts": {
     "files": [
-      "scripts/clearing.ts"
+      "scripts/catalogs.ts",
+      "scripts/weather_energy.ts",
+      "scripts/recipes.ts",
+      "scripts/behaviors.ts",
+      "scripts/board_actions.ts",
+      "scripts/village_meta.ts",
+      "scripts/actors.ts"
     ],
     "state": {
       "planted": 0,

@@ -72,10 +72,22 @@ M3.7 (weather/energy parity) is complete and the full gate set was rerun on the 
 - **State:** 176 tracked files; 55 runtime assets declared; 8 proof boards; module graph: 4 areas, 31 events, 70 variables, 24 items, 55 assets, **0 issues**.
 - **Packs:** `road-rules.rpak` identity `e19612734372108aca3c3ff48fca26fc01498282772f69eb2e6ef754f26ef697`; `road-art.rpak` identity `3d20b4d43265b33e93fd25c13b025552b57fdc98e3a16dec784dda9a5e170e1c`; `road-cover.rpak` identity `ff356d93a1d133966e04892ed822e64e8935da4e25a5c7148c26bb20718c3ae6`.
 - **Publication:** fresh live-play screenshots and the P5 weather board are on the Workbench feed: [Road We Took — M3.7 weather/energy HUD](http://192.168.1.10:8960/feed/feed-20261217023654967-87ad2116).
-- **Residuals:** M3.6.3 hard/timed modes remain deferred; Den **#11808** remains pending with the documented workaround; per-object weather-improver traits are M3.9 scope as planned.
+- **Residuals at M3.7:** M3.6.3 hard/timed modes remained deferred; Den **#11808** was still pending at that point (fixed in section 8); per-object weather-improver traits are M3.9 scope as planned.
 
-## 8. Residuals
+## 8. Post-certification M3.8 prep — upstream 7f0280e8
+
+The workspace is re-pinned to Rusty Tales `7f0280e8` and the pre-M3.8 cleanup is complete.
+
+- **Upstream fix:** Den **#11808** is fixed at `be1002ef`. The old `pending_restore` / `turn.after` completion hook is gone; checkpoint energy, weather and carrying conditions are restored from the post-respawn `party.defeated` event. `setWanderlight` now uses `set_track`.
+- **New primitives:** area discovery flags and banned-object pruning moved to `area.entered`; no `campaign.var.*` expression reads remain in the campaign scripts except the `self.rescue_warmth` derived-stat expression. `board.object_slid`, in-place `set_object_state`, script-state helpers, signals, sound/FX and area-object verbs are available for M3.8–M3.10.
+- **Script split:** `clearing.ts` is replaced by `catalogs.ts`, `weather_energy.ts`, `recipes.ts`, `behaviors.ts`, `board_actions.ts`, `village_meta.ts` and `actors.ts`. One `board_groups("", 2)` call now feeds all three connected-group recipes.
+- **Gates:** `bash scripts/check.sh` passes module validation/build, **19/19** seeded transcripts, save/load, 8-seed forest generation, terrain/audio, weather/energy, provenance and the bespoke UI check.
+- **Full career:** **1,798** transcript lines, byte-identical runs, SHA-256 `f0f087015954ec62c6bc51c26f64dbf28e6b53f0b70069ee7f7a69dedf0f4e88`.
+- **State:** **182** tracked files; 55 runtime assets; 8 proof boards; **69** campaign variables; module graph: 4 areas, 31 events, 24 items, 55 assets, **0 issues**.
+- **Packs:** `road-rules.rpak` identity `e19612734372108aca3c3ff48fca26fc01498282772f69eb2e6ef754f26ef697`; `road-art.rpak` identity `3d20b4d43265b33e93fd25c13b025552b57fdc98e3a16dec784dda9a5e170e1c`; `road-cover.rpak` identity `3ce74918c566706302568bbb67135a34b648b8e4f8870f7cb68389538356045e`.
+- **Remaining:** M3.8 content breadth is not started; M3.9 and M3.10 remain planned; M3.6.3 hard/timed modes remain deferred.
+
+## 9. Residuals
 
 - **M3.6.3** hard and timed modes remain deferred after the M3.7–M3.10 parity path; they were not attempted as part of this certification.
-- Den **#11808** (each-step respawn overwrite) remains pending upstream; the documented `party.defeat` / `turn.after` workaround is still in place.
 - The 29-class matrix is the cover's own taxonomy; the reference flags are mapped in the calibration index and some are composed into campaign-level systems rather than literal one-to-one object flags.

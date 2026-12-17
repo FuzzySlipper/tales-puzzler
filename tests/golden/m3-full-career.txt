@@ -35,10 +35,10 @@ seed 1
 > east
   The party moves to [9, 4], facing east.
   The party is in Deep Forest at [5, 4], facing north.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":9}.
-  turns is now 9.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":9}.
+  turns is now 9.
   road-cover: {"op":"destroy_object","id":"fallen_branch_2"}.
   Removed fallen_branch_2 (fallen_branch) from [20, 2].
   road-cover: {"op":"destroy_object","id":"fallen_branch_3"}.
@@ -59,26 +59,18 @@ seed 1
   The party moves to [4, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":10}.
   turns is now 10.
-  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
-  deep_forest is now 1.
 > west
   The party moves to [3, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":11}.
   turns is now 11.
-  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
-  deep_forest is now 1.
 > west
   The party moves to [2, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":12}.
   turns is now 12.
-  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
-  deep_forest is now 1.
 > north
   The party moves to [2, 3], facing north.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":13}.
   turns is now 13.
-  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
-  deep_forest is now 1.
 > shrine
   road-cover: {"op":"set_variable","variable":"road-cover:shrine_year","value":1}.
   shrine_year is now 1.
@@ -102,14 +94,10 @@ seed 1
   The shrine warms your Wanderlight. A Hearth Charm settles into your pack—equip it to warm every rescued neighbour by five extra Wanderlight.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":14}.
   turns is now 14.
-  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
-  deep_forest is now 1.
 > equip Wayfinder Hearth Charm
   Wayfinder equips Hearth Charm.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":15}.
   turns is now 15.
-  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
-  deep_forest is now 1.
 > journal
   Road We Took — Deep Forest [2, 3] facing north (day 0, 13 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 60/400, Cold Snap)
@@ -130,38 +118,26 @@ seed 1
   The party moves to [2, 4], facing south.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":16}.
   turns is now 16.
-  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
-  deep_forest is now 1.
 > east
   The party moves to [3, 4], facing east.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":17}.
   turns is now 17.
-  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
-  deep_forest is now 1.
 > east
   The party moves to [4, 4], facing east.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":18}.
   turns is now 18.
-  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
-  deep_forest is now 1.
 > east
   The party moves to [5, 4], facing east.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":19}.
   turns is now 19.
-  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
-  deep_forest is now 1.
 > east
   The party moves to [6, 4], facing east.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":20}.
   turns is now 20.
-  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
-  deep_forest is now 1.
 > south
   The party moves to [6, 5], facing south.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":21}.
   turns is now 21.
-  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
-  deep_forest is now 1.
 > lift
   road-cover: {"op":"attach_object","id":"lost_folk_3"}.
   Attached lost_folk_3 at offset [-1, 0].
@@ -170,22 +146,16 @@ seed 1
   Lifted 1 piece(s): Lost Folk.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":22}.
   turns is now 22.
-  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
-  deep_forest is now 1.
 > west
   The party moves to [5, 5], facing west.
   Wayfinder loses 1 wanderlight (59 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":23}.
   turns is now 23.
-  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
-  deep_forest is now 1.
 > west
   The party moves to [4, 5], facing west.
   Wayfinder loses 1 wanderlight (58 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":24}.
   turns is now 24.
-  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
-  deep_forest is now 1.
   road-cover: {"op":"destroy_object","id":"lost_folk_3"}.
   Removed lost_folk_3 (lost_folk) from [3, 5].
   road-cover: reunited is now 1.
@@ -247,6 +217,8 @@ seed 1
   Year 1 in Hearthwood closes: 1 neighbour reunited, 2 piece(s) made, 24 turns taken.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
+  village is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:year","value":2}.
   year is now 2.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_2"}.
@@ -264,14 +236,12 @@ seed 1
   road-cover: ui_year is now 2.
   road-cover: ui_terrain is now Hearthwood.
   road-cover: ui_reunited is now 0.
-  road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"21","to":"self"}}.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"99","to":"self"}]}.
   Wayfinder regains 21 wanderlight (99).
   The new year begins with 99 Wanderlight: the village's 60-point reserve plus half of your unspent 39.
   The year turns. Year 2 opens in Hearthwood Village. The Deep Forest turns to Hearthwood.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":25}.
   turns is now 25.
-  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
-  village is now 1.
 > east
   The party moves to [9, 4], facing east.
   The party is in One Clearing at [4, 6], facing north.
@@ -312,11 +282,11 @@ seed 1
 > east
   The party moves to [9, 4], facing east.
   The party is in Deep Forest at [5, 4], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
+  deep_forest is now 1.
   road-cover: {"op":"move_actor","actor":"forager_1","direction":"north","steps":1}.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":35}.
   turns is now 35.
-  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
-  deep_forest is now 1.
   road-cover: {"op":"destroy_object","id":"fallen_branch_4"}.
   Removed fallen_branch_4 (fallen_branch) from [25, 4].
   road-cover: {"op":"destroy_object","id":"fallen_branch_5"}.
@@ -355,6 +325,8 @@ seed 1
   Year 2 in Hearthwood closes: 0 neighbour reunited, 2 piece(s) made, 35 turns taken.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
+  village is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:year","value":3}.
   year is now 3.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_3"}.
@@ -379,14 +351,12 @@ seed 1
   planted is now 0.
   road-cover: ui_year is now 3.
   road-cover: ui_terrain is now Amberfall.
-  road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"10","to":"self"}}.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"109","to":"self"}]}.
   Wayfinder regains 10 wanderlight (109).
   The new year begins with 109 Wanderlight: the village's 60-point reserve plus half of your unspent 49.
   The year turns. Year 3 opens in Hearthwood Village. The Deep Forest turns to Amberfall. The weather turns to Still Air.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":36}.
   turns is now 36.
-  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
-  village is now 1.
 > east
   The party moves to [9, 4], facing east.
   The party is in One Clearing at [4, 6], facing north.
@@ -427,11 +397,11 @@ seed 1
 > east
   The party moves to [9, 4], facing east.
   The party is in Deep Forest at [5, 4], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
+  deep_forest is now 1.
   road-cover: {"op":"move_actor","actor":"forager_1","direction":"east","steps":1}.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":46}.
   turns is now 46.
-  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
-  deep_forest is now 1.
   road-cover: {"op":"destroy_object","id":"fallen_branch_5"}.
   Removed fallen_branch_5 (fallen_branch) from [15, 9].
   road-cover: {"op":"destroy_object","id":"fallen_branch_1"}.
@@ -470,6 +440,8 @@ seed 1
   Year 3 in Hearthwood closes: 0 neighbour reunited, 2 piece(s) made, 46 turns taken.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
+  village is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:year","value":4}.
   year is now 4.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_4"}.
@@ -486,14 +458,12 @@ seed 1
   planted is now 0.
   road-cover: ui_year is now 4.
   road-cover: ui_terrain is now Amberfall.
-  road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"5","to":"self"}}.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"114","to":"self"}]}.
   Wayfinder regains 5 wanderlight (114).
   The new year begins with 114 Wanderlight: the village's 60-point reserve plus half of your unspent 54.
   The year turns. Year 4 opens in Hearthwood Village. The Deep Forest turns to Amberfall.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":47}.
   turns is now 47.
-  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
-  village is now 1.
 > east
   The party moves to [9, 4], facing east.
   The party is in One Clearing at [4, 6], facing north.
@@ -534,10 +504,10 @@ seed 1
 > east
   The party moves to [9, 4], facing east.
   The party is in Deep Forest at [5, 4], facing north.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":57}.
-  turns is now 57.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":57}.
+  turns is now 57.
   road-cover: {"op":"destroy_object","id":"fallen_branch_5"}.
   Removed fallen_branch_5 (fallen_branch) from [20, 1].
   road-cover: {"op":"destroy_object","id":"fallen_branch_1"}.
@@ -576,6 +546,8 @@ seed 1
   Year 4 in Hearthwood closes: 0 neighbour reunited, 2 piece(s) made, 57 turns taken.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
+  village is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:year","value":5}.
   year is now 5.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_5"}.
@@ -592,14 +564,12 @@ seed 1
   planted is now 0.
   road-cover: ui_year is now 5.
   road-cover: ui_terrain is now Amberfall.
-  road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"3","to":"self"}}.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"117","to":"self"}]}.
   Wayfinder regains 3 wanderlight (117).
   The new year begins with 117 Wanderlight: the village's 60-point reserve plus half of your unspent 57.
   The year turns. Year 5 opens in Hearthwood Village. The Deep Forest turns to Amberfall.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":58}.
   turns is now 58.
-  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
-  village is now 1.
 > east
   The party moves to [9, 4], facing east.
   The party is in One Clearing at [4, 6], facing north.
@@ -640,10 +610,10 @@ seed 1
 > east
   The party moves to [9, 4], facing east.
   The party is in Deep Forest at [5, 4], facing north.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":68}.
-  turns is now 68.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":68}.
+  turns is now 68.
   road-cover: {"op":"destroy_object","id":"fallen_branch_3"}.
   Removed fallen_branch_3 (fallen_branch) from [6, 9].
   road-cover: {"op":"destroy_object","id":"fallen_branch_5"}.
@@ -682,6 +652,8 @@ seed 1
   Year 5 in Hearthwood closes: 0 neighbour reunited, 2 piece(s) made, 68 turns taken.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
+  village is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:year","value":6}.
   year is now 6.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_6"}.
@@ -706,14 +678,12 @@ seed 1
   planted is now 0.
   road-cover: ui_year is now 6.
   road-cover: ui_terrain is now Duskwood.
-  road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"1","to":"self"}}.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"118","to":"self"}]}.
   Wayfinder regains 1 wanderlight (118).
   The new year begins with 118 Wanderlight: the village's 60-point reserve plus half of your unspent 58.
   The year turns. Year 6 opens in Hearthwood Village. The Deep Forest turns to Duskwood. The weather turns to Deep Snow.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":69}.
   turns is now 69.
-  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
-  village is now 1.
 > east
   The party moves to [9, 4], facing east.
   The party is in One Clearing at [4, 6], facing north.
@@ -754,10 +724,10 @@ seed 1
 > east
   The party moves to [9, 4], facing east.
   The party is in Deep Forest at [5, 4], facing north.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":79}.
-  turns is now 79.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":79}.
+  turns is now 79.
   road-cover: {"op":"destroy_object","id":"fallen_branch_5"}.
   Removed fallen_branch_5 (fallen_branch) from [12, 1].
   road-cover: {"op":"destroy_object","id":"fallen_branch_4"}.
@@ -796,6 +766,8 @@ seed 1
   Year 6 in Hearthwood closes: 0 neighbour reunited, 2 piece(s) made, 79 turns taken.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
+  village is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:year","value":7}.
   year is now 7.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_7"}.
@@ -812,14 +784,12 @@ seed 1
   planted is now 0.
   road-cover: ui_year is now 7.
   road-cover: ui_terrain is now Duskwood.
-  road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"1","to":"self"}}.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"119","to":"self"}]}.
   Wayfinder regains 1 wanderlight (119).
   The new year begins with 119 Wanderlight: the village's 60-point reserve plus half of your unspent 59.
   The year turns. Year 7 opens in Hearthwood Village. The Deep Forest turns to Duskwood.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":80}.
   turns is now 80.
-  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
-  village is now 1.
 > east
   The party moves to [9, 4], facing east.
   The party is in One Clearing at [4, 6], facing north.
@@ -860,11 +830,11 @@ seed 1
 > east
   The party moves to [9, 4], facing east.
   The party is in Deep Forest at [5, 4], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
+  deep_forest is now 1.
   road-cover: {"op":"move_actor","actor":"forager_1","direction":"north","steps":1}.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":90}.
   turns is now 90.
-  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
-  deep_forest is now 1.
   road-cover: {"op":"destroy_object","id":"fallen_branch_2"}.
   Removed fallen_branch_2 (fallen_branch) from [14, 2].
   road-cover: {"op":"destroy_object","id":"fallen_branch_5"}.
@@ -903,6 +873,8 @@ seed 1
   Year 7 in Hearthwood closes: 0 neighbour reunited, 2 piece(s) made, 90 turns taken.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
+  village is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:year","value":8}.
   year is now 8.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_8"}.
@@ -919,12 +891,11 @@ seed 1
   planted is now 0.
   road-cover: ui_year is now 8.
   road-cover: ui_terrain is now Duskwood.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"119","to":"self"}]}.
   The new year begins with 119 Wanderlight: the village's 60-point reserve plus half of your unspent 59.
   The year turns. Year 8 opens in Hearthwood Village. The Deep Forest turns to Duskwood.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":91}.
   turns is now 91.
-  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
-  village is now 1.
 > east
   The party moves to [9, 4], facing east.
   The party is in One Clearing at [4, 6], facing north.
@@ -965,10 +936,10 @@ seed 1
 > east
   The party moves to [9, 4], facing east.
   The party is in Deep Forest at [5, 4], facing north.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":101}.
-  turns is now 101.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":101}.
+  turns is now 101.
   road-cover: {"op":"destroy_object","id":"fallen_branch_4"}.
   Removed fallen_branch_4 (fallen_branch) from [6, 3].
   road-cover: {"op":"destroy_object","id":"fallen_branch_2"}.
@@ -1007,6 +978,8 @@ seed 1
   Year 8 in Hearthwood closes: 0 neighbour reunited, 2 piece(s) made, 101 turns taken.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
+  village is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:year","value":9}.
   year is now 9.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_9"}.
@@ -1033,12 +1006,11 @@ seed 1
   planted is now 0.
   road-cover: ui_year is now 9.
   road-cover: ui_terrain is now Frostmere.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"119","to":"self"}]}.
   The new year begins with 119 Wanderlight: the village's 60-point reserve plus half of your unspent 59.
   The year turns. Year 9 opens in Hearthwood Village. The Deep Forest turns to Frostmere. The weather turns to Blizzard.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":102}.
   turns is now 102.
-  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
-  village is now 1.
 > east
   The party moves to [9, 4], facing east.
   Wayfinder loses 1 wanderlight (118 left).
@@ -1089,10 +1061,10 @@ seed 1
   The party moves to [9, 4], facing east.
   Wayfinder loses 1 wanderlight (109 left).
   The party is in Deep Forest at [5, 4], facing north.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":112}.
-  turns is now 112.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":112}.
+  turns is now 112.
   road-cover: {"op":"destroy_object","id":"fallen_branch_3"}.
   Removed fallen_branch_3 (fallen_branch) from [3, 5].
   road-cover: {"op":"destroy_object","id":"fallen_branch_4"}.
@@ -1131,6 +1103,8 @@ seed 1
   Year 9 in Hearthwood closes: 0 neighbour reunited, 2 piece(s) made, 112 turns taken.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
+  village is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:year","value":10}.
   year is now 10.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_10"}.
@@ -1147,14 +1121,12 @@ seed 1
   planted is now 0.
   road-cover: ui_year is now 10.
   road-cover: ui_terrain is now Frostmere.
-  road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"5","to":"self"}}.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"114","to":"self"}]}.
   Wayfinder regains 5 wanderlight (114).
   The new year begins with 114 Wanderlight: the village's 60-point reserve plus half of your unspent 54.
   The year turns. Year 10 opens in Hearthwood Village. The Deep Forest turns to Frostmere.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":113}.
   turns is now 113.
-  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
-  village is now 1.
 > east
   The party moves to [9, 4], facing east.
   Wayfinder loses 1 wanderlight (113 left).
@@ -1205,10 +1177,10 @@ seed 1
   The party moves to [9, 4], facing east.
   Wayfinder loses 1 wanderlight (104 left).
   The party is in Deep Forest at [5, 4], facing north.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":123}.
-  turns is now 123.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":123}.
+  turns is now 123.
   road-cover: {"op":"destroy_object","id":"fallen_branch_5"}.
   Removed fallen_branch_5 (fallen_branch) from [11, 4].
   road-cover: {"op":"destroy_object","id":"fallen_branch_3"}.
@@ -1247,6 +1219,8 @@ seed 1
   Year 10 in Hearthwood closes: 0 neighbour reunited, 2 piece(s) made, 123 turns taken.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
+  village is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:year","value":11}.
   year is now 11.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_11"}.
@@ -1263,14 +1237,12 @@ seed 1
   planted is now 0.
   road-cover: ui_year is now 11.
   road-cover: ui_terrain is now Frostmere.
-  road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"8","to":"self"}}.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"112","to":"self"}]}.
   Wayfinder regains 8 wanderlight (112).
   The new year begins with 112 Wanderlight: the village's 60-point reserve plus half of your unspent 52.
   The year turns. Year 11 opens in Hearthwood Village. The Deep Forest turns to Frostmere.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":124}.
   turns is now 124.
-  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
-  village is now 1.
 > east
   The party moves to [9, 4], facing east.
   Wayfinder loses 1 wanderlight (111 left).
@@ -1321,10 +1293,10 @@ seed 1
   The party moves to [9, 4], facing east.
   Wayfinder loses 1 wanderlight (102 left).
   The party is in Deep Forest at [5, 4], facing north.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":134}.
-  turns is now 134.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":134}.
+  turns is now 134.
   road-cover: {"op":"destroy_object","id":"fallen_branch_4"}.
   Removed fallen_branch_4 (fallen_branch) from [24, 8].
   road-cover: {"op":"destroy_object","id":"fallen_branch_3"}.
@@ -1363,6 +1335,8 @@ seed 1
   Year 11 in Hearthwood closes: 0 neighbour reunited, 2 piece(s) made, 134 turns taken.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
+  village is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:year","value":12}.
   year is now 12.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_12"}.
@@ -1389,14 +1363,12 @@ seed 1
   planted is now 0.
   road-cover: ui_year is now 12.
   road-cover: ui_terrain is now Icehollow.
-  road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"9","to":"self"}}.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"111","to":"self"}]}.
   Wayfinder regains 9 wanderlight (111).
   The new year begins with 111 Wanderlight: the village's 60-point reserve plus half of your unspent 51.
   The year turns. Year 12 opens in Hearthwood Village. The Deep Forest turns to Icehollow. The weather turns to Deep Snow.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":135}.
   turns is now 135.
-  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
-  village is now 1.
 > east
   The party moves to [9, 4], facing east.
   The party is in One Clearing at [4, 6], facing north.
@@ -1437,10 +1409,10 @@ seed 1
 > east
   The party moves to [9, 4], facing east.
   The party is in Deep Forest at [5, 4], facing north.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":145}.
-  turns is now 145.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":145}.
+  turns is now 145.
   road-cover: {"op":"destroy_object","id":"fallen_branch_4"}.
   Removed fallen_branch_4 (fallen_branch) from [21, 5].
   road-cover: {"op":"destroy_object","id":"fallen_branch_2"}.
@@ -1479,6 +1451,8 @@ seed 1
   Year 12 in Hearthwood closes: 0 neighbour reunited, 2 piece(s) made, 145 turns taken.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
+  village is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:year","value":13}.
   year is now 13.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_13"}.
@@ -1495,14 +1469,12 @@ seed 1
   planted is now 0.
   road-cover: ui_year is now 13.
   road-cover: ui_terrain is now Icehollow.
-  road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"4","to":"self"}}.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"115","to":"self"}]}.
   Wayfinder regains 4 wanderlight (115).
   The new year begins with 115 Wanderlight: the village's 60-point reserve plus half of your unspent 55.
   The year turns. Year 13 opens in Hearthwood Village. The Deep Forest turns to Icehollow.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":146}.
   turns is now 146.
-  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
-  village is now 1.
 > east
   The party moves to [9, 4], facing east.
   The party is in One Clearing at [4, 6], facing north.
@@ -1543,10 +1515,10 @@ seed 1
 > east
   The party moves to [9, 4], facing east.
   The party is in Deep Forest at [5, 4], facing north.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":156}.
-  turns is now 156.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":156}.
+  turns is now 156.
   road-cover: {"op":"destroy_object","id":"fallen_branch_1"}.
   Removed fallen_branch_1 (fallen_branch) from [24, 11].
   road-cover: {"op":"destroy_object","id":"fallen_branch_4"}.
@@ -1585,6 +1557,8 @@ seed 1
   Year 13 in Hearthwood closes: 0 neighbour reunited, 2 piece(s) made, 156 turns taken.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
+  village is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:year","value":14}.
   year is now 14.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_14"}.
@@ -1601,14 +1575,12 @@ seed 1
   planted is now 0.
   road-cover: ui_year is now 14.
   road-cover: ui_terrain is now Icehollow.
-  road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"2","to":"self"}}.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"117","to":"self"}]}.
   Wayfinder regains 2 wanderlight (117).
   The new year begins with 117 Wanderlight: the village's 60-point reserve plus half of your unspent 57.
   The year turns. Year 14 opens in Hearthwood Village. The Deep Forest turns to Icehollow.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":157}.
   turns is now 157.
-  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
-  village is now 1.
 > east
   The party moves to [9, 4], facing east.
   The party is in One Clearing at [4, 6], facing north.
@@ -1649,11 +1621,11 @@ seed 1
 > east
   The party moves to [9, 4], facing east.
   The party is in Deep Forest at [5, 4], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
+  deep_forest is now 1.
   road-cover: {"op":"move_actor","actor":"forager_1","direction":"north","steps":1}.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":167}.
   turns is now 167.
-  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
-  deep_forest is now 1.
   road-cover: {"op":"destroy_object","id":"fallen_branch_5"}.
   Removed fallen_branch_5 (fallen_branch) from [3, 9].
   road-cover: {"op":"destroy_object","id":"fallen_branch_3"}.
@@ -1692,6 +1664,8 @@ seed 1
   Year 14 in Hearthwood closes: 0 neighbour reunited, 2 piece(s) made, 167 turns taken.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
+  village is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:year","value":15}.
   year is now 15.
   road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_15"}.
@@ -1718,14 +1692,12 @@ seed 1
   planted is now 0.
   road-cover: ui_year is now 15.
   road-cover: ui_terrain is now Weaver.
-  road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"1","to":"self"}}.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"118","to":"self"}]}.
   Wayfinder regains 1 wanderlight (118).
   The new year begins with 118 Wanderlight: the village's 60-point reserve plus half of your unspent 58.
   The year turns. Year 15 opens in Hearthwood Village. The Deep Forest turns to Weaver. The weather turns to Blizzard.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":168}.
   turns is now 168.
-  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
-  village is now 1.
 > east
   The party moves to [9, 4], facing east.
   Wayfinder loses 1 wanderlight (117 left).
@@ -1776,10 +1748,10 @@ seed 1
   The party moves to [9, 4], facing east.
   Wayfinder loses 1 wanderlight (108 left).
   The party is in Deep Forest at [5, 4], facing north.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":178}.
-  turns is now 178.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":178}.
+  turns is now 178.
   road-cover: {"op":"destroy_object","id":"fallen_branch_3"}.
   Removed fallen_branch_3 (fallen_branch) from [24, 2].
   road-cover: {"op":"destroy_object","id":"fallen_branch_1"}.
