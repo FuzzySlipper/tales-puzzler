@@ -50,6 +50,12 @@ def main() -> int:
         if exemplar["traits"]["behaviors"] != [entry["flag"]]:
             print(f"m39 check: exemplar {entry['exemplar']} is not wired to {entry['flag']}", file=sys.stderr)
             return 1
+        expected_proof = ("m39-mobility" if entry["family"] == "mobility"
+                          else "m39-mutation" if entry["family"] in ("mutation", "environment")
+                          else "m39-town")
+        if entry["proof"] != expected_proof:
+            print(f"m39 check: behavior {entry['flag']} proof is {entry['proof']}, expected {expected_proof}", file=sys.stderr)
+            return 1
     weather_names = {"Cold Snap", "Still Air", "Deep Snow", "Blizzard"}
     for entry in objects:
         traits = entry.get("traits")
@@ -70,6 +76,10 @@ def main() -> int:
     content_ts = (ROOT / "modules" / "road-cover" / "scripts" / "content_data.ts").read_text()
     if "const M39_BEHAVIORS" not in content_ts:
         print("m39 check: content_data.ts has no behavior contract", file=sys.stderr)
+        return 1
+    board = ROOT / "modules" / "road-art" / "source" / "generated" / "road_m39_behaviors.png"
+    if not board.exists() or board.stat().st_size < 10000:
+        print("m39 check: the 29-behavior proof board is missing or empty", file=sys.stderr)
         return 1
     garden = json.loads((ROOT / "modules" / "road-cover" / "generators" / "behavior_garden.json").read_text())
     entry_at = None

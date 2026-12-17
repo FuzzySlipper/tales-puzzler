@@ -21,7 +21,7 @@
       "product": "",
       "amount": 0,
       "condition": "",
-      "proof": "m39-behaviors",
+      "proof": "m39-mobility",
       "trait_overrides": {
         "grab": true,
         "carry": true
@@ -36,7 +36,7 @@
       "product": "",
       "amount": 0,
       "condition": "",
-      "proof": "m39-behaviors"
+      "proof": "m39-mobility"
     },
     {
       "flag": "RandomMove",
@@ -47,7 +47,7 @@
       "product": "",
       "amount": 0,
       "condition": "",
-      "proof": "m39-behaviors"
+      "proof": "m39-mobility"
     },
     {
       "flag": "PredictableMove",
@@ -58,7 +58,7 @@
       "product": "",
       "amount": 0,
       "condition": "",
-      "proof": "m39-behaviors"
+      "proof": "m39-mobility"
     },
     {
       "flag": "Pusher",
@@ -69,7 +69,7 @@
       "product": "",
       "amount": 1,
       "condition": "",
-      "proof": "m39-behaviors"
+      "proof": "m39-mobility"
     },
     {
       "flag": "SwapOnStalkerMove",
@@ -80,7 +80,7 @@
       "product": "",
       "amount": 1,
       "condition": "",
-      "proof": "m39-behaviors"
+      "proof": "m39-mobility"
     },
     {
       "flag": "SwapWhenPushed",
@@ -91,7 +91,7 @@
       "product": "",
       "amount": 1,
       "condition": "",
-      "proof": "m39-behaviors"
+      "proof": "m39-mobility"
     },
     {
       "flag": "TeleportSelf",
@@ -102,7 +102,7 @@
       "product": "",
       "amount": 0,
       "condition": "",
-      "proof": "m39-behaviors"
+      "proof": "m39-mobility"
     },
     {
       "flag": "FlyAndSnatch",
@@ -113,7 +113,7 @@
       "product": "",
       "amount": 1,
       "condition": "",
-      "proof": "m39-behaviors"
+      "proof": "m39-mobility"
     },
     {
       "flag": "GrabOne",
@@ -124,7 +124,7 @@
       "product": "",
       "amount": 1,
       "condition": "",
-      "proof": "m39-behaviors"
+      "proof": "m39-mobility"
     },
     {
       "flag": "DropOneAsFreeMove",
@@ -135,7 +135,7 @@
       "product": "",
       "amount": 1,
       "condition": "",
-      "proof": "m39-behaviors",
+      "proof": "m39-mobility",
       "trait_overrides": {
         "grab": true,
         "carry": true
@@ -150,7 +150,7 @@
       "product": "",
       "amount": 1,
       "condition": "party_moved",
-      "proof": "m39-behaviors"
+      "proof": "m39-mutation"
     },
     {
       "flag": "MutateWhenPushed",
@@ -161,7 +161,7 @@
       "product": "",
       "amount": 1,
       "condition": "pushed",
-      "proof": "m39-behaviors"
+      "proof": "m39-mutation"
     },
     {
       "flag": "MutateAfter",
@@ -172,7 +172,7 @@
       "product": "",
       "amount": 2,
       "condition": "pulse_count",
-      "proof": "m39-behaviors"
+      "proof": "m39-mutation"
     },
     {
       "flag": "EatAndPoop",
@@ -183,7 +183,7 @@
       "product": "mushroom",
       "amount": 1,
       "condition": "",
-      "proof": "m39-behaviors"
+      "proof": "m39-mutation"
     },
     {
       "flag": "Potion",
@@ -194,7 +194,7 @@
       "product": "",
       "amount": 20,
       "condition": "",
-      "proof": "m39-behaviors"
+      "proof": "m39-mutation"
     },
     {
       "flag": "Charge",
@@ -205,7 +205,7 @@
       "product": "",
       "amount": 1,
       "condition": "",
-      "proof": "m39-behaviors",
+      "proof": "m39-mutation",
       "trait_overrides": {
         "stepEnergy": 1,
         "weather": {
@@ -225,7 +225,7 @@
       "product": "m38_hedge_ladle",
       "amount": 1,
       "condition": "",
-      "proof": "m39-behaviors"
+      "proof": "m39-mutation"
     },
     {
       "flag": "WalkOnWeb",
@@ -236,7 +236,7 @@
       "product": "",
       "amount": 1,
       "condition": "",
-      "proof": "m39-behaviors"
+      "proof": "m39-mutation"
     },
     {
       "flag": "Ice",
@@ -247,7 +247,7 @@
       "product": "m38_carved_whistle",
       "amount": 1,
       "condition": "",
-      "proof": "m39-behaviors"
+      "proof": "m39-mutation"
     },
     {
       "flag": "NPC",
@@ -258,7 +258,7 @@
       "product": "",
       "amount": 0,
       "condition": "",
-      "proof": "m39-behaviors"
+      "proof": "m39-town"
     },
     {
       "flag": "Mayor",
@@ -269,7 +269,7 @@
       "product": "",
       "amount": 1,
       "condition": "",
-      "proof": "m39-behaviors"
+      "proof": "m39-town"
     },
     {
       "flag": "Doctor",
@@ -280,7 +280,7 @@
       "product": "",
       "amount": 15,
       "condition": "",
-      "proof": "m39-behaviors"
+      "proof": "m39-town"
     },
     {
       "flag": "Rescue",
@@ -291,7 +291,7 @@
       "product": "",
       "amount": 1,
       "condition": "",
-      "proof": "m39-behaviors"
+      "proof": "m39-town"
     },
     {
       "flag": "Grave",
@@ -302,7 +302,7 @@
       "product": "",
       "amount": 0,
       "condition": "",
-      "proof": "m39-behaviors",
+      "proof": "m39-town",
       "trait_overrides": {
         "grab": false,
         "carry": false
@@ -317,7 +317,7 @@
       "product": "",
       "amount": 0,
       "condition": "",
-      "proof": "m39-behaviors"
+      "proof": "m39-town"
     },
     {
       "flag": "ViewCredits",
@@ -328,7 +328,7 @@
       "product": "",
       "amount": 0,
       "condition": "",
-      "proof": "m39-behaviors"
+      "proof": "m39-town"
     },
     {
       "flag": "ChatterOnEnter",
@@ -339,7 +339,7 @@
       "product": "",
       "amount": 0,
       "condition": "",
-      "proof": "m39-behaviors"
+      "proof": "m39-town"
     },
     {
       "flag": "KidAnimation",
@@ -350,7 +350,7 @@
       "product": "",
       "amount": 2,
       "condition": "",
-      "proof": "m39-behaviors"
+      "proof": "m39-town"
     }
   ]
 }

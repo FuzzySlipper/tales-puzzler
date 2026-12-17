@@ -39,7 +39,7 @@ seed 1
   KidAnimation — m38_moss_coat_spinner · presentation · The little spinner plays a two-beat hopping animation.
 > literal-behavior MoveDrop
   Behavior — MoveDrop [mobility]
-  Exemplar: m38_stag_drop (Stag Drop) · proof m39-behaviors
+  Exemplar: m38_stag_drop (Stag Drop) · proof m39-mobility
   Trait: grab true · carry true · step energy 0
   A carried piece slips free when the Wayfinder moves on.
 > object-traits m38_pale_woodcutter

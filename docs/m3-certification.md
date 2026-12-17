@@ -3,7 +3,7 @@ title: M3 Certification — Gates, Provenance and Publication
 type: note
 status: active
 tags: [m3, certification, validation, provenance, publication]
-summary: Accepted M3.6.1 gate results and M3.6.2 publication record, with M3.7 and M3.8 post-certification updates.
+summary: Accepted M3.6.1 gate results and M3.6.2 publication record, with M3.7, M3.8 and M3.9 post-certification updates.
 ---
 
 # M3 Certification — Gates, Provenance and Publication
@@ -99,9 +99,22 @@ M3.8 closed across five batches on the pinned `7f0280e8` workspace.
 - **Gates:** `bash scripts/check.sh` passes module validation/build, **22/22** seeded transcripts, save/load, 8-seed forest generation, 12 year-one plus 8 year-two 3x3 seeds with real reachability, formula and effect proofs, terrain/audio, weather/energy, provenance and the bespoke UI check.
 - **Full career:** **2,479** transcript lines, byte-identical runs, SHA-256 `1e766862705a382c5452f4a688a4fbb8ee384953e0eb4a11742c49a4b4b577cd`.
 - **State:** **409** tracked files; **249** runtime assets; **10** proof boards; **71** campaign variables; module graph: 4 areas, 31 events, 24 items, 249 assets, **0 issues**.
-- **Remaining:** M3.9 literal 29/29 reactive behavior parity, M3.10 NPC leveling/awards and generated SFX, then M4 shareable base. M3.6.3 hard/timed modes remain deferred.
+- **Remaining after M3.8:** M3.9 literal 29/29 reactive behavior parity, M3.10 NPC leveling/awards and generated SFX, then M4 shareable base. M3.6.3 hard/timed modes remain deferred.
 
-## 10. Residuals
+## 10. M3.9 literal object behaviors
+
+M3.9 closed with a data-first trait contract and all 29 literal reference behavior flags.
+
+- **Traits:** every catalog object carries grab, carry, step-energy and four per-weather step values plus behavior parameters; `lift` and carried-step drain read them.
+- **Behavior garden:** a generated 20x17 fixture holds 29 exemplars and their helpers; the hidden `behavior-garden` command opens it; `literal-behaviors`, `literal-behavior`, `object-traits` and `behave` expose the contract and dispatch.
+- **Flags:** 11 mobility/swapping, 9 mutation/environment and 9 town/grave/presentation behaviors, each with an original exemplar and deterministic transcript. ChatterOnEnter fires from the real `area.entered` hook.
+- **Proofs:** `m39-traits-refusal` (23rd golden), `m39-mobility` (24th), `m39-mutation` (25th) and `m39-town` (26th); [m39-literals.md](m39-literals.md) carries the matrix and [road_m39_behaviors.png](../modules/road-art/source/generated/road_m39_behaviors.png) the generated proof board.
+- **Gates:** `bash scripts/check.sh` passes module validation/build, **26/26** seeded transcripts, save/load, 8-seed forest generation, 12+8 content-world seeds with reachability, formula/effect/secret checks, trait and 29/29 behavior fixtures, terrain/audio, weather/energy, provenance and the bespoke UI check.
+- **Full career:** **2,479** transcript lines, SHA-256 `1e766862705a382c5452f4a688a4fbb8ee384953e0eb4a11742c49a4b4b577cd`.
+- **State:** **425** tracked files; **249** runtime assets; **11** proof boards; **71** campaign variables; module graph: 4 areas, 31 events, 24 items, 249 assets, **0 issues**.
+- **Remaining:** M3.10 NPC archetypes/57 awards/generated SFX, then M4 shareable base. M3.6.3 hard/timed modes remain deferred.
+
+## 11. Residuals
 
 - **M3.6.3** hard and timed modes remain deferred after the M3.7–M3.10 parity path; they were not attempted as part of this certification.
 - The 29-class matrix is the cover's own taxonomy; the reference flags are mapped in the calibration index and some are composed into campaign-level systems rather than literal one-to-one object flags.

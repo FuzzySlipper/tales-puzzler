@@ -47,7 +47,7 @@ Scripts ending in `-refusal` intentionally contain a refused command and are run
 
 `tests/terrain_check.py` verifies the P4 terrain sheet, all six family `tile_when` conditions, the forest generator's tileset/ambient wiring, the six-clip ambient bank and every four-second WAV.
 
-`tests/m39_check.py` validates the 29-flag behavior contract, every object trait set, the behavior-garden fixture placement and the trait, mobility and mutation/environment transcripts.
+`tests/m39_check.py` validates the 29-flag behavior contract, every object trait set, the behavior-garden fixture placement, the proof-board file and the trait, mobility, mutation/environment and town/grave/presentation transcripts.
 
 `tests/m38_effect_check.py` parses the 15-year full-career transcript to verify every one of the 42 effects triggers at least once and no effect exceeds its career cap; it also checks the secret command/history/codex proof in the secrets transcript.
 

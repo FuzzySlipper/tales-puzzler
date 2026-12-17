@@ -6678,7 +6678,7 @@ const M39_BEHAVIORS: M39Behavior[] = [
         product: "",
         amount: 0,
         condition: "",
-        proof: "m39-behaviors"
+        proof: "m39-mobility"
     },
     {
         flag: "Stalker",
@@ -6689,7 +6689,7 @@ const M39_BEHAVIORS: M39Behavior[] = [
         product: "",
         amount: 0,
         condition: "",
-        proof: "m39-behaviors"
+        proof: "m39-mobility"
     },
     {
         flag: "RandomMove",
@@ -6700,7 +6700,7 @@ const M39_BEHAVIORS: M39Behavior[] = [
         product: "",
         amount: 0,
         condition: "",
-        proof: "m39-behaviors"
+        proof: "m39-mobility"
     },
     {
         flag: "PredictableMove",
@@ -6711,7 +6711,7 @@ const M39_BEHAVIORS: M39Behavior[] = [
         product: "",
         amount: 0,
         condition: "",
-        proof: "m39-behaviors"
+        proof: "m39-mobility"
     },
     {
         flag: "Pusher",
@@ -6722,7 +6722,7 @@ const M39_BEHAVIORS: M39Behavior[] = [
         product: "",
         amount: 1,
         condition: "",
-        proof: "m39-behaviors"
+        proof: "m39-mobility"
     },
     {
         flag: "SwapOnStalkerMove",
@@ -6733,7 +6733,7 @@ const M39_BEHAVIORS: M39Behavior[] = [
         product: "",
         amount: 1,
         condition: "",
-        proof: "m39-behaviors"
+        proof: "m39-mobility"
     },
     {
         flag: "SwapWhenPushed",
@@ -6744,7 +6744,7 @@ const M39_BEHAVIORS: M39Behavior[] = [
         product: "",
         amount: 1,
         condition: "",
-        proof: "m39-behaviors"
+        proof: "m39-mobility"
     },
     {
         flag: "TeleportSelf",
@@ -6755,7 +6755,7 @@ const M39_BEHAVIORS: M39Behavior[] = [
         product: "",
         amount: 0,
         condition: "",
-        proof: "m39-behaviors"
+        proof: "m39-mobility"
     },
     {
         flag: "FlyAndSnatch",
@@ -6766,7 +6766,7 @@ const M39_BEHAVIORS: M39Behavior[] = [
         product: "",
         amount: 1,
         condition: "",
-        proof: "m39-behaviors"
+        proof: "m39-mobility"
     },
     {
         flag: "GrabOne",
@@ -6777,7 +6777,7 @@ const M39_BEHAVIORS: M39Behavior[] = [
         product: "",
         amount: 1,
         condition: "",
-        proof: "m39-behaviors"
+        proof: "m39-mobility"
     },
     {
         flag: "DropOneAsFreeMove",
@@ -6788,7 +6788,7 @@ const M39_BEHAVIORS: M39Behavior[] = [
         product: "",
         amount: 1,
         condition: "",
-        proof: "m39-behaviors"
+        proof: "m39-mobility"
     },
     {
         flag: "MutateIf",
@@ -6799,7 +6799,7 @@ const M39_BEHAVIORS: M39Behavior[] = [
         product: "",
         amount: 1,
         condition: "party_moved",
-        proof: "m39-behaviors"
+        proof: "m39-mutation"
     },
     {
         flag: "MutateWhenPushed",
@@ -6810,7 +6810,7 @@ const M39_BEHAVIORS: M39Behavior[] = [
         product: "",
         amount: 1,
         condition: "pushed",
-        proof: "m39-behaviors"
+        proof: "m39-mutation"
     },
     {
         flag: "MutateAfter",
@@ -6821,7 +6821,7 @@ const M39_BEHAVIORS: M39Behavior[] = [
         product: "",
         amount: 2,
         condition: "pulse_count",
-        proof: "m39-behaviors"
+        proof: "m39-mutation"
     },
     {
         flag: "EatAndPoop",
@@ -6832,7 +6832,7 @@ const M39_BEHAVIORS: M39Behavior[] = [
         product: "mushroom",
         amount: 1,
         condition: "",
-        proof: "m39-behaviors"
+        proof: "m39-mutation"
     },
     {
         flag: "Potion",
@@ -6843,7 +6843,7 @@ const M39_BEHAVIORS: M39Behavior[] = [
         product: "",
         amount: 20,
         condition: "",
-        proof: "m39-behaviors"
+        proof: "m39-mutation"
     },
     {
         flag: "Charge",
@@ -6854,7 +6854,7 @@ const M39_BEHAVIORS: M39Behavior[] = [
         product: "",
         amount: 1,
         condition: "",
-        proof: "m39-behaviors"
+        proof: "m39-mutation"
     },
     {
         flag: "Web",
@@ -6865,7 +6865,7 @@ const M39_BEHAVIORS: M39Behavior[] = [
         product: "m38_hedge_ladle",
         amount: 1,
         condition: "",
-        proof: "m39-behaviors"
+        proof: "m39-mutation"
     },
     {
         flag: "WalkOnWeb",
@@ -6876,7 +6876,7 @@ const M39_BEHAVIORS: M39Behavior[] = [
         product: "",
         amount: 1,
         condition: "",
-        proof: "m39-behaviors"
+        proof: "m39-mutation"
     },
     {
         flag: "Ice",
@@ -6887,7 +6887,7 @@ const M39_BEHAVIORS: M39Behavior[] = [
         product: "m38_carved_whistle",
         amount: 1,
         condition: "",
-        proof: "m39-behaviors"
+        proof: "m39-mutation"
     },
     {
         flag: "NPC",
@@ -6898,7 +6898,7 @@ const M39_BEHAVIORS: M39Behavior[] = [
         product: "",
         amount: 0,
         condition: "",
-        proof: "m39-behaviors"
+        proof: "m39-town"
     },
     {
         flag: "Mayor",
@@ -6909,7 +6909,7 @@ const M39_BEHAVIORS: M39Behavior[] = [
         product: "",
         amount: 1,
         condition: "",
-        proof: "m39-behaviors"
+        proof: "m39-town"
     },
     {
         flag: "Doctor",
@@ -6920,7 +6920,7 @@ const M39_BEHAVIORS: M39Behavior[] = [
         product: "",
         amount: 15,
         condition: "",
-        proof: "m39-behaviors"
+        proof: "m39-town"
     },
     {
         flag: "Rescue",
@@ -6931,7 +6931,7 @@ const M39_BEHAVIORS: M39Behavior[] = [
         product: "",
         amount: 1,
         condition: "",
-        proof: "m39-behaviors"
+        proof: "m39-town"
     },
     {
         flag: "Grave",
@@ -6942,7 +6942,7 @@ const M39_BEHAVIORS: M39Behavior[] = [
         product: "",
         amount: 0,
         condition: "",
-        proof: "m39-behaviors"
+        proof: "m39-town"
     },
     {
         flag: "NPCGrave",
@@ -6953,7 +6953,7 @@ const M39_BEHAVIORS: M39Behavior[] = [
         product: "",
         amount: 0,
         condition: "",
-        proof: "m39-behaviors"
+        proof: "m39-town"
     },
     {
         flag: "ViewCredits",
@@ -6964,7 +6964,7 @@ const M39_BEHAVIORS: M39Behavior[] = [
         product: "",
         amount: 0,
         condition: "",
-        proof: "m39-behaviors"
+        proof: "m39-town"
     },
     {
         flag: "ChatterOnEnter",
@@ -6975,7 +6975,7 @@ const M39_BEHAVIORS: M39Behavior[] = [
         product: "",
         amount: 0,
         condition: "",
-        proof: "m39-behaviors"
+        proof: "m39-town"
     },
     {
         flag: "KidAnimation",
@@ -6986,6 +6986,6 @@ const M39_BEHAVIORS: M39Behavior[] = [
         product: "",
         amount: 2,
         condition: "",
-        proof: "m39-behaviors"
+        proof: "m39-town"
     }
 ];
