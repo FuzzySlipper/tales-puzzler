@@ -1,99 +1,154 @@
-// Connected-group crafting recipes. One board_groups query feeds all recipes.
+// Hearthwood formula engine. One board_groups query per turn feeds all 91
+// data-first formulas. Legacy group recipes are formula_001..003.
 
-type RecipeCounter = "planted" | "wood_bundles" | "berry_baskets";
+type FormulaObject = BoardSlice["objects"][number];
 
-interface GroupRecipe {
-    ingredient: string;
-    size: number;
-    idPrefix: string;
-    kind: string;
-    name: string;
-    tags: string[];
-    sprite: Ids["asset"];
-    counter: RecipeCounter;
-    uiField?: "ui_planted";
-    campaignVariable?: "road-cover:planted";
-    message: string;
+function formulaTouchesGroup(object: FormulaObject, group: BoardGroupInfo): boolean {
+    for (const cell of group.cells) {
+        for (let x = object.x; x < object.x + object.width; x += 1) {
+            for (let y = object.y; y < object.y + object.height; y += 1) {
+                if (Math.abs(x - cell.x) + Math.abs(y - cell.y) === 1) {
+                    return true;
+                }
+            }
+        }
+    }
+    return false;
 }
 
-const GROUP_RECIPES: GroupRecipe[] = [
-    {
-        ingredient: "acorn",
-        size: 3,
-        idPrefix: "sapling_",
-        kind: "sapling",
-        name: "Sapling",
-        tags: ["plant", "wood", "liftable", "sapling"],
-        sprite: "road-art:prop_sapling",
-        counter: "planted",
-        uiField: "ui_planted",
-        campaignVariable: "road-cover:planted",
-        message: "Three acorns take root and become a sapling."
-    },
-    {
-        ingredient: "fallen_branch",
-        size: 2,
-        idPrefix: "wood_bundle_",
-        kind: "wood_bundle",
-        name: "Wood Bundle",
-        tags: ["wood", "bundle", "liftable"],
-        sprite: "road-art:prop_wood_bundle",
-        counter: "wood_bundles",
-        message: "Two fallen branches are bound into a Wood Bundle."
-    },
-    {
-        ingredient: "berry_bush",
-        size: 2,
-        idPrefix: "berry_basket_",
-        kind: "berry_basket",
-        name: "Berry Basket",
-        tags: ["berry", "basket", "food", "liftable"],
-        sprite: "road-art:prop_berry_basket",
-        counter: "berry_baskets",
-        message: "Two berry bushes are gathered into a Berry Basket."
+function applyFormulas(state: State): boolean {
+    const b = slice("board");
+    if (!b) {
+        return true;
     }
-];
-
-function applyGroupRecipes(state: State): boolean {
-    const groups = board_groups("", 2);
-    for (const recipe of GROUP_RECIPES) {
-        const group = groups.find((candidate) =>
-            candidate.key === recipe.ingredient && candidate.count >= recipe.size);
-        if (!group) {
+    const groups = board_groups("", 1);
+    const groupsByKind: Record<string, BoardGroupInfo[]> = {};
+    for (const group of groups) {
+        const list = groupsByKind[group.key] ?? [];
+        list.push(group);
+        groupsByKind[group.key] = list;
+    }
+    const objectsByKind: Record<string, FormulaObject[]> = {};
+    for (const object of b.objects) {
+        if (object.attached) {
             continue;
         }
-        const anchor = group.cells[0];
-        if (!anchor) {
-            return false;
+        const list = objectsByKind[object.kind] ?? [];
+        list.push(object);
+        objectsByKind[object.kind] = list;
+    }
+
+    const claimed: Record<string, boolean> = {};
+    let crafted = Number(state.crafted_total);
+    for (const formula of M38_FORMULAS) {
+        const primary = formula.ingredients[0];
+        if (!primary || primary.catalyst || primary.remote) {
+            continue;
         }
-        for (const id of group.ids.slice(0, recipe.size)) {
-            op({ op: "destroy_object", id });
-        }
-        const next = Number(state[recipe.counter]) + 1;
-        op({
-            op: "spawn_object",
-            id: recipe.idPrefix + String(next),
-            kind: recipe.kind,
-            name: recipe.name,
-            at: [anchor.x, anchor.y],
-            blocking: true,
-            movable: true,
-            tags: recipe.tags,
-            sprite: recipe.sprite
-        });
-        set(recipe.counter, next);
-        if (recipe.uiField) {
-            set(recipe.uiField, next);
-        }
-        if (recipe.campaignVariable) {
+        const candidates = groupsByKind[primary.kind] ?? [];
+        for (const group of candidates) {
+            if (group.count < primary.min || group.count > primary.max) {
+                continue;
+            }
+            let alreadyClaimed = false;
+            for (const id of group.ids) {
+                if (claimed[id]) {
+                    alreadyClaimed = true;
+                    break;
+                }
+            }
+            if (alreadyClaimed) {
+                continue;
+            }
+            const anchor = group.cells[0];
+            if (!anchor) {
+                return false;
+            }
+            const consume: string[] = group.ids.slice(0, primary.min);
+            let valid = true;
+            for (let index = 1; index < formula.ingredients.length; index += 1) {
+                const ingredient = formula.ingredients[index]!;
+                const all = objectsByKind[ingredient.kind] ?? [];
+                const matching: FormulaObject[] = [];
+                for (const object of all) {
+                    if (claimed[object.id]) {
+                        continue;
+                    }
+                    if (ingredient.catalyst && !ingredient.remote) {
+                        if (formulaTouchesGroup(object, group)) {
+                            matching.push(object);
+                        }
+                    } else if (ingredient.remote) {
+                        matching.push(object);
+                    } else {
+                        if (formulaTouchesGroup(object, group)) {
+                            matching.push(object);
+                        }
+                    }
+                }
+                if (matching.length < ingredient.min || matching.length > ingredient.max) {
+                    valid = false;
+                    break;
+                }
+                if (!ingredient.catalyst) {
+                    for (const object of matching.slice(0, ingredient.min)) {
+                        consume.push(object.id);
+                    }
+                }
+            }
+            if (!valid) {
+                continue;
+            }
+            const product = M38_OBJECT_INDEX[formula.product];
+            if (!product) {
+                continue;
+            }
+            for (const id of consume) {
+                if (claimed[id]) {
+                    valid = false;
+                    break;
+                }
+                claimed[id] = true;
+                op({ op: "destroy_object", id });
+            }
+            if (!valid) {
+                continue;
+            }
+            crafted += 1;
+            let next = crafted;
+            if (formula.counter) {
+                next = Number(state[formula.counter]) + 1;
+            }
             op({
-                op: "set_variable",
-                variable: recipe.campaignVariable,
-                value: next
+                op: "spawn_object",
+                id: formula.product + "_" + String(next),
+                kind: product.id,
+                name: product.name,
+                at: [anchor.x, anchor.y],
+                blocking: product.blocking,
+                movable: product.movable,
+                tags: product.tags,
+                sprite: product.sprite
             });
+            if (formula.counter) {
+                set(formula.counter, next);
+            }
+            if (formula.uiField) {
+                set(formula.uiField, next);
+            }
+            if (formula.campaignVariable) {
+                op({
+                    op: "set_variable",
+                    variable: formula.campaignVariable,
+                    value: next
+                });
+            }
+            say(formula.message);
+            break;
         }
-        say(recipe.message);
+    }
+    if (crafted !== Number(state.crafted_total)) {
+        set("crafted_total", crafted);
     }
     return true;
 }
-

@@ -55,6 +55,7 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [16, 9].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+  road-cover: crafted_total is now 2.
 > west
   The party moves to [4, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":10}.
@@ -303,6 +304,7 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [15, 9].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+  road-cover: crafted_total is now 4.
 > terrain
   Terrain — Hearthwood — sun-dappled Hearthwood woodland (years 1-2; amb_hearthwood).
 > weather
@@ -418,6 +420,7 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [2, 12].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+  road-cover: crafted_total is now 6.
 > terrain
   Terrain — Amberfall — warm autumn leaf-fall (years 3-5; amb_amberfall).
 > weather
@@ -524,6 +527,7 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [6, 3].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+  road-cover: crafted_total is now 8.
 > terrain
   Terrain — Amberfall — warm autumn leaf-fall (years 3-5; amb_amberfall).
 > weather
@@ -630,6 +634,7 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [11, 12].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+  road-cover: crafted_total is now 10.
 > terrain
   Terrain — Amberfall — warm autumn leaf-fall (years 3-5; amb_amberfall).
 > weather
@@ -744,6 +749,7 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [2, 9].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+  road-cover: crafted_total is now 12.
 > terrain
   Terrain — Duskwood — deep blue-violet dusk with pale stones (years 6-8; amb_duskwood).
 > weather
@@ -851,6 +857,7 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [16, 3].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+  road-cover: crafted_total is now 14.
 > terrain
   Terrain — Duskwood — deep blue-violet dusk with pale stones (years 6-8; amb_duskwood).
 > weather
@@ -956,6 +963,7 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [19, 3].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+  road-cover: crafted_total is now 16.
 > terrain
   Terrain — Duskwood — deep blue-violet dusk with pale stones (years 6-8; amb_duskwood).
 > weather
@@ -1081,6 +1089,7 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [13, 4].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+  road-cover: crafted_total is now 18.
 > terrain
   Terrain — Frostmere — pale frost and teal meltwater (years 9-11; amb_frostmere).
 > weather
@@ -1197,6 +1206,7 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [13, 12].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+  road-cover: crafted_total is now 20.
 > terrain
   Terrain — Frostmere — pale frost and teal meltwater (years 9-11; amb_frostmere).
 > weather
@@ -1313,6 +1323,7 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [12, 1].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+  road-cover: crafted_total is now 22.
 > terrain
   Terrain — Frostmere — pale frost and teal meltwater (years 9-11; amb_frostmere).
 > weather
@@ -1429,6 +1440,7 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [15, 12].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+  road-cover: crafted_total is now 24.
 > terrain
   Terrain — Icehollow — blue-grey cave ice and plum shadow (years 12-14; amb_icehollow).
 > weather
@@ -1535,6 +1547,7 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [13, 4].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+  road-cover: crafted_total is now 26.
 > terrain
   Terrain — Icehollow — blue-grey cave ice and plum shadow (years 12-14; amb_icehollow).
 > weather
@@ -1642,6 +1655,7 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [22, 4].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+  road-cover: crafted_total is now 28.
 > terrain
   Terrain — Icehollow — blue-grey cave ice and plum shadow (years 12-14; amb_icehollow).
 > weather
@@ -1768,6 +1782,7 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [20, 2].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+  road-cover: crafted_total is now 30.
 > terrain
   Terrain — Weaver — berry-violet weaver lair with teal threads (year 15; amb_weaver).
 > weather

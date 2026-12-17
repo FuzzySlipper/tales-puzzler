@@ -3082,3 +3082,1654 @@ const M38_OBJECTS: M38Object[] = [
 const M38_OBJECT_FAMILIES: string[] = [
     "flora", "fauna", "lost_folk", "village_home", "food_forage", "crafted_tools", "charms_trophies", "terrain_weather", "secrets_curios", "placeholder_equivalents"
 ];
+
+
+interface M38Ingredient {
+    kind: string;
+    min: number;
+    max: number;
+    catalyst: boolean;
+    remote: boolean;
+}
+
+interface M38Formula {
+    id: string;
+    name: string;
+    product: string;
+    ingredients: M38Ingredient[];
+    priority: boolean;
+    class: string;
+    ingredientCount: number;
+    message: string;
+    counter: "planted" | "wood_bundles" | "berry_baskets" | null;
+    uiField: "ui_planted" | null;
+    campaignVariable: "road-cover:planted" | null;
+    multiCell: boolean;
+    order: number;
+}
+
+const M38_FORMULAS: M38Formula[] = [
+    {
+        id: "m38_formula_074",
+        name: "Carve Seed Case",
+        product: "m38_seed_case",
+        ingredients: [
+            { kind: "m38_dawn_pod", min: 1, max: 999, catalyst: false, remote: false },
+            { kind: "m38_rain_box", min: 1, max: 1, catalyst: true, remote: true }
+        ],
+        priority: true,
+        class: "catalyst_remote_priority",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Seed Case from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 73
+    },
+    {
+        id: "m38_formula_075",
+        name: "Tend Copper Blossom",
+        product: "m38_copper_blossom",
+        ingredients: [
+            { kind: "m38_ember_petal", min: 1, max: 99, catalyst: false, remote: false },
+            { kind: "m38_candle_dipper", min: 1, max: 999, catalyst: true, remote: true }
+        ],
+        priority: true,
+        class: "catalyst_remote_priority",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Copper Blossom from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 74
+    },
+    {
+        id: "m38_formula_076",
+        name: "Wake Carved Pin",
+        product: "m38_carved_pin",
+        ingredients: [
+            { kind: "m38_sun_tuft", min: 1, max: 999, catalyst: false, remote: false },
+            { kind: "m38_whet_tokens", min: 3, max: 999, catalyst: true, remote: true }
+        ],
+        priority: true,
+        class: "catalyst_remote_priority",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Carved Pin from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 75
+    },
+    {
+        id: "m38_formula_077",
+        name: "Carve Mending Pouch",
+        product: "m38_mending_pouch",
+        ingredients: [
+            { kind: "m38_lock_basket", min: 4, max: 4, catalyst: false, remote: false },
+            { kind: "m38_whet_ladle", min: 1, max: 1, catalyst: true, remote: true }
+        ],
+        priority: true,
+        class: "catalyst_remote_priority",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Mending Pouch from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 76
+    },
+    {
+        id: "m38_formula_078",
+        name: "Guide Moss-Coat Spinner",
+        product: "m38_moss_coat_spinner",
+        ingredients: [
+            { kind: "m38_mushroom_bundle", min: 1, max: 1, catalyst: false, remote: false },
+            { kind: "m38_woven_knot", min: 1, max: 999, catalyst: true, remote: true }
+        ],
+        priority: true,
+        class: "catalyst_remote_priority",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Moss-Coat Spinner from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 77
+    },
+    {
+        id: "m38_formula_079",
+        name: "Call Copper Squirrel",
+        product: "m38_copper_squirrel",
+        ingredients: [
+            { kind: "m38_mint_pot", min: 1, max: 1, catalyst: false, remote: false },
+            { kind: "m38_rain_box", min: 1, max: 1, catalyst: true, remote: true }
+        ],
+        priority: true,
+        class: "catalyst_remote_priority",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Copper Squirrel from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 78
+    },
+    {
+        id: "m38_formula_084",
+        name: "Carve Honey Latch",
+        product: "m38_honey_latch",
+        ingredients: [
+            { kind: "m38_rain_post", min: 1, max: 999, catalyst: false, remote: false },
+            { kind: "m38_brass_press", min: 1, max: 999, catalyst: true, remote: false }
+        ],
+        priority: true,
+        class: "catalyst_priority",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Honey Latch from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 83
+    },
+    {
+        id: "m38_formula_085",
+        name: "Wake Hollow Whistle",
+        product: "m38_hollow_whistle",
+        ingredients: [
+            { kind: "m38_bright_pin", min: 1, max: 999, catalyst: false, remote: false },
+            { kind: "m38_kindling_pouch", min: 1, max: 1, catalyst: true, remote: false }
+        ],
+        priority: true,
+        class: "catalyst_priority",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Hollow Whistle from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 84
+    },
+    {
+        id: "m38_formula_086",
+        name: "Guide Wandering Gardener",
+        product: "m38_wandering_gardener",
+        ingredients: [
+            { kind: "m38_honey_pearl", min: 3, max: 3, catalyst: false, remote: false },
+            { kind: "m38_mist_log", min: 1, max: 1, catalyst: true, remote: false }
+        ],
+        priority: true,
+        class: "catalyst_priority",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Wandering Gardener from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 85
+    },
+    {
+        id: "m38_formula_087",
+        name: "Raise Dusk Drift",
+        product: "m38_dusk_drift",
+        ingredients: [
+            { kind: "m38_copper_blossom", min: 5, max: 99, catalyst: false, remote: false },
+            { kind: "m38_wayfinder_s_pin", min: 1, max: 99, catalyst: true, remote: false }
+        ],
+        priority: true,
+        class: "catalyst_priority",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Dusk Drift from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 86
+    },
+    {
+        id: "m38_formula_088",
+        name: "Wake Little Knot",
+        product: "m38_little_knot",
+        ingredients: [
+            { kind: "m38_twin_bole_gate", min: 1, max: 1, catalyst: false, remote: false },
+            { kind: "m38_bright_pin", min: 2, max: 2, catalyst: false, remote: true }
+        ],
+        priority: true,
+        class: "remote_priority",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Little Knot from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: true,
+        order: 87
+    },
+    {
+        id: "m38_formula_089",
+        name: "Weave Honey Pearl",
+        product: "m38_honey_pearl",
+        ingredients: [
+            { kind: "m38_little_spoon", min: 1, max: 1, catalyst: false, remote: false },
+            { kind: "m38_mist_reed", min: 1, max: 1, catalyst: false, remote: true }
+        ],
+        priority: true,
+        class: "remote_priority",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Honey Pearl from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 88
+    },
+    {
+        id: "m38_formula_090",
+        name: "Raise Mossy Marker",
+        product: "m38_mossy_marker",
+        ingredients: [
+            { kind: "m38_mossy_shell", min: 1, max: 999, catalyst: false, remote: false },
+            { kind: "m38_wayfinder_s_pin", min: 1, max: 1, catalyst: false, remote: true }
+        ],
+        priority: true,
+        class: "remote_priority",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Mossy Marker from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 89
+    },
+    {
+        id: "m38_formula_091",
+        name: "Tend Clover Reed",
+        product: "m38_clover_reed",
+        ingredients: [
+            { kind: "m38_rain_vine", min: 1, max: 999, catalyst: false, remote: false },
+            { kind: "m38_star_pebble", min: 1, max: 999, catalyst: false, remote: true }
+        ],
+        priority: true,
+        class: "remote_priority",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Clover Reed from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 90
+    },
+    {
+        id: "m38_formula_001",
+        name: "Acorn Sapling",
+        product: "sapling",
+        ingredients: [
+            { kind: "acorn", min: 3, max: 999, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 1,
+        message: "Three acorns take root and become a sapling.",
+        counter: "planted",
+        uiField: "ui_planted",
+        campaignVariable: "road-cover:planted",
+        multiCell: false,
+        order: 0
+    },
+    {
+        id: "m38_formula_002",
+        name: "Branch Bundle",
+        product: "wood_bundle",
+        ingredients: [
+            { kind: "fallen_branch", min: 2, max: 999, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 1,
+        message: "Two fallen branches are bound into a Wood Bundle.",
+        counter: "wood_bundles",
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 1
+    },
+    {
+        id: "m38_formula_003",
+        name: "Berry Basket Gather",
+        product: "berry_basket",
+        ingredients: [
+            { kind: "berry_bush", min: 2, max: 999, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 1,
+        message: "Two berry bushes are gathered into a Berry Basket.",
+        counter: "berry_baskets",
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 2
+    },
+    {
+        id: "m38_formula_004",
+        name: "Bake Mushroom Bundle",
+        product: "m38_mushroom_bundle",
+        ingredients: [
+            { kind: "m38_briar_lattice", min: 1, max: 1, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 1,
+        message: "The Hearthwood shapes Mushroom Bundle from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: true,
+        order: 3
+    },
+    {
+        id: "m38_formula_005",
+        name: "Carve Brass Latch",
+        product: "m38_brass_latch",
+        ingredients: [
+            { kind: "m38_silver_button", min: 1, max: 999, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 1,
+        message: "The Hearthwood shapes Brass Latch from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 4
+    },
+    {
+        id: "m38_formula_006",
+        name: "Call Copper Hare",
+        product: "m38_copper_hare",
+        ingredients: [
+            { kind: "m38_hollow_wren", min: 3, max: 99, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 1,
+        message: "The Hearthwood shapes Copper Hare from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 5
+    },
+    {
+        id: "m38_formula_007",
+        name: "Wake Clover Seed",
+        product: "m38_clover_seed",
+        ingredients: [
+            { kind: "m38_clover_reed", min: 3, max: 999, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 1,
+        message: "The Hearthwood shapes Clover Seed from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 6
+    },
+    {
+        id: "m38_formula_008",
+        name: "Bake Apple Pot",
+        product: "m38_apple_pot",
+        ingredients: [
+            { kind: "m38_hazelnut_cake", min: 2, max: 2, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 1,
+        message: "The Hearthwood shapes Apple Pot from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 7
+    },
+    {
+        id: "m38_formula_009",
+        name: "Raise Wind Root",
+        product: "m38_wind_root",
+        ingredients: [
+            { kind: "m38_hearth_cup", min: 1, max: 999, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 1,
+        message: "The Hearthwood shapes Wind Root from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 8
+    },
+    {
+        id: "m38_formula_010",
+        name: "Tend Sun Vine",
+        product: "m38_sun_vine",
+        ingredients: [
+            { kind: "m38_runed_pin", min: 1, max: 999, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 1,
+        message: "The Hearthwood shapes Sun Vine from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 9
+    },
+    {
+        id: "m38_formula_011",
+        name: "Bake Seed Pesto",
+        product: "m38_seed_pesto",
+        ingredients: [
+            { kind: "m38_maple_bundle", min: 1, max: 1, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 1,
+        message: "The Hearthwood shapes Seed Pesto from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 10
+    },
+    {
+        id: "m38_formula_012",
+        name: "Call Mist Fox",
+        product: "m38_mist_fox",
+        ingredients: [
+            { kind: "m38_maple_drops", min: 4, max: 4, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 1,
+        message: "The Hearthwood shapes Mist Fox from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 11
+    },
+    {
+        id: "m38_formula_013",
+        name: "Bake Dried Apple Bundle",
+        product: "m38_dried_apple_bundle",
+        ingredients: [
+            { kind: "m38_hazelnut_cake", min: 3, max: 999, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 1,
+        message: "The Hearthwood shapes Dried Apple Bundle from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 12
+    },
+    {
+        id: "m38_formula_014",
+        name: "Make Door Kettle",
+        product: "m38_door_kettle",
+        ingredients: [
+            { kind: "m38_wind_marker", min: 5, max: 99, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 1,
+        message: "The Hearthwood shapes Door Kettle from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 13
+    },
+    {
+        id: "m38_formula_015",
+        name: "Carve Herb Pick",
+        product: "m38_herb_pick",
+        ingredients: [
+            { kind: "m38_amber_spoon", min: 1, max: 99, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 1,
+        message: "The Hearthwood shapes Herb Pick from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 14
+    },
+    {
+        id: "m38_formula_016",
+        name: "Tend Wild Blossom",
+        product: "m38_wild_blossom",
+        ingredients: [
+            { kind: "m38_sun_vine", min: 2, max: 2, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 1,
+        message: "The Hearthwood shapes Wild Blossom from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 15
+    },
+    {
+        id: "m38_formula_017",
+        name: "Weave Woven Knot",
+        product: "m38_woven_knot",
+        ingredients: [
+            { kind: "m38_wayfinder_s_stone", min: 3, max: 99, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 1,
+        message: "The Hearthwood shapes Woven Knot from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 16
+    },
+    {
+        id: "m38_formula_018",
+        name: "Call Tidal Squirrel",
+        product: "m38_tidal_squirrel",
+        ingredients: [
+            { kind: "m38_wild_blossom", min: 1, max: 1, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 1,
+        message: "The Hearthwood shapes Tidal Squirrel from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 17
+    },
+    {
+        id: "m38_formula_019",
+        name: "Wake Little Bottle",
+        product: "m38_little_bottle",
+        ingredients: [
+            { kind: "m38_star_token", min: 2, max: 2, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 1,
+        message: "The Hearthwood shapes Little Bottle from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 18
+    },
+    {
+        id: "m38_formula_020",
+        name: "Weave Copper Drop",
+        product: "m38_copper_drop",
+        ingredients: [
+            { kind: "m38_herb_pick", min: 1, max: 999, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 1,
+        message: "The Hearthwood shapes Copper Drop from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 19
+    },
+    {
+        id: "m38_formula_021",
+        name: "Tend Moon Tendril",
+        product: "m38_moon_tendril",
+        ingredients: [
+            { kind: "m38_bright_button", min: 1, max: 999, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 1,
+        message: "The Hearthwood shapes Moon Tendril from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 20
+    },
+    {
+        id: "m38_formula_022",
+        name: "Wake Quiet Lamp",
+        product: "m38_quiet_lamp",
+        ingredients: [
+            { kind: "m38_mossy_cap", min: 3, max: 3, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 1,
+        message: "The Hearthwood shapes Quiet Lamp from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 21
+    },
+    {
+        id: "m38_formula_023",
+        name: "Raise Wind Marker",
+        product: "m38_wind_marker",
+        ingredients: [
+            { kind: "m38_amber_thistle", min: 3, max: 3, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 1,
+        message: "The Hearthwood shapes Wind Marker from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 22
+    },
+    {
+        id: "m38_formula_024",
+        name: "Weave Acorn Drop",
+        product: "m38_acorn_drop",
+        ingredients: [
+            { kind: "m38_hearth_shard", min: 1, max: 999, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 1,
+        message: "The Hearthwood shapes Acorn Drop from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 23
+    },
+    {
+        id: "m38_formula_025",
+        name: "Wake Dawn Comb",
+        product: "m38_dawn_comb",
+        ingredients: [
+            { kind: "m38_pale_root", min: 1, max: 1, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 1,
+        message: "The Hearthwood shapes Dawn Comb from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 24
+    },
+    {
+        id: "m38_formula_026",
+        name: "Carve Pattern Shears",
+        product: "m38_pattern_shears",
+        ingredients: [
+            { kind: "m38_wind_marker", min: 2, max: 99, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 1,
+        message: "The Hearthwood shapes Pattern Shears from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 25
+    },
+    {
+        id: "m38_formula_027",
+        name: "Bake Cress Loaf",
+        product: "m38_cress_loaf",
+        ingredients: [
+            { kind: "m38_whet_ladle", min: 1, max: 999, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 1,
+        message: "The Hearthwood shapes Cress Loaf from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 26
+    },
+    {
+        id: "m38_formula_028",
+        name: "Raise Frost Vane",
+        product: "m38_frost_vane",
+        ingredients: [
+            { kind: "m38_pale_root", min: 1, max: 1, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 1,
+        message: "The Hearthwood shapes Frost Vane from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 27
+    },
+    {
+        id: "m38_formula_029",
+        name: "Weave Honey Mark",
+        product: "m38_honey_mark",
+        ingredients: [
+            { kind: "m38_wayfinder_s_pin", min: 1, max: 999, catalyst: false, remote: false },
+            { kind: "m38_quiet_frond", min: 2, max: 99, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Honey Mark from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 28
+    },
+    {
+        id: "m38_formula_030",
+        name: "Wake Hollow Cap",
+        product: "m38_hollow_cap",
+        ingredients: [
+            { kind: "m38_hollow_comb", min: 1, max: 999, catalyst: false, remote: false },
+            { kind: "m38_wayfinder_s_stone", min: 1, max: 999, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Hollow Cap from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 29
+    },
+    {
+        id: "m38_formula_031",
+        name: "Make Oak Crock",
+        product: "m38_oak_crock",
+        ingredients: [
+            { kind: "m38_bramble_tuft", min: 2, max: 2, catalyst: false, remote: false },
+            { kind: "m38_sweeping_stand", min: 1, max: 999, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Oak Crock from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 30
+    },
+    {
+        id: "m38_formula_032",
+        name: "Weave Clover Star",
+        product: "m38_clover_star",
+        ingredients: [
+            { kind: "m38_little_seed", min: 1, max: 2, catalyst: false, remote: false },
+            { kind: "m38_dusk_locket", min: 2, max: 2, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Clover Star from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 31
+    },
+    {
+        id: "m38_formula_033",
+        name: "Make Clay Rack",
+        product: "m38_clay_rack",
+        ingredients: [
+            { kind: "m38_rain_vine", min: 1, max: 999, catalyst: false, remote: false },
+            { kind: "m38_rain_post", min: 1, max: 999, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Clay Rack from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 32
+    },
+    {
+        id: "m38_formula_034",
+        name: "Bake Bramble Cake",
+        product: "m38_bramble_cake",
+        ingredients: [
+            { kind: "m38_apple_pot", min: 1, max: 999, catalyst: false, remote: false },
+            { kind: "m38_honey_sprig", min: 1, max: 1, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Bramble Cake from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 33
+    },
+    {
+        id: "m38_formula_035",
+        name: "Wake Silver Ring",
+        product: "m38_silver_ring",
+        ingredients: [
+            { kind: "m38_amber_spoon", min: 1, max: 2, catalyst: false, remote: false },
+            { kind: "m38_sun_tuft", min: 1, max: 999, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Silver Ring from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 34
+    },
+    {
+        id: "m38_formula_036",
+        name: "Guide Pale Woodcutter",
+        product: "m38_pale_woodcutter",
+        ingredients: [
+            { kind: "m38_wild_blossom", min: 1, max: 2, catalyst: false, remote: false },
+            { kind: "m38_rain_stone", min: 1, max: 999, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Pale Woodcutter from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 35
+    },
+    {
+        id: "m38_formula_037",
+        name: "Tend Honey Sprig",
+        product: "m38_honey_sprig",
+        ingredients: [
+            { kind: "m38_cress_pot", min: 1, max: 999, catalyst: false, remote: false },
+            { kind: "m38_ember_petal", min: 1, max: 999, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Honey Sprig from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 36
+    },
+    {
+        id: "m38_formula_038",
+        name: "Call Dusk Shrew",
+        product: "m38_dusk_shrew",
+        ingredients: [
+            { kind: "m38_copper_hare", min: 2, max: 2, catalyst: false, remote: false },
+            { kind: "m38_quiet_frond", min: 1, max: 999, catalyst: false, remote: false }
+        ],
+        priority: false,
+        class: "plain",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Dusk Shrew from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 37
+    },
+    {
+        id: "m38_formula_039",
+        name: "Raise Snow Pool",
+        product: "m38_snow_pool",
+        ingredients: [
+            { kind: "m38_long_root_bridge", min: 1, max: 1, catalyst: false, remote: false },
+            { kind: "m38_apple_tokens", min: 1, max: 1, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_only",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Snow Pool from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: true,
+        order: 38
+    },
+    {
+        id: "m38_formula_040",
+        name: "Wake Amber Spoon",
+        product: "m38_amber_spoon",
+        ingredients: [
+            { kind: "m38_high_log", min: 5, max: 999, catalyst: false, remote: false },
+            { kind: "m38_brass_latch", min: 1, max: 99, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_only",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Amber Spoon from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 39
+    },
+    {
+        id: "m38_formula_041",
+        name: "Carve Honey Stone",
+        product: "m38_honey_stone",
+        ingredients: [
+            { kind: "m38_snow_pool", min: 1, max: 1, catalyst: false, remote: false },
+            { kind: "m38_pitch_tokens", min: 2, max: 2, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_only",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Honey Stone from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 40
+    },
+    {
+        id: "m38_formula_042",
+        name: "Guide Pale Potter",
+        product: "m38_pale_potter",
+        ingredients: [
+            { kind: "m38_maple_bundle", min: 1, max: 1, catalyst: false, remote: false },
+            { kind: "m38_clover_star", min: 2, max: 2, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_only",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Pale Potter from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 41
+    },
+    {
+        id: "m38_formula_043",
+        name: "Raise Rain Post",
+        product: "m38_rain_post",
+        ingredients: [
+            { kind: "m38_hearth_cup", min: 1, max: 999, catalyst: false, remote: false },
+            { kind: "m38_woven_knot", min: 1, max: 99, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_only",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Rain Post from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 42
+    },
+    {
+        id: "m38_formula_044",
+        name: "Call Ember Shrew",
+        product: "m38_ember_shrew",
+        ingredients: [
+            { kind: "m38_bright_fern", min: 2, max: 999, catalyst: false, remote: false },
+            { kind: "m38_honey_mark", min: 1, max: 999, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_only",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Ember Shrew from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 43
+    },
+    {
+        id: "m38_formula_045",
+        name: "Weave Stag Drop",
+        product: "m38_stag_drop",
+        ingredients: [
+            { kind: "m38_bright_fern", min: 1, max: 1, catalyst: false, remote: false },
+            { kind: "m38_woven_rug", min: 1, max: 999, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_only",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Stag Drop from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 44
+    },
+    {
+        id: "m38_formula_046",
+        name: "Bake Rose Hip Tea",
+        product: "m38_rose_hip_tea",
+        ingredients: [
+            { kind: "m38_dusk_shrew", min: 1, max: 2, catalyst: false, remote: false },
+            { kind: "m38_copper_drop", min: 3, max: 99, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_only",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Rose Hip Tea from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 45
+    },
+    {
+        id: "m38_formula_047",
+        name: "Call Hollow Owl",
+        product: "m38_hollow_owl",
+        ingredients: [
+            { kind: "m38_herb_sugar", min: 1, max: 1, catalyst: false, remote: false },
+            { kind: "m38_dusk_drift", min: 1, max: 999, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_only",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Hollow Owl from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 46
+    },
+    {
+        id: "m38_formula_048",
+        name: "Wake Bright Spoon",
+        product: "m38_bright_spoon",
+        ingredients: [
+            { kind: "m38_snow_pool", min: 1, max: 1, catalyst: false, remote: false },
+            { kind: "m38_brass_latch", min: 1, max: 99, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_only",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Bright Spoon from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 47
+    },
+    {
+        id: "m38_formula_049",
+        name: "Guide Briar Weaver",
+        product: "m38_briar_weaver",
+        ingredients: [
+            { kind: "m38_pitch_tokens", min: 4, max: 4, catalyst: false, remote: false },
+            { kind: "m38_woven_knot", min: 1, max: 1, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_only",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Briar Weaver from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 48
+    },
+    {
+        id: "m38_formula_050",
+        name: "Guide Frost Carter",
+        product: "m38_frost_carter",
+        ingredients: [
+            { kind: "m38_rain_stone", min: 1, max: 1, catalyst: false, remote: false },
+            { kind: "m38_rain_badge", min: 2, max: 2, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_only",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Frost Carter from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 49
+    },
+    {
+        id: "m38_formula_051",
+        name: "Call Mossback Otter",
+        product: "m38_mossback_otter",
+        ingredients: [
+            { kind: "m38_copper_hare", min: 3, max: 3, catalyst: false, remote: false },
+            { kind: "m38_honey_stone", min: 4, max: 999, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_only",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Mossback Otter from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 50
+    },
+    {
+        id: "m38_formula_052",
+        name: "Tend Bright Fern",
+        product: "m38_bright_fern",
+        ingredients: [
+            { kind: "m38_cress_pot", min: 2, max: 99, catalyst: false, remote: false },
+            { kind: "m38_honey_latch", min: 1, max: 1, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_only",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Bright Fern from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 51
+    },
+    {
+        id: "m38_formula_053",
+        name: "Tend Sun Tuft",
+        product: "m38_sun_tuft",
+        ingredients: [
+            { kind: "m38_amber_spoon", min: 1, max: 1, catalyst: false, remote: false },
+            { kind: "m38_candle_dipper", min: 2, max: 2, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_only",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Sun Tuft from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 52
+    },
+    {
+        id: "m38_formula_054",
+        name: "Call Briar Finch",
+        product: "m38_briar_finch",
+        ingredients: [
+            { kind: "m38_ember_shrew", min: 1, max: 1, catalyst: false, remote: false },
+            { kind: "m38_pale_root", min: 1, max: 999, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_only",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Briar Finch from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 53
+    },
+    {
+        id: "m38_formula_055",
+        name: "Wake Moon Spoon",
+        product: "m38_moon_spoon",
+        ingredients: [
+            { kind: "m38_dawn_pod", min: 1, max: 99, catalyst: false, remote: false },
+            { kind: "m38_wind_root", min: 1, max: 1, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_only",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Moon Spoon from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 54
+    },
+    {
+        id: "m38_formula_056",
+        name: "Call Ember Owl",
+        product: "m38_ember_owl",
+        ingredients: [
+            { kind: "m38_dusk_heron", min: 1, max: 1, catalyst: false, remote: false },
+            { kind: "m38_amber_marker", min: 1, max: 1, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_only",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Ember Owl from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 55
+    },
+    {
+        id: "m38_formula_057",
+        name: "Guide Wandering Carter",
+        product: "m38_wandering_carter",
+        ingredients: [
+            { kind: "m38_pale_seed", min: 1, max: 999, catalyst: false, remote: false },
+            { kind: "m38_woven_latch", min: 3, max: 999, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_only",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Wandering Carter from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 56
+    },
+    {
+        id: "m38_formula_058",
+        name: "Guide Dusk Forager",
+        product: "m38_dusk_forager",
+        ingredients: [
+            { kind: "m38_bramble_pesto", min: 2, max: 2, catalyst: false, remote: false },
+            { kind: "m38_oak_box", min: 2, max: 2, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_only",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Dusk Forager from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 57
+    },
+    {
+        id: "m38_formula_059",
+        name: "Wake Hearth Cup",
+        product: "m38_hearth_cup",
+        ingredients: [
+            { kind: "m38_bramble_tuft", min: 1, max: 99, catalyst: false, remote: false },
+            { kind: "m38_seed_case", min: 1, max: 1, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_only",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Hearth Cup from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 58
+    },
+    {
+        id: "m38_formula_060",
+        name: "Wake Tidal Seed",
+        product: "m38_tidal_seed",
+        ingredients: [
+            { kind: "m38_hollow_whistle", min: 1, max: 1, catalyst: false, remote: false },
+            { kind: "m38_snow_pool", min: 1, max: 99, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_only",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Tidal Seed from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 59
+    },
+    {
+        id: "m38_formula_061",
+        name: "Wake Star Lamp",
+        product: "m38_star_lamp",
+        ingredients: [
+            { kind: "m38_whispering_ring", min: 1, max: 99, catalyst: false, remote: false },
+            { kind: "m38_rain_stone", min: 1, max: 999, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_only",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Star Lamp from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 60
+    },
+    {
+        id: "m38_formula_062",
+        name: "Tend Quiet Frond",
+        product: "m38_quiet_frond",
+        ingredients: [
+            { kind: "m38_old_leaf", min: 1, max: 99, catalyst: false, remote: false },
+            { kind: "m38_pattern_shears", min: 4, max: 4, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_only",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Quiet Frond from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 61
+    },
+    {
+        id: "m38_formula_063",
+        name: "Weave Rain Stone",
+        product: "m38_rain_stone",
+        ingredients: [
+            { kind: "m38_wayfinder_s_stone", min: 1, max: 1, catalyst: false, remote: false },
+            { kind: "m38_candle_dipper", min: 1, max: 1, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_only",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Rain Stone from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 62
+    },
+    {
+        id: "m38_formula_064",
+        name: "Make Sweeping Barrel",
+        product: "m38_sweeping_barrel",
+        ingredients: [
+            { kind: "m38_pale_seed", min: 1, max: 1, catalyst: false, remote: false },
+            { kind: "m38_dusk_drift", min: 1, max: 1, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_only",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Sweeping Barrel from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 63
+    },
+    {
+        id: "m38_formula_065",
+        name: "Tend Mossy Cap",
+        product: "m38_mossy_cap",
+        ingredients: [
+            { kind: "m38_ember_petal", min: 2, max: 999, catalyst: false, remote: false },
+            { kind: "m38_lock_basket", min: 7, max: 99, catalyst: true, remote: true }
+        ],
+        priority: false,
+        class: "catalyst_remote",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Mossy Cap from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 64
+    },
+    {
+        id: "m38_formula_066",
+        name: "Raise High Hollow",
+        product: "m38_high_hollow",
+        ingredients: [
+            { kind: "m38_dusk_drift", min: 1, max: 1, catalyst: false, remote: false },
+            { kind: "m38_apple_tokens", min: 1, max: 1, catalyst: true, remote: true }
+        ],
+        priority: false,
+        class: "catalyst_remote",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes High Hollow from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 65
+    },
+    {
+        id: "m38_formula_067",
+        name: "Call Hollow Thrush",
+        product: "m38_hollow_thrush",
+        ingredients: [
+            { kind: "m38_tidal_squirrel", min: 1, max: 999, catalyst: false, remote: false },
+            { kind: "m38_clay_rack", min: 1, max: 1, catalyst: true, remote: true }
+        ],
+        priority: false,
+        class: "catalyst_remote",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Hollow Thrush from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 66
+    },
+    {
+        id: "m38_formula_068",
+        name: "Raise Mist Log",
+        product: "m38_mist_log",
+        ingredients: [
+            { kind: "m38_whispering_lamp", min: 1, max: 999, catalyst: false, remote: false },
+            { kind: "m38_lantern_medallion", min: 1, max: 1, catalyst: true, remote: true }
+        ],
+        priority: false,
+        class: "catalyst_remote",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Mist Log from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 67
+    },
+    {
+        id: "m38_formula_069",
+        name: "Weave Briar Seal",
+        product: "m38_briar_seal",
+        ingredients: [
+            { kind: "m38_mossy_standing_stone", min: 1, max: 1, catalyst: false, remote: false },
+            { kind: "m38_mint_pot", min: 2, max: 2, catalyst: false, remote: true },
+            { kind: "m38_frost_vane", min: 2, max: 2, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_remote",
+        ingredientCount: 3,
+        message: "The Hearthwood shapes Briar Seal from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: true,
+        order: 68
+    },
+    {
+        id: "m38_formula_070",
+        name: "Carve Garden Tokens",
+        product: "m38_garden_tokens",
+        ingredients: [
+            { kind: "m38_high_log", min: 1, max: 1, catalyst: false, remote: false },
+            { kind: "m38_woven_knot", min: 1, max: 99, catalyst: false, remote: true },
+            { kind: "m38_honey_latch", min: 1, max: 999, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_remote",
+        ingredientCount: 3,
+        message: "The Hearthwood shapes Garden Tokens from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 69
+    },
+    {
+        id: "m38_formula_071",
+        name: "Wake Little Mask",
+        product: "m38_little_mask",
+        ingredients: [
+            { kind: "m38_pale_root", min: 1, max: 1, catalyst: false, remote: false },
+            { kind: "m38_bright_fern", min: 3, max: 999, catalyst: false, remote: true },
+            { kind: "m38_clay_rack", min: 1, max: 999, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_remote",
+        ingredientCount: 3,
+        message: "The Hearthwood shapes Little Mask from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 70
+    },
+    {
+        id: "m38_formula_072",
+        name: "Bake Berry Bundle",
+        product: "m38_berry_bundle",
+        ingredients: [
+            { kind: "m38_rain_vine", min: 5, max: 999, catalyst: false, remote: false },
+            { kind: "m38_little_knot", min: 1, max: 1, catalyst: false, remote: true },
+            { kind: "m38_mossy_marker", min: 1, max: 999, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_remote",
+        ingredientCount: 3,
+        message: "The Hearthwood shapes Berry Bundle from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 71
+    },
+    {
+        id: "m38_formula_073",
+        name: "Tend Mist Reed",
+        product: "m38_mist_reed",
+        ingredients: [
+            { kind: "m38_dawn_comb", min: 1, max: 1, catalyst: false, remote: false },
+            { kind: "m38_cress_loaf", min: 1, max: 99, catalyst: false, remote: true },
+            { kind: "m38_herb_oven", min: 1, max: 1, catalyst: true, remote: false }
+        ],
+        priority: false,
+        class: "catalyst_remote",
+        ingredientCount: 3,
+        message: "The Hearthwood shapes Mist Reed from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 72
+    },
+    {
+        id: "m38_formula_080",
+        name: "Weave Rain Badge",
+        product: "m38_rain_badge",
+        ingredients: [
+            { kind: "m38_hollow_comb", min: 2, max: 2, catalyst: false, remote: false },
+            { kind: "m38_bramble_pesto", min: 1, max: 999, catalyst: false, remote: true }
+        ],
+        priority: false,
+        class: "remote_only",
+        ingredientCount: 2,
+        message: "The Hearthwood shapes Rain Badge from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 79
+    },
+    {
+        id: "m38_formula_081",
+        name: "Weave Briar Pearl",
+        product: "m38_briar_pearl",
+        ingredients: [
+            { kind: "m38_honey_latch", min: 1, max: 99, catalyst: false, remote: false },
+            { kind: "m38_bright_pin", min: 1, max: 1, catalyst: false, remote: true },
+            { kind: "m38_briar_seal", min: 1, max: 999, catalyst: false, remote: true }
+        ],
+        priority: false,
+        class: "remote_only",
+        ingredientCount: 3,
+        message: "The Hearthwood shapes Briar Pearl from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 80
+    },
+    {
+        id: "m38_formula_082",
+        name: "Weave Clover Thread",
+        product: "m38_clover_thread",
+        ingredients: [
+            { kind: "m38_hollow_cap", min: 1, max: 1, catalyst: false, remote: false },
+            { kind: "m38_ember_petal", min: 1, max: 999, catalyst: false, remote: true },
+            { kind: "m38_acorn_drop", min: 2, max: 2, catalyst: false, remote: true }
+        ],
+        priority: false,
+        class: "remote_only",
+        ingredientCount: 3,
+        message: "The Hearthwood shapes Clover Thread from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 81
+    },
+    {
+        id: "m38_formula_083",
+        name: "Make Linen Stool",
+        product: "m38_linen_stool",
+        ingredients: [
+            { kind: "m38_ember_petal", min: 1, max: 1, catalyst: false, remote: false },
+            { kind: "m38_clover_star", min: 1, max: 1, catalyst: false, remote: true },
+            { kind: "m38_frost_cup", min: 1, max: 1, catalyst: false, remote: true }
+        ],
+        priority: false,
+        class: "remote_only",
+        ingredientCount: 3,
+        message: "The Hearthwood shapes Linen Stool from the gathered pieces.",
+        counter: null,
+        uiField: null,
+        campaignVariable: null,
+        multiCell: false,
+        order: 82
+    }
+];
+
+const M38_OBJECT_INDEX: Record<string, M38Object> = {};
+for (const entry of M38_OBJECTS) {
+    M38_OBJECT_INDEX[entry.id] = entry;
+}

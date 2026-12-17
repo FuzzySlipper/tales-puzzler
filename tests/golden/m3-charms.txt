@@ -55,6 +55,7 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [16, 9].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+  road-cover: crafted_total is now 2.
 > west
   The party moves to [4, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":10}.
@@ -376,6 +377,7 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [15, 9].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+  road-cover: crafted_total is now 4.
 > year-end
   road-cover: career_reunited is now 1.
   road-cover: career_made is now 4.

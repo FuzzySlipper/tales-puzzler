@@ -1,7 +1,7 @@
 seed 1
   The party is in One Clearing at [4, 6], facing north.
 > catalog
-  Catalog — 218 Hearthwood object types across 10 families.
+  Catalog — 218 Hearthwood object types across 10 families, and 91 formula classes.
   flora: 24
   fauna: 20
   lost_folk: 14
@@ -13,6 +13,7 @@ seed 1
   secrets_curios: 45
   placeholder_equivalents: 21
   Use catalog objects <family> or catalog object <name-or-id>.
+  Use catalog formulas [class] or catalog formula <name-or-id>.
 > catalog object acorn
   Object — Acorn [acorn]
   flora · secret · existing art: road-art:prop_acorn

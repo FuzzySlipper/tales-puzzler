@@ -133,6 +133,7 @@ seed 1
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":1}.
   planted is now 1.
   Three acorns take root and become a sapling.
+  road-cover: crafted_total is now 1.
 > year-end
   road-cover: career_reunited is now 1.
   road-cover: career_made is now 1.
@@ -284,6 +285,7 @@ seed 1
   Spawned berry_basket_1 (berry_basket) at [15, 9].
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
+  road-cover: crafted_total is now 3.
 > look
   Deep Forest [5, 4], facing north. north: open; east: open; south: open; west: open; Objects: Lost Folk (look).
 > journal

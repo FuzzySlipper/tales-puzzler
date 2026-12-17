@@ -109,7 +109,7 @@ on("turn.after", (event, state) => {
         break;
     }
 
-    if (!applyGroupRecipes(state)) {
+    if (!applyFormulas(state)) {
         return;
     }
 });

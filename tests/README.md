@@ -15,6 +15,7 @@ The tests directory holds deterministic `tales play` scripts for the **Road We T
 - `m3-year-rollover.script` — complete year 1, close it, return from the village, clear the grown sapling from the clearing gate and enter the dynamically generated year-2 forest.
 - `m3-full-career.script` — a deterministic 15-year run from the year-1 forest through repeated yearly forest visits to the year-15 finale, with terrain/weather readouts each year.
 - `m38-catalog.script` — prints the M3.8 218-object catalog summary, then inspects existing, generated and placeholder entries with their tags, art and spawn constraints.
+- `m38-formulas.script` — prints the M3.8 91-formula summary and class filter, then inspects legacy, multi-cell and priority formula details.
 - `m3-home-hub.script` — after a year's work and Hearth Mark payout, enter the Wayfinder's Cottage, buy all three house upgrades, inspect the new hearth/guest bed/shelf and leave through the door.
 - `m3-relationships.script` — in year 2, visit all six neighbours, talk before and after a yearly gift, trigger each yearly event, and check the bonds readout.
 - `m3-yearly-events.script` — the relationship run followed by a year-2 forest visit and year-end: bonded neighbours trigger their handoff events and the HUD/Almanac show six bonds.
@@ -40,6 +41,8 @@ Scripts ending in `-refusal` intentionally contain a refused command and are run
 `tests/generator_check.py` checks `forest_world` over seeds 1..8 twice for identical output, six rooms, required counts, recipe pairs and budgets, then runs each seed's generator output and verifies with real blocking-object reachability that the key flowers and lost folk are reachable before the lock and the exit is behind it.
 
 `tests/terrain_check.py` verifies the P4 terrain sheet, all six family `tile_when` conditions, the forest generator's tileset/ambient wiring, the six-clip ambient bank and every four-second WAV.
+
+`tests/m38_formula_check.py` runs four fresh seeded sessions through the hidden `formula-trial` fixture (plain mult-cell, catalyst, catalyst+remote, and remote+priority) to prove the real formula evaluator consumes ingredients and produces each product.
 
 `tests/weather_check.py` verifies the four weather icons and cue clips, the four condition sound bindings, the six rescue-warmth charm modifiers, save fixtures for Cold Snap/Still Air/Deep Snow/Blizzard carrying costs and shrine restoration, and a Blizzard freeze/respawn fixture for the upstream #11808 fix.
 

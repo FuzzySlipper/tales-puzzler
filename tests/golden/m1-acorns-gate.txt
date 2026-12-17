@@ -116,6 +116,7 @@ seed 1
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":1}.
   planted is now 1.
   Three acorns take root and become a sapling.
+  road-cover: crafted_total is now 1.
 > journal
   Road We Took — One Clearing [5, 4] facing east (day 0, 15 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 60/400, Cold Snap)

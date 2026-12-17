@@ -34,6 +34,33 @@ def object_record(entry: dict) -> str:
     )
 
 
+def formula_record(entry: dict) -> str:
+    ingredients = ",\n".join(
+        "            { "
+        f'kind: {json.dumps(ingredient["kind"])}, min: {ingredient["min"]}, max: {ingredient["max"]}, '
+        f'catalyst: {str(ingredient["catalyst"]).lower()}, remote: {str(ingredient["remote"]).lower()} '
+        "}"
+        for ingredient in entry["ingredients"]
+    )
+    return (
+        "    {\n"
+        f'        id: {json.dumps(entry["id"])},\n'
+        f'        name: {json.dumps(entry["name"], ensure_ascii=False)},\n'
+        f'        product: {json.dumps(entry["product"])},\n'
+        "        ingredients: [\n" + ingredients + "\n        ],\n"
+        f'        priority: {str(entry["priority"]).lower()},\n'
+        f'        class: {json.dumps(entry["class"])},\n'
+        f'        ingredientCount: {entry["ingredient_count"]},\n'
+        f'        message: {json.dumps(entry["message"], ensure_ascii=False)},\n'
+        f'        counter: {json.dumps(entry["counter"])},\n'
+        f'        uiField: {json.dumps(entry["ui_field"])},\n'
+        f'        campaignVariable: {json.dumps(entry["campaign_variable"])},\n'
+        f'        multiCell: {str(entry["multi_cell"]).lower()},\n'
+        f'        order: {entry["order"]}\n'
+        "    }"
+    )
+
+
 def main() -> None:
     objects = json.loads((HERE / "objects.json").read_text())["objects"]
     assert len(objects) == 218
@@ -75,6 +102,43 @@ def main() -> None:
             "placeholder_equivalents"
         ]),
         "];",
+        "",
+    ]
+    formulas = json.loads((HERE / "formulas.json").read_text())["formulas"]
+    lines += [
+        "",
+        "interface M38Ingredient {",
+        "    kind: string;",
+        "    min: number;",
+        "    max: number;",
+        "    catalyst: boolean;",
+        "    remote: boolean;",
+        "}",
+        "",
+        "interface M38Formula {",
+        "    id: string;",
+        "    name: string;",
+        "    product: string;",
+        "    ingredients: M38Ingredient[];",
+        "    priority: boolean;",
+        "    class: string;",
+        "    ingredientCount: number;",
+        "    message: string;",
+        "    counter: \"planted\" | \"wood_bundles\" | \"berry_baskets\" | null;",
+        "    uiField: \"ui_planted\" | null;",
+        "    campaignVariable: \"road-cover:planted\" | null;",
+        "    multiCell: boolean;",
+        "    order: number;",
+        "}",
+        "",
+        "const M38_FORMULAS: M38Formula[] = [",
+        ",\n".join(formula_record(entry) for entry in formulas),
+        "];",
+        "",
+        "const M38_OBJECT_INDEX: Record<string, M38Object> = {};",
+        "for (const entry of M38_OBJECTS) {",
+        "    M38_OBJECT_INDEX[entry.id] = entry;",
+        "}",
         "",
     ]
     OUT.write_text("\n".join(lines))

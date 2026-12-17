@@ -223,7 +223,109 @@ def main() -> int:
         print("m38 check: M3.8 object art review board is missing", file=sys.stderr)
         return 1
 
-    print("ok m38 coverage ledger and object catalog: 218 objects, 21 placeholders, 122 secrets, 194 new icons, 91 formula classes, 60 rooms, 42 effects, 3x3 world")
+    formulas_path = CONTENT / "formulas.json"
+    if not formulas_path.exists():
+        print("m38 check: formula catalog source is missing", file=sys.stderr)
+        return 1
+    formula_document = json.loads(formulas_path.read_text())
+    formulas = formula_document.get("formulas", [])
+    if len(formulas) != 91:
+        print(f"m38 check: formula catalog has {len(formulas)} entries, expected 91", file=sys.stderr)
+        return 1
+    object_ids = set(ids)
+    ingredient_slots = 0
+    catalyst_slots = 0
+    remote_slots = 0
+    priority_formulas = 0
+    multi_cell_formulas = 0
+    ingredient_count_classes = {}
+    combination_classes = {}
+    quantity_classes = {}
+    product_ids = []
+    formula_ids = []
+    for formula in formulas:
+        fid = formula.get("id")
+        formula_ids.append(fid)
+        product_ids.append(formula.get("product"))
+        combination_classes[formula.get("class")] = combination_classes.get(formula.get("class"), 0) + 1
+        ingredients = formula.get("ingredients", [])
+        ingredient_count_classes[len(ingredients)] = ingredient_count_classes.get(len(ingredients), 0) + 1
+        ingredient_slots += len(ingredients)
+        if formula.get("priority"):
+            priority_formulas += 1
+        if formula.get("multi_cell"):
+            multi_cell_formulas += 1
+        if formula.get("product") not in object_ids:
+            print(f"m38 check: formula {fid} product is not in the object catalog", file=sys.stderr)
+            return 1
+        product_entry = next(entry for entry in objects if entry["id"] == formula["product"])
+        if product_entry.get("placeholder"):
+            print(f"m38 check: formula {fid} uses a placeholder product", file=sys.stderr)
+            return 1
+        if len({entry.get("kind") for entry in ingredients}) != len(ingredients):
+            print(f"m38 check: formula {fid} repeats an ingredient kind", file=sys.stderr)
+            return 1
+        for ingredient in ingredients:
+            kind = ingredient.get("kind")
+            if kind not in object_ids:
+                print(f"m38 check: formula {fid} ingredient {kind} is not in the object catalog", file=sys.stderr)
+                return 1
+            entry = next(entry for entry in objects if entry["id"] == kind)
+            if entry.get("placeholder"):
+                print(f"m38 check: formula {fid} uses a placeholder ingredient", file=sys.stderr)
+                return 1
+            if ingredient.get("min", 0) < 1 or ingredient.get("max", 0) < ingredient.get("min", 0):
+                print(f"m38 check: formula {fid} has invalid min/max", file=sys.stderr)
+                return 1
+            if ingredient.get("catalyst"):
+                catalyst_slots += 1
+            if ingredient.get("remote"):
+                remote_slots += 1
+            key = f"{ingredient['min']}-{ingredient['max']}"
+            quantity_classes[key] = quantity_classes.get(key, 0) + 1
+            if ingredient.get("remote") and not ingredient.get("catalyst"):
+                pass
+        if formula.get("multi_cell") and any(
+            next(entry for entry in objects if entry["id"] == ingredient["kind"])["spawn"]["footprint"] == [1, 1]
+            for ingredient in ingredients if ingredient.get("kind") == ingredients[0].get("kind")
+        ):
+            print(f"m38 check: formula {fid} is marked multi-cell but its primary is 1x1", file=sys.stderr)
+            return 1
+
+    if len(set(formula_ids)) != 91 or len(set(product_ids)) != 91:
+        print("m38 check: formula ids and products must be unique", file=sys.stderr)
+        return 1
+    if ingredient_slots != 162 or catalyst_slots != 45 or remote_slots != 26:
+        print("m38 check: formula ingredient slot/flags totals are wrong", file=sys.stderr)
+        return 1
+    if priority_formulas != 14 or multi_cell_formulas != 4:
+        print("m38 check: formula priority/multi-cell totals are wrong", file=sys.stderr)
+        return 1
+    expected_ingredient_counts = {1: 28, 2: 55, 3: 8}
+    if ingredient_count_classes != expected_ingredient_counts:
+        print(f"m38 check: ingredient-count classes are {ingredient_count_classes}", file=sys.stderr)
+        return 1
+    expected_combinations = {
+        "plain": 38, "catalyst_only": 26, "catalyst_remote": 9,
+        "catalyst_remote_priority": 6, "remote_only": 4,
+        "catalyst_priority": 4, "remote_priority": 4,
+    }
+    if combination_classes != expected_combinations:
+        print(f"m38 check: formula combination classes are {combination_classes}", file=sys.stderr)
+        return 1
+    expected_quantities = {
+        "1-1": 53, "1-999": 44, "2-2": 17, "1-99": 14, "3-999": 6,
+        "4-4": 4, "3-3": 4, "1-2": 4, "2-999": 4, "3-99": 3,
+        "2-99": 3, "5-999": 2, "5-99": 2, "7-99": 1, "4-999": 1,
+    }
+    if quantity_classes != expected_quantities:
+        print(f"m38 check: formula quantity classes are {quantity_classes}", file=sys.stderr)
+        return 1
+    if "const M38_FORMULAS" not in content_ts:
+        print("m38 check: generated campaign content_data.ts has no M38_FORMULAS", file=sys.stderr)
+        return 1
+
+    print("ok m38 coverage ledger, object catalog and formulas: 218 objects, 21 placeholders, 122 secrets, 194 new icons, 91 formulas, 60 rooms, 42 effects, 3x3 world")
     return 0
 
 

@@ -1,0 +1,46 @@
+seed 1
+  The party is in One Clearing at [4, 6], facing north.
+> catalog
+  Catalog — 218 Hearthwood object types across 10 families, and 91 formula classes.
+  flora: 24
+  fauna: 20
+  lost_folk: 14
+  village_home: 24
+  food_forage: 18
+  crafted_tools: 20
+  charms_trophies: 16
+  terrain_weather: 16
+  secrets_curios: 45
+  placeholder_equivalents: 21
+  Use catalog objects <family> or catalog object <name-or-id>.
+  Use catalog formulas [class] or catalog formula <name-or-id>.
+> catalog formulas catalyst_remote_priority
+  Catalog formulas — catalyst_remote_priority (6).
+  Carve Seed Case [m38_formula_074] — catalyst_remote_priority · 2 ingredient(s) · priority → Seed Case
+  Tend Copper Blossom [m38_formula_075] — catalyst_remote_priority · 2 ingredient(s) · priority → Copper Blossom
+  Wake Carved Pin [m38_formula_076] — catalyst_remote_priority · 2 ingredient(s) · priority → Carved Pin
+  Carve Mending Pouch [m38_formula_077] — catalyst_remote_priority · 2 ingredient(s) · priority → Mending Pouch
+  Guide Moss-Coat Spinner [m38_formula_078] — catalyst_remote_priority · 2 ingredient(s) · priority → Moss-Coat Spinner
+  Call Copper Squirrel [m38_formula_079] — catalyst_remote_priority · 2 ingredient(s) · priority → Copper Squirrel
+> catalog formula m38_formula_001
+  Formula — Acorn Sapling [m38_formula_001]
+  Product: Sapling [sapling] · class plain · 1 ingredient(s)
+    Acorn [acorn] · 3-999
+  Three acorns take root and become a sapling.
+> catalog formula m38_formula_004
+  Formula — Bake Mushroom Bundle [m38_formula_004]
+  Product: Mushroom Bundle [m38_mushroom_bundle] · class plain · 1 ingredient(s) · multi-cell
+    Briar Lattice [m38_briar_lattice] · 1-1
+  The Hearthwood shapes Mushroom Bundle from the gathered pieces.
+> catalog formula m38_formula_074
+  Formula — Carve Seed Case [m38_formula_074]
+  Product: Seed Case [m38_seed_case] · class catalyst_remote_priority · 2 ingredient(s) · priority
+    Dawn Pod [m38_dawn_pod] · 1-999
+    Rain Box [m38_rain_box] · 1-1 · catalyst · remote/non-touching
+  The Hearthwood shapes Seed Case from the gathered pieces.
+> catalog formulas remote_only
+  Catalog formulas — remote_only (4).
+  Weave Rain Badge [m38_formula_080] — remote_only · 2 ingredient(s) → Rain Badge
+  Weave Briar Pearl [m38_formula_081] — remote_only · 3 ingredient(s) → Briar Pearl
+  Weave Clover Thread [m38_formula_082] — remote_only · 3 ingredient(s) → Clover Thread
+  Make Linen Stool [m38_formula_083] — remote_only · 3 ingredient(s) → Linen Stool

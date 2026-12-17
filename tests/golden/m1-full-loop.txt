@@ -133,6 +133,7 @@ seed 1
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":1}.
   planted is now 1.
   Three acorns take root and become a sapling.
+  road-cover: crafted_total is now 1.
 > year-end
   road-cover: career_reunited is now 1.
   road-cover: career_made is now 1.
