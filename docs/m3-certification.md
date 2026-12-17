@@ -27,7 +27,7 @@ summary: Accepted M3.6.1 gate results and M3.6.2 publication record for Road We 
 | Save/load | `tests/save_load_check.py` via `check.sh` | three round trips preserve carrying, turns, generated areas, script commands and years |
 | Generated forest | `tests/generator_check.py` via `check.sh` | 8 seeds, 6 rooms, open-door keys and reachable exits, deterministic |
 | Terrain/audio | `tests/terrain_check.py` via `check.sh` | six family blocks, all `tile_when` conditions, six-clip bank and every WAV verified |
-| Provenance (fresh-clone-safe) | `tests/provenance_check.py` via `check.sh` | 162 tracked files, no local reference corpus, 47 runtime assets declared |
+| Provenance (fresh-clone-safe) | `tests/provenance_check.py` via `check.sh` | 163 tracked files, no local reference corpus, 47 runtime assets declared |
 | Module graph | `tales module graph modules/road-cover --modules modules --modules ../rusty-tales/modules --json` | 4 areas, 31 events, 70 variables, 47 assets, 24 items, **0 issues** |
 | Module packs | `tales module pack` for all three modules, output in `/tmp/m3-pack` | all three pack successfully |
 
@@ -44,7 +44,7 @@ summary: Accepted M3.6.1 gate results and M3.6.2 publication record for Road We 
 
 - `local/` is excluded by `.gitignore`; no tracked path is under `local/` and no reference-shaped config, executable, movie, SWF or package file is tracked.
 - The fresh-clone-safe audit checks forbidden basenames/extensions, `roadnottaken` in tracked paths, and that every runtime art/audio file is declared in `assets.json`.
-- A one-off manual audit against the local reference corpus (not a committed test and not required for play) found **0 exact SHA-256 matches** between 53 local reference files and the 162 tracked files, and **0 verbatim matches** for 8,134 long local string literals (40+ characters) in tracked text files.
+- A one-off manual audit against the local reference corpus (not a committed test and not required for play) found **0 exact SHA-256 matches** between 53 local reference files and the 163 tracked files, and **0 verbatim matches** for 8,134 long local string literals (40+ characters) in tracked text files.
 - Asset Studio catalog after publication: 7 proof boards, 6 audio clips, 47 assets across categories; **0 unprovenanced records, 0 dangling provenance paths**.
 - No reference pixels, audio, fonts, maps, localized strings or configuration files are shipped.
 
@@ -61,6 +61,6 @@ A board-specific UI layout followed certification: `road-art:hearthwood_board` e
 
 ## 7. Residuals
 
-- **M3.6.3** hard and timed modes remain an optional stretch; they were not attempted as part of this certification.
+- **M3.6.3** hard and timed modes remain deferred after the M3.7–M3.10 parity path; they were not attempted as part of this certification.
 - Den **#11808** (each-step respawn overwrite) remains pending upstream; the documented `party.defeat` / `turn.after` workaround is still in place.
 - The 29-class matrix is the cover's own taxonomy; the reference flags are mapped in the calibration index and some are composed into campaign-level systems rather than literal one-to-one object flags.

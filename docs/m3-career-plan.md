@@ -50,6 +50,6 @@ Status is tracked in the Asset Studio project **tales-puzzler** as milestones an
 
 - **M3.6.1 — Run full-career determinism, save/load, pack validation and provenance audit.** *(Done: [m3-certification.md](m3-certification.md) records 19/19 goldens, byte-identical full-career reruns, save/load, all three module packs, graph issues 0, terrain/audio/provenance checks and the local-reference audit.)*
 - **M3.6.2 — Publish the M3 proof boards and parity matrix.** *(Done: P2/P3/P4 boards and the generated `road_m3_parity_board.png` posted to the Workbench feed; [m35-parity.md](m35-parity.md) and [m3-certification.md](m3-certification.md) are in Asset Studio project docs.)*
-- **M3.6.3 — Hard and timed modes (stretch)** if the core M3 exit is green without compromising it.
+- **M3.6.3 — Hard and timed modes (stretch)** if the core M3 exit is green without compromising it. *(Deferred; revisit after the M3.7–M3.10 parity path.)*
 
-**Core exit met for M3.1–M3.6.2:** systems-parity matrix green; deterministic full-career goldens; modules validate and pack; no reference material; documentation and Asset Studio tasks reflect the accepted state. M3.6.3 remains optional stretch.
+**Core exit met for M3.1–M3.6.2:** systems-parity matrix green; deterministic full-career goldens; modules validate and pack; no reference material; documentation and Asset Studio tasks reflect the accepted state. M3.6.3 is deferred; the follow-on M3.7–M3.10 parity path and M4 are planned in [m3-parity-plan.md](m3-parity-plan.md) and Asset Studio milestones 7–11.

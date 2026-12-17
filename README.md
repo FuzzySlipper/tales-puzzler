@@ -35,7 +35,7 @@ The generator is checked across eight seeds for rooms, budgets, pre-lock keys, r
 
 **Runtime generation is restored.** The clearing's east gate generates the **Deep Forest** through `forest_world`; script commands and hooks survive the generated area via the `#11802` fix pinned at `5ca46115`. The eight-seed generator check still runs the generator directly.
 
-**M3 is at certification — M3.1–M3.6.2 are complete; only the optional M3.6.3 stretch remains.** `year-end` closes a year, accumulates career totals, resets per-year counters, restores Wanderlight, opens the next year in Hearthwood Village and keys each year's forest instance (`year_1`, `year_2`, …). `m3-full-career` reaches the year-15 finale and the save/load check resumes mid-career into year 3. The M3 scope and task breakdown are in [docs/m3-career-plan.md](docs/m3-career-plan.md) and are tracked in Asset Studio as milestones **M3.1–M3.6** and their tasks.
+**M3.1–M3.6.2 are complete; M3.6.3 hard/timed modes are deferred while the M3.7–M3.10 parity path and M4 are planned in Asset Studio.** `year-end` closes a year, accumulates career totals, resets per-year counters, restores Wanderlight, opens the next year in Hearthwood Village and keys each year's forest instance (`year_1`, `year_2`, …). `m3-full-career` reaches the year-15 finale and the save/load check resumes mid-career into year 3. The M3 scope and task breakdown are in [docs/m3-career-plan.md](docs/m3-career-plan.md) and are tracked in Asset Studio as milestones **M3.1–M3.10** plus **M4** and their tasks.
 
 **M3.2.1 — the town/house hub** is in: the Wayfinder's Cottage can be entered from the village green, its interior is built from the P2 Hearthwood interior tileset, and three Hearth Mark upgrades add a hearth, a guest bed and a Hearthwood Shelf. Year-end pays Hearth Marks for the year's work, and the cottage interior has readable look/verb text actions.
 
@@ -66,7 +66,9 @@ The generator is checked across eight seeds for rooms, budgets, pre-lock keys, r
 
 - **Gate set:** [m3-certification.md](docs/m3-certification.md) records the accepted results: module validation/build, 19/19 goldens, full-career determinism (byte-identical, SHA-256 `9da1799b…`), save/load, 8-seed forest check, terrain/audio check, all three module packs, and provenance audit.
 - **Provenance:** `tests/provenance_check.py` now runs in `scripts/check.sh`; Asset Studio catalog reports 0 unprovenanced records and 0 dangling provenance paths, 47 runtime assets declared and 7 proof boards.
-- **Publication:** the P2/P3/P4 proof boards and the generated 29-class parity board were posted to the [Workbench feed](http://192.168.1.10:8960/feed/feed-20261216161222618-f53c494d); the matrix and certification report are visible in Asset Studio project docs. **M3.6.3** remains an optional stretch.
+- **Publication:** the P2/P3/P4 proof boards and the generated 29-class parity board were posted to the [Workbench feed](http://192.168.1.10:8960/feed/feed-20261216161222618-f53c494d); the matrix and certification report are visible in Asset Studio project docs. **M3.6.3** is deferred until after the parity milestones.
+
+**Next parity path (planned in Asset Studio, milestones 7–11):** M3.7 weather and energy parity, M3.8 content breadth parity, M3.9 literal 29/29 reactive behavior parity, M3.10 NPC leveling/awards plus simple replaceable generated SFX, then M4 shareable base. M3.6.3 hard/timed modes remain deferred under M3.6. Scope and exit criteria: [m3-parity-plan.md](docs/m3-parity-plan.md).
 
 **Board UI polish (post-certification):** the campaign now uses the `road-art:hearthwood_board` cutout skin — full-bleed board, compact journal/map/status, with the generic party strip, hotbar and controls hidden — plus the bespoke `wayfinder_board_hud` center panel (live Year/Weather/Terrain and progression stats, Lift/Fling/Survey/Friends/Charms/Trophies quick actions). The original sidebar skin remains as a fallback. Live playtest screenshots are in [docs/ui-layout.md](docs/ui-layout.md) and on the [Workbench feed](http://192.168.1.10:8960/feed/feed-20261216163741695-1b138d94). `tests/ui_check.py` now guards the layout in `scripts/check.sh`.
 
@@ -91,6 +93,7 @@ The generator is checked across eight seeds for rooms, budgets, pre-lock keys, r
 - [M3.5 parity matrix](docs/m35-parity.md) — the 29 behaviour classes, exemplars and proofs, plus the terrain/audio map.
 - [M3 certification](docs/m3-certification.md) — accepted M3.6.1 gate results, provenance audit and M3.6.2 publication record.
 - [Board UI layout](docs/ui-layout.md) — the board-cutout skin, custom HUD panel, hidden generic panels and live-play screenshots.
+- [M3.7–M3.10 parity plan](docs/m3-parity-plan.md) — weather/energy, content breadth, literal behavior, NPC levels/SFX, and the follow-on M4 path.
 - [Art & audio direction](docs/art-direction.md) — the original **Hearthwood Storybook** look and the Asset Studio pipeline.
 - [Provenance](PROVENANCE.md) — attribution, licensing, and the no-copied-material boundary.
 - [Agent guidance](AGENTS.md) — rules for working in this workspace.
