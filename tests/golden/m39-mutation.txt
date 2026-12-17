@@ -3,6 +3,8 @@ seed 1
 > behavior-garden
   road-cover: {"op":"event","event":{"kind":"teleport","generator":"road-cover:behavior_garden","instance":"\u0027garden_1\u0027","entry":"entry"}}.
   The party is in Behavior Garden at [1, 1], facing east.
+  road-cover: {"op":"set_object_state","object":"m38_wandering_carter_1","state":"greeted","value":"1"}.
+  ChatterOnEnter: Wandering Carter calls, 'Lamp lit, kettle warm, road open!'
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":1}.
   turns is now 1.
 > behave MutateIf

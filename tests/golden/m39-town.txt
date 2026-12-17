@@ -1,0 +1,67 @@
+seed 1
+  The party is in One Clearing at [4, 6], facing north.
+> behavior-garden
+  road-cover: {"op":"event","event":{"kind":"teleport","generator":"road-cover:behavior_garden","instance":"\u0027garden_1\u0027","entry":"entry"}}.
+  The party is in Behavior Garden at [1, 1], facing east.
+  road-cover: {"op":"set_object_state","object":"m38_wandering_carter_1","state":"greeted","value":"1"}.
+  ChatterOnEnter: Wandering Carter calls, 'Lamp lit, kettle warm, road open!'
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":1}.
+  turns is now 1.
+> behave town
+  road-cover: {"op":"set_object_state","object":"m38_dusk_carter_1","state":"greeted","value":"1"}.
+  road-cover: {"op":"record_history","category":"town","title":"Dusk Carter","text":"The lane remembers every kind footstep."}.
+  [Monday, January 1, 1 09:00] Dusk Carter: The lane remembers every kind footstep.
+  NPC: Dusk Carter says, 'The lane remembers every kind footstep.'
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:hearth_mark","amount":"1","to":"self"}}.
+  Received 1 Hearth Mark.
+  Mayor: Wayfaring Keeper leaves 1 Hearth Mark on the green.
+  Doctor: Wandering Baker restores 15 Wanderlight.
+  road-cover: {"op":"destroy_object","id":"m38_briar_weaver_1"}.
+  Removed m38_briar_weaver_1 (m38_briar_weaver) from [3, 13].
+  road-cover: reunited is now 1.
+  road-cover: ui_reunited is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:reunited","value":1}.
+  reunited is now 1.
+  Rescue: Frost Forager brings Briar Weaver home. Reunited: 1.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"90","to":"self"}]}.
+  Wayfinder regains 30 wanderlight (90).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":2}.
+  turns is now 2.
+> behave grave
+  road-cover: {"op":"set_object_state","object":"m38_pale_woodcutter_1","state":"read","value":"1"}.
+  road-cover: {"op":"record_history","category":"grave","title":"Pale Woodcutter","text":"He walked the lane by lantern light."}.
+  [Monday, January 1, 1 09:00] Pale Woodcutter: He walked the lane by lantern light.
+  Grave: Pale Woodcutter's marker reads: 'He walked the lane by lantern light.'
+  road-cover: {"op":"set_object_state","object":"m38_pale_potter_1","state":"read","value":"1"}.
+  road-cover: {"op":"record_history","category":"grave","title":"Pale Potter","text":"She shaped the green from clay and patience."}.
+  [Monday, January 1, 1 09:00] Pale Potter: She shaped the green from clay and patience.
+  NPCGrave: Pale Potter's marker reads: 'She shaped the green from clay and patience.'
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":3}.
+  turns is now 3.
+> behave presentation
+  road-cover: {"op":"set_object_state","object":"m38_bright_spoon_1","state":"read","value":"1"}.
+  road-cover: {"op":"record_history","category":"credits","title":"Bright Spoon","text":"The Hearthwood remembers the road and the hands that kept it."}.
+  [Monday, January 1, 1 09:00] Bright Spoon: The Hearthwood remembers the road and the hands that kept it.
+  ViewCredits: Bright Spoon turns the Almanac to its closing page.
+  road-cover: {"op":"set_object_state","object":"m38_moss_coat_spinner_1","state":"anim","value":"hop"}.
+  KidAnimation: Moss-Coat Spinner hops twice and spins a bright thread.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":4}.
+  turns is now 4.
+> survey
+  Survey — road-cover:behavior_garden_garden_1: objects acorn 1, berry_bush 1, fallen_branch 1, flower 1, m38_amber_bell 1, m38_briar_badge 1, m38_briar_finch 1, m38_briar_pearl 1, m38_bright_spoon 1, m38_clover_thread 1, m38_copper_mask 1, m38_copper_squirrel 1, m38_dusk_carter 1, m38_dusk_hare 1, m38_dusk_owl 1, m38_ember_owl 1, m38_frost_carter 1, m38_frost_forager 1, m38_frost_squirrel 1, m38_hedge_ladle 1, m38_hollow_thrush 1, m38_little_bottle 1, m38_moon_spoon 1, m38_moss_coat_spinner 1, m38_mossback_otter 1, m38_pale_potter 1, m38_pale_woodcutter 1, m38_reed_badger 1, m38_runed_mirror 1, m38_silver_ring 1, m38_stag_drop 1, m38_star_lamp 1, m38_wandering_baker 1, m38_wandering_carter 1, m38_wayfaring_keeper 1, m38_whispering_stone 1; actors none.
+> status
+  Wayfinder (wanderlight 90/400, 0 xp) | hearth mark 1 | timber 0 | berries 0 | herbs 0
+> journal
+  Road We Took — Behavior Garden [1, 1] facing east (day 0, 0 steps)
+  Party: Wayfinder (Wayfinder 1, wanderlight 90/400, Cold Snap)
+  Wealth: Hearth Mark 1 | Timber 0 | Berries 0 | Herbs 0
+  Status: Year=1 | Weather=Cold Snap | Reunited=1 | Turns=4 | Planted=0 | Bonds=0 | Charms=0 | Trophies=1 | Falls=0 | Terrain=Hearthwood
+  Active Quests:
+  - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
+  History (4):
+  - [Monday, January 1, 1 09:00] (town) Dusk Carter: The lane remembers every kind footstep.
+  - [Monday, January 1, 1 09:00] (grave) Pale Woodcutter: He walked the lane by lantern light.
+  - [Monday, January 1, 1 09:00] (grave) Pale Potter: She shaped the green from clay and patience.
+  - [Monday, January 1, 1 09:00] (credits) Bright Spoon: The Hearthwood remembers the road and the hands that kept it.
+  Codex (1):
+  - [Almanac] The Wayfinder's Almanac: This book fills as you walk: places you enter, people you befriend, charms you collect, trophies you earn, shrines you warm and roads you lay down are written here. Use codex <title> or journal to read it.

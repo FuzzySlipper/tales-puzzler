@@ -20,6 +20,7 @@ The tests directory holds deterministic `tales play` scripts for the **Road We T
 - `m39-traits-refusal.script` — prints the 29-flag literal behavior contract, inspects the Grave and Charge exemplar traits, enters the generated behavior garden and proves the grab-gated entry cannot be lifted.
 - `m39-mobility.script` — carries the MoveDrop exemplar, drops it by MoveDrop and DropOneAsFreeMove, then pulses the full mobility group: Stalker, RandomMove, PredictableMove, Pusher, both swap flags, TeleportSelf, FlyAndSnatch and GrabOne.
 - `m39-mutation.script` — proves MutateIf waits for a party move, then pulses mutation and environment behaviors: MutateWhenPushed, two-pulse MutateAfter, EatAndPoop, Potion, Charge, Web, WalkOnWeb and Ice.
+- `m39-town.script` — enters the garden (ChatterOnEnter fires from `area.entered`), then pulses town, grave and presentation behaviors: NPC, Mayor, Doctor, Rescue, Grave, NPCGrave, ViewCredits and KidAnimation, with journal history and status readouts.
 - `m3-home-hub.script` — after a year's work and Hearth Mark payout, enter the Wayfinder's Cottage, buy all three house upgrades, inspect the new hearth/guest bed/shelf and leave through the door.
 - `m3-relationships.script` — in year 2, visit all six neighbours, talk before and after a yearly gift, trigger each yearly event, and check the bonds readout.
 - `m3-yearly-events.script` — the relationship run followed by a year-2 forest visit and year-end: bonded neighbours trigger their handoff events and the HUD/Almanac show six bonds.

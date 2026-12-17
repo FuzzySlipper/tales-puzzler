@@ -57,6 +57,7 @@ on("party.defeated", (event, _state) => {
 });
 
 on("area.entered", (event, _state) => {
+    chatterOnEnter();
     if (event.area.indexOf("deep_forest") >= 0) {
         op({ op: "set_variable", variable: "road-cover:deep_forest", value: 1 });
         pruneBannedForestObjects();

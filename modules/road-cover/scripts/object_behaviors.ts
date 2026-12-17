@@ -481,7 +481,108 @@ function runMutationBehavior(flag: string, b: BoardSlice, playerEnergy: { value:
     return false;
 }
 
-command("behave", (words, _state) => {
+
+function runTownBehavior(flag: string, b: BoardSlice, playerEnergy: { value: number; changed: boolean }, state: State): boolean {
+    const spec = behaviorSpec(flag);
+    if (!spec) {
+        return false;
+    }
+    const piece = looseBehaviorPiece(b, spec.exemplar);
+    if (!piece) {
+        return false;
+    }
+    if (flag === "NPC") {
+        const line = "The lane remembers every kind footstep.";
+        op({ op: "set_object_state", object: piece.id, state: "greeted", value: "1" });
+        op({ op: "record_history", category: "town", title: piece.name, text: line });
+        say("NPC: " + piece.name + " says, '" + line + "'");
+        return true;
+    }
+    if (flag === "Mayor") {
+        op({
+            op: "apply",
+            do: {
+                op: "give_currency",
+                currency: "road-rules:hearth_mark",
+                amount: String(spec.amount > 0 ? spec.amount : 1),
+                to: "self"
+            }
+        });
+        say("Mayor: " + piece.name + " leaves " + String(spec.amount > 0 ? spec.amount : 1) + " Hearth Mark on the green.");
+        return true;
+    }
+    if (flag === "Doctor") {
+        playerEnergy.value = Math.min(400, playerEnergy.value + spec.amount);
+        playerEnergy.changed = true;
+        say("Doctor: " + piece.name + " restores " + String(spec.amount) + " Wanderlight.");
+        return true;
+    }
+    if (flag === "Rescue") {
+        const lost = looseBehaviorPiece(b, spec.target);
+        if (!lost) {
+            return false;
+        }
+        op({ op: "destroy_object", id: lost.id });
+        const next = Number(state.reunited) + 1;
+        set("reunited", next);
+        set("ui_reunited", next);
+        op({ op: "set_variable", variable: "road-cover:reunited", value: next });
+        playerEnergy.value = Math.min(400, playerEnergy.value + 15);
+        playerEnergy.changed = true;
+        say("Rescue: " + piece.name + " brings " + lost.name + " home. Reunited: " + String(next) + ".");
+        return true;
+    }
+    if (flag === "Grave") {
+        const line = "He walked the lane by lantern light.";
+        op({ op: "set_object_state", object: piece.id, state: "read", value: "1" });
+        op({ op: "record_history", category: "grave", title: piece.name, text: line });
+        say("Grave: " + piece.name + "'s marker reads: '" + line + "'");
+        return true;
+    }
+    if (flag === "NPCGrave") {
+        const line = "She shaped the green from clay and patience.";
+        op({ op: "set_object_state", object: piece.id, state: "read", value: "1" });
+        op({ op: "record_history", category: "grave", title: piece.name, text: line });
+        say("NPCGrave: " + piece.name + "'s marker reads: '" + line + "'");
+        return true;
+    }
+    if (flag === "ViewCredits") {
+        const line = "The Hearthwood remembers the road and the hands that kept it.";
+        op({ op: "set_object_state", object: piece.id, state: "read", value: "1" });
+        op({ op: "record_history", category: "credits", title: piece.name, text: line });
+        say("ViewCredits: " + piece.name + " turns the Almanac to its closing page.");
+        return true;
+    }
+    if (flag === "ChatterOnEnter") {
+        if (piece.state["greeted"]) {
+            return false;
+        }
+        op({ op: "set_object_state", object: piece.id, state: "greeted", value: "1" });
+        say("ChatterOnEnter: " + piece.name + " calls, 'Lamp lit, kettle warm, road open!'");
+        return true;
+    }
+    if (flag === "KidAnimation") {
+        op({ op: "set_object_state", object: piece.id, state: "anim", value: "hop" });
+        say("KidAnimation: " + piece.name + " hops twice and spins a bright thread.");
+        return true;
+    }
+    return false;
+}
+
+function chatterOnEnter(): void {
+    const b = slice("board");
+    if (!b) {
+        return;
+    }
+    const carter = b.objects.find((piece) => piece.kind === "m38_wandering_carter");
+    if (!carter || carter.state["greeted"]) {
+        return;
+    }
+    op({ op: "set_object_state", object: carter.id, state: "greeted", value: "1" });
+    say("ChatterOnEnter: " + carter.name + " calls, 'Lamp lit, kettle warm, road open!'");
+}
+
+command("behave", (words, state) => {
     let args = words.map((word) => word.toLowerCase());
     if (args[0] === "behave") {
         args = args.slice(1);
@@ -514,12 +615,18 @@ command("behave", (words, _state) => {
             "GrabOne", "DropOneAsFreeMove"];
         const mutation = ["MutateIf", "MutateWhenPushed", "MutateAfter", "EatAndPoop",
             "Potion", "Charge", "Web", "WalkOnWeb", "Ice"];
+        const town = ["NPC", "Mayor", "Doctor", "Rescue", "Grave",
+            "NPCGrave", "ViewCredits", "ChatterOnEnter", "KidAnimation"];
         if (mobility.indexOf(behavior.flag) >= 0) {
             if (runMobilityBehavior(behavior.flag, b)) {
                 ran += 1;
             }
         } else if (mutation.indexOf(behavior.flag) >= 0) {
             if (runMutationBehavior(behavior.flag, b, playerEnergy)) {
+                ran += 1;
+            }
+        } else if (town.indexOf(behavior.flag) >= 0) {
+            if (runTownBehavior(behavior.flag, b, playerEnergy, state)) {
                 ran += 1;
             }
         }

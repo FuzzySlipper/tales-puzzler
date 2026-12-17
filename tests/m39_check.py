@@ -140,7 +140,24 @@ def main() -> int:
         if needle not in mutation:
             print(f"m39 check: mutation golden lacks {needle!r}", file=sys.stderr)
             return 1
-    print("ok m39 trait contract and 20/29 literal flags: 29 flags, 218 trait sets, 11 mobility and 9 mutation/environment")
+    town = (ROOT / "tests" / "golden" / "m39-town.txt").read_text()
+    town_lines = [
+        "ChatterOnEnter: Wandering Carter calls, 'Lamp lit, kettle warm, road open!'",
+        "NPC: Dusk Carter says, 'The lane remembers every kind footstep.'",
+        "Mayor: Wayfaring Keeper leaves 1 Hearth Mark on the green.",
+        "Doctor: Wandering Baker restores 15 Wanderlight.",
+        "Rescue: Frost Forager brings Briar Weaver home. Reunited: 1.",
+        "Grave: Pale Woodcutter's marker reads: 'He walked the lane by lantern light.'",
+        "NPCGrave: Pale Potter's marker reads: 'She shaped the green from clay and patience.'",
+        "ViewCredits: Bright Spoon turns the Almanac to its closing page.",
+        "KidAnimation: Moss-Coat Spinner hops twice and spins a bright thread.",
+        "History (4):",
+    ]
+    for needle in town_lines:
+        if needle not in town:
+            print(f"m39 check: town golden lacks {needle!r}", file=sys.stderr)
+            return 1
+    print("ok m39 literal 29/29: 218 trait sets, 11 mobility, 9 mutation/environment, 9 town/grave/presentation")
     return 0
 
 
