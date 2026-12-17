@@ -1,0 +1,30 @@
+{
+  "type": "campaign",
+  "id": "river_spin",
+  "name": "River Spin — Worked Example",
+  "start": {
+    "area": "river_crossing",
+    "entry": "start"
+  },
+  "party": {
+    "min": 1,
+    "max": 1
+  },
+  "starting_party": [
+    "river_warden"
+  ],
+  "skin": "road-art:hearthwood",
+  "intro": "river_arrival",
+  "actions": [
+    {
+      "id": "ferry",
+      "label": "Cross the ferry",
+      "event": "cross_river"
+    },
+    {
+      "id": "punt",
+      "label": "Return by ferry",
+      "event": "return_river"
+    }
+  ]
+}

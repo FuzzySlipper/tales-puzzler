@@ -1,0 +1,33 @@
+{
+  "type": "tileset",
+  "id": "river_tiles",
+  "name": "River Crossing",
+  "sheet": "road-art:road_tiles_p0",
+  "tiles": {
+    ".": {
+      "name": "Riverbank",
+      "variants": [0, 1, 12, 13],
+      "passable": true,
+      "color": "#A9C97E"
+    },
+    "p": {
+      "name": "Ferry Path",
+      "variants": [4, 5],
+      "passable": true,
+      "color": "#D9A45B"
+    },
+    "~": {
+      "name": "Silver River",
+      "variants": [6, 7],
+      "passable": false,
+      "color": "#7EC8C4"
+    },
+    "#": {
+      "name": "Riverside Hedge",
+      "variants": [8, 9],
+      "passable": false,
+      "blocks_sight": true,
+      "color": "#355C46"
+    }
+  }
+}

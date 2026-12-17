@@ -1,0 +1,60 @@
+{
+  "type": "area",
+  "id": "river_crossing",
+  "name": "River Crossing",
+  "view": "overhead",
+  "turn_mode": "per_action",
+  "board": {
+    "objects_block": true,
+    "carry_across_areas": true
+  },
+  "tilemap": {
+    "tileset": "river_tiles",
+    "layers": [
+      [
+        "###########",
+        "#....~....#",
+        "#..p.~.p..#",
+        "#..p.~.p..#",
+        "#..p.~.p..#",
+        "#..p.~.p..#",
+        "#....~....#",
+        "###########"
+      ]
+    ]
+  },
+  "entries": {
+    "start": {
+      "at": [2, 6],
+      "facing": "east"
+    },
+    "far_bank": {
+      "at": [8, 2],
+      "facing": "west"
+    }
+  },
+  "objects": [
+    {
+      "id": "ferry_post",
+      "kind": "signpost",
+      "name": "Ferry Post",
+      "at": [3, 2],
+      "aliases": ["post", "sign"],
+      "description": "A weathered post marks the near landing. The river path runs beside it.",
+      "blocking": true,
+      "movable": false,
+      "sprite": "road-art:prop_signpost"
+    },
+    {
+      "id": "far_lantern",
+      "kind": "lantern",
+      "name": "Far Bank Lantern",
+      "at": [7, 5],
+      "aliases": ["lantern", "lamp"],
+      "description": "A small lantern keeps the far landing visible through the river mist.",
+      "blocking": true,
+      "movable": false,
+      "sprite": "road-art:prop_lantern"
+    }
+  ]
+}

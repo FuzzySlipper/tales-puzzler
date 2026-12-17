@@ -1,0 +1,8 @@
+[
+  {
+    "type": "figure",
+    "id": "ferry_warden_figure",
+    "class": "road-rules:wayfinder",
+    "sprite": "road-art:wayfinder_stills"
+  }
+]

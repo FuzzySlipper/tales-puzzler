@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "id": "river-spin",
+  "kind": "campaign",
+  "version": "0.1.0",
+  "title": "River Spin — Worked Extension Example",
+  "requires": [
+    {
+      "id": "road-rules",
+      "version": "^0.1.0"
+    },
+    {
+      "id": "road-art",
+      "version": "^0.1.0"
+    }
+  ],
+  "provenance": "Original worked extension example by FuzzySlipper. It requires only road-rules and road-art and shares no campaign data, story or map with road-cover. MIT."
+}

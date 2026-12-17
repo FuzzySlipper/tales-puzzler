@@ -1,0 +1,22 @@
+[
+  {
+    "type": "event",
+    "id": "river_arrival",
+    "kind": "text",
+    "text": "A silver river divides the crossing. The ferry answers to a call, and the far bank waits beyond the water."
+  },
+  {
+    "type": "event",
+    "id": "cross_river",
+    "kind": "teleport",
+    "area": "river_crossing",
+    "entry": "far_bank"
+  },
+  {
+    "type": "event",
+    "id": "return_river",
+    "kind": "teleport",
+    "area": "river_crossing",
+    "entry": "start"
+  }
+]
