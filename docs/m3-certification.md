@@ -3,7 +3,7 @@ title: M3 Certification — Gates, Provenance and Publication
 type: note
 status: active
 tags: [m3, certification, validation, provenance, publication]
-summary: Accepted M3.6.1 gate results and M3.6.2 publication record, with M3.7, M3.8 and M3.9 post-certification updates.
+summary: Accepted M3.6.1 gate results and M3.6.2 publication record, with M3.7, M3.8, M3.9 and M3.10 post-certification updates.
 ---
 
 # M3 Certification — Gates, Provenance and Publication
@@ -112,9 +112,24 @@ M3.9 closed with a data-first trait contract and all 29 literal reference behavi
 - **Gates:** `bash scripts/check.sh` passes module validation/build, **26/26** seeded transcripts, save/load, 8-seed forest generation, 12+8 content-world seeds with reachability, formula/effect/secret checks, trait and 29/29 behavior fixtures, terrain/audio, weather/energy, provenance and the bespoke UI check.
 - **Full career:** **2,479** transcript lines, SHA-256 `1e766862705a382c5452f4a688a4fbb8ee384953e0eb4a11742c49a4b4b577cd`.
 - **State:** **425** tracked files; **249** runtime assets; **11** proof boards; **71** campaign variables; module graph: 4 areas, 31 events, 24 items, 249 assets, **0 issues**.
-- **Remaining:** M3.10 NPC archetypes/57 awards/generated SFX, then M4 shareable base. M3.6.3 hard/timed modes remain deferred.
+- **Remaining after M3.9:** M3.10 NPC archetypes/57 awards/generated SFX, then M4 shareable base. M3.6.3 hard/timed modes remain deferred.
 
-## 11. Residuals
+## 11. M3.10 neighbour meta, 57 awards and replaceable SFX
+
+M3.10 closed the meta progression layer and the placeholder-audio replacement path.
+
+- **Progression:** six Hearthwood archetypes with a bond-integrated 1–9 level curve, 18 actor-schedule room-presence slots, level-gated gift and errand limits and real level-up transcripts.
+- **Awards:** 57 original awards (54 neighbour levels + 3 shared milestones): 7 keepsakes, 13 resources, 12 charms, 7 trophies, 12 relationship and 6 house effects. The HUD has an Awards count and action; `awards`, `award` and `claim` inspect and claim the seven-field bitmask ledger. The full claim transcript ends at 57/57 claimed, 13/36 charms and 9/38 trophies.
+- **SFX:** 19 replaceable clips (15 new UI/action/object + 4 weather), four sound banks, seven skin UI cues, default action cues and two item-object cues. Every `sfx_*.wav` is in the replacement manifest; the check never compares audio bytes, so clips can be replaced without rewriting gameplay tests.
+- **Out of scope:** achievements, leaderboards, the ghost-child system, Twitch integration and the basement were deliberately not implemented in M3.10. M3.6.3 hard/timed modes remain deferred.
+- **Proofs:** `m310-npcs`, `m310-npcs-refusal`, `m310-awards`, `m310_check.py`, `m310_awards_check.py`, `m310_sfx_check.py`, the save/load roundtrips and the full-career regression. Evidence is in [m310-meta.md](m310-meta.md), [m310-npcs.md](m310-npcs.md), [m310-awards.md](m310-awards.md) and [sfx-replacement.md](sfx-replacement.md); the award board is [road_m310_awards.png](../modules/road-art/source/generated/road_m310_awards.png).
+- **Final gates:** `bash scripts/check.sh` passes module validation/build, **29/29** seeded transcripts, save/load, 8-seed forest generation, 12+8 content-world seeds with reachability, formula/effect/secret checks, trait and 29/29 behavior fixtures, M3.10 progression/award/SFX checks, terrain/audio, weather/energy, provenance and the bespoke UI check.
+- **State:** **463** tracked files; **264** runtime assets; **12** proof boards; **96** campaign variables; **43** items; **4** sound banks; module graph: 4 areas, 31 events, 43 items, 264 assets, **0 issues**.
+- **Full career:** **2,482** transcript lines, SHA-256 `8a8b56c616e33aac99b20366bd603bcc7ea5a0476963f9ef04518a25c3f63023`.
+- **Remaining:** M4 shareable base. M3.6.3 hard/timed modes remain deferred.
+
+## 12. Residuals
 
 - **M3.6.3** hard and timed modes remain deferred after the M3.7–M3.10 parity path; they were not attempted as part of this certification.
 - The 29-class matrix is the cover's own taxonomy; the reference flags are mapped in the calibration index and some are composed into campaign-level systems rather than literal one-to-one object flags.
+- Achievements, leaderboards, the ghost-child system, Twitch integration and the basement are explicitly out of scope for M3.10; they were not attempted.

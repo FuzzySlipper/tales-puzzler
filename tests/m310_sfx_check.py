@@ -30,6 +30,11 @@ def main() -> int:
     if len([clip for clip in clips if clip.get("origin") == "M3.7 generate_weather.py"]) != 4:
         print("m310 sfx check: expected four existing weather clips in the manifest", file=sys.stderr)
         return 1
+    disk_sfx = sorted(path.name for path in (ART / "audio").glob("sfx_*.wav"))
+    manifest_sfx = sorted(Path(clip["file"]).name for clip in clips)
+    if disk_sfx != manifest_sfx:
+        print(f"m310 sfx check: SFX directory and manifest disagree: {sorted(set(disk_sfx) ^ set(manifest_sfx))}", file=sys.stderr)
+        return 1
     assets = {entry["id"]: entry for entry in load(ART / "assets.json")}
     banks = {entry["id"]: entry for entry in load(ART / "audio.json")}
     for clip in clips:
