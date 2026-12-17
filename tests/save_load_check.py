@@ -76,10 +76,10 @@ def main() -> int:
         career_resumed = run(base, resume_career, "--load", str(career_save))
 
     required = [
-        "wanderlight 59/60, Cold Snap, Laden",
+        "wanderlight 60/400, Cold Snap, Laden",
         "Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=2",
         "Slid acorn_south from [6, 6] to [8, 6]",
-        "Party: Wayfinder (Wayfinder 1, wanderlight 59/60, Cold Snap)",
+        "Party: Wayfinder (Wayfinder 1, wanderlight 60/400, Cold Snap)",
         "Turns=3",
     ]
     missing = [line for line in required if line not in resumed]
@@ -93,7 +93,7 @@ def main() -> int:
         "Two berry bushes are gathered into a Berry Basket.",
         "The shrine warms your Wanderlight. A Hearth Charm settles into your pack",
         "Road We Took — Deep Forest [2, 3] facing north",
-        "wanderlight 60/60, Cold Snap",
+        "wanderlight 60/400, Cold Snap",
         "Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=14 | Planted=0",
         "Hearth Shrines",
     ]
@@ -106,9 +106,10 @@ def main() -> int:
     career_required = [
         "Year 2 in Hearthwood closes",
         "The year turns. Year 3 opens in Hearthwood Village.",
+        "The weather turns to Still Air.",
         "Road We Took — Hearthwood Village [8, 4] facing west",
-        "Status: Year=3 | Weather=Cold Snap | Reunited=0 | Turns=40 | Planted=0",
-        "wanderlight 60/60, Cold Snap",
+        "Status: Year=3 | Weather=Still Air | Reunited=0 | Turns=40 | Planted=0",
+        "wanderlight 107/400, Still Air",
     ]
     missing = [line for line in career_required if line not in career_resumed]
     if missing:

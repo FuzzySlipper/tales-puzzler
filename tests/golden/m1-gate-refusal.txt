@@ -4,39 +4,33 @@ seed 1
   One Clearing [4, 6], facing north. north: open; east: open; south: wall; west: open; Objects: Lantern (look); Lost Folk (look).
 > north
   The party moves to [4, 5], facing north.
-  Wayfinder loses 1 wanderlight (59 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":1}.
   turns is now 1.
 > north
   The party moves to [4, 4], facing north.
-  Wayfinder loses 1 wanderlight (58 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":2}.
   turns is now 2.
 > north
   The party moves to [4, 3], facing north.
-  Wayfinder loses 1 wanderlight (57 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":3}.
   turns is now 3.
 > north
   The party moves to [4, 2], facing north.
-  Wayfinder loses 1 wanderlight (56 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":4}.
   turns is now 4.
 > north
   The party moves to [4, 1], facing north.
-  Wayfinder loses 1 wanderlight (55 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":5}.
   turns is now 5.
 > west
   The party moves to [3, 1], facing west.
-  Wayfinder loses 1 wanderlight (54 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":6}.
   turns is now 6.
 > north
   Can't: the Old Gate blocks the way north.
 > journal
   Road We Took — One Clearing [3, 1] facing north (day 0, 6 steps)
-  Party: Wayfinder (Wayfinder 1, wanderlight 54/60, Cold Snap)
+  Party: Wayfinder (Wayfinder 1, wanderlight 60/400, Cold Snap)
   Wealth: Hearth Mark 0 | Timber 0 | Berries 0 | Herbs 0
   Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=6 | Planted=0 | Bonds=0 | Charms=0 | Trophies=1 | Falls=0 | Terrain=Hearthwood
   Active Quests:

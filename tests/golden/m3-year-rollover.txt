@@ -11,7 +11,6 @@ seed 1
 > west
   The party moves to [3, 6], facing west.
   Wayfinder loses 1 wanderlight (59 left).
-  Wayfinder loses 1 wanderlight (58 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":2}.
   turns is now 2.
   road-cover: {"op":"destroy_object","id":"lost_folk_west"}.
@@ -21,16 +20,16 @@ seed 1
   road-cover: {"op":"set_variable","variable":"road-cover:reunited","value":1}.
   reunited is now 1.
   The lost neighbour is safely home. Reunited: 1.
+  road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"15","to":"self"}}.
+  Wayfinder regains 15 wanderlight (74).
   road-cover: {"op":"apply","do":{"op":"remove_condition","condition":"road-rules:laden","to":"self"}}.
   Wayfinder is no longer Laden.
 > east
   The party moves to [4, 6], facing east.
-  Wayfinder loses 1 wanderlight (57 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":3}.
   turns is now 3.
 > east
   The party moves to [5, 6], facing east.
-  Wayfinder loses 1 wanderlight (56 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":4}.
   turns is now 4.
 > lift
@@ -51,72 +50,58 @@ seed 1
   turns is now 6.
 > north
   The party moves to [5, 5], facing north.
-  Wayfinder loses 1 wanderlight (55 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":7}.
   turns is now 7.
 > west
   The party moves to [4, 5], facing west.
-  Wayfinder loses 1 wanderlight (54 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":8}.
   turns is now 8.
 > north
   The party moves to [4, 4], facing north.
-  Wayfinder loses 1 wanderlight (53 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":9}.
   turns is now 9.
 > north
   The party moves to [4, 3], facing north.
-  Wayfinder loses 1 wanderlight (52 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":10}.
   turns is now 10.
 > north
   The party moves to [4, 2], facing north.
-  Wayfinder loses 1 wanderlight (51 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":11}.
   turns is now 11.
 > north
   The party moves to [4, 1], facing north.
-  Wayfinder loses 1 wanderlight (50 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":12}.
   turns is now 12.
 > west
   The party moves to [3, 1], facing west.
-  Wayfinder loses 1 wanderlight (49 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":13}.
   turns is now 13.
 > north
   The party moves to [3, 0], facing north.
-  Wayfinder loses 1 wanderlight (48 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":14}.
   turns is now 14.
 > south
   The party moves to [3, 1], facing south.
-  Wayfinder loses 1 wanderlight (47 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":15}.
   turns is now 15.
 > east
   The party moves to [4, 1], facing east.
-  Wayfinder loses 1 wanderlight (46 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":16}.
   turns is now 16.
 > south
   The party moves to [4, 2], facing south.
-  Wayfinder loses 1 wanderlight (45 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":17}.
   turns is now 17.
 > south
   The party moves to [4, 3], facing south.
-  Wayfinder loses 1 wanderlight (44 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":18}.
   turns is now 18.
 > south
   The party moves to [4, 4], facing south.
-  Wayfinder loses 1 wanderlight (43 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":19}.
   turns is now 19.
 > east
   The party moves to [5, 4], facing east.
-  Wayfinder loses 1 wanderlight (42 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":20}.
   turns is now 20.
 > lift
@@ -149,8 +134,6 @@ seed 1
   planted is now 1.
   Three acorns take root and become a sapling.
 > year-end
-  road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"999","to":"self"}}.
-  Wayfinder regains 18 wanderlight (60).
   road-cover: career_reunited is now 1.
   road-cover: career_made is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:career_reunited","value":1}.
@@ -184,6 +167,9 @@ seed 1
   road-cover: ui_terrain is now Hearthwood.
   road-cover: ui_reunited is now 0.
   road-cover: ui_planted is now 0.
+  road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"23","to":"self"}}.
+  Wayfinder regains 23 wanderlight (97).
+  The new year begins with 97 Wanderlight: the village's 60-point reserve plus half of your unspent 37.
   The year turns. Year 2 opens in Hearthwood Village. The Deep Forest turns to Hearthwood.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":23}.
   turns is now 23.
@@ -191,7 +177,7 @@ seed 1
   village is now 1.
 > journal
   Road We Took — Hearthwood Village [8, 4] facing west (day 0, 17 steps)
-  Party: Wayfinder (Wayfinder 1, wanderlight 60/60, Cold Snap)
+  Party: Wayfinder (Wayfinder 1, wanderlight 97/400, Cold Snap)
   Wealth: Hearth Mark 5 | Timber 0 | Berries 0 | Herbs 2
   Status: Year=2 | Weather=Cold Snap | Reunited=0 | Turns=23 | Planted=0 | Bonds=0 | Charms=0 | Trophies=1 | Falls=0 | Terrain=Hearthwood
   Active Quests:
@@ -205,43 +191,35 @@ seed 1
   - [Almanac] The Six Terrains: The Deep Forest turns through six terrain families as the years pass: Hearthwood, Amberfall, Duskwood, Frostmere, Icehollow and Weaver. The Wayfinder's year tells which face the forest wears; use terrain to read it.
 > east
   The party moves to [9, 4], facing east.
-  Wayfinder loses 1 wanderlight (59 left).
   The party is in One Clearing at [4, 6], facing north.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":24}.
   turns is now 24.
 > north
   The party moves to [4, 5], facing north.
-  Wayfinder loses 1 wanderlight (58 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":25}.
   turns is now 25.
 > north
   The party moves to [4, 4], facing north.
-  Wayfinder loses 1 wanderlight (57 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":26}.
   turns is now 26.
 > north
   The party moves to [4, 3], facing north.
-  Wayfinder loses 1 wanderlight (56 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":27}.
   turns is now 27.
 > east
   The party moves to [5, 3], facing east.
-  Wayfinder loses 1 wanderlight (55 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":28}.
   turns is now 28.
 > east
   The party moves to [6, 3], facing east.
-  Wayfinder loses 1 wanderlight (54 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":29}.
   turns is now 29.
 > east
   The party moves to [7, 3], facing east.
-  Wayfinder loses 1 wanderlight (53 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":30}.
   turns is now 30.
 > south
   The party moves to [7, 4], facing south.
-  Wayfinder loses 1 wanderlight (52 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":31}.
   turns is now 31.
 > lift
@@ -254,14 +232,12 @@ seed 1
   turns is now 32.
 > west
   The party moves to [6, 4], facing west.
-  Wayfinder loses 1 wanderlight (51 left).
-  Wayfinder loses 1 wanderlight (50 left).
+  Wayfinder loses 1 wanderlight (96 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":33}.
   turns is now 33.
 > north
   The party moves to [6, 3], facing north.
-  Wayfinder loses 1 wanderlight (49 left).
-  Wayfinder loses 1 wanderlight (48 left).
+  Wayfinder loses 1 wanderlight (95 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":34}.
   turns is now 34.
 > fling
@@ -274,22 +250,18 @@ seed 1
   turns is now 35.
 > south
   The party moves to [6, 4], facing south.
-  Wayfinder loses 1 wanderlight (47 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":36}.
   turns is now 36.
 > east
   The party moves to [7, 4], facing east.
-  Wayfinder loses 1 wanderlight (46 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":37}.
   turns is now 37.
 > east
   The party moves to [8, 4], facing east.
-  Wayfinder loses 1 wanderlight (45 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":38}.
   turns is now 38.
 > east
   The party moves to [9, 4], facing east.
-  Wayfinder loses 1 wanderlight (44 left).
   The party is in Deep Forest at [5, 4], facing north.
   road-cover: {"op":"move_actor","actor":"forager_1","direction":"north","steps":1}.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":39}.
@@ -316,7 +288,7 @@ seed 1
   Deep Forest [5, 4], facing north. north: open; east: open; south: open; west: open; Objects: Lost Folk (look).
 > journal
   Road We Took — Deep Forest [5, 4] facing north (day 0, 31 steps)
-  Party: Wayfinder (Wayfinder 1, wanderlight 44/60, Cold Snap)
+  Party: Wayfinder (Wayfinder 1, wanderlight 95/400, Cold Snap)
   Wealth: Hearth Mark 5 | Timber 0 | Berries 0 | Herbs 2
   Status: Year=2 | Weather=Cold Snap | Reunited=0 | Turns=39 | Planted=0 | Bonds=0 | Charms=0 | Trophies=1 | Falls=0 | Terrain=Hearthwood
   Active Quests:

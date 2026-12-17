@@ -2,47 +2,38 @@ seed 1
   The party is in One Clearing at [4, 6], facing north.
 > north
   The party moves to [4, 5], facing north.
-  Wayfinder loses 1 wanderlight (59 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":1}.
   turns is now 1.
 > north
   The party moves to [4, 4], facing north.
-  Wayfinder loses 1 wanderlight (58 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":2}.
   turns is now 2.
 > north
   The party moves to [4, 3], facing north.
-  Wayfinder loses 1 wanderlight (57 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":3}.
   turns is now 3.
 > east
   The party moves to [5, 3], facing east.
-  Wayfinder loses 1 wanderlight (56 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":4}.
   turns is now 4.
 > east
   The party moves to [6, 3], facing east.
-  Wayfinder loses 1 wanderlight (55 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":5}.
   turns is now 5.
 > east
   The party moves to [7, 3], facing east.
-  Wayfinder loses 1 wanderlight (54 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":6}.
   turns is now 6.
 > south
   The party moves to [7, 4], facing south.
-  Wayfinder loses 1 wanderlight (53 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":7}.
   turns is now 7.
 > east
   The party moves to [8, 4], facing east.
-  Wayfinder loses 1 wanderlight (52 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":8}.
   turns is now 8.
 > east
   The party moves to [9, 4], facing east.
-  Wayfinder loses 1 wanderlight (51 left).
   The party is in Deep Forest at [5, 4], facing north.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":9}.
   turns is now 9.
@@ -66,35 +57,29 @@ seed 1
   Two berry bushes are gathered into a Berry Basket.
 > west
   The party moves to [4, 4], facing west.
-  Wayfinder loses 1 wanderlight (50 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":10}.
   turns is now 10.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > west
   The party moves to [3, 4], facing west.
-  Wayfinder loses 1 wanderlight (49 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":11}.
   turns is now 11.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > west
   The party moves to [2, 4], facing west.
-  Wayfinder loses 1 wanderlight (48 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":12}.
   turns is now 12.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > north
   The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (47 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":13}.
   turns is now 13.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > shrine
-  road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"999","to":"self"}}.
-  Wayfinder regains 13 wanderlight (60).
   road-cover: {"op":"set_variable","variable":"road-cover:shrine_year","value":1}.
   shrine_year is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:checkpoint_year","value":1}.
@@ -114,428 +99,474 @@ seed 1
   road-cover: {"op":"set_variable","variable":"road-cover:charm","value":1}.
   charm is now 1.
   road-cover: charm_granted is now 1.
-  The shrine warms your Wanderlight. A Hearth Charm settles into your pack—equip it to carry five extra points of Wanderlight.
+  The shrine warms your Wanderlight. A Hearth Charm settles into your pack—equip it to warm every rescued neighbour by five extra Wanderlight.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":14}.
   turns is now 14.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
-> checkpoint
-  Checkpoint — the last warmed shrine (Year 1); falls: 0.
+> weather
+  Weather — Cold Snap — The usual Hearthwood chill; walking is free, carrying costs 1.
 > south
   The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (59 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":15}.
   turns is now 15.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
-> north
-  The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (58 left).
+> east
+  The party moves to [3, 4], facing east.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":16}.
   turns is now 16.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
-> south
-  The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (57 left).
+> east
+  The party moves to [4, 4], facing east.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":17}.
   turns is now 17.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
-> north
-  The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (56 left).
+> east
+  The party moves to [5, 4], facing east.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":18}.
   turns is now 18.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
-> south
-  The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (55 left).
+> east
+  The party moves to [6, 4], facing east.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":19}.
   turns is now 19.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
-> north
-  The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (54 left).
+> south
+  The party moves to [6, 5], facing south.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":20}.
   turns is now 20.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
-> south
-  The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (53 left).
+> lift
+  road-cover: {"op":"attach_object","id":"lost_folk_3"}.
+  Attached lost_folk_3 at offset [-1, 0].
+  road-cover: {"op":"apply","do":{"op":"apply_condition","condition":"road-rules:laden","to":"self"}}.
+  Wayfinder is Laden.
+  Lifted 1 piece(s): Lost Folk.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":21}.
   turns is now 21.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > north
-  The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (52 left).
+  The party moves to [6, 4], facing north.
+  Wayfinder loses 1 wanderlight (59 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":22}.
   turns is now 22.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > south
-  The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (51 left).
+  The party moves to [6, 5], facing south.
+  Wayfinder loses 1 wanderlight (58 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":23}.
   turns is now 23.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > north
-  The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (50 left).
+  The party moves to [6, 4], facing north.
+  Wayfinder loses 1 wanderlight (57 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":24}.
   turns is now 24.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > south
-  The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (49 left).
+  The party moves to [6, 5], facing south.
+  Wayfinder loses 1 wanderlight (56 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":25}.
   turns is now 25.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > north
-  The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (48 left).
+  The party moves to [6, 4], facing north.
+  Wayfinder loses 1 wanderlight (55 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":26}.
   turns is now 26.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > south
-  The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (47 left).
+  The party moves to [6, 5], facing south.
+  Wayfinder loses 1 wanderlight (54 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":27}.
   turns is now 27.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > north
-  The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (46 left).
+  The party moves to [6, 4], facing north.
+  Wayfinder loses 1 wanderlight (53 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":28}.
   turns is now 28.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > south
-  The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (45 left).
+  The party moves to [6, 5], facing south.
+  Wayfinder loses 1 wanderlight (52 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":29}.
   turns is now 29.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > north
-  The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (44 left).
+  The party moves to [6, 4], facing north.
+  Wayfinder loses 1 wanderlight (51 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":30}.
   turns is now 30.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > south
-  The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (43 left).
+  The party moves to [6, 5], facing south.
+  Wayfinder loses 1 wanderlight (50 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":31}.
   turns is now 31.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > north
-  The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (42 left).
+  The party moves to [6, 4], facing north.
+  Wayfinder loses 1 wanderlight (49 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":32}.
   turns is now 32.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > south
-  The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (41 left).
+  The party moves to [6, 5], facing south.
+  Wayfinder loses 1 wanderlight (48 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":33}.
   turns is now 33.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > north
-  The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (40 left).
+  The party moves to [6, 4], facing north.
+  Wayfinder loses 1 wanderlight (47 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":34}.
   turns is now 34.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > south
-  The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (39 left).
+  The party moves to [6, 5], facing south.
+  Wayfinder loses 1 wanderlight (46 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":35}.
   turns is now 35.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > north
-  The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (38 left).
+  The party moves to [6, 4], facing north.
+  Wayfinder loses 1 wanderlight (45 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":36}.
   turns is now 36.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > south
-  The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (37 left).
+  The party moves to [6, 5], facing south.
+  Wayfinder loses 1 wanderlight (44 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":37}.
   turns is now 37.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > north
-  The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (36 left).
+  The party moves to [6, 4], facing north.
+  Wayfinder loses 1 wanderlight (43 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":38}.
   turns is now 38.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > south
-  The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (35 left).
+  The party moves to [6, 5], facing south.
+  Wayfinder loses 1 wanderlight (42 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":39}.
   turns is now 39.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > north
-  The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (34 left).
+  The party moves to [6, 4], facing north.
+  Wayfinder loses 1 wanderlight (41 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":40}.
   turns is now 40.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > south
-  The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (33 left).
+  The party moves to [6, 5], facing south.
+  Wayfinder loses 1 wanderlight (40 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":41}.
   turns is now 41.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > north
-  The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (32 left).
+  The party moves to [6, 4], facing north.
+  Wayfinder loses 1 wanderlight (39 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":42}.
   turns is now 42.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > south
-  The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (31 left).
+  The party moves to [6, 5], facing south.
+  Wayfinder loses 1 wanderlight (38 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":43}.
   turns is now 43.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > north
-  The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (30 left).
+  The party moves to [6, 4], facing north.
+  Wayfinder loses 1 wanderlight (37 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":44}.
   turns is now 44.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > south
-  The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (29 left).
+  The party moves to [6, 5], facing south.
+  Wayfinder loses 1 wanderlight (36 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":45}.
   turns is now 45.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > north
-  The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (28 left).
+  The party moves to [6, 4], facing north.
+  Wayfinder loses 1 wanderlight (35 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":46}.
   turns is now 46.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > south
-  The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (27 left).
+  The party moves to [6, 5], facing south.
+  Wayfinder loses 1 wanderlight (34 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":47}.
   turns is now 47.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > north
-  The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (26 left).
+  The party moves to [6, 4], facing north.
+  Wayfinder loses 1 wanderlight (33 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":48}.
   turns is now 48.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > south
-  The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (25 left).
+  The party moves to [6, 5], facing south.
+  Wayfinder loses 1 wanderlight (32 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":49}.
   turns is now 49.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > north
-  The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (24 left).
+  The party moves to [6, 4], facing north.
+  Wayfinder loses 1 wanderlight (31 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":50}.
   turns is now 50.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > south
-  The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (23 left).
+  The party moves to [6, 5], facing south.
+  Wayfinder loses 1 wanderlight (30 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":51}.
   turns is now 51.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > north
-  The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (22 left).
+  The party moves to [6, 4], facing north.
+  Wayfinder loses 1 wanderlight (29 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":52}.
   turns is now 52.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > south
-  The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (21 left).
+  The party moves to [6, 5], facing south.
+  Wayfinder loses 1 wanderlight (28 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":53}.
   turns is now 53.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > north
-  The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (20 left).
+  The party moves to [6, 4], facing north.
+  Wayfinder loses 1 wanderlight (27 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":54}.
   turns is now 54.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > south
-  The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (19 left).
+  The party moves to [6, 5], facing south.
+  Wayfinder loses 1 wanderlight (26 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":55}.
   turns is now 55.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > north
-  The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (18 left).
+  The party moves to [6, 4], facing north.
+  Wayfinder loses 1 wanderlight (25 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":56}.
   turns is now 56.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > south
-  The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (17 left).
+  The party moves to [6, 5], facing south.
+  Wayfinder loses 1 wanderlight (24 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":57}.
   turns is now 57.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > north
-  The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (16 left).
+  The party moves to [6, 4], facing north.
+  Wayfinder loses 1 wanderlight (23 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":58}.
   turns is now 58.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > south
-  The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (15 left).
+  The party moves to [6, 5], facing south.
+  Wayfinder loses 1 wanderlight (22 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":59}.
   turns is now 59.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > north
-  The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (14 left).
+  The party moves to [6, 4], facing north.
+  Wayfinder loses 1 wanderlight (21 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":60}.
   turns is now 60.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > south
-  The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (13 left).
+  The party moves to [6, 5], facing south.
+  Wayfinder loses 1 wanderlight (20 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":61}.
   turns is now 61.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > north
-  The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (12 left).
+  The party moves to [6, 4], facing north.
+  Wayfinder loses 1 wanderlight (19 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":62}.
   turns is now 62.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > south
-  The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (11 left).
+  The party moves to [6, 5], facing south.
+  Wayfinder loses 1 wanderlight (18 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":63}.
   turns is now 63.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > north
-  The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (10 left).
+  The party moves to [6, 4], facing north.
+  Wayfinder loses 1 wanderlight (17 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":64}.
   turns is now 64.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > south
-  The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (9 left).
+  The party moves to [6, 5], facing south.
+  Wayfinder loses 1 wanderlight (16 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":65}.
   turns is now 65.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > north
-  The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (8 left).
+  The party moves to [6, 4], facing north.
+  Wayfinder loses 1 wanderlight (15 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":66}.
   turns is now 66.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > south
-  The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (7 left).
+  The party moves to [6, 5], facing south.
+  Wayfinder loses 1 wanderlight (14 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":67}.
   turns is now 67.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > north
-  The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (6 left).
+  The party moves to [6, 4], facing north.
+  Wayfinder loses 1 wanderlight (13 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":68}.
   turns is now 68.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > south
-  The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (5 left).
+  The party moves to [6, 5], facing south.
+  Wayfinder loses 1 wanderlight (12 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":69}.
   turns is now 69.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > north
-  The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (4 left).
+  The party moves to [6, 4], facing north.
+  Wayfinder loses 1 wanderlight (11 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":70}.
   turns is now 70.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > south
-  The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (3 left).
+  The party moves to [6, 5], facing south.
+  Wayfinder loses 1 wanderlight (10 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":71}.
   turns is now 71.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > north
-  The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (2 left).
+  The party moves to [6, 4], facing north.
+  Wayfinder loses 1 wanderlight (9 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":72}.
   turns is now 72.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > south
-  The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (1 left).
+  The party moves to [6, 5], facing south.
+  Wayfinder loses 1 wanderlight (8 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":73}.
   turns is now 73.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > north
-  The party moves to [2, 3], facing north.
+  The party moves to [6, 4], facing north.
+  Wayfinder loses 1 wanderlight (7 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":74}.
+  turns is now 74.
+  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
+  deep_forest is now 1.
+> south
+  The party moves to [6, 5], facing south.
+  Wayfinder loses 1 wanderlight (6 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":75}.
+  turns is now 75.
+  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
+  deep_forest is now 1.
+> north
+  The party moves to [6, 4], facing north.
+  Wayfinder loses 1 wanderlight (5 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":76}.
+  turns is now 76.
+  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
+  deep_forest is now 1.
+> south
+  The party moves to [6, 5], facing south.
+  Wayfinder loses 1 wanderlight (4 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":77}.
+  turns is now 77.
+  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
+  deep_forest is now 1.
+> north
+  The party moves to [6, 4], facing north.
+  Wayfinder loses 1 wanderlight (3 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":78}.
+  turns is now 78.
+  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
+  deep_forest is now 1.
+> south
+  The party moves to [6, 5], facing south.
+  Wayfinder loses 1 wanderlight (2 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":79}.
+  turns is now 79.
+  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
+  deep_forest is now 1.
+> north
+  The party moves to [6, 4], facing north.
+  Wayfinder loses 1 wanderlight (1 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":80}.
+  turns is now 80.
+  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
+  deep_forest is now 1.
+> south
+  The party moves to [6, 5], facing south.
   Wayfinder loses 1 wanderlight (0 left).
   road-cover: {"op":"set_variable","variable":"road-cover:failures","value":1}.
   failures is now 1.
@@ -544,31 +575,23 @@ seed 1
   pending_restore is now 1.
   The last warmed shrine pulls you back from the dark.
   The party is in Deep Forest at [3, 3], facing north.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":74}.
-  turns is now 74.
-  road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"999","to":"self"}}.
-  Wayfinder regains 60 wanderlight (60).
-  road-cover: {"op":"apply","do":{"op":"remove_condition","condition":"road-rules:laden","to":"self"}}.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":81}.
+  turns is now 81.
+  road-cover: {"op":"apply","do":{"op":"damage","track":"road-rules:wanderlight","amount":"340","to":"self"}}.
+  Wayfinder loses 340 wanderlight (60 left).
   road-cover: {"op":"apply","do":{"op":"apply_condition","condition":"road-rules:cold_snap","to":"self"}}.
   Wayfinder is Cold Snap.
   road-cover: {"op":"set_variable","variable":"road-cover:pending_restore","value":0}.
   pending_restore is now 0.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
-> west
-  The party moves to [2, 3], facing west.
-  Wayfinder loses 1 wanderlight (59 left).
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":75}.
-  turns is now 75.
-  road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
-  deep_forest is now 1.
 > checkpoint
   Checkpoint — the last warmed shrine (Year 1); falls: 1.
 > journal
-  Road We Took — Deep Forest [2, 3] facing west (day 0, 74 steps)
-  Party: Wayfinder (Wayfinder 1, wanderlight 59/60, Cold Snap)
+  Road We Took — Deep Forest [3, 3] facing north (day 0, 79 steps)
+  Party: Wayfinder (Wayfinder 1, wanderlight 60/400, Cold Snap)
   Wealth: Hearth Mark 0 | Timber 0 | Berries 0 | Herbs 0
-  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=75 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1 | Falls=1 | Terrain=Hearthwood
+  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=81 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1 | Falls=1 | Terrain=Hearthwood
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
   Codex (8):
@@ -576,7 +599,7 @@ seed 1
   - [Almanac] Forest Blossoms: Three connected blossoms make a key-group. In the Deep Forest they are found in at least two rooms before the locked gate.
   - [Almanac] Mosslings: Shy mosslings hop away from a close Wayfinder. Foragers drift toward fallen branches. Both respect walls, doors and ground.
   - [Almanac] Hearth Shrines: A forest shrine remembers the year it was warmed. Stand beside it and call 'shrine' to refill Wanderlight and receive the Hearth Charm.
-  - [Almanac] The Hearth Charm: A small wooden hearth that carries five extra points of Wanderlight. Equip it from the pack at a shrine.
+  - [Almanac] The Hearth Charm: A small wooden hearth that warms every rescue by five extra Wanderlight. Equip it from the pack at a shrine.
   - [Almanac] Charms of Hearthwood: Twenty-four charms: Hearth Charm, Warm Roll, Sturdy Hoop, Bright Thread, Acorn Cap, Mint Sprig, Lantern Vigil, Kettle Comfort, Bent Stave, Loom Rhythm, Rain Call, Herb Wreath, Well Wishes, Seed Bread, Pale Timber, Teal Thread, Sapling Song, Herb Basket, Kettle Welcome, Baker's Measure, Gate Mender, Teal Banner, Patient Row, Wellness. Each neighbour shares four charms as your bond grows; the Hearth Charm also rests in forest shrines. Use charms to see ownership and equip Wayfinder <charm> to wear one.
   - [Almanac] The Wayfinder's Almanac: This book fills as you walk: places you enter, people you befriend, charms you collect, trophies you earn, shrines you warm and roads you lay down are written here. Use codex <title> or journal to read it.
   - [Almanac] Shrine Checkpoints: A warmed forest shrine is a checkpoint for that year. If your Wanderlight fails, you return to the last shrine with Wanderlight restored, carrying cleared and the weather reapplied, at a cost of one Hearth Mark. Without a current shrine, the road returns you to Hearthwood Village.

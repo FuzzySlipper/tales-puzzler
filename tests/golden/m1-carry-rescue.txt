@@ -12,7 +12,7 @@ seed 1
   turns is now 1.
 > journal
   Road We Took — One Clearing [4, 6] facing north (day 0, 0 steps)
-  Party: Wayfinder (Wayfinder 1, wanderlight 60/60, Cold Snap, Laden)
+  Party: Wayfinder (Wayfinder 1, wanderlight 60/400, Cold Snap, Laden)
   Wealth: Hearth Mark 0 | Timber 0 | Berries 0 | Herbs 0
   Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=1 | Planted=0 | Bonds=0 | Charms=0 | Trophies=1 | Falls=0 | Terrain=Hearthwood
   Active Quests:
@@ -22,7 +22,6 @@ seed 1
 > west
   The party moves to [3, 6], facing west.
   Wayfinder loses 1 wanderlight (59 left).
-  Wayfinder loses 1 wanderlight (58 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":2}.
   turns is now 2.
   road-cover: {"op":"destroy_object","id":"lost_folk_west"}.
@@ -32,11 +31,13 @@ seed 1
   road-cover: {"op":"set_variable","variable":"road-cover:reunited","value":1}.
   reunited is now 1.
   The lost neighbour is safely home. Reunited: 1.
+  road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"15","to":"self"}}.
+  Wayfinder regains 15 wanderlight (74).
   road-cover: {"op":"apply","do":{"op":"remove_condition","condition":"road-rules:laden","to":"self"}}.
   Wayfinder is no longer Laden.
 > journal
   Road We Took — One Clearing [3, 6] facing west (day 0, 1 steps)
-  Party: Wayfinder (Wayfinder 1, wanderlight 58/60, Cold Snap)
+  Party: Wayfinder (Wayfinder 1, wanderlight 74/400, Cold Snap)
   Wealth: Hearth Mark 0 | Timber 0 | Berries 0 | Herbs 0
   Status: Year=1 | Weather=Cold Snap | Reunited=1 | Turns=2 | Planted=0 | Bonds=0 | Charms=0 | Trophies=1 | Falls=0 | Terrain=Hearthwood
   Active Quests:

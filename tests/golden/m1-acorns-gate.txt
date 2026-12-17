@@ -2,7 +2,6 @@ seed 1
   The party is in One Clearing at [4, 6], facing north.
 > east
   The party moves to [5, 6], facing east.
-  Wayfinder loses 1 wanderlight (59 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":1}.
   turns is now 1.
 > lift
@@ -23,49 +22,41 @@ seed 1
   turns is now 3.
 > north
   The party moves to [5, 5], facing north.
-  Wayfinder loses 1 wanderlight (58 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":4}.
   turns is now 4.
 > west
   The party moves to [4, 5], facing west.
-  Wayfinder loses 1 wanderlight (57 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":5}.
   turns is now 5.
 > north
   The party moves to [4, 4], facing north.
-  Wayfinder loses 1 wanderlight (56 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":6}.
   turns is now 6.
 > north
   The party moves to [4, 3], facing north.
-  Wayfinder loses 1 wanderlight (55 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":7}.
   turns is now 7.
 > north
   The party moves to [4, 2], facing north.
-  Wayfinder loses 1 wanderlight (54 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":8}.
   turns is now 8.
 > north
   The party moves to [4, 1], facing north.
-  Wayfinder loses 1 wanderlight (53 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":9}.
   turns is now 9.
 > west
   The party moves to [3, 1], facing west.
-  Wayfinder loses 1 wanderlight (52 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":10}.
   turns is now 10.
 > north
   The party moves to [3, 0], facing north.
-  Wayfinder loses 1 wanderlight (51 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":11}.
   turns is now 11.
 > look
   One Clearing [3, 0], facing north. north: wall; east: wall; south: door; west: wall.
 > journal
   Road We Took — One Clearing [3, 0] facing north (day 0, 9 steps)
-  Party: Wayfinder (Wayfinder 1, wanderlight 51/60, Cold Snap)
+  Party: Wayfinder (Wayfinder 1, wanderlight 60/400, Cold Snap)
   Wealth: Hearth Mark 0 | Timber 0 | Berries 0 | Herbs 0
   Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=11 | Planted=0 | Bonds=0 | Charms=0 | Trophies=1 | Falls=0 | Terrain=Hearthwood
   Active Quests:
@@ -74,32 +65,26 @@ seed 1
   - [Almanac] The Wayfinder's Almanac: This book fills as you walk: places you enter, people you befriend, charms you collect, trophies you earn, shrines you warm and roads you lay down are written here. Use codex <title> or journal to read it.
 > south
   The party moves to [3, 1], facing south.
-  Wayfinder loses 1 wanderlight (50 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":12}.
   turns is now 12.
 > east
   The party moves to [4, 1], facing east.
-  Wayfinder loses 1 wanderlight (49 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":13}.
   turns is now 13.
 > south
   The party moves to [4, 2], facing south.
-  Wayfinder loses 1 wanderlight (48 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":14}.
   turns is now 14.
 > south
   The party moves to [4, 3], facing south.
-  Wayfinder loses 1 wanderlight (47 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":15}.
   turns is now 15.
 > south
   The party moves to [4, 4], facing south.
-  Wayfinder loses 1 wanderlight (46 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":16}.
   turns is now 16.
 > east
   The party moves to [5, 4], facing east.
-  Wayfinder loses 1 wanderlight (45 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":17}.
   turns is now 17.
 > lift
@@ -133,7 +118,7 @@ seed 1
   Three acorns take root and become a sapling.
 > journal
   Road We Took — One Clearing [5, 4] facing east (day 0, 15 steps)
-  Party: Wayfinder (Wayfinder 1, wanderlight 45/60, Cold Snap)
+  Party: Wayfinder (Wayfinder 1, wanderlight 60/400, Cold Snap)
   Wealth: Hearth Mark 0 | Timber 0 | Berries 0 | Herbs 0
   Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=19 | Planted=1 | Bonds=0 | Charms=0 | Trophies=1 | Falls=0 | Terrain=Hearthwood
   Active Quests:

@@ -81,6 +81,7 @@
     "Figures use a bottom-centre anchor [16, 47], four directions (south, east, north, west) and two states (idle, step); west frames mirror east.",
     "Silhouette and role must read at 32 px before detail: meadow/forest/path/stream/hedge/gate/bridge/step each read differently, and props stay mechanically distinct.",
     "No Road Not Taken pixels, names, logos, lettering or interface layouts; every design here is original Hearthwood material.",
-    "P4 terrain families live in source/terrain_families.json (palette remaps inside the locked 13 colours); six four-second WAV ambience loops live in audio/ and are grouped by road-art:terrain_ambience."
+    "P4 terrain families live in source/terrain_families.json (palette remaps inside the locked 13 colours); six four-second WAV ambience loops live in audio/ and are grouped by road-art:terrain_ambience.",
+    "P5 weather batch: four 32x32 HUD icons (Cold Snap, Still Air, Deep Snow, Blizzard) and four short weather-cue clips use only the locked thirteen-colour palette and deterministic generation; no reference weather sprites or sounds are copied."
   ]
 }

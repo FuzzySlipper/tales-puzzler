@@ -34,7 +34,8 @@
       "ui_bonds": 0,
       "ui_charms": 0,
       "ui_trophies": 1,
-      "ui_falls": 0
+      "ui_falls": 0,
+      "ui_weather_icon": "road-art:weather_cold_snap"
     }
   },
   "provenance": "Original Road Not Taken-inspired cover campaign by FuzzySlipper. No original game text, maps, art or audio shipped. MIT."

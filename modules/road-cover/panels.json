@@ -62,6 +62,12 @@
         "kind": "actions",
         "actions": [
           {
+            "label": "Weather",
+            "icon": "{ui_weather_icon}",
+            "command": "weather",
+            "tip": "Current weather: {$scripts.road-cover.ui_weather}. Click to read its Wanderlight costs."
+          },
+          {
             "label": "Lift",
             "command": "lift",
             "tip": "Lift every adjacent liftable piece"
@@ -92,6 +98,23 @@
             "tip": "Read the trophy collection and bans"
           }
         ]
+      }
+    ]
+  },
+  {
+    "type": "panel",
+    "id": "wayfinder_vitality_hud",
+    "title": "",
+    "source": "party",
+    "placement": "hud",
+    "dock": "bottom_hotbar",
+    "body": [
+      {
+        "kind": "meter",
+        "label": "Wanderlight",
+        "value": "0.tracks.0.current",
+        "max": "0.tracks.0.max",
+        "text": "{0.tracks.0.current}/{0.tracks.0.max}"
       }
     ]
   }

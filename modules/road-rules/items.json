@@ -26,7 +26,7 @@
     ],
     "modifiers": [
       {
-        "track": "wanderlight",
+        "stat": "rescue_warmth",
         "value": "5"
       }
     ]
@@ -61,7 +61,7 @@
     ],
     "modifiers": [
       {
-        "track": "wanderlight",
+        "stat": "rescue_warmth",
         "value": "10"
       }
     ]
@@ -81,7 +81,7 @@
     ],
     "modifiers": [
       {
-        "track": "wanderlight",
+        "stat": "rescue_warmth",
         "value": "15"
       }
     ]
@@ -101,7 +101,7 @@
     ],
     "modifiers": [
       {
-        "track": "wanderlight",
+        "stat": "rescue_warmth",
         "value": "20"
       }
     ]
@@ -121,7 +121,7 @@
     ],
     "modifiers": [
       {
-        "track": "wanderlight",
+        "stat": "rescue_warmth",
         "value": "25"
       }
     ]
@@ -141,7 +141,7 @@
     ],
     "modifiers": [
       {
-        "track": "wanderlight",
+        "stat": "rescue_warmth",
         "value": "30"
       }
     ]

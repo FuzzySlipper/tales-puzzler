@@ -1,0 +1,26 @@
+[
+  {
+    "type": "sound_cue",
+    "id": "weather_cue_cold_snap",
+    "condition": "road-rules:cold_snap",
+    "apply": "road-art:sfx_weather_cold_snap"
+  },
+  {
+    "type": "sound_cue",
+    "id": "weather_cue_still_air",
+    "condition": "road-rules:still_air",
+    "apply": "road-art:sfx_weather_still_air"
+  },
+  {
+    "type": "sound_cue",
+    "id": "weather_cue_deep_snow",
+    "condition": "road-rules:deep_snow",
+    "apply": "road-art:sfx_weather_deep_snow"
+  },
+  {
+    "type": "sound_cue",
+    "id": "weather_cue_blizzard",
+    "condition": "road-rules:blizzard",
+    "apply": "road-art:sfx_weather_blizzard"
+  }
+]

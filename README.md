@@ -12,10 +12,10 @@ The cover exists to do three things:
 
 ## Status
 
-**M1 and M2 are complete; M3 is underway.** The three modules validate and build. **One Clearing** is the M1 board loop:
+**M1 and M2 are complete; M3.7 is complete and the rest of M3 is underway.** The three modules validate and build. **One Clearing** is the M1 board loop:
 
 - `lift` picks up every adjacent liftable piece; `fling` keeps each piece on the side it was lifted from and slides it until wall, edge, or blocker.
-- Cold Snap charges one Wanderlight per step, and carrying adds another through a `road-rules:laden` condition.
+- Weather now follows the four-state scale: Cold Snap is free to walk and costs 1 while carrying; Still Air is free; Deep Snow costs 2 while carrying; Blizzard costs 1 to walk and 2 while carrying. The energy conditions are `road-rules:laden`, `heavy_load` and `blizzard_step`.
 - Three connected acorns trigger a group recipe and become a sapling. Two connected acorns open the Old Gate; separating the group closes it (`tests/m1-gate-refusal.script`).
 - A lost neighbour carried next to a searcher is reunited, raising the HUD count; the First Clearing Almanac entry completes when both that and a planting are done. `year-end` closes the year once at least one piece has been made.
 - Movement, lifting, flinging, refusals and the year-end action are all driven by the landed per-action turn clock and `turn.after` hook.
@@ -27,15 +27,15 @@ The P0 Hearthwood art is generated from its own source scripts and wired into th
 - **Deep Forest** — the east gate leads to a generated 3×2, six-room forest. One room is locked behind a three-flower group; at least three key flowers are reachable before the lock across two rooms. It places four lost folk, two searchers, a shrine, berry bushes, acorns, saplings, boulders, lanterns, shy Mosslings and Forager Mosslings.
 - **Hearthwood Village** — a hub stub west of One Clearing with two cottages, a well, a bench, a lantern, flowers and Hearthkeeper Marlow, who can be talked to.
 - **Recipes and behaviors** — branches → Wood Bundle, berries → Berry Basket, acorns → Sapling; lift/carry/fling, cold and laden costs, group locks, rescue, shy and forager actor turns, shrine and charm. [docs/m2-systems.md](docs/m2-systems.md) maps the behaviors to proofs.
-- **Shrine and Hearth Charm** — stand beside a forest shrine and call `shrine` to refill Wanderlight; the first visit grants the Hearth Charm, which equips for +5 maximum Wanderlight.
+- **Shrine and Hearth Charm** — stand beside a forest shrine and call `shrine` to warm Wanderlight back to the shrine's 60-point reserve; the first visit grants the Hearth Charm, which warms every rescue by five extra Wanderlight.
 - **Almanac and summary** — six new Almanac entries unlock as the forest, shrine, charm and village are discovered; `year-end` reports neighbours reunited, pieces made and turns taken.
 - **P1/M2 art** — wood bundle, berry basket, well, bench, cottage and Hearth Charm sprites in `modules/road-art/`; the review board is [road_p1_style_board.png](modules/road-art/source/generated/road_p1_style_board.png).
 
-The generator is checked across eight seeds for rooms, budgets, pre-lock keys, reachable exits, recipe pairs, shrine checkpoint entries and deterministic output. Nineteen seeded golden transcripts, a mid-room/generated-area/career save/load check and the generator check pass under `bash scripts/check.sh`.
+The generator is checked across eight seeds for rooms, budgets, pre-lock keys, reachable exits, recipe pairs, shrine checkpoint entries and deterministic output. Nineteen seeded golden transcripts, a mid-room/generated-area/career save/load check, the four-state weather/energy fixture check and the generator check pass under `bash scripts/check.sh`.
 
 **Runtime generation is restored.** The clearing's east gate generates the **Deep Forest** through `forest_world`; script commands and hooks survive the generated area via the `#11802` fix pinned at `5ca46115`. The eight-seed generator check still runs the generator directly.
 
-**M3.1–M3.6.2 are complete; M3.6.3 hard/timed modes are deferred while the M3.7–M3.10 parity path and M4 are planned in Asset Studio.** `year-end` closes a year, accumulates career totals, resets per-year counters, restores Wanderlight, opens the next year in Hearthwood Village and keys each year's forest instance (`year_1`, `year_2`, …). `m3-full-career` reaches the year-15 finale and the save/load check resumes mid-career into year 3. The M3 scope and task breakdown are in [docs/m3-career-plan.md](docs/m3-career-plan.md) and are tracked in Asset Studio as milestones **M3.1–M3.10** plus **M4** and their tasks.
+**M3.1–M3.6.2 and M3.7 are complete; M3.6.3 hard/timed modes are deferred while M3.8–M3.10 and M4 remain planned in Asset Studio.** `year-end` closes a year, accumulates career totals, resets per-year counters, opens the next year in Hearthwood Village with a 60-point village reserve plus half of unspent Wanderlight, advances the weather, and keys each year's forest instance (`year_1`, `year_2`, …). `m3-full-career` reaches the year-15 finale and the save/load check resumes mid-career into year 3. The M3 scope and task breakdown are in [docs/m3-career-plan.md](docs/m3-career-plan.md) and are tracked in Asset Studio as milestones **M3.1–M3.10** plus **M4** and their tasks.
 
 **M3.2.1 — the town/house hub** is in: the Wayfinder's Cottage can be entered from the village green, its interior is built from the P2 Hearthwood interior tileset, and three Hearth Mark upgrades add a hearth, a guest bed and a Hearthwood Shelf. Year-end pays Hearth Marks for the year's work, and the cottage interior has readable look/verb text actions.
 
@@ -46,14 +46,14 @@ The generator is checked across eight seeds for rooms, budgets, pre-lock keys, r
 **M3.3 — resources, charms and trophies** is in:
 
 - **Resources:** Timber, Berries and Herbs are now currencies in `road-rules`. Year-end converts Wood Bundles to Timber, Berry Baskets to Berries, and planted saplings/reunions to Herbs; gifts can spend one resource for extra bond (a neighbour's favourite gives more). The journal wealth line shows all four balances.
-- **24 charms:** the Hearth Charm plus 23 new charms, granted at bond levels 1–4 by the six neighbours. They use the existing charm slot and a mix of item modifiers and campaign-global effects (max Wanderlight, step/turn recovery, year-end resources, gift/upgrade economics). `charms` lists the full collection and `equip Wayfinder <charm>` wears one.
+- **24 charms:** the Hearth Charm plus 23 new charms, granted at bond levels 1–4 by the six neighbours. They use the existing charm slot and a mix of item modifiers and campaign-global effects (rescue warmth, step/turn recovery, year-end resources, gift/upgrade economics). `charms` lists the full collection and `equip Wayfinder <charm>` wears one.
 - **31 trophies:** First Stone plus five trophies per neighbour (30), each with a unique object-ban target. `trophies` shows ownership and bans, `ban <trophy>` sets or lifts the active object ban (one slot, plus one from Patient Row), and banned kinds are removed from generated Deep Forest visits. Nine targets map to live Deep Forest object kinds today; the other 22 are wired for the M3.5 behaviour/terrain families.
 - **HUD/Almanac and proofs:** the HUD now has **Charms** and **Trophies** totals; the Almanac lists the full charm and trophy catalogs. `m3-collections`, `m3-charms` and `m3-bans` prove acquisition, equipment, resource gifts, higher-bond rewards, free Gate Mender upgrades, and boulder ban removal.
 
 **M3.4 — Almanac, checkpoints and legacy** is in:
 
 - **Almanac discovery:** new entries cover the Almanac itself, the long road and retirement, shrine checkpoints, the Hearthwood Graveyard and the Wayfinder's Rest; each appears through its own discovery condition. The HUD adds **Falls**.
-- **Shrine checkpoints:** generated forests now expose a `shrine` entry at the warmed feature. A fall restores Wanderlight, clears carrying and reapplies the weather, returns to that year's shrine (or Hearthwood Village if none/old), costs one Hearth Mark and increments Falls. The engine's each-step respawn overwrite is tracked as Den **#11808**, with a documented `turn.after` workaround.
+- **Shrine checkpoints:** generated forests now expose a `shrine` entry at the warmed feature. A fall returns the Wayfinder with the shrine's 60-point reserve, clears carrying and reapplies the weather, returns to that year's shrine (or Hearthwood Village if none/old), costs one Hearth Mark and increments Falls. The engine's each-step respawn overwrite is tracked as Den **#11808**, with a documented `turn.after` workaround.
 - **Retirement and graveyard:** the Hearthwood Graveyard is a new visitable area off the village green with old stones, a blank newest stone, flowers and a sign. `graveyard` reads the projected/current stone, `retire` lays down the lantern early in the village or cottage, and both early retirement and the year-15 finale carve the same record in the epilogue. Proofs: `m3-checkpoints`, `m3-graveyard` and `m3-retire`.
 
 **M3.5 — behaviour and terrain parity** is in:
@@ -64,13 +64,19 @@ The generator is checked across eight seeds for rooms, budgets, pre-lock keys, r
 
 **M3.6.1–M3.6.2 — certification and publication** are in:
 
-- **Gate set:** [m3-certification.md](docs/m3-certification.md) records the accepted results: module validation/build, 19/19 goldens, full-career determinism (byte-identical, SHA-256 `9da1799b…`), save/load, 8-seed forest check, terrain/audio check, all three module packs, and provenance audit.
-- **Provenance:** `tests/provenance_check.py` now runs in `scripts/check.sh`; Asset Studio catalog reports 0 unprovenanced records and 0 dangling provenance paths, 47 runtime assets declared and 7 proof boards.
+- **Gate set:** [m3-certification.md](docs/m3-certification.md) records the accepted results: module validation/build, 19/19 goldens, full-career determinism (byte-identical; M3.7 refreshed the transcript and hash to 1,826 lines / `5e7e5ae9…`), save/load, 8-seed forest check, terrain/audio check, all three module packs, and provenance audit.
+- **Provenance:** `tests/provenance_check.py` now runs in `scripts/check.sh`; Asset Studio catalog reports 0 unprovenanced records and 0 dangling provenance paths, with 55 runtime assets and 8 proof boards after M3.7.
 - **Publication:** the P2/P3/P4 proof boards and the generated 29-class parity board were posted to the [Workbench feed](http://192.168.1.10:8960/feed/feed-20261216161222618-f53c494d); the matrix and certification report are visible in Asset Studio project docs. **M3.6.3** is deferred until after the parity milestones.
 
-**Next parity path (planned in Asset Studio, milestones 7–11):** M3.7 weather and energy parity, M3.8 content breadth parity, M3.9 literal 29/29 reactive behavior parity, M3.10 NPC leveling/awards plus simple replaceable generated SFX, then M4 shareable base. M3.6.3 hard/timed modes remain deferred under M3.6. Scope and exit criteria: [m3-parity-plan.md](docs/m3-parity-plan.md).
+**M3.7 — weather and energy parity** is in — details and proofs in [m3-weather-energy.md](docs/m3-weather-energy.md):
 
-**Board UI polish (post-certification):** the campaign now uses the `road-art:hearthwood_board` cutout skin — full-bleed board, compact journal/map/status, with the generic party strip, hotbar and controls hidden — plus the bespoke `wayfinder_board_hud` center panel (live Year/Weather/Terrain and progression stats, Lift/Fling/Survey/Friends/Charms/Trophies quick actions). The original sidebar skin remains as a fallback. Live playtest screenshots are in [docs/ui-layout.md](docs/ui-layout.md) and on the [Workbench feed](http://192.168.1.10:8960/feed/feed-20261216163741695-1b138d94). `tests/ui_check.py` now guards the layout in `scripts/check.sh`.
+- **Four weather states:** Cold Snap (normal), Still Air (peaceful), Deep Snow and the special Blizzard. Weather advances with the forest's year/terrain face; `weather` reports the current costs and the next year's turn. Carrying and blizzard use `laden`, `heavy_load` and `blizzard_step` so the per-step numbers match the calibration table.
+- **Wanderlight economy:** base maximum 400, start 60, rescue +15 plus the equipped charm's rescue warmth, shrine reserve 60, freezing at 0, and each new year's 60-point village reserve plus 50% of unspent Wanderlight. The six bond-1 charms now add rescue warmth instead of exceeding the 400 cap.
+- **Presentation and audio:** four original 32px weather icons drive a dynamic weather tile in the center HUD; a `wayfinder_vitality_hud` meter shows live Wanderlight; four short generated weather cue clips are bound to the weather conditions. `tests/weather_check.py` proves the four states, carrying math, save/load, cues and shrine recovery, and `m3-checkpoints` proves freezing/respawn. The refreshed full-career transcript is 1,826 lines and hashes to `5e7e5ae9…`.
+
+**Next parity path (milestones 8–11):** M3.8 content breadth parity, M3.9 literal 29/29 reactive behavior parity, M3.10 NPC leveling/awards plus simple replaceable generated SFX, then M4 shareable base. M3.6.3 hard/timed modes remain deferred under M3.6. Scope and exit criteria: [m3-parity-plan.md](docs/m3-parity-plan.md).
+
+**Board UI polish (post-certification, updated by M3.7):** the campaign now uses the `road-art:hearthwood_board` cutout skin — full-bleed board, compact journal/map/status, with the generic party strip, hotbar and controls hidden — plus the bespoke `wayfinder_board_hud` center panel (live Year/Weather/Terrain and progression stats, a weather tile with Lift/Fling/Survey/Friends/Charms/Trophies quick actions) and a `wayfinder_vitality_hud` bottom meter for live Wanderlight. The original sidebar skin remains as a fallback. Live playtest screenshots are in [docs/ui-layout.md](docs/ui-layout.md) and on the [M3.7 Workbench feed](http://192.168.1.10:8960/feed/feed-20261217023654967-87ad2116). `tests/ui_check.py` now guards the layout in `scripts/check.sh`.
 
 ![Hearthwood Storybook P0 style board](modules/road-art/source/generated/road_p0_style_board.png)
 
@@ -84,12 +90,15 @@ The generator is checked across eight seeds for rooms, budgets, pre-lock keys, r
 
 ![Hearthwood Storybook P4 terrain ambience](modules/road-art/source/generated/road_p4_audio_board.png)
 
+![Hearthwood Storybook P5 weather batch](modules/road-art/source/generated/road_p5_weather_board.png)
+
 ![M3 proof and parity index](modules/road-art/source/generated/road_m3_parity_board.png)
 
 ![Live play with the Hearthwood board UI](modules/road-art/source/live/live_clearing_board.png)
 
 - [Adaptation plan](docs/road-we-took-plan.md) — the tune, the three-module split, Rusty Tales fit, candidate upstream tasks, milestones, and verification.
 - [M3 career plan](docs/m3-career-plan.md) — M3 scope, six milestones and task breakdown, also tracked in Asset Studio.
+- [M3.7 weather and energy](docs/m3-weather-energy.md) — four weather states, the 400-cap Wanderlight economy, HUD/audio hooks and proofs.
 - [M3.5 parity matrix](docs/m35-parity.md) — the 29 behaviour classes, exemplars and proofs, plus the terrain/audio map.
 - [M3 certification](docs/m3-certification.md) — accepted M3.6.1 gate results, provenance audit and M3.6.2 publication record.
 - [Board UI layout](docs/ui-layout.md) — the board-cutout skin, custom HUD panel, hidden generic panels and live-play screenshots.
@@ -102,8 +111,8 @@ The generator is checked across eight seeds for rooms, budgets, pre-lock keys, r
 
 | Module | Rusty Tales kind | Role |
 | --- | --- | --- |
-| `road-rules` | `ruleset` | Campaign-agnostic puzzle-survival mechanics: Wayfinder/Wanderlight, actions and turns, weather costs, grid-piece behaviors, grab/carry/throw traits, group recipes, locks, charms, resources. No story, maps, or art. Currently owns the Wayfinder/Wanderlight core, Cold Snap/Laden conditions, Hearth Mark/Timber/Berries/Herbs currencies, the Charm slot and 24 charm items. |
-| `road-art` | `assets` | Original Hearthwood Storybook tiles, figures, object sheets, HUD/skin, FX, and audio, plus `source/` generators and style profile. Ships P0 sheets and stills, P1/M2 recipe/village/charm sprites, the P2 interior tileset/furniture, the P3 six-neighbour cast, the P4 six-terrain atlas and six ambient loops, with proof boards. |
+| `road-rules` | `ruleset` | Campaign-agnostic puzzle-survival mechanics: Wayfinder/Wanderlight, actions and turns, weather costs, grid-piece behaviors, grab/carry/throw traits, group recipes, locks, charms, resources. No story, maps, or art. Currently owns the Wayfinder/Wanderlight core (60 start, 400 cap), the four weather markers plus energy conditions, `rescue_warmth`, Hearth Mark/Timber/Berries/Herbs currencies, the Charm slot and 24 charm items. |
+| `road-art` | `assets` | Original Hearthwood Storybook tiles, figures, object sheets, HUD/skin, FX, and audio, plus `source/` generators and style profile. Ships P0 sheets and stills, P1/M2 recipe/village/charm sprites, the P2 interior tileset/furniture, the P3 six-neighbour cast, the P4 six-terrain atlas and six ambient loops, the P5 weather icons and short weather cues, with proof boards. |
 | `road-cover` | `campaign` | The Road Not Taken-shaped campaign: 15-year loop, generated forest, town/house hub, lost folk and searchers, shrine, Almanac, NPCs, year handoff, and HUD. Requires `road-rules` + `road-art`. Currently contains One Clearing, the generated Deep Forest, Hearthwood Village, the Wayfinder's Cottage, Hearthwood Graveyard, the forest generator/events and the bounded campaign script. |
 
 The plan recommends **systems parity first**: every mechanic and behavior class gets an exemplar and a test; content breadth (the reference's 218 object types, 91 recipes, 60 custom rooms, etc.) is a separate expansion track. That keeps the bones useful to the RPG spin before we recreate a whole game's worth of content.

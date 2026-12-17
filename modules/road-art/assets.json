@@ -1222,5 +1222,57 @@
     "id": "amb_weaver",
     "media": "audio",
     "file": "audio/amb_weaver.wav"
+  },
+  {
+    "type": "asset",
+    "id": "weather_cold_snap",
+    "media": "image",
+    "file": "ui/weather_cold_snap.png",
+    "sampling": "nearest"
+  },
+  {
+    "type": "asset",
+    "id": "sfx_weather_cold_snap",
+    "media": "audio",
+    "file": "audio/sfx_weather_cold_snap.wav"
+  },
+  {
+    "type": "asset",
+    "id": "weather_still_air",
+    "media": "image",
+    "file": "ui/weather_still_air.png",
+    "sampling": "nearest"
+  },
+  {
+    "type": "asset",
+    "id": "sfx_weather_still_air",
+    "media": "audio",
+    "file": "audio/sfx_weather_still_air.wav"
+  },
+  {
+    "type": "asset",
+    "id": "weather_deep_snow",
+    "media": "image",
+    "file": "ui/weather_deep_snow.png",
+    "sampling": "nearest"
+  },
+  {
+    "type": "asset",
+    "id": "sfx_weather_deep_snow",
+    "media": "audio",
+    "file": "audio/sfx_weather_deep_snow.wav"
+  },
+  {
+    "type": "asset",
+    "id": "weather_blizzard",
+    "media": "image",
+    "file": "ui/weather_blizzard.png",
+    "sampling": "nearest"
+  },
+  {
+    "type": "asset",
+    "id": "sfx_weather_blizzard",
+    "media": "audio",
+    "file": "audio/sfx_weather_blizzard.wav"
   }
 ]

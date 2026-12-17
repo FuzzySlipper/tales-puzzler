@@ -23,23 +23,24 @@ Road We Took is a one-character, turn-based board game. The stock game layout sp
 The center HUD is the declarative panel `road-cover:wayfinder_board_hud` in [panels.json](../modules/road-cover/panels.json):
 
 - `placement: hud`, `dock: center_hud`, source `scripts`; the title is **Road We Took**.
-- A compact row of live values: Year, Cold Snap, Hearthwood, Reunited, Planted, Bonds, Charms, Trophies and Falls.
-- Quick action buttons **Lift**, **Fling**, **Survey**, **Friends**, **Charms** and **Trophies** send the same command strings as the console and `tales play`, so the text-command parity rule holds.
+- A compact row of live values: Year, weather, terrain, Reunited, Planted, Bonds, Charms, Trophies and Falls.
+- A dynamic **weather tile** (icon bound to `ui_weather_icon`, label `Weather`, command `weather`) followed by quick action buttons **Lift**, **Fling**, **Survey**, **Friends**, **Charms** and **Trophies**. They send the same command strings as the console and `tales play`, so the text-command parity rule holds.
+- `road-cover:wayfinder_vitality_hud` is a second panel sourced from the live party and docked at `bottom_hotbar`; its meter shows Wanderlight current/max without per-step script-state facts. It was added because the board layout hides the stock party strip.
 - `turns` remains the only top HUD readout, so the status strip does not stretch the layout.
 
-The HUD state fields (`ui_*`) are event-driven script state: they are written only when a value actually changes (shrine warmth, group recipe, reunion, gift, fall or year-end), so the custom panel stays live without per-turn state noise.
+The HUD state fields (`ui_*`, including `ui_weather` and `ui_weather_icon`) are event-driven script state: they are written only when a value actually changes (shrine warmth, group recipe, reunion, gift, fall or year-end weather), so the custom panel stays live without per-turn state noise. The weather tile and energy meter are bound to the live projection, so paid movement updates the meter immediately.
 
 ## Live screenshots
 
 Captured from the campaign’s live playtest host at 1440×900 with `tales live screenshot`:
 
-![One Clearing with the board HUD](../modules/road-art/source/live/live_clearing_board.png)
+![One Clearing with the board HUD, weather tile and Wanderlight meter](../modules/road-art/source/live/live_clearing_board.png)
 
-![Deep Forest shrine with the Hearth Charm](../modules/road-art/source/live/live_deep_forest_shrine.png)
+![Deep Forest shrine with the Hearth Charm and 60/400 Wanderlight](../modules/road-art/source/live/live_deep_forest_shrine.png)
 
-![Hearthwood Village in Year 2 after gifts](../modules/road-art/source/live/live_hearthwood_village_year2.png)
+![Hearthwood Village in Year 2 after gifts, with the weather HUD tile and energy meter](../modules/road-art/source/live/live_hearthwood_village_year2.png)
 
-The batch is on the Workbench feed: [Road We Took — live play with the bespoke Hearthwood board UI](http://192.168.1.10:8960/feed/feed-20261216163741695-1b138d94).
+The refreshed M3.7 batch is on the Workbench feed: [Road We Took — M3.7 weather/energy HUD](http://192.168.1.10:8960/feed/feed-20261217023654967-87ad2116).
 
 ## Reproduce and check
 
@@ -49,4 +50,4 @@ tales live screenshot /tmp/clearing.png --instance rwt-ui --width 1440 --height 
 python3 tests/ui_check.py
 ```
 
-`tests/ui_check.py` runs inside `scripts/check.sh`; it verifies the board skin’s hidden-panel flags, the campaign’s selected skin, the top-turn layout and the custom HUD actions. The full-certification gate set was rerun after the UI change.
+`tests/ui_check.py` runs inside `scripts/check.sh`; it verifies the board skin’s hidden-panel flags, the campaign’s selected skin, the top-turn layout, the weather-tile binding and the custom HUD actions/energy meter. The full gate set was rerun after the UI and M3.7 changes.

@@ -6,12 +6,10 @@ seed 1
   A warm little lantern, waiting to be carried.
 > north
   The party moves to [4, 5], facing north.
-  Wayfinder loses 1 wanderlight (59 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":1}.
   turns is now 1.
 > north
   The party moves to [4, 4], facing north.
-  Wayfinder loses 1 wanderlight (58 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":2}.
   turns is now 2.
 > look at waystone
@@ -31,7 +29,7 @@ seed 1
 Legend: @=Party at [4, 4] facing west | #=Hedge (blocked) | .=Meadow | f=Forest Floor | g=Old Gate | p=Dirt Path | w=Stream (blocked)
 > journal
   Road We Took — One Clearing [4, 4] facing west (day 0, 2 steps)
-  Party: Wayfinder (Wayfinder 1, wanderlight 58/60, Cold Snap)
+  Party: Wayfinder (Wayfinder 1, wanderlight 60/400, Cold Snap)
   Wealth: Hearth Mark 0 | Timber 0 | Berries 0 | Herbs 0
   Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=2 | Planted=0 | Bonds=0 | Charms=0 | Trophies=1 | Falls=0 | Terrain=Hearthwood
   Active Quests:

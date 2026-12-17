@@ -6,11 +6,19 @@
     "meta": {
       "description": "Road We Took: a faithful mechanical cover of Road Not Taken performed in an original Hearthwood Storybook voice. Three modules (rules, art, campaign), deterministic Python/Pillow art and Audio, reviewed through Asset Studio.",
       "status": "active",
-      "tags": ["rusty-tales", "road-not-taken-cover", "pixel-art", "hearthwood-storybook", "public-demo"]
+      "tags": [
+        "rusty-tales",
+        "road-not-taken-cover",
+        "pixel-art",
+        "hearthwood-storybook",
+        "public-demo"
+      ]
     },
     "docs": {
       "enabled": true,
-      "roots": ["docs"],
+      "roots": [
+        "docs"
+      ],
       "includeRootMarkdown": true,
       "writable": true
     },
@@ -26,10 +34,20 @@
     }
   },
   "mounts": {
-    "runtime": { "path": "modules/road-art" },
-    "source": { "path": "modules/road-art/source" },
-    "rules": { "path": "modules/road-rules", "readonly": true },
-    "campaign": { "path": "modules/road-cover", "readonly": true }
+    "runtime": {
+      "path": "modules/road-art"
+    },
+    "source": {
+      "path": "modules/road-art/source"
+    },
+    "rules": {
+      "path": "modules/road-rules",
+      "readonly": true
+    },
+    "campaign": {
+      "path": "modules/road-cover",
+      "readonly": true
+    }
   },
   "stores": {
     "sqlite": ".asset-studio/studio.sqlite3",
@@ -80,30 +98,93 @@
       "modules/road-art/scripts/out"
     ],
     "categories": [
-      { "id": "tiles", "label": "Hearthwood Tiles (P0/P2/P4)", "runtime": "modules/road-art/tiles" },
-      { "id": "props", "label": "Hearthwood Props (P0/P1/P2)", "runtime": "modules/road-art/objects" },
-      { "id": "figures", "label": "Hearthwood Figures (P0/P3)", "runtime": "modules/road-art/sprites" },
-      { "id": "ui", "label": "Hearthwood Interface (P0/P1)", "runtime": "modules/road-art/ui" },
-      { "id": "audio", "label": "Hearthwood Audio (P4)", "runtime": "modules/road-art/audio", "extensions": [".wav"] },
-      { "id": "proofs", "label": "Generated Proof Boards (P0/P1/P2/P3/P4)", "runtime": "modules/road-art/source/generated", "extensions": [".png"] },
-      { "id": "live", "label": "Live-play Screenshots (UI polish)", "runtime": "modules/road-art/source/live", "extensions": [".png"] },
-      { "id": "rules", "label": "Ruleset (road-rules)", "runtime": "modules/road-rules", "extensions": [".json", ".ts"] },
-      { "id": "campaign", "label": "Campaign (road-cover)", "runtime": "modules/road-cover", "extensions": [".json", ".ts"] }
+      {
+        "id": "tiles",
+        "label": "Hearthwood Tiles (P0/P2/P4)",
+        "runtime": "modules/road-art/tiles"
+      },
+      {
+        "id": "props",
+        "label": "Hearthwood Props (P0/P1/P2)",
+        "runtime": "modules/road-art/objects"
+      },
+      {
+        "id": "figures",
+        "label": "Hearthwood Figures (P0/P3)",
+        "runtime": "modules/road-art/sprites"
+      },
+      {
+        "id": "ui",
+        "label": "Hearthwood Interface (P0/P1/P5)",
+        "runtime": "modules/road-art/ui"
+      },
+      {
+        "id": "audio",
+        "label": "Hearthwood Audio (P4/P5)",
+        "runtime": "modules/road-art/audio",
+        "extensions": [
+          ".wav"
+        ]
+      },
+      {
+        "id": "proofs",
+        "label": "Generated Proof Boards (P0/P1/P2/P3/P4/P5)",
+        "runtime": "modules/road-art/source/generated",
+        "extensions": [
+          ".png"
+        ]
+      },
+      {
+        "id": "live",
+        "label": "Live-play Screenshots (board UI + M3.7 weather/energy)",
+        "runtime": "modules/road-art/source/live",
+        "extensions": [
+          ".png"
+        ]
+      },
+      {
+        "id": "rules",
+        "label": "Ruleset (road-rules)",
+        "runtime": "modules/road-rules",
+        "extensions": [
+          ".json",
+          ".ts"
+        ]
+      },
+      {
+        "id": "campaign",
+        "label": "Campaign (road-cover)",
+        "runtime": "modules/road-cover",
+        "extensions": [
+          ".json",
+          ".ts"
+        ]
+      }
     ]
   },
   "services": {
     "tales-workbench": {
       "label": "Rusty Tales Workbench (road-cover)",
       "command": [
-        "dotnet", "run", "--no-build",
-        "--project", "../rusty-tales/src/RustyTales.Cli", "--",
-        "workbench", "modules/road-cover",
+        "dotnet",
+        "run",
+        "--no-build",
+        "--project",
+        "../rusty-tales/src/RustyTales.Cli",
+        "--",
+        "workbench",
+        "modules/road-cover",
         "--no-open",
-        "--modules", "modules",
-        "--modules", "../rusty-tales/modules",
-        "--game-project", "../rusty-tales/src/RustyTales.Game/RustyTales.Game.csproj",
-        "--host", "127.0.0.1",
-        "--port", "{port}"
+        "--modules",
+        "modules",
+        "--modules",
+        "../rusty-tales/modules",
+        "--game-project",
+        "../rusty-tales/src/RustyTales.Game/RustyTales.Game.csproj",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "{port}"
       ],
       "healthPath": "/api/modules",
       "restartNote": "Restarting reloads module JSON/TS definitions and resets any active playtest stream."

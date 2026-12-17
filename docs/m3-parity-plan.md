@@ -1,14 +1,14 @@
 ---
 title: M3.7–M3.10 — Post-certification parity plan
 type: note
-status: planned
+status: active
 tags: [m3, parity, roadmap, weather, content, behaviors, npc, audio, m4]
 summary: Scope for the post-M3.6 parity path — weather/energy, content breadth, literal behaviors, NPC levels and replaceable SFX — followed by M4.
 ---
 
 # M3.7–M3.10 — Post-certification parity plan
 
-**Status:** planned in Asset Studio. M3.1–M3.6.2 are complete; **M3.6.3 hard/timed modes are deliberately deferred** and remain the one open M3.6 task. M3.7–M3.10 are the parity path for gaps 2, 3 and 4 from the feature comparison, plus the limited gap-5 work requested: NPC leveling/awards and simple replaceable generated sound effects. **M4 comes after these milestones.**
+**Status:** M3.1–M3.6.2 and **M3.7** are complete; **M3.6.3 hard/timed modes are deliberately deferred** and remain the one open M3.6 task. M3.8–M3.10 are the remaining parity path for gaps 3 and 4 from the feature comparison, plus the limited gap-5 work requested: NPC leveling/awards and simple replaceable generated sound effects. **M4 comes after these milestones.**
 
 The reference counts below are calibration targets only. Every new object, recipe, room, NPC, award, state or sound is authored as original Hearthwood content; no reference config, text, art or audio is copied.
 
@@ -16,7 +16,7 @@ The reference counts below are calibration targets only. Every new object, recip
 
 | Parity gap | Reference calibration | Hearthwood target |
 | --- | --- | --- |
-| **2 — Weather and energy** | Four weather types one of which has a special blizzard state; start energy 60, max 400, rescue +15, holding cost 1, annual carryover 50%, freezing fail state | Four original weather states plus a special blizzard, matching energy cap/rescue/carryover/freezing behavior, with art/audio hooks and deterministic proofs |
+| **2 — Weather and energy** | Four weather types one of which has a special blizzard state; start energy 60, max 400, rescue +15, holding cost 1, annual carryover 50%, freezing fail state | Four original weather states plus a special blizzard, matching the 400 cap, +15 rescue, 1/2/3-per-step carrying and weather costs, 60-point new-year reserve plus 50% carryover, freezing, art/audio hooks and deterministic proofs |
 | **3 — Content breadth** | 218 object types (21 placeholders), 91 crafting formulas, 60 custom rooms, 3×3 worlds, 122 secret objects, 42-effect pool | Original catalog coverage at those counts/functional classes: objects, formulas, rooms, 3×3 generated worlds, secrets and effect events, with generator and coverage proofs |
 | **4 — Reactive behaviors** | 29 low-level object behavior types plus object traits (grab/carry/step energy/weather values/spawn constraints) | All 29 reference behavior flags implemented literally as object behavior contracts, not cover analogues, with original fixtures and a literal 29/29 proof matrix |
 | **5a — NPC leveling/awards** | Six NPC archetypes, 9-level curve, 57 awards | Original Hearthwood neighbour presence, per-room placement, 9 levels and 57 original awards integrated with the relationship/hub systems |
@@ -30,6 +30,8 @@ The reference counts below are calibration targets only. Every new object, recip
 3. **M3.7.3 — Weather/energy proof gate.** Deterministic weather transitions, energy math, freeze/rescue, shrine, save/load and full-career regressions; no reliance on placeholder values.
 
 **Exit:** all weather and energy behaviors above are reachable through the console and `tales play`, and proven by deterministic tests.
+
+**Recorded:** complete. Weather states, carry costs, rescue warmth, 400 cap, shrine reserve, new-year base + 50% carryover, freezing, HUD weather tile, energy meter and weather cue audio are in place. Proofs: [m3-weather-energy.md](m3-weather-energy.md), `tests/weather_check.py`, `m3-checkpoints`, `m3-year-rollover`, `m3-full-career` and `save_load_check.py`.
 
 ## M3.8 — Content breadth parity
 

@@ -2,42 +2,34 @@ seed 1
   The party is in One Clearing at [4, 6], facing north.
 > north
   The party moves to [4, 5], facing north.
-  Wayfinder loses 1 wanderlight (59 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":1}.
   turns is now 1.
 > north
   The party moves to [4, 4], facing north.
-  Wayfinder loses 1 wanderlight (58 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":2}.
   turns is now 2.
 > north
   The party moves to [4, 3], facing north.
-  Wayfinder loses 1 wanderlight (57 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":3}.
   turns is now 3.
 > west
   The party moves to [3, 3], facing west.
-  Wayfinder loses 1 wanderlight (56 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":4}.
   turns is now 4.
 > west
   The party moves to [2, 3], facing west.
-  Wayfinder loses 1 wanderlight (55 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":5}.
   turns is now 5.
 > west
   The party moves to [1, 3], facing west.
-  Wayfinder loses 1 wanderlight (54 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":6}.
   turns is now 6.
 > south
   The party moves to [1, 4], facing south.
-  Wayfinder loses 1 wanderlight (53 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":7}.
   turns is now 7.
 > west
   The party moves to [0, 4], facing west.
-  Wayfinder loses 1 wanderlight (52 left).
   The party is in Hearthwood Village at [8, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":8}.
   turns is now 8.
@@ -45,42 +37,36 @@ seed 1
   village is now 1.
 > west
   The party moves to [7, 4], facing west.
-  Wayfinder loses 1 wanderlight (51 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":9}.
   turns is now 9.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
   village is now 1.
 > west
   The party moves to [6, 4], facing west.
-  Wayfinder loses 1 wanderlight (50 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":10}.
   turns is now 10.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
   village is now 1.
 > west
   The party moves to [5, 4], facing west.
-  Wayfinder loses 1 wanderlight (49 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":11}.
   turns is now 11.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
   village is now 1.
 > north
   The party moves to [5, 3], facing north.
-  Wayfinder loses 1 wanderlight (48 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":12}.
   turns is now 12.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
   village is now 1.
 > north
   The party moves to [5, 2], facing north.
-  Wayfinder loses 1 wanderlight (47 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":13}.
   turns is now 13.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
   village is now 1.
 > west
   The party moves to [4, 2], facing west.
-  Wayfinder loses 1 wanderlight (46 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":14}.
   turns is now 14.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -101,17 +87,14 @@ seed 1
   Hearthwood Graveyard [4, 6], facing north. north: open; east: open; south: door; west: open.
 > north
   The party moves to [4, 5], facing north.
-  Wayfinder loses 1 wanderlight (45 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":16}.
   turns is now 16.
 > north
   The party moves to [4, 4], facing north.
-  Wayfinder loses 1 wanderlight (44 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":17}.
   turns is now 17.
 > north
   The party moves to [4, 3], facing north.
-  Wayfinder loses 1 wanderlight (43 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":18}.
   turns is now 18.
 > look at stone
@@ -120,7 +103,7 @@ seed 1
   Hearthwood Graveyard — the newest stone is still blank. It would read: 0 year(s), 0 neighbour(s) home, 0 piece(s) made, 0 fall(s).
 > journal
   Road We Took — Hearthwood Graveyard [4, 3] facing north (day 0, 17 steps)
-  Party: Wayfinder (Wayfinder 1, wanderlight 43/60, Cold Snap)
+  Party: Wayfinder (Wayfinder 1, wanderlight 60/400, Cold Snap)
   Wealth: Hearth Mark 0 | Timber 0 | Berries 0 | Herbs 0
   Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=18 | Planted=0 | Bonds=0 | Charms=0 | Trophies=1 | Falls=0 | Terrain=Hearthwood
   Active Quests:
@@ -131,22 +114,18 @@ seed 1
   - [Almanac] Hearthwood Graveyard: A narrow waystone path leads from the north of the village green to the graveyard. Use graveyard to read the stone this road will carve.
 > south
   The party moves to [4, 4], facing south.
-  Wayfinder loses 1 wanderlight (42 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":19}.
   turns is now 19.
 > south
   The party moves to [4, 5], facing south.
-  Wayfinder loses 1 wanderlight (41 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":20}.
   turns is now 20.
 > south
   The party moves to [4, 6], facing south.
-  Wayfinder loses 1 wanderlight (40 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":21}.
   turns is now 21.
 > south
   The party moves to [4, 7], facing south.
-  Wayfinder loses 1 wanderlight (39 left).
   The party is in Hearthwood Village at [8, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":22}.
   turns is now 22.

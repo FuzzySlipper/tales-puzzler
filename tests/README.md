@@ -5,7 +5,7 @@ The tests directory holds deterministic `tales play` scripts for the **Road We T
 ## Working now
 
 - `m1-clearing.script` — the room tour: movement, map, journal, Almanac, HUD, and inspecting the Lantern and Waystone props.
-- `m1-carry-rescue.script` — lift the lost neighbour, pay the Cold Snap + Laden step costs, and reunite them with the searcher.
+- `m1-carry-rescue.script` — lift the lost neighbour, pay the normal-weather carrying cost, reunite them with the searcher and receive the +15 rescue warmth.
 - `m1-acorns-gate.script` — lift all adjacent pieces, fling on the fixed pickup side, open the Old Gate with a two-acorn group, then bring the third acorn in to root a sapling.
 - `m1-gate-refusal.script` — proves the Old Gate blocks the party while the acorn group is absent and that the refusal spends no turn.
 - `m1-full-loop.script` — rescue, gate, recipe, the `year-end` summary and the handoff to year 2 in Hearthwood Village.
@@ -13,17 +13,17 @@ The tests directory holds deterministic `tales play` scripts for the **Road We T
 - `m2-full-year.script` — enter the Deep Forest, trigger the branch/berry recipes, warm the shrine, equip the Hearth Charm, rescue a lost neighbour, read the Almanac and close the year.
 - `m2-village.script` — walk west to Hearthwood Village, talk to Hearthkeeper Marlow, then return to the clearing.
 - `m3-year-rollover.script` — complete year 1, close it, return from the village, clear the grown sapling from the clearing gate and enter the dynamically generated year-2 forest.
-- `m3-full-career.script` — a deterministic 15-year run from the year-1 forest through repeated yearly forest visits to the year-15 finale.
+- `m3-full-career.script` — a deterministic 15-year run from the year-1 forest through repeated yearly forest visits to the year-15 finale, with terrain/weather readouts each year.
 - `m3-home-hub.script` — after a year's work and Hearth Mark payout, enter the Wayfinder's Cottage, buy all three house upgrades, inspect the new hearth/guest bed/shelf and leave through the door.
 - `m3-relationships.script` — in year 2, visit all six neighbours, talk before and after a yearly gift, trigger each yearly event, and check the bonds readout.
 - `m3-yearly-events.script` — the relationship run followed by a year-2 forest visit and year-end: bonded neighbours trigger their handoff events and the HUD/Almanac show six bonds.
-- `m3-collections.script` — resource-gift Tansy for two bond levels, list the 24 charms and 31 trophies, equip Warm Roll, prove its max-Wanderlight effect, then equip Kettle Comfort and show its turn regeneration.
+- `m3-collections.script` — resource-gift Tansy for two bond levels, list the 24 charms and 31 trophies, equip Warm Roll, then equip Kettle Comfort and show its turn regeneration. The Hearth Charm rescue-warmth proof lives in `m2-full-year` and the static charm balance check in `weather_check.py`.
 - `m3-charms.script` — a two-year Bram relationship run to bond 4: acquire Pale Timber and Gate Mender, equip Gate Mender and prove a free cottage upgrade.
 - `m3-bans.script` — the First Stone trophy bans boulders, then a year-1 Deep Forest visit is surveyed to show no boulders remain.
-- `m3-checkpoints.script` — warms the year-1 forest shrine, drains Wanderlight to zero, returns to the shrine with 60/60 and Cold Snap preserved, and moves again after the fall.
+- `m3-checkpoints.script` — warms the year-1 forest shrine, carries a Lost Folk for 60 normal-weather steps, freezes at 0, and returns to the shrine with 60/400 and Cold Snap preserved.
 - `m3-graveyard.script` — walks the village path into the graveyard, inspects the newest stone, reads the graveyard state, leaves, and shows the Almanac discovery entry.
 - `m3-retire.script` — closes year 1, retires early from the village, and inspects the carved graveyard record and post-end Almanac.
-- `m3-full-career.script` — the 15-year proof now calls `terrain` before each year-end, covering all six terrain families and the finale.
+- `m3-full-career.script` — calls `terrain` and `weather` before each year-end, covering all six terrain families, all four weather states and the finale.
 
 Run:
 
@@ -40,8 +40,10 @@ Scripts ending in `-refusal` intentionally contain a refused command and are run
 
 `tests/terrain_check.py` verifies the P4 terrain sheet, all six family `tile_when` conditions, the forest generator's tileset/ambient wiring, the six-clip ambient bank and every four-second WAV.
 
+`tests/weather_check.py` verifies the four weather icons and cue clips, the four condition sound bindings, the six rescue-warmth charm modifiers, and save fixtures for Cold Snap/Still Air/Deep Snow/Blizzard carrying costs and shrine restoration.
+
 `tests/provenance_check.py` audits tracked files for `local/` reference material and forbidden reference-shaped names, and verifies that every runtime art/audio file is declared in `modules/road-art/assets.json`. It does not require the local reference corpus.
 
-`tests/ui_check.py` checks the board UI customization: the `hearthwood_board` skin hides controls, hotbar and portraits while keeping the board-cutout widescreen layout; the campaign uses it; only Turns stays on the status strip; and the `wayfinder_board_hud` center panel exposes the Lift, Fling, Survey, Friends, Charms and Trophies actions.
+`tests/ui_check.py` checks the board UI customization: the `hearthwood_board` skin hides controls, hotbar and portraits while keeping the board-cutout widescreen layout; the campaign uses it; only Turns stays on the status strip; the `wayfinder_board_hud` center panel exposes the weather tile plus Lift, Fling, Survey, Friends, Charms and Trophies actions; and `wayfinder_vitality_hud` shows the party-sourced Wanderlight meter at `bottom_hotbar`.
 
-M2's content is in and the suite above passes. `enter_forest` is generator-backed again; Rusty Tales **#11802** (scripts and hooks preserved when a runtime area is added) is pinned at `5ca46115`. `year-end` advances the year and per-year forest instance, restores Wanderlight, pays Hearth Marks and requires a made piece rather than a reunion; the M3 task/milestone tracker lives in Asset Studio. The 8-seed generator check now also verifies each generated Deep Forest has a reachable shrine checkpoint entry. Den **#11808** tracks an each-step respawn overwrite; the campaign's `turn.after` workaround is documented in [feedback.md](../docs/feedback.md).
+M2's content is in and the suite above passes. `enter_forest` is generator-backed again; Rusty Tales **#11802** (scripts and hooks preserved when a runtime area is added) is pinned at `5ca46115`. `year-end` advances the year and per-year forest instance, starts the new year with a 60-point reserve plus half of unspent Wanderlight, advances weather, pays Hearth Marks and requires a made piece rather than a reunion; the M3 task/milestone tracker lives in Asset Studio. The 8-seed generator check now also verifies each generated Deep Forest has a reachable shrine checkpoint entry. Den **#11808** tracks an each-step respawn overwrite; the campaign's `turn.after` workaround is documented in [feedback.md](../docs/feedback.md).

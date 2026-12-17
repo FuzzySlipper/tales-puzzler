@@ -2,47 +2,38 @@ seed 1
   The party is in One Clearing at [4, 6], facing north.
 > north
   The party moves to [4, 5], facing north.
-  Wayfinder loses 1 wanderlight (59 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":1}.
   turns is now 1.
 > north
   The party moves to [4, 4], facing north.
-  Wayfinder loses 1 wanderlight (58 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":2}.
   turns is now 2.
 > north
   The party moves to [4, 3], facing north.
-  Wayfinder loses 1 wanderlight (57 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":3}.
   turns is now 3.
 > east
   The party moves to [5, 3], facing east.
-  Wayfinder loses 1 wanderlight (56 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":4}.
   turns is now 4.
 > east
   The party moves to [6, 3], facing east.
-  Wayfinder loses 1 wanderlight (55 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":5}.
   turns is now 5.
 > east
   The party moves to [7, 3], facing east.
-  Wayfinder loses 1 wanderlight (54 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":6}.
   turns is now 6.
 > south
   The party moves to [7, 4], facing south.
-  Wayfinder loses 1 wanderlight (53 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":7}.
   turns is now 7.
 > east
   The party moves to [8, 4], facing east.
-  Wayfinder loses 1 wanderlight (52 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":8}.
   turns is now 8.
 > east
   The party moves to [9, 4], facing east.
-  Wayfinder loses 1 wanderlight (51 left).
   The party is in Deep Forest at [5, 4], facing north.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":9}.
   turns is now 9.
@@ -66,35 +57,29 @@ seed 1
   Two berry bushes are gathered into a Berry Basket.
 > west
   The party moves to [4, 4], facing west.
-  Wayfinder loses 1 wanderlight (50 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":10}.
   turns is now 10.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > west
   The party moves to [3, 4], facing west.
-  Wayfinder loses 1 wanderlight (49 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":11}.
   turns is now 11.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > west
   The party moves to [2, 4], facing west.
-  Wayfinder loses 1 wanderlight (48 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":12}.
   turns is now 12.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > north
   The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (47 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":13}.
   turns is now 13.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > shrine
-  road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"999","to":"self"}}.
-  Wayfinder regains 13 wanderlight (60).
   road-cover: {"op":"set_variable","variable":"road-cover:shrine_year","value":1}.
   shrine_year is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:checkpoint_year","value":1}.
@@ -114,7 +99,7 @@ seed 1
   road-cover: {"op":"set_variable","variable":"road-cover:charm","value":1}.
   charm is now 1.
   road-cover: charm_granted is now 1.
-  The shrine warms your Wanderlight. A Hearth Charm settles into your pack—equip it to carry five extra points of Wanderlight.
+  The shrine warms your Wanderlight. A Hearth Charm settles into your pack—equip it to warm every rescued neighbour by five extra Wanderlight.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":14}.
   turns is now 14.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
@@ -127,7 +112,7 @@ seed 1
   deep_forest is now 1.
 > journal
   Road We Took — Deep Forest [2, 3] facing north (day 0, 13 steps)
-  Party: Wayfinder (Wayfinder 1, wanderlight 60/65, Cold Snap)
+  Party: Wayfinder (Wayfinder 1, wanderlight 60/400, Cold Snap)
   Wealth: Hearth Mark 0 | Timber 0 | Berries 0 | Herbs 0
   Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=15 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1 | Falls=0 | Terrain=Hearthwood
   Active Quests:
@@ -137,48 +122,42 @@ seed 1
   - [Almanac] Forest Blossoms: Three connected blossoms make a key-group. In the Deep Forest they are found in at least two rooms before the locked gate.
   - [Almanac] Mosslings: Shy mosslings hop away from a close Wayfinder. Foragers drift toward fallen branches. Both respect walls, doors and ground.
   - [Almanac] Hearth Shrines: A forest shrine remembers the year it was warmed. Stand beside it and call 'shrine' to refill Wanderlight and receive the Hearth Charm.
-  - [Almanac] The Hearth Charm: A small wooden hearth that carries five extra points of Wanderlight. Equip it from the pack at a shrine.
+  - [Almanac] The Hearth Charm: A small wooden hearth that warms every rescue by five extra Wanderlight. Equip it from the pack at a shrine.
   - [Almanac] Charms of Hearthwood: Twenty-four charms: Hearth Charm, Warm Roll, Sturdy Hoop, Bright Thread, Acorn Cap, Mint Sprig, Lantern Vigil, Kettle Comfort, Bent Stave, Loom Rhythm, Rain Call, Herb Wreath, Well Wishes, Seed Bread, Pale Timber, Teal Thread, Sapling Song, Herb Basket, Kettle Welcome, Baker's Measure, Gate Mender, Teal Banner, Patient Row, Wellness. Each neighbour shares four charms as your bond grows; the Hearth Charm also rests in forest shrines. Use charms to see ownership and equip Wayfinder <charm> to wear one.
   - [Almanac] The Wayfinder's Almanac: This book fills as you walk: places you enter, people you befriend, charms you collect, trophies you earn, shrines you warm and roads you lay down are written here. Use codex <title> or journal to read it.
   - [Almanac] Shrine Checkpoints: A warmed forest shrine is a checkpoint for that year. If your Wanderlight fails, you return to the last shrine with Wanderlight restored, carrying cleared and the weather reapplied, at a cost of one Hearth Mark. Without a current shrine, the road returns you to Hearthwood Village.
 > south
   The party moves to [2, 4], facing south.
-  Wayfinder loses 1 wanderlight (59 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":16}.
   turns is now 16.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > east
   The party moves to [3, 4], facing east.
-  Wayfinder loses 1 wanderlight (58 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":17}.
   turns is now 17.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > east
   The party moves to [4, 4], facing east.
-  Wayfinder loses 1 wanderlight (57 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":18}.
   turns is now 18.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > east
   The party moves to [5, 4], facing east.
-  Wayfinder loses 1 wanderlight (56 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":19}.
   turns is now 19.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > east
   The party moves to [6, 4], facing east.
-  Wayfinder loses 1 wanderlight (55 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":20}.
   turns is now 20.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > south
   The party moves to [6, 5], facing south.
-  Wayfinder loses 1 wanderlight (54 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":21}.
   turns is now 21.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
@@ -195,16 +174,14 @@ seed 1
   deep_forest is now 1.
 > west
   The party moves to [5, 5], facing west.
-  Wayfinder loses 1 wanderlight (53 left).
-  Wayfinder loses 1 wanderlight (52 left).
+  Wayfinder loses 1 wanderlight (59 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":23}.
   turns is now 23.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
 > west
   The party moves to [4, 5], facing west.
-  Wayfinder loses 1 wanderlight (51 left).
-  Wayfinder loses 1 wanderlight (50 left).
+  Wayfinder loses 1 wanderlight (58 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":24}.
   turns is now 24.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
@@ -216,11 +193,13 @@ seed 1
   road-cover: {"op":"set_variable","variable":"road-cover:reunited","value":1}.
   reunited is now 1.
   The lost neighbour is safely home. Reunited: 1.
+  road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"20","to":"self"}}.
+  Wayfinder regains 20 wanderlight (78).
   road-cover: {"op":"apply","do":{"op":"remove_condition","condition":"road-rules:laden","to":"self"}}.
   Wayfinder is no longer Laden.
 > journal
   Road We Took — Deep Forest [4, 5] facing west (day 0, 21 steps)
-  Party: Wayfinder (Wayfinder 1, wanderlight 50/65, Cold Snap)
+  Party: Wayfinder (Wayfinder 1, wanderlight 78/400, Cold Snap)
   Wealth: Hearth Mark 0 | Timber 0 | Berries 0 | Herbs 0
   Status: Year=1 | Weather=Cold Snap | Reunited=1 | Turns=24 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1 | Falls=0 | Terrain=Hearthwood
   Active Quests:
@@ -230,7 +209,7 @@ seed 1
   - [Almanac] Forest Blossoms: Three connected blossoms make a key-group. In the Deep Forest they are found in at least two rooms before the locked gate.
   - [Almanac] Mosslings: Shy mosslings hop away from a close Wayfinder. Foragers drift toward fallen branches. Both respect walls, doors and ground.
   - [Almanac] Hearth Shrines: A forest shrine remembers the year it was warmed. Stand beside it and call 'shrine' to refill Wanderlight and receive the Hearth Charm.
-  - [Almanac] The Hearth Charm: A small wooden hearth that carries five extra points of Wanderlight. Equip it from the pack at a shrine.
+  - [Almanac] The Hearth Charm: A small wooden hearth that warms every rescue by five extra Wanderlight. Equip it from the pack at a shrine.
   - [Almanac] Charms of Hearthwood: Twenty-four charms: Hearth Charm, Warm Roll, Sturdy Hoop, Bright Thread, Acorn Cap, Mint Sprig, Lantern Vigil, Kettle Comfort, Bent Stave, Loom Rhythm, Rain Call, Herb Wreath, Well Wishes, Seed Bread, Pale Timber, Teal Thread, Sapling Song, Herb Basket, Kettle Welcome, Baker's Measure, Gate Mender, Teal Banner, Patient Row, Wellness. Each neighbour shares four charms as your bond grows; the Hearth Charm also rests in forest shrines. Use charms to see ownership and equip Wayfinder <charm> to wear one.
   - [Almanac] The Wayfinder's Almanac: This book fills as you walk: places you enter, people you befriend, charms you collect, trophies you earn, shrines you warm and roads you lay down are written here. Use codex <title> or journal to read it.
   - [Almanac] Shrine Checkpoints: A warmed forest shrine is a checkpoint for that year. If your Wanderlight fails, you return to the last shrine with Wanderlight restored, carrying cleared and the weather reapplied, at a cost of one Hearth Mark. Without a current shrine, the road returns you to Hearthwood Village.
@@ -240,13 +219,11 @@ seed 1
   [Almanac] Forest Blossoms: Three connected blossoms make a key-group. In the Deep Forest they are found in at least two rooms before the locked gate.
   [Almanac] Mosslings: Shy mosslings hop away from a close Wayfinder. Foragers drift toward fallen branches. Both respect walls, doors and ground.
   [Almanac] Hearth Shrines: A forest shrine remembers the year it was warmed. Stand beside it and call 'shrine' to refill Wanderlight and receive the Hearth Charm.
-  [Almanac] The Hearth Charm: A small wooden hearth that carries five extra points of Wanderlight. Equip it from the pack at a shrine.
+  [Almanac] The Hearth Charm: A small wooden hearth that warms every rescue by five extra Wanderlight. Equip it from the pack at a shrine.
   [Almanac] Charms of Hearthwood: Twenty-four charms: Hearth Charm, Warm Roll, Sturdy Hoop, Bright Thread, Acorn Cap, Mint Sprig, Lantern Vigil, Kettle Comfort, Bent Stave, Loom Rhythm, Rain Call, Herb Wreath, Well Wishes, Seed Bread, Pale Timber, Teal Thread, Sapling Song, Herb Basket, Kettle Welcome, Baker's Measure, Gate Mender, Teal Banner, Patient Row, Wellness. Each neighbour shares four charms as your bond grows; the Hearth Charm also rests in forest shrines. Use charms to see ownership and equip Wayfinder <charm> to wear one.
   [Almanac] The Wayfinder's Almanac: This book fills as you walk: places you enter, people you befriend, charms you collect, trophies you earn, shrines you warm and roads you lay down are written here. Use codex <title> or journal to read it.
   [Almanac] Shrine Checkpoints: A warmed forest shrine is a checkpoint for that year. If your Wanderlight fails, you return to the last shrine with Wanderlight restored, carrying cleared and the weather reapplied, at a cost of one Hearth Mark. Without a current shrine, the road returns you to Hearthwood Village.
 > year-end
-  road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"999","to":"self"}}.
-  Wayfinder regains 15 wanderlight (65).
   road-cover: career_reunited is now 1.
   road-cover: career_made is now 2.
   road-cover: {"op":"set_variable","variable":"road-cover:career_reunited","value":1}.
@@ -283,6 +260,9 @@ seed 1
   road-cover: ui_year is now 2.
   road-cover: ui_terrain is now Hearthwood.
   road-cover: ui_reunited is now 0.
+  road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"21","to":"self"}}.
+  Wayfinder regains 21 wanderlight (99).
+  The new year begins with 99 Wanderlight: the village's 60-point reserve plus half of your unspent 39.
   The year turns. Year 2 opens in Hearthwood Village. The Deep Forest turns to Hearthwood.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":25}.
   turns is now 25.
@@ -290,42 +270,36 @@ seed 1
   village is now 1.
 > west
   The party moves to [7, 4], facing west.
-  Wayfinder loses 1 wanderlight (64 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":26}.
   turns is now 26.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
   village is now 1.
 > west
   The party moves to [6, 4], facing west.
-  Wayfinder loses 1 wanderlight (63 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":27}.
   turns is now 27.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
   village is now 1.
 > west
   The party moves to [5, 4], facing west.
-  Wayfinder loses 1 wanderlight (62 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":28}.
   turns is now 28.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
   village is now 1.
 > west
   The party moves to [4, 4], facing west.
-  Wayfinder loses 1 wanderlight (61 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":29}.
   turns is now 29.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
   village is now 1.
 > west
   The party moves to [3, 4], facing west.
-  Wayfinder loses 1 wanderlight (60 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":30}.
   turns is now 30.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
   village is now 1.
 > west
   The party moves to [2, 4], facing west.
-  Wayfinder loses 1 wanderlight (59 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":31}.
   turns is now 31.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -363,95 +337,79 @@ seed 1
   village is now 1.
 > east
   The party moves to [3, 4], facing east.
-  Wayfinder loses 1 wanderlight (58 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":33}.
   turns is now 33.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
   village is now 1.
 > east
   The party moves to [4, 4], facing east.
-  Wayfinder loses 1 wanderlight (57 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":34}.
   turns is now 34.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
   village is now 1.
 > east
   The party moves to [5, 4], facing east.
-  Wayfinder loses 1 wanderlight (56 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":35}.
   turns is now 35.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
   village is now 1.
 > east
   The party moves to [6, 4], facing east.
-  Wayfinder loses 1 wanderlight (55 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":36}.
   turns is now 36.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
   village is now 1.
 > east
   The party moves to [7, 4], facing east.
-  Wayfinder loses 1 wanderlight (54 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":37}.
   turns is now 37.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
   village is now 1.
 > east
   The party moves to [8, 4], facing east.
-  Wayfinder loses 1 wanderlight (53 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":38}.
   turns is now 38.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
   village is now 1.
 > east
   The party moves to [9, 4], facing east.
-  Wayfinder loses 1 wanderlight (52 left).
   The party is in One Clearing at [4, 6], facing north.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":39}.
   turns is now 39.
 > north
   The party moves to [4, 5], facing north.
-  Wayfinder loses 1 wanderlight (51 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":40}.
   turns is now 40.
 > north
   The party moves to [4, 4], facing north.
-  Wayfinder loses 1 wanderlight (50 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":41}.
   turns is now 41.
 > north
   The party moves to [4, 3], facing north.
-  Wayfinder loses 1 wanderlight (49 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":42}.
   turns is now 42.
 > east
   The party moves to [5, 3], facing east.
-  Wayfinder loses 1 wanderlight (48 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":43}.
   turns is now 43.
 > east
   The party moves to [6, 3], facing east.
-  Wayfinder loses 1 wanderlight (47 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":44}.
   turns is now 44.
 > east
   The party moves to [7, 3], facing east.
-  Wayfinder loses 1 wanderlight (46 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":45}.
   turns is now 45.
 > south
   The party moves to [7, 4], facing south.
-  Wayfinder loses 1 wanderlight (45 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":46}.
   turns is now 46.
 > east
   The party moves to [8, 4], facing east.
-  Wayfinder loses 1 wanderlight (44 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":47}.
   turns is now 47.
 > east
   The party moves to [9, 4], facing east.
-  Wayfinder loses 1 wanderlight (43 left).
   The party is in Deep Forest at [5, 4], facing north.
   road-cover: {"op":"move_actor","actor":"forager_1","direction":"north","steps":1}.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":48}.
@@ -475,8 +433,6 @@ seed 1
   road-cover: berry_baskets is now 1.
   Two berry bushes are gathered into a Berry Basket.
 > year-end
-  road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"999","to":"self"}}.
-  Wayfinder regains 22 wanderlight (65).
   road-cover: career_reunited is now 1.
   road-cover: career_made is now 4.
   road-cover: {"op":"set_variable","variable":"road-cover:career_reunited","value":1}.
@@ -502,6 +458,14 @@ seed 1
   forest_instance is now year_3.
   road-cover: {"op":"set_variable","variable":"road-cover:terrain_family","value":"Amberfall"}.
   terrain_family is now Amberfall.
+  road-cover: {"op":"set_variable","variable":"road-cover:weather","value":"Still Air"}.
+  weather is now Still Air.
+  road-cover: ui_weather is now Still Air.
+  road-cover: ui_weather_icon is now road-art:weather_still_air.
+  road-cover: {"op":"apply","do":{"op":"remove_condition","condition":"road-rules:cold_snap","to":"self"}}.
+  Wayfinder is no longer Cold Snap.
+  road-cover: {"op":"apply","do":{"op":"apply_condition","condition":"road-rules:still_air","to":"self"}}.
+  Wayfinder is Still Air.
   road-cover: reunited is now 0.
   road-cover: planted is now 0.
   road-cover: wood_bundles is now 0.
@@ -512,49 +476,46 @@ seed 1
   planted is now 0.
   road-cover: ui_year is now 3.
   road-cover: ui_terrain is now Amberfall.
-  The year turns. Year 3 opens in Hearthwood Village. The Deep Forest turns to Amberfall.
+  road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"10","to":"self"}}.
+  Wayfinder regains 10 wanderlight (109).
+  The new year begins with 109 Wanderlight: the village's 60-point reserve plus half of your unspent 49.
+  The year turns. Year 3 opens in Hearthwood Village. The Deep Forest turns to Amberfall. The weather turns to Still Air.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":49}.
   turns is now 49.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
   village is now 1.
 > west
   The party moves to [7, 4], facing west.
-  Wayfinder loses 1 wanderlight (64 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":50}.
   turns is now 50.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
   village is now 1.
 > west
   The party moves to [6, 4], facing west.
-  Wayfinder loses 1 wanderlight (63 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":51}.
   turns is now 51.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
   village is now 1.
 > west
   The party moves to [5, 4], facing west.
-  Wayfinder loses 1 wanderlight (62 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":52}.
   turns is now 52.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
   village is now 1.
 > west
   The party moves to [4, 4], facing west.
-  Wayfinder loses 1 wanderlight (61 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":53}.
   turns is now 53.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
   village is now 1.
 > west
   The party moves to [3, 4], facing west.
-  Wayfinder loses 1 wanderlight (60 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":54}.
   turns is now 54.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
   village is now 1.
 > west
   The party moves to [2, 4], facing west.
-  Wayfinder loses 1 wanderlight (59 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":55}.
   turns is now 55.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -600,14 +561,12 @@ seed 1
   village is now 1.
 > north
   The party moves to [2, 3], facing north.
-  Wayfinder loses 1 wanderlight (58 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":58}.
   turns is now 58.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
   village is now 1.
 > north
   The party moves to [2, 2], facing north.
-  Wayfinder loses 1 wanderlight (57 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":59}.
   turns is now 59.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -624,9 +583,9 @@ seed 1
   turns is now 61.
 > journal
   Road We Took — Wayfinder's Cottage [4, 6] facing north (day 0, 51 steps)
-  Party: Wayfinder (Wayfinder 1, wanderlight 57/60, Cold Snap)
+  Party: Wayfinder (Wayfinder 1, wanderlight 109/400, Still Air)
   Wealth: Hearth Mark 13 | Timber 0 | Berries 2 | Herbs 1
-  Status: Year=3 | Weather=Cold Snap | Reunited=0 | Turns=61 | Planted=0 | Bonds=4 | Charms=5 | Trophies=5 | Falls=0 | Terrain=Amberfall
+  Status: Year=3 | Weather=Still Air | Reunited=0 | Turns=61 | Planted=0 | Bonds=4 | Charms=5 | Trophies=5 | Falls=0 | Terrain=Amberfall
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
   Codex (16):
@@ -634,7 +593,7 @@ seed 1
   - [Almanac] Forest Blossoms: Three connected blossoms make a key-group. In the Deep Forest they are found in at least two rooms before the locked gate.
   - [Almanac] Mosslings: Shy mosslings hop away from a close Wayfinder. Foragers drift toward fallen branches. Both respect walls, doors and ground.
   - [Almanac] Hearth Shrines: A forest shrine remembers the year it was warmed. Stand beside it and call 'shrine' to refill Wanderlight and receive the Hearth Charm.
-  - [Almanac] The Hearth Charm: A small wooden hearth that carries five extra points of Wanderlight. Equip it from the pack at a shrine.
+  - [Almanac] The Hearth Charm: A small wooden hearth that warms every rescue by five extra Wanderlight. Equip it from the pack at a shrine.
   - [Almanac] Hearthwood Village: A green with two cottages, a well, a bench, and Hearthkeeper Marlow. The forest gate is east of the clearing and the village lane runs west.
   - [Almanac] Wayfinder's Cottage: The cottage grows with the years: a hearth at the first improvement, a guest bed at the second, and a Hearthwood Shelf at the third.
   - [Almanac] Hearth Marks: At the year's close Hearthwood pays two Hearth Marks, one more for every neighbour brought home, and two for every piece made from forest pieces. Marks buy cottage upgrades and small gifts.

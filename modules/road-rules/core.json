@@ -13,30 +13,46 @@
     "name": "Wanderlight",
     "min": "0",
     "start": "60",
-    "max": "60"
+    "max": "400"
+  },
+  {
+    "type": "derived",
+    "id": "rescue_warmth",
+    "name": "Rescue Warmth",
+    "value": "0"
   },
   {
     "type": "class",
     "id": "wayfinder",
     "name": "Wayfinder",
-    "prime_requisites": ["strength"],
+    "prime_requisites": [
+      "strength"
+    ],
     "levels": [
-      { "xp": 0 }
+      {
+        "xp": 0
+      }
     ]
   },
   {
     "type": "race",
     "id": "hearthfolk",
     "name": "Hearthfolk",
-    "classes": ["wayfinder"],
-    "tags": ["living"]
+    "classes": [
+      "wayfinder"
+    ],
+    "tags": [
+      "living"
+    ]
   },
   {
     "type": "character-creation",
     "id": "wayfinder_creation",
     "name": "Wayfinder",
     "default": true,
-    "attributes": ["strength"],
+    "attributes": [
+      "strength"
+    ],
     "method": "roll",
     "attribute_roll": "10",
     "assignment": "in-order"
@@ -45,18 +61,63 @@
     "type": "condition",
     "id": "cold_snap",
     "name": "Cold Snap",
-    "description": "A thin wind takes one Wanderlight for every step taken.",
+    "description": "The usual Hearthwood chill. A walking step costs no Wanderlight; carrying costs one."
+  },
+  {
+    "type": "condition",
+    "id": "still_air",
+    "name": "Still Air",
+    "description": "A windless warm spell. Walking and carrying cost no Wanderlight."
+  },
+  {
+    "type": "condition",
+    "id": "deep_snow",
+    "name": "Deep Snow",
+    "description": "Snow drags at every load. Walking costs no Wanderlight; carrying costs two."
+  },
+  {
+    "type": "condition",
+    "id": "blizzard",
+    "name": "Blizzard",
+    "description": "A special Hearthwood blizzard. Walking costs one Wanderlight; carrying costs two instead."
+  },
+  {
+    "type": "condition",
+    "id": "blizzard_step",
+    "name": "Blizzard Bite",
+    "description": "The blizzard takes one Wanderlight for every step taken while not carrying.",
     "each_step": [
-      { "op": "damage", "track": "wanderlight", "amount": "1" }
+      {
+        "op": "damage",
+        "track": "wanderlight",
+        "amount": "1"
+      }
     ]
   },
   {
     "type": "condition",
     "id": "laden",
     "name": "Laden",
-    "description": "Carrying pieces takes one Wanderlight for every step taken.",
+    "description": "Carrying costs one Wanderlight for every step taken in normal, deep-snow or blizzard weather.",
     "each_step": [
-      { "op": "damage", "track": "wanderlight", "amount": "1" }
+      {
+        "op": "damage",
+        "track": "wanderlight",
+        "amount": "1"
+      }
+    ]
+  },
+  {
+    "type": "condition",
+    "id": "heavy_load",
+    "name": "Heavy Load",
+    "description": "Deep snow and blizzards add one more Wanderlight of carrying cost.",
+    "each_step": [
+      {
+        "op": "damage",
+        "track": "wanderlight",
+        "amount": "1"
+      }
     ]
   }
 ]

@@ -18,11 +18,11 @@
 | 10 | **Searcher rescue** | A lost neighbour adjacent to a searcher leaves the board and raises Reunited. | One Clearing lost folk + searcher. | `tests/m1-carry-rescue.script`, `tests/m2-full-year.script` |
 | 11 | **Shy actor movement** | A shy Mossling hops away when the Wayfinder comes close. | Deep Forest generated critter. | `tests/m2-enter-forest.script` |
 | 12 | **Forager actor pursuit** | A Forager Mossling steps toward the nearest fallen branch. | Deep Forest generated forager. | `tests/m2-full-year.script` |
-| 13 | **Shrine warmth and memory** | An adjacent shrine restores Wanderlight, remembers its year and grants the Hearth Charm once. | Deep Forest generated shrine. | `tests/m2-full-year.script` |
+| 13 | **Shrine warmth and memory** | An adjacent shrine restores at least the 60-point shrine reserve, remembers its year and grants the Hearth Charm once; M3.7 moved the Hearth Charm to rescue warmth. | Deep Forest generated shrine. | `tests/m2-full-year.script`, `tests/weather_check.py` |
 | 14 | **Charm slot modifier** | Equipping a charm swaps the single charm slot and applies its max-track modifier. | Hearth Charm and the 23 bond charms. | `tests/m2-full-year.script`, `tests/m3-collections.script` |
 | 15 | **Charm recovery and hub modifiers** | Regen, carrying, year-end, gift, upgrade and ban-slot charms alter play. | 24-item charm catalog. | `tests/m3-collections.script`, `tests/m3-charms.script` |
 | 16 | **Charm acquisition by bond** | Neighbours share one charm per bond level 1–4. | Six neighbours, 24 charms. | `tests/m3-collections.script`, `tests/m3-charms.script` |
-| 17 | **Shrine checkpoint return** | A warmed shrine records a year/area/entry; a fall restores Wanderlight and returns there (or to the village fallback). | Generated shrine entry + `party.defeat` hook. | `tests/m3-checkpoints.script` |
+| 17 | **Shrine checkpoint return** | A warmed shrine records a year/area/entry; a fall returns with the 60-point reserve and weather/carry state to there (or to the village fallback). | Generated shrine entry + `party.defeat` hook. | `tests/m3-checkpoints.script` |
 | 18 | **Year rollover and per-year forest** | Year-end closes a year, carries totals, resets per-year counts and selects the next forest instance. | Deep Forest, `year_1`, `year_2`, … | `tests/m3-year-rollover.script`, `tests/m3-full-career.script` |
 | 19 | **Bond talk branch** | Talk moves through hello → warm → yearly text as bond grows. | Hearthwood neighbours. | `tests/m3-relationships.script` |
 | 20 | **Gift exchange** | Mark or resource gifts spend one, respect once-per-year and raise bond; favourites add bond. | Hearthwood neighbours. | `tests/m3-collections.script` |

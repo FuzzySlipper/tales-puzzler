@@ -15,6 +15,55 @@
 // The gate at [3, 0] is data: passable_when "has_group('acorn', 2)".
 
 const LADEN = "road-rules:laden";
+const HEAVY_LOAD = "road-rules:heavy_load";
+const BLIZZARD_STEP = "road-rules:blizzard_step";
+const START_ENERGY = 60;
+const SHRINE_START_ENERGY = 60;
+
+interface WeatherInfo {
+    name: string;
+    condition: Ids["condition"];
+    icon: string;
+    step: number;
+    holding: number;
+    note: string;
+}
+
+const WEATHER_INFO: Record<string, WeatherInfo> = {
+    "Cold Snap": {
+        name: "Cold Snap",
+        condition: "road-rules:cold_snap",
+        icon: "road-art:weather_cold_snap",
+        step: 0,
+        holding: 1,
+        note: "The usual Hearthwood chill; walking is free, carrying costs 1."
+    },
+    "Still Air": {
+        name: "Still Air",
+        condition: "road-rules:still_air",
+        icon: "road-art:weather_still_air",
+        step: 0,
+        holding: 0,
+        note: "A windless warm spell; even carrying is free."
+    },
+    "Deep Snow": {
+        name: "Deep Snow",
+        condition: "road-rules:deep_snow",
+        icon: "road-art:weather_deep_snow",
+        step: 0,
+        holding: 2,
+        note: "Snow drags at every load; carrying costs 2."
+    },
+    "Blizzard": {
+        name: "Blizzard",
+        condition: "road-rules:blizzard",
+        icon: "road-art:weather_blizzard",
+        step: 1,
+        holding: 2,
+        note: "The special blizzard; walking costs 1, carrying costs 2."
+    }
+};
+const FALLBACK_WEATHER = WEATHER_INFO["Cold Snap"]!;
 
 type BoardPiece = BoardSlice["objects"][number];
 
@@ -56,27 +105,27 @@ interface TrophyInfo {
 }
 
 const CHARM_INFO: CharmInfo[] = [
-    { id: "road-rules:hearth_charm", name: "Hearth Charm", source: "Marlow bond 1 or forest shrine", effect: "+5 max Wanderlight" },
+    { id: "road-rules:hearth_charm", name: "Hearth Charm", source: "Marlow bond 1 or forest shrine", effect: "+5 rescue warmth" },
     { id: "road-rules:lantern_vigil", name: "Lantern Vigil", source: "Marlow bond 2", effect: "each step, recover 1 Wanderlight" },
     { id: "road-rules:well_wishes", name: "Well Wishes", source: "Marlow bond 3", effect: "year-end: +1 Hearth Mark" },
     { id: "road-rules:kettle_welcome", name: "Kettle Welcome", source: "Marlow bond 4", effect: "gifts build +1 extra bond" },
-    { id: "road-rules:warm_roll", name: "Warm Roll", source: "Tansy bond 1", effect: "+10 max Wanderlight" },
+    { id: "road-rules:warm_roll", name: "Warm Roll", source: "Tansy bond 1", effect: "+10 rescue warmth" },
     { id: "road-rules:kettle_comfort", name: "Kettle Comfort", source: "Tansy bond 2", effect: "each turn, recover 1 Wanderlight" },
     { id: "road-rules:seed_bread", name: "Seed Bread", source: "Tansy bond 3", effect: "year-end: +2 Hearth Marks" },
     { id: "road-rules:bakers_measure", name: "Baker's Measure", source: "Tansy bond 4", effect: "Hearth Mark gifts cost 0" },
-    { id: "road-rules:sturdy_hoop", name: "Sturdy Hoop", source: "Bram bond 1", effect: "+15 max Wanderlight" },
+    { id: "road-rules:sturdy_hoop", name: "Sturdy Hoop", source: "Bram bond 1", effect: "+15 rescue warmth" },
     { id: "road-rules:bent_stave", name: "Bent Stave", source: "Bram bond 2", effect: "carrying no longer applies Laden" },
     { id: "road-rules:pale_timber", name: "Pale Timber", source: "Bram bond 3", effect: "year-end: +1 Timber" },
     { id: "road-rules:gate_mender", name: "Gate Mender", source: "Bram bond 4", effect: "cottage upgrades cost 0 Hearth Marks" },
-    { id: "road-rules:bright_thread", name: "Bright Thread", source: "Elowen bond 1", effect: "+20 max Wanderlight" },
+    { id: "road-rules:bright_thread", name: "Bright Thread", source: "Elowen bond 1", effect: "+20 rescue warmth" },
     { id: "road-rules:loom_rhythm", name: "Loom Rhythm", source: "Elowen bond 2", effect: "each step, recover 2 Wanderlight" },
     { id: "road-rules:teal_thread", name: "Teal Thread", source: "Elowen bond 3", effect: "year-end: +1 Berries" },
     { id: "road-rules:teal_banner", name: "Teal Banner", source: "Elowen bond 4", effect: "resource gifts build +1 extra bond" },
-    { id: "road-rules:acorn_cap", name: "Acorn Cap", source: "Rowan bond 1", effect: "+25 max Wanderlight" },
+    { id: "road-rules:acorn_cap", name: "Acorn Cap", source: "Rowan bond 1", effect: "+25 rescue warmth" },
     { id: "road-rules:rain_call", name: "Rain Call", source: "Rowan bond 2", effect: "each turn, recover 2 Wanderlight" },
     { id: "road-rules:sapling_song", name: "Sapling Song", source: "Rowan bond 3", effect: "year-end: +1 Herbs" },
     { id: "road-rules:patient_row", name: "Patient Row", source: "Rowan bond 4", effect: "+1 object-ban slot" },
-    { id: "road-rules:mint_sprig", name: "Mint Sprig", source: "Juniper bond 1", effect: "+30 max Wanderlight" },
+    { id: "road-rules:mint_sprig", name: "Mint Sprig", source: "Juniper bond 1", effect: "+30 rescue warmth" },
     { id: "road-rules:herb_wreath", name: "Herb Wreath", source: "Juniper bond 2", effect: "each step and turn, recover 1 Wanderlight" },
     { id: "road-rules:herb_basket", name: "Herb Basket", source: "Juniper bond 3", effect: "year-end: +1 Berries and +1 Herbs" },
     { id: "road-rules:wellness", name: "Wellness", source: "Juniper bond 4", effect: "preferred-resource gifts build +1 extra bond" }
@@ -293,6 +342,100 @@ function terrainFamilyForYear(year: number): string {
     return "Weaver";
 }
 
+function weatherForYear(year: number): string {
+    if (year <= 2) return "Cold Snap";
+    if (year <= 5) return "Still Air";
+    if (year <= 8) return "Deep Snow";
+    if (year <= 11) return "Blizzard";
+    if (year <= 14) return "Deep Snow";
+    return "Blizzard";
+}
+
+function wanderlightNow(): number {
+    const member = slice("party")[0];
+    return Number(member?.tracks?.["wanderlight"]?.current ?? 0);
+}
+
+function hasCondition(condition: string): boolean {
+    const member = slice("party")[0];
+    const conditions = member?.conditions ?? [];
+    return conditions.indexOf(condition) >= 0;
+}
+
+function setWanderlight(target: number): void {
+    const current = wanderlightNow();
+    if (target > current) {
+        op({
+            op: "apply",
+            do: {
+                op: "heal",
+                track: "road-rules:wanderlight",
+                amount: String(target - current),
+                to: "self"
+            }
+        });
+    } else if (target < current) {
+        op({
+            op: "apply",
+            do: {
+                op: "damage",
+                track: "road-rules:wanderlight",
+                amount: String(current - target),
+                to: "self"
+            }
+        });
+    }
+}
+
+function applyWeatherMarker(weather: string): void {
+    const selected = WEATHER_INFO[weather] ?? FALLBACK_WEATHER;
+    for (const name of Object.keys(WEATHER_INFO)) {
+        const info = WEATHER_INFO[name]!;
+        if (info.condition !== selected.condition && hasCondition(info.condition)) {
+            op({
+                op: "apply",
+                do: { op: "remove_condition", condition: info.condition, to: "self" }
+            });
+        }
+    }
+    if (!hasCondition(selected.condition)) {
+        op({
+            op: "apply",
+            do: { op: "apply_condition", condition: selected.condition, to: "self" }
+        });
+    }
+}
+
+function applyWeatherEnergy(weather: string, carrying: boolean): void {
+    const info = WEATHER_INFO[weather] ?? FALLBACK_WEATHER;
+    const bentStave = isCharmEquipped("road-rules:bent_stave");
+    const desired: string[] = [];
+    if (carrying && !bentStave && info.holding > 0) {
+        desired.push(LADEN);
+        if (info.holding >= 2) {
+            desired.push(HEAVY_LOAD);
+        }
+    } else if (info.step > 0) {
+        desired.push(BLIZZARD_STEP);
+    }
+    for (const condition of [LADEN, HEAVY_LOAD, BLIZZARD_STEP]) {
+        if (desired.indexOf(condition) < 0 && hasCondition(condition)) {
+            op({
+                op: "apply",
+                do: { op: "remove_condition", condition: condition as Ids["condition"], to: "self" }
+            });
+        }
+    }
+    for (const condition of desired) {
+        if (!hasCondition(condition)) {
+            op({
+                op: "apply",
+                do: { op: "apply_condition", condition: condition as Ids["condition"], to: "self" }
+            });
+        }
+    }
+}
+
 function finishCareer(early: boolean, yearsServed: number, reunited: number, made: number): void {
     const failures = Number(expr("campaign.var.failures"));
     const yearWord = yearsServed === 1 ? "year" : "years";
@@ -328,12 +471,7 @@ command("lift", (_words, _state) => {
     for (const piece of pickable) {
         op({ op: "attach_object", id: piece.id });
     }
-    if (!isCharmEquipped("road-rules:bent_stave")) {
-        op({
-            op: "apply",
-            do: { op: "apply_condition", condition: LADEN, to: "self" }
-        });
-    }
+    applyWeatherEnergy(String(expr("campaign.var.weather")), true);
     say("Lifted " + String(pickable.length) + " piece(s): " + pickable.map((p) => p.name).join(", ") + ".");
     return;
 });
@@ -353,10 +491,7 @@ command("fling", (_words, _state) => {
         else if (dy < 0) direction = "north";
         op({ op: "slide_object", id: attached.id, direction, max_distance: 999 });
     }
-    op({
-        op: "apply",
-        do: { op: "remove_condition", condition: LADEN, to: "self" }
-    });
+    applyWeatherEnergy(String(expr("campaign.var.weather")), false);
     say("Flung all carried pieces.");
     return;
 });
@@ -370,15 +505,8 @@ command("year-end", (_words, state) => {
     if (made < 1) {
         return "Nothing has been made from the forest's pieces yet.";
     }
-    op({
-        op: "apply",
-        do: {
-            op: "heal",
-            track: "road-rules:wanderlight",
-            amount: "999",
-            to: "self"
-        }
-    });
+    const currentWeather = String(expr("campaign.var.weather"));
+    const carrying = b.attached.length > 0;
     const year = Number(expr("campaign.var.year"));
     const careerReunited = state.career_reunited + state.reunited;
     const careerMade = state.career_made + made;
@@ -504,6 +632,19 @@ command("year-end", (_words, state) => {
         variable: "road-cover:terrain_family",
         value: nextTerrain
     });
+    const nextWeather = weatherForYear(year + 1);
+    if (nextWeather !== currentWeather) {
+        op({
+            op: "set_variable",
+            variable: "road-cover:weather",
+            value: nextWeather
+        });
+        set("ui_weather", nextWeather);
+        const icon = WEATHER_INFO[nextWeather]?.icon ?? FALLBACK_WEATHER.icon;
+        set("ui_weather_icon", icon);
+        applyWeatherMarker(nextWeather);
+        applyWeatherEnergy(nextWeather, carrying);
+    }
     set("reunited", 0);
     set("planted", 0);
     set("wood_bundles", 0);
@@ -522,7 +663,15 @@ command("year-end", (_words, state) => {
     set("ui_terrain", nextTerrain);
     if (state.reunited > 0) set("ui_reunited", 0);
     if (state.planted > 0) set("ui_planted", 0);
-    say("The year turns. Year " + String(year + 1) + " opens in Hearthwood Village. The Deep Forest turns to " + nextTerrain + ".");
+    const carriedEnergy = Math.max(0, Math.floor(wanderlightNow() * 0.5));
+    const newYearEnergy = START_ENERGY + carriedEnergy;
+    setWanderlight(newYearEnergy);
+    say("The new year begins with " + String(newYearEnergy) + " Wanderlight: the village's " + String(START_ENERGY) + "-point reserve plus half of your unspent " + String(carriedEnergy) + ".");
+    let turnLine = "The year turns. Year " + String(year + 1) + " opens in Hearthwood Village. The Deep Forest turns to " + nextTerrain + ".";
+    if (nextWeather !== currentWeather) {
+        turnLine += " The weather turns to " + nextWeather + ".";
+    }
+    say(turnLine);
     return;
 });
 
@@ -537,15 +686,9 @@ command("shrine", (_words, state) => {
     if (!near) {
         return "no shrine is close enough to warm.";
     }
-    op({
-        op: "apply",
-        do: {
-            op: "heal",
-            track: "road-rules:wanderlight",
-            amount: "999",
-            to: "self"
-        }
-    });
+    if (wanderlightNow() < SHRINE_START_ENERGY) {
+        setWanderlight(SHRINE_START_ENERGY);
+    }
     op({
         op: "set_variable",
         variable: "road-cover:shrine_year",
@@ -581,7 +724,7 @@ command("shrine", (_words, state) => {
         });
         set("charm_granted", 1);
         if (gained) {
-            say("The shrine warms your Wanderlight. A Hearth Charm settles into your pack—equip it to carry five extra points of Wanderlight.");
+            say("The shrine warms your Wanderlight. A Hearth Charm settles into your pack—equip it to warm every rescued neighbour by five extra Wanderlight.");
         } else {
             say("The shrine warms your Wanderlight. The Hearth Charm is already known to you.");
         }
@@ -912,6 +1055,19 @@ command("terrain", (_words, _state) => {
     return;
 });
 
+command("weather", (_words, _state) => {
+    const weather = String(expr("campaign.var.weather"));
+    const info = WEATHER_INFO[weather] ?? FALLBACK_WEATHER;
+    const year = Number(expr("campaign.var.year"));
+    const next = year < 15 ? weatherForYear(year + 1) : null;
+    let line = "Weather — " + weather + " — " + info.note;
+    if (next && next !== weather) {
+        line += " Next year: " + next + ".";
+    }
+    say(line);
+    return;
+});
+
 on("actor.turn", (event, _state) => {
     if (event.state === "forager") {
         const b = slice("board");
@@ -991,33 +1147,10 @@ on("turn.after", (event, state) => {
     // rolled-back creature track back after PartyStatus.TryRespawn restores it,
     // so finish the checkpoint restore once the triggering action is done.
     if (Number(expr("campaign.var.pending_restore")) > 0) {
-        op({
-            op: "apply",
-            do: {
-                op: "heal",
-                track: "road-rules:wanderlight",
-                amount: "999",
-                to: "self"
-            }
-        });
-        op({
-            op: "apply",
-            do: {
-                op: "remove_condition",
-                condition: LADEN,
-                to: "self"
-            }
-        });
-        if (String(expr("campaign.var.weather")) === "Cold Snap") {
-            op({
-                op: "apply",
-                do: {
-                    op: "apply_condition",
-                    condition: "road-rules:cold_snap",
-                    to: "self"
-                }
-            });
-        }
+        const weather = String(expr("campaign.var.weather"));
+        setWanderlight(SHRINE_START_ENERGY);
+        applyWeatherMarker(weather);
+        applyWeatherEnergy(weather, false);
         op({ op: "set_variable", variable: "road-cover:pending_restore", value: 0 });
     }
 
@@ -1067,12 +1200,19 @@ on("turn.after", (event, state) => {
         set("ui_reunited", next);
         op({ op: "set_variable", variable: "road-cover:reunited", value: next });
         say("The lost neighbour is safely home. Reunited: " + String(next) + ".");
+        const rescueWarmth = 15 + Math.max(0, Number(expr("self.rescue_warmth")));
+        op({
+            op: "apply",
+            do: {
+                op: "heal",
+                track: "road-rules:wanderlight",
+                amount: String(rescueWarmth),
+                to: "self"
+            }
+        });
         const otherCarried = b.attached.some((a) => a.id !== person.id);
         if (!otherCarried) {
-            op({
-                op: "apply",
-                do: { op: "remove_condition", condition: LADEN, to: "self" }
-            });
+            applyWeatherEnergy(String(expr("campaign.var.weather")), false);
         }
         break;
     }

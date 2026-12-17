@@ -119,7 +119,7 @@
       "id": "hearth_charm",
       "category": "Almanac",
       "title": "The Hearth Charm",
-      "text": "A small wooden hearth that carries five extra points of Wanderlight. Equip it from the pack at a shrine.",
+      "text": "A small wooden hearth that warms every rescue by five extra Wanderlight. Equip it from the pack at a shrine.",
       "when": "campaign.var.charm > 0"
     },
     {

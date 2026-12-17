@@ -12,8 +12,14 @@ west
 west
 north
 shrine
-checkpoint
+weather
 south
+east
+east
+east
+east
+south
+lift
 north
 south
 north
@@ -73,6 +79,6 @@ south
 north
 south
 north
-west
+south
 checkpoint
 journal

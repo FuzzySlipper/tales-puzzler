@@ -57,9 +57,24 @@ summary: Accepted M3.6.1 gate results and M3.6.2 publication record for Road We 
 
 ## 6. Post-certification UI polish
 
-A board-specific UI layout followed certification: `road-art:hearthwood_board` extends the Hearthwood skin with a full-bleed widescreen board, hides the party strip, hotbar and controls, and adds the scripts-driven `wayfinder_board_hud` center panel. The original sidebar skin remains the fallback. The full gate set was rerun after the change, with `tests/ui_check.py` added to `scripts/check.sh`; the full-career transcript is now 1,863 lines and hashes to `9da1799bfae6914e6e1826c9fbafdccb47b8387e908f4a86de377e0686ac7ab6`. Three live-play captures are published on the [Workbench feed](http://192.168.1.10:8960/feed/feed-20261216163741695-1b138d94) and described in [ui-layout.md](ui-layout.md). The Asset Studio catalog reports 3 live screenshots with 0 unprovenanced records.
+A board-specific UI layout followed certification: `road-art:hearthwood_board` extends the Hearthwood skin with a full-bleed widescreen board, hides the party strip, hotbar and controls, and adds the scripts-driven `wayfinder_board_hud` center panel. The original sidebar skin remains the fallback. The full gate set was rerun after the change, with `tests/ui_check.py` added to `scripts/check.sh`; the full-career transcript was 1,863 lines at that point and hashed to `9da1799bfae6914e6e1826c9fbafdccb47b8387e908f4a86de377e0686ac7ab6`. Three live-play captures from that pass are on the [Workbench feed](http://192.168.1.10:8960/feed/feed-20261216163741695-1b138d94) and described in [ui-layout.md](ui-layout.md); M3.7 refreshed the captures and transcript below. The catalog still reports 3 live screenshots with 0 unprovenanced records.
 
-## 7. Residuals
+
+## 7. Post-certification M3.7 — weather and energy
+
+M3.7 (weather/energy parity) is complete and the full gate set was rerun on the current working tree.
+
+- **Weather/energy:** four states (Cold Snap, Still Air, Deep Snow, special Blizzard), year/terrain progression, carrying costs implemented by weather energy conditions, 400 base cap, +15 rescue plus rescue-warmth charms, 60-point shrine reserve, new-year 60-point village reserve plus 50% carryover, and the freezing/respawn loop. Details and proofs: [m3-weather-energy.md](m3-weather-energy.md).
+- **Charms:** the six bond-1 charms moved from max-Wanderlight bonuses to `rescue_warmth`; no charm raises the base 400 cap.
+- **Presentation:** original P5 weather icons, a dynamic weather tile in the board HUD, a party-sourced Wanderlight meter at `bottom_hotbar`, and four generated weather cue clips bound through condition sound cues.
+- **Gates:** `bash scripts/check.sh` passes module validation/build, **19/19** seeded transcripts, save/load, 8-seed forest generation, terrain/audio, `tests/weather_check.py`, provenance and the bespoke UI check.
+- **Full career:** `m3-full-career` now calls `weather` before each year-end; it reaches the year-15 finale with **1,826** transcript lines and byte-identical runs (SHA-256 `5e7e5ae94bc29d7cb3e4e90bf281422f8efc83682280a9c4317e08e36665f8b6`).
+- **State:** 176 tracked files; 55 runtime assets declared; 8 proof boards; module graph: 4 areas, 31 events, 70 variables, 24 items, 55 assets, **0 issues**.
+- **Packs:** `road-rules.rpak` identity `e19612734372108aca3c3ff48fca26fc01498282772f69eb2e6ef754f26ef697`; `road-art.rpak` identity `3d20b4d43265b33e93fd25c13b025552b57fdc98e3a16dec784dda9a5e170e1c`; `road-cover.rpak` identity `ff356d93a1d133966e04892ed822e64e8935da4e25a5c7148c26bb20718c3ae6`.
+- **Publication:** fresh live-play screenshots and the P5 weather board are on the Workbench feed: [Road We Took — M3.7 weather/energy HUD](http://192.168.1.10:8960/feed/feed-20261217023654967-87ad2116).
+- **Residuals:** M3.6.3 hard/timed modes remain deferred; Den **#11808** remains pending with the documented workaround; per-object weather-improver traits are M3.9 scope as planned.
+
+## 8. Residuals
 
 - **M3.6.3** hard and timed modes remain deferred after the M3.7–M3.10 parity path; they were not attempted as part of this certification.
 - Den **#11808** (each-step respawn overwrite) remains pending upstream; the documented `party.defeat` / `turn.after` workaround is still in place.
