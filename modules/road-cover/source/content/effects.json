@@ -1,0 +1,766 @@
+{
+  "schema": "road-m38-effects-v1",
+  "counts": {
+    "total": 42,
+    "families": {
+      "bond": 10,
+      "weather": 6,
+      "resource": 8,
+      "charm": 6,
+      "curiosity": 6,
+      "legacy": 6
+    },
+    "actions": {
+      "bond": 10,
+      "energy": 6,
+      "resource": 8,
+      "charm": 6,
+      "secret": 6,
+      "trophy": 6
+    },
+    "yearly_caps": {
+      "1": 42
+    },
+    "career_caps": {
+      "2": 14,
+      "3": 6,
+      "1": 20,
+      "4": 2
+    }
+  },
+  "effects": [
+    {
+      "name": "Marlow's Lantern",
+      "family": "bond",
+      "text": "Marlow leaves a lantern where the lane bends, and the year feels lighter.",
+      "condition": {
+        "min_year": 2,
+        "max_year": 8,
+        "terrain": [
+          "Hearthwood"
+        ],
+        "target_bond_below": 5
+      },
+      "yearly_cap": 1,
+      "career_cap": 2,
+      "action": {
+        "kind": "bond",
+        "npc": "marlow",
+        "amount": 1
+      },
+      "id": "m38_effect_001"
+    },
+    {
+      "name": "Tansy's Seed Ring",
+      "family": "bond",
+      "text": "Tansy sets a warm seed-ring on the sill. The kitchen smells of rain and bread.",
+      "condition": {
+        "min_year": 3,
+        "max_year": 8,
+        "weather": [
+          "Still Air"
+        ],
+        "target_bond_below": 5
+      },
+      "yearly_cap": 1,
+      "career_cap": 2,
+      "action": {
+        "kind": "bond",
+        "npc": "tansy",
+        "amount": 1
+      },
+      "id": "m38_effect_002"
+    },
+    {
+      "name": "Bram's Mended Hoop",
+      "family": "bond",
+      "text": "Bram has mended the old hoop. He leaves it by the gate for the road ahead.",
+      "condition": {
+        "min_year": 4,
+        "max_year": 8,
+        "terrain": [
+          "Amberfall"
+        ],
+        "target_bond_below": 5
+      },
+      "yearly_cap": 1,
+      "career_cap": 2,
+      "action": {
+        "kind": "bond",
+        "npc": "bram",
+        "amount": 1
+      },
+      "id": "m38_effect_003"
+    },
+    {
+      "name": "Elowen's Teal Thread",
+      "family": "bond",
+      "text": "Elowen winds a teal thread around a spool and presses it into your hand.",
+      "condition": {
+        "min_year": 5,
+        "max_year": 8,
+        "target_bond_below": 5
+      },
+      "yearly_cap": 1,
+      "career_cap": 2,
+      "action": {
+        "kind": "bond",
+        "npc": "elowen",
+        "amount": 1
+      },
+      "id": "m38_effect_004"
+    },
+    {
+      "name": "Rowan's Quiet Song",
+      "family": "bond",
+      "text": "Rowan hums the old walking song, and the path home seems shorter.",
+      "condition": {
+        "min_year": 6,
+        "max_year": 8,
+        "target_bond_below": 5
+      },
+      "yearly_cap": 1,
+      "career_cap": 2,
+      "action": {
+        "kind": "bond",
+        "npc": "rowan",
+        "amount": 1
+      },
+      "id": "m38_effect_005"
+    },
+    {
+      "name": "Juniper's Herb Wreath",
+      "family": "bond",
+      "text": "Juniper hangs a herb wreath on your door. The whole lane smells of green.",
+      "condition": {
+        "min_year": 7,
+        "max_year": 8,
+        "target_bond_below": 5
+      },
+      "yearly_cap": 1,
+      "career_cap": 2,
+      "action": {
+        "kind": "bond",
+        "npc": "juniper",
+        "amount": 1
+      },
+      "id": "m38_effect_006"
+    },
+    {
+      "name": "A Seat by Marlow's Hearth",
+      "family": "bond",
+      "text": "Marlow keeps a chair by the fire for you. You talk until the last ember.",
+      "condition": {
+        "min_year": 9,
+        "terrain": [
+          "Frostmere"
+        ],
+        "target_bond_below": 5
+      },
+      "yearly_cap": 1,
+      "career_cap": 2,
+      "action": {
+        "kind": "bond",
+        "npc": "marlow",
+        "amount": 1
+      },
+      "id": "m38_effect_007"
+    },
+    {
+      "name": "Tansy's Winter Loaf",
+      "family": "bond",
+      "text": "Tansy's winter loaf comes out dark and sweet. She saves you the end piece.",
+      "condition": {
+        "min_year": 10,
+        "weather": [
+          "Deep Snow"
+        ],
+        "target_bond_below": 5
+      },
+      "yearly_cap": 1,
+      "career_cap": 2,
+      "action": {
+        "kind": "bond",
+        "npc": "tansy",
+        "amount": 1
+      },
+      "id": "m38_effect_008"
+    },
+    {
+      "name": "Bram's Long Workshop",
+      "family": "bond",
+      "text": "Bram shows you the long shelf he built for the tools he never thought he'd use.",
+      "condition": {
+        "min_year": 11,
+        "terrain": [
+          "Icehollow"
+        ],
+        "target_bond_below": 5
+      },
+      "yearly_cap": 1,
+      "career_cap": 2,
+      "action": {
+        "kind": "bond",
+        "npc": "bram",
+        "amount": 1
+      },
+      "id": "m38_effect_009"
+    },
+    {
+      "name": "Elowen's Loom at Dusk",
+      "family": "bond",
+      "text": "Elowen's loom clicks into dusk. She leaves room on the bench for you.",
+      "condition": {
+        "min_year": 12,
+        "terrain": [
+          "Weaver"
+        ],
+        "target_bond_below": 5
+      },
+      "yearly_cap": 1,
+      "career_cap": 2,
+      "action": {
+        "kind": "bond",
+        "npc": "elowen",
+        "amount": 1
+      },
+      "id": "m38_effect_010"
+    },
+    {
+      "name": "Cold Snap Kindling",
+      "family": "weather",
+      "text": "The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.",
+      "condition": {
+        "weather": [
+          "Cold Snap"
+        ]
+      },
+      "yearly_cap": 1,
+      "career_cap": 3,
+      "action": {
+        "kind": "energy",
+        "amount": 4
+      },
+      "id": "m38_effect_011"
+    },
+    {
+      "name": "Still Air Embers",
+      "family": "weather",
+      "text": "Still Air keeps the embers steady. You bank them carefully for the next morning.",
+      "condition": {
+        "weather": [
+          "Still Air"
+        ]
+      },
+      "yearly_cap": 1,
+      "career_cap": 3,
+      "action": {
+        "kind": "energy",
+        "amount": 3
+      },
+      "id": "m38_effect_012"
+    },
+    {
+      "name": "Deep Snow Store",
+      "family": "weather",
+      "text": "Deep Snow packs the roots tight. The storehouse keeps its heat through the night.",
+      "condition": {
+        "weather": [
+          "Deep Snow"
+        ]
+      },
+      "yearly_cap": 1,
+      "career_cap": 3,
+      "action": {
+        "kind": "energy",
+        "amount": 6
+      },
+      "id": "m38_effect_013"
+    },
+    {
+      "name": "Blizzard Banked Fire",
+      "family": "weather",
+      "text": "The Blizzard howls outside, but the banked fire holds. Its warmth follows you into the new year.",
+      "condition": {
+        "weather": [
+          "Blizzard"
+        ]
+      },
+      "yearly_cap": 1,
+      "career_cap": 2,
+      "action": {
+        "kind": "energy",
+        "amount": 8
+      },
+      "id": "m38_effect_014"
+    },
+    {
+      "name": "Meltwater Promise",
+      "family": "weather",
+      "text": "Frostmere's meltwater runs clear. Its cold promise lingers as a bright reserve.",
+      "condition": {
+        "min_year": 9,
+        "terrain": [
+          "Frostmere"
+        ]
+      },
+      "yearly_cap": 1,
+      "career_cap": 2,
+      "action": {
+        "kind": "energy",
+        "amount": 5
+      },
+      "id": "m38_effect_015"
+    },
+    {
+      "name": "Weaver's Hush",
+      "family": "weather",
+      "text": "The Weaver's hush settles over the lane. For one long moment, the whole wood breathes with you.",
+      "condition": {
+        "min_year": 15,
+        "terrain": [
+          "Weaver"
+        ]
+      },
+      "yearly_cap": 1,
+      "career_cap": 1,
+      "action": {
+        "kind": "energy",
+        "amount": 10
+      },
+      "id": "m38_effect_016"
+    },
+    {
+      "name": "Timber Tally",
+      "family": "resource",
+      "text": "The woodpile is counted twice. A few sound lengths go into the storehouse.",
+      "condition": {
+        "min_year": 2
+      },
+      "yearly_cap": 1,
+      "career_cap": 4,
+      "action": {
+        "kind": "resource",
+        "currency": "timber",
+        "amount": 1
+      },
+      "id": "m38_effect_017"
+    },
+    {
+      "name": "Berry Windfall",
+      "family": "resource",
+      "text": "Amberfall shakes loose a late crop. The baskets fill faster than expected.",
+      "condition": {
+        "min_year": 3,
+        "terrain": [
+          "Amberfall"
+        ]
+      },
+      "yearly_cap": 1,
+      "career_cap": 3,
+      "action": {
+        "kind": "resource",
+        "currency": "berries",
+        "amount": 2
+      },
+      "id": "m38_effect_018"
+    },
+    {
+      "name": "Herb Garden",
+      "family": "resource",
+      "text": "A tidy patch of herbs comes up beside the lane, enough to share.",
+      "condition": {
+        "min_year": 4,
+        "terrain": [
+          "Amberfall"
+        ]
+      },
+      "yearly_cap": 1,
+      "career_cap": 3,
+      "action": {
+        "kind": "resource",
+        "currency": "herbs",
+        "amount": 2
+      },
+      "id": "m38_effect_019"
+    },
+    {
+      "name": "Hearth Mark Gift",
+      "family": "resource",
+      "text": "A neighbour leaves a Hearth Mark on the sill with no note at all.",
+      "condition": {
+        "min_year": 5,
+        "min_bonds": 2
+      },
+      "yearly_cap": 1,
+      "career_cap": 4,
+      "action": {
+        "kind": "resource",
+        "currency": "hearth_mark",
+        "amount": 2
+      },
+      "id": "m38_effect_020"
+    },
+    {
+      "name": "Frostmere Stores",
+      "family": "resource",
+      "text": "Frostmere's cold cellar keeps the winter timber dry and honest.",
+      "condition": {
+        "min_year": 9,
+        "terrain": [
+          "Frostmere"
+        ]
+      },
+      "yearly_cap": 1,
+      "career_cap": 2,
+      "action": {
+        "kind": "resource",
+        "currency": "timber",
+        "amount": 2
+      },
+      "id": "m38_effect_021"
+    },
+    {
+      "name": "Icehollow Cache",
+      "family": "resource",
+      "text": "Ishollow's blue ice yields a cache of berries, still bright from the summer before.",
+      "condition": {
+        "min_year": 12,
+        "terrain": [
+          "Icehollow"
+        ]
+      },
+      "yearly_cap": 1,
+      "career_cap": 2,
+      "action": {
+        "kind": "resource",
+        "currency": "berries",
+        "amount": 2
+      },
+      "id": "m38_effect_022"
+    },
+    {
+      "name": "Weaver's Gift",
+      "family": "resource",
+      "text": "The Weaver's gift is a bundle of herbs tied in violet thread.",
+      "condition": {
+        "min_year": 14,
+        "terrain": [
+          "Weaver"
+        ]
+      },
+      "yearly_cap": 1,
+      "career_cap": 1,
+      "action": {
+        "kind": "resource",
+        "currency": "herbs",
+        "amount": 3
+      },
+      "id": "m38_effect_023"
+    },
+    {
+      "name": "Late Harvest",
+      "family": "resource",
+      "text": "A late harvest is carried in before the first hard frost. The green pays its thanks.",
+      "condition": {
+        "min_year": 10
+      },
+      "yearly_cap": 1,
+      "career_cap": 3,
+      "action": {
+        "kind": "resource",
+        "currency": "hearth_mark",
+        "amount": 3
+      },
+      "id": "m38_effect_024"
+    },
+    {
+      "name": "A Warm Roll",
+      "family": "charm",
+      "text": "A warm roll, still wrapped in cloth, waits in the pack. It carries the feel of Tansy's kitchen.",
+      "condition": {
+        "min_year": 2,
+        "missing_charm": "road-rules:warm_roll"
+      },
+      "yearly_cap": 1,
+      "career_cap": 1,
+      "action": {
+        "kind": "charm",
+        "item": "road-rules:warm_roll"
+      },
+      "id": "m38_effect_025"
+    },
+    {
+      "name": "A Sturdy Hoop",
+      "family": "charm",
+      "text": "Bram's spare hoop has found its way into your things, sturdy and true.",
+      "condition": {
+        "min_year": 3,
+        "missing_charm": "road-rules:sturdy_hoop"
+      },
+      "yearly_cap": 1,
+      "career_cap": 1,
+      "action": {
+        "kind": "charm",
+        "item": "road-rules:sturdy_hoop"
+      },
+      "id": "m38_effect_026"
+    },
+    {
+      "name": "Bright Thread",
+      "family": "charm",
+      "text": "Elowen leaves a spool of bright thread where you will see it.",
+      "condition": {
+        "min_year": 4,
+        "missing_charm": "road-rules:bright_thread"
+      },
+      "yearly_cap": 1,
+      "career_cap": 1,
+      "action": {
+        "kind": "charm",
+        "item": "road-rules:bright_thread"
+      },
+      "id": "m38_effect_027"
+    },
+    {
+      "name": "Acorn Cap",
+      "family": "charm",
+      "text": "A little acorn cap, hard and glossy, finds a pocket in your pack.",
+      "condition": {
+        "min_year": 5,
+        "missing_charm": "road-rules:acorn_cap"
+      },
+      "yearly_cap": 1,
+      "career_cap": 1,
+      "action": {
+        "kind": "charm",
+        "item": "road-rules:acorn_cap"
+      },
+      "id": "m38_effect_028"
+    },
+    {
+      "name": "Mint Sprig",
+      "family": "charm",
+      "text": "Juniper tucks a mint sprig into your collar. The scent follows you all day.",
+      "condition": {
+        "min_year": 6,
+        "missing_charm": "road-rules:mint_sprig"
+      },
+      "yearly_cap": 1,
+      "career_cap": 1,
+      "action": {
+        "kind": "charm",
+        "item": "road-rules:mint_sprig"
+      },
+      "id": "m38_effect_029"
+    },
+    {
+      "name": "Lantern Vigil",
+      "family": "charm",
+      "text": "Marlow shows you how to keep a lantern burning low and steady through the night.",
+      "condition": {
+        "min_year": 7,
+        "missing_charm": "road-rules:lantern_vigil"
+      },
+      "yearly_cap": 1,
+      "career_cap": 1,
+      "action": {
+        "kind": "charm",
+        "item": "road-rules:lantern_vigil"
+      },
+      "id": "m38_effect_030"
+    },
+    {
+      "name": "Whisper of Amber Thistle",
+      "family": "curiosity",
+      "text": "The Almanac opens by itself to the Amber Thistle. A note appears in the margin.",
+      "condition": {
+        "min_year": 2,
+        "missing_secret": "m38_secret_002"
+      },
+      "yearly_cap": 1,
+      "career_cap": 1,
+      "action": {
+        "kind": "secret",
+        "secret": "m38_secret_002"
+      },
+      "id": "m38_effect_031"
+    },
+    {
+      "name": "Briar Finch's Secret",
+      "family": "curiosity",
+      "text": "A Briar Finch's call repeats the shape of a forgotten hedge row.",
+      "condition": {
+        "min_year": 3,
+        "missing_secret": "m38_secret_025"
+      },
+      "yearly_cap": 1,
+      "career_cap": 1,
+      "action": {
+        "kind": "secret",
+        "secret": "m38_secret_025"
+      },
+      "id": "m38_effect_032"
+    },
+    {
+      "name": "The Dusk Carter's Road",
+      "family": "curiosity",
+      "text": "The Dusk Carter's route is drawn out in the Almanac's quiet ink.",
+      "condition": {
+        "min_year": 4,
+        "missing_secret": "m38_secret_046"
+      },
+      "yearly_cap": 1,
+      "career_cap": 1,
+      "action": {
+        "kind": "secret",
+        "secret": "m38_secret_046"
+      },
+      "id": "m38_effect_033"
+    },
+    {
+      "name": "The Candle Dipper's Craft",
+      "family": "curiosity",
+      "text": "A hidden page explains how the Candle Dipper keeps its flame.",
+      "condition": {
+        "min_year": 5,
+        "missing_secret": "m38_secret_059"
+      },
+      "yearly_cap": 1,
+      "career_cap": 1,
+      "action": {
+        "kind": "secret",
+        "secret": "m38_secret_059"
+      },
+      "id": "m38_effect_034"
+    },
+    {
+      "name": "Frost Vane's Message",
+      "family": "curiosity",
+      "text": "The frost on the vane spells a direction you had not noticed before.",
+      "condition": {
+        "min_year": 6,
+        "missing_secret": "m38_secret_066"
+      },
+      "yearly_cap": 1,
+      "career_cap": 1,
+      "action": {
+        "kind": "secret",
+        "secret": "m38_secret_066"
+      },
+      "id": "m38_effect_035"
+    },
+    {
+      "name": "The Amber Bell's Sound",
+      "family": "curiosity",
+      "text": "One clear note from the Amber Bell writes a new line in the Almanac.",
+      "condition": {
+        "min_year": 7,
+        "missing_secret": "m38_secret_078"
+      },
+      "yearly_cap": 1,
+      "career_cap": 1,
+      "action": {
+        "kind": "secret",
+        "secret": "m38_secret_078"
+      },
+      "id": "m38_effect_036"
+    },
+    {
+      "name": "Homeward Bell",
+      "family": "legacy",
+      "text": "A quiet bell rings back down the lane. The Homeward Bell is yours to keep.",
+      "condition": {
+        "min_year": 3,
+        "missing_trophy": "homeward_bell"
+      },
+      "yearly_cap": 1,
+      "career_cap": 1,
+      "action": {
+        "kind": "trophy",
+        "trophy": "homeward_bell"
+      },
+      "id": "m38_effect_037"
+    },
+    {
+      "name": "Pathfinder's Knot",
+      "family": "legacy",
+      "text": "You tie the Pathfinder's Knot from the year's own walking. It holds.",
+      "condition": {
+        "min_year": 4,
+        "missing_trophy": "pathfinders_knot"
+      },
+      "yearly_cap": 1,
+      "career_cap": 1,
+      "action": {
+        "kind": "trophy",
+        "trophy": "pathfinders_knot"
+      },
+      "id": "m38_effect_038"
+    },
+    {
+      "name": "Wandering Lamp",
+      "family": "legacy",
+      "text": "A wandering lamp is left burning at the edge of the green.",
+      "condition": {
+        "min_year": 6,
+        "missing_trophy": "wandering_lamp"
+      },
+      "yearly_cap": 1,
+      "career_cap": 1,
+      "action": {
+        "kind": "trophy",
+        "trophy": "wandering_lamp"
+      },
+      "id": "m38_effect_039"
+    },
+    {
+      "name": "Cold Hearth",
+      "family": "legacy",
+      "text": "The cold hearth is swept clean and named in the Almanac's margin.",
+      "condition": {
+        "min_year": 8,
+        "missing_trophy": "cold_hearth"
+      },
+      "yearly_cap": 1,
+      "career_cap": 1,
+      "action": {
+        "kind": "trophy",
+        "trophy": "cold_hearth"
+      },
+      "id": "m38_effect_040"
+    },
+    {
+      "name": "Mossy Log",
+      "family": "legacy",
+      "text": "A mossy log from the old clearing is named as part of your road.",
+      "condition": {
+        "min_year": 10,
+        "missing_trophy": "mossy_log"
+      },
+      "yearly_cap": 1,
+      "career_cap": 1,
+      "action": {
+        "kind": "trophy",
+        "trophy": "mossy_log"
+      },
+      "id": "m38_effect_041"
+    },
+    {
+      "name": "Stone Marker",
+      "family": "legacy",
+      "text": "A stone marker is set at the lane's edge with your year cut into it.",
+      "condition": {
+        "min_year": 12,
+        "missing_trophy": "stone_marker"
+      },
+      "yearly_cap": 1,
+      "career_cap": 1,
+      "action": {
+        "kind": "trophy",
+        "trophy": "stone_marker"
+      },
+      "id": "m38_effect_042"
+    }
+  ]
+}

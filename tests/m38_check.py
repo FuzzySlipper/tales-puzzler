@@ -439,6 +439,119 @@ def main() -> int:
         print("m38 check: 3x3 generator is missing the nine-room requirement", file=sys.stderr)
         return 1
 
+    secrets_path = CONTENT / "secrets.json"
+    effects_path = CONTENT / "effects.json"
+    if not secrets_path.exists() or not effects_path.exists():
+        print("m38 check: secret or effect source is missing", file=sys.stderr)
+        return 1
+    secret_document = json.loads(secrets_path.read_text())
+    secret_entries = secret_document.get("secrets", [])
+    if len(secret_entries) != 122:
+        print("m38 check: secret catalog must contain 122 entries", file=sys.stderr)
+        return 1
+    flagged = {entry["id"] for entry in objects if entry.get("secret")}
+    if {entry.get("object") for entry in secret_entries} != flagged:
+        print("m38 check: secret entries do not match the flagged object catalog", file=sys.stderr)
+        return 1
+    if len({entry.get("id") for entry in secret_entries}) != 122 or len({entry.get("object") for entry in secret_entries}) != 122:
+        print("m38 check: secret ids and objects must be unique", file=sys.stderr)
+        return 1
+    for entry in secret_entries:
+        object_entry = next(o for o in objects if o["id"] == entry["object"])
+        if entry.get("condition") not in {"area", "adjacent", "carry"}:
+            print(f"m38 check: secret {entry.get('id')} has an unknown condition", file=sys.stderr)
+            return 1
+        if entry.get("yearly_cap", 0) < 1 or entry.get("career_cap", 0) < 1 or not entry.get("text"):
+            print(f"m38 check: secret {entry.get('id')} needs caps and a text readout", file=sys.stderr)
+            return 1
+        if entry.get("name") != object_entry["name"] or entry.get("family") != object_entry["family"]:
+            print(f"m38 check: secret {entry.get('id')} drifted from its object", file=sys.stderr)
+            return 1
+
+    effect_document = json.loads(effects_path.read_text())
+    effect_entries = effect_document.get("effects", [])
+    if len(effect_entries) != 42:
+        print("m38 check: effect pool must contain 42 entries", file=sys.stderr)
+        return 1
+    expected_effect_families = {
+        "bond": 10, "weather": 6, "resource": 8, "charm": 6,
+        "curiosity": 6, "legacy": 6,
+    }
+    effect_families = Counter(entry.get("family") for entry in effect_entries)
+    if dict(effect_families) != expected_effect_families:
+        print(f"m38 check: effect families are {dict(effect_families)}", file=sys.stderr)
+        return 1
+    if len({entry.get("id") for entry in effect_entries}) != 42 or len({entry.get("name") for entry in effect_entries}) != 42:
+        print("m38 check: effect ids and names must be unique", file=sys.stderr)
+        return 1
+    rules_items = json.loads((ROOT / "modules" / "road-rules" / "items.json").read_text())
+    charm_ids = {item["id"] for item in rules_items if item.get("type") == "item" and item.get("kind") == "charm"}
+    cover_variables = json.loads((ROOT / "modules" / "road-cover" / "variables.json").read_text())
+    trophy_ids = {entry["id"].removeprefix("trophy_") for entry in cover_variables if entry["id"].startswith("trophy_")}
+    valid_weathers = {"Cold Snap", "Still Air", "Deep Snow", "Blizzard"}
+    secret_ids = {entry["id"] for entry in secret_entries}
+    valid_currencies = {"hearth_mark", "timber", "berries", "herbs"}
+    effect_action_counts = Counter()
+    for entry in effect_entries:
+        condition = entry.get("condition", {})
+        action = entry.get("action", {})
+        if entry.get("yearly_cap", 0) < 1 or entry.get("career_cap", 0) < 1 or not entry.get("text"):
+            print(f"m38 check: effect {entry.get('id')} needs caps and narrative text", file=sys.stderr)
+            return 1
+        if condition.get("min_year", 1) < 1 or condition.get("max_year", 15) > 15:
+            print(f"m38 check: effect {entry.get('id')} has an invalid year range", file=sys.stderr)
+            return 1
+        if not set(condition.get("terrain", [])).issubset(valid_terrains):
+            print(f"m38 check: effect {entry.get('id')} has an unknown terrain condition", file=sys.stderr)
+            return 1
+        if not set(condition.get("weather", [])).issubset(valid_weathers):
+            print(f"m38 check: effect {entry.get('id')} has an unknown weather condition", file=sys.stderr)
+            return 1
+        if "missing_charm" in condition and condition["missing_charm"].removeprefix("road-rules:") not in charm_ids:
+            print(f"m38 check: effect {entry.get('id')} references an unknown charm", file=sys.stderr)
+            return 1
+        if "missing_trophy" in condition and condition["missing_trophy"] not in trophy_ids:
+            print(f"m38 check: effect {entry.get('id')} references an unknown trophy", file=sys.stderr)
+            return 1
+        if "missing_secret" in condition and condition["missing_secret"] not in secret_ids:
+            print(f"m38 check: effect {entry.get('id')} references an unknown secret", file=sys.stderr)
+            return 1
+        kind = action.get("kind")
+        effect_action_counts[kind] += 1
+        if kind == "bond":
+            if action.get("npc") not in {"marlow", "tansy", "bram", "elowen", "rowan", "juniper"}:
+                print(f"m38 check: effect {entry.get('id')} names an unknown neighbour", file=sys.stderr)
+                return 1
+        elif kind == "energy":
+            if action.get("amount", 0) < 1:
+                print(f"m38 check: effect {entry.get('id')} needs a positive energy amount", file=sys.stderr)
+                return 1
+        elif kind == "resource":
+            if action.get("currency") not in valid_currencies or action.get("amount", 0) < 1:
+                print(f"m38 check: effect {entry.get('id')} needs a valid resource", file=sys.stderr)
+                return 1
+        elif kind == "charm":
+            if action.get("item", "").removeprefix("road-rules:") not in charm_ids:
+                print(f"m38 check: effect {entry.get('id')} grants an unknown charm", file=sys.stderr)
+                return 1
+        elif kind == "trophy":
+            if action.get("trophy") not in trophy_ids:
+                print(f"m38 check: effect {entry.get('id')} grants an unknown trophy", file=sys.stderr)
+                return 1
+        elif kind == "secret":
+            if action.get("secret") not in secret_ids:
+                print(f"m38 check: effect {entry.get('id')} reveals an unknown secret", file=sys.stderr)
+                return 1
+        else:
+            print(f"m38 check: effect {entry.get('id')} has unknown action {kind}", file=sys.stderr)
+            return 1
+    if dict(effect_action_counts) != {"bond": 10, "energy": 6, "resource": 8, "charm": 6, "trophy": 6, "secret": 6}:
+        print(f"m38 check: effect action counts are {dict(effect_action_counts)}", file=sys.stderr)
+        return 1
+    if "const M38_SECRETS" not in content_ts or "const M38_EFFECTS" not in content_ts:
+        print("m38 check: generated content_data.ts has no secret/effect arrays", file=sys.stderr)
+        return 1
+
     print("ok m38 coverage ledger, catalogs and worlds: 218 objects, 21 placeholders, 122 secrets, 194 new icons, 91 formulas, 60 rooms, 3x3 generator, 42 effects")
     return 0
 

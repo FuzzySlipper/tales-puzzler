@@ -216,6 +216,11 @@ seed 1
   Received 1 Herbs.
   The storehouse gains 1 Timber, 1 Berries, 1 Herbs.
   Year 1 in Hearthwood closes: 1 neighbour reunited, 2 piece(s) made, 24 turns taken.
+  The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.
+  road-cover: {"op":"record_history","category":"weather","title":"Cold Snap Kindling","text":"The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead."}.
+  [Monday, January 1, 1 09:21] Cold Snap Kindling: The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.
+  road-cover: effect_year is now .
+  road-cover: effect_career is now m38_effect_011:1.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -237,9 +242,9 @@ seed 1
   road-cover: ui_year is now 2.
   road-cover: ui_terrain is now Hearthwood.
   road-cover: ui_reunited is now 0.
-  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"99","to":"self"}]}.
-  Wayfinder regains 21 wanderlight (99).
-  The new year begins with 99 Wanderlight: the village's 60-point reserve plus half of your unspent 39.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"103","to":"self"}]}.
+  Wayfinder regains 25 wanderlight (103).
+  The new year begins with 103 Wanderlight: the village's 60-point reserve plus half of your unspent 39. The year's weather effects add 4 more.
   The year turns. Year 2 opens in Hearthwood Village. The Deep Forest turns to Hearthwood.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":25}.
   turns is now 25.
@@ -325,6 +330,45 @@ seed 1
   Received 1 Berries.
   The storehouse gains 1 Timber, 1 Berries.
   Year 2 in Hearthwood closes: 0 neighbour reunited, 2 piece(s) made, 35 turns taken.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_acorn_crown","value":1}.
+  trophy_acorn_crown is now 1.
+  Hearthkeeper Marlow gives you the Acorn Crown trophy.
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_marlow","value":1}.
+  bond_marlow is now 1.
+  Marlow leaves a lantern where the lane bends, and the year feels lighter.
+  road-cover: {"op":"record_history","category":"bond","title":"Marlow\u0027s Lantern","text":"Marlow leaves a lantern where the lane bends, and the year feels lighter."}.
+  [Monday, January 1, 1 09:31] Marlow's Lantern: Marlow leaves a lantern where the lane bends, and the year feels lighter.
+  The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.
+  road-cover: {"op":"record_history","category":"weather","title":"Cold Snap Kindling","text":"The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead."}.
+  [Monday, January 1, 1 09:31] Cold Snap Kindling: The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:timber","amount":"1","to":"self"}}.
+  Received 1 Timber.
+  The woodpile is counted twice. A few sound lengths go into the storehouse.
+  road-cover: {"op":"record_history","category":"resource","title":"Timber Tally","text":"The woodpile is counted twice. A few sound lengths go into the storehouse."}.
+  [Monday, January 1, 1 09:31] Timber Tally: The woodpile is counted twice. A few sound lengths go into the storehouse.
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-rules:warm_roll","count":"1","to":"self"}}.
+  Received 1x Warm Roll.
+  Charm gained: Warm Roll.
+  A warm roll, still wrapped in cloth, waits in the pack. It carries the feel of Tansy's kitchen.
+  road-cover: {"op":"record_history","category":"charm","title":"A Warm Roll","text":"A warm roll, still wrapped in cloth, waits in the pack. It carries the feel of Tansy\u0027s kitchen."}.
+  [Monday, January 1, 1 09:31] A Warm Roll: A warm roll, still wrapped in cloth, waits in the pack. It carries the feel of Tansy's kitchen.
+  Secret revealed: Amber Thistle.
+  The Almanac opens by itself to the Amber Thistle. A note appears in the margin.
+  road-cover: {"op":"record_history","category":"curiosity","title":"Whisper of Amber Thistle","text":"The Almanac opens by itself to the Amber Thistle. A note appears in the margin."}.
+  [Monday, January 1, 1 09:31] Whisper of Amber Thistle: The Almanac opens by itself to the Amber Thistle. A note appears in the margin.
+  road-cover: effect_year is now .
+  road-cover: effect_career is now m38_effect_001:1|m38_effect_011:2|m38_effect_017:1|m38_effect_025:1|m38_effect_031:1.
+  road-cover: secrets_seen is now m38_secret_002.
+  road-cover: secrets_found_total is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:secrets_found","value":1}.
+  secrets_found is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":2}.
+  charms_owned is now 2.
+  road-cover: ui_charms is now 2.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophies_owned","value":2}.
+  trophies_owned is now 2.
+  road-cover: ui_trophies is now 2.
+  road-cover: ui_bonds is now 1.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -353,9 +397,9 @@ seed 1
   planted is now 0.
   road-cover: ui_year is now 3.
   road-cover: ui_terrain is now Amberfall.
-  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"109","to":"self"}]}.
-  Wayfinder regains 10 wanderlight (109).
-  The new year begins with 109 Wanderlight: the village's 60-point reserve plus half of your unspent 49.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"115","to":"self"}]}.
+  Wayfinder regains 12 wanderlight (115).
+  The new year begins with 115 Wanderlight: the village's 60-point reserve plus half of your unspent 51. The year's weather effects add 4 more.
   The year turns. Year 3 opens in Hearthwood Village. The Deep Forest turns to Amberfall. The weather turns to Still Air.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":36}.
   turns is now 36.
@@ -441,6 +485,58 @@ seed 1
   Received 1 Berries.
   The storehouse gains 1 Timber, 1 Berries.
   Year 3 in Hearthwood closes: 0 neighbour reunited, 2 piece(s) made, 46 turns taken.
+  road-cover: {"op":"run_event","event":"road-cover:marlow_yearly"}.
+  Marlow has set a lantern on every windowsill. “A year turns easier when someone remembers the way back.”
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_berry_bramble","value":1}.
+  trophy_berry_bramble is now 1.
+  Tansy gives you the Berry Bramble trophy.
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_tansy","value":1}.
+  bond_tansy is now 1.
+  Tansy sets a warm seed-ring on the sill. The kitchen smells of rain and bread.
+  road-cover: {"op":"record_history","category":"bond","title":"Tansy\u0027s Seed Ring","text":"Tansy sets a warm seed-ring on the sill. The kitchen smells of rain and bread."}.
+  [Monday, January 1, 1 09:41] Tansy's Seed Ring: Tansy sets a warm seed-ring on the sill. The kitchen smells of rain and bread.
+  Still Air keeps the embers steady. You bank them carefully for the next morning.
+  road-cover: {"op":"record_history","category":"weather","title":"Still Air Embers","text":"Still Air keeps the embers steady. You bank them carefully for the next morning."}.
+  [Monday, January 1, 1 09:41] Still Air Embers: Still Air keeps the embers steady. You bank them carefully for the next morning.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:timber","amount":"1","to":"self"}}.
+  Received 1 Timber.
+  The woodpile is counted twice. A few sound lengths go into the storehouse.
+  road-cover: {"op":"record_history","category":"resource","title":"Timber Tally","text":"The woodpile is counted twice. A few sound lengths go into the storehouse."}.
+  [Monday, January 1, 1 09:41] Timber Tally: The woodpile is counted twice. A few sound lengths go into the storehouse.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:berries","amount":"2","to":"self"}}.
+  Received 2 Berries.
+  Amberfall shakes loose a late crop. The baskets fill faster than expected.
+  road-cover: {"op":"record_history","category":"resource","title":"Berry Windfall","text":"Amberfall shakes loose a late crop. The baskets fill faster than expected."}.
+  [Monday, January 1, 1 09:41] Berry Windfall: Amberfall shakes loose a late crop. The baskets fill faster than expected.
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-rules:sturdy_hoop","count":"1","to":"self"}}.
+  Received 1x Sturdy Hoop.
+  Charm gained: Sturdy Hoop.
+  Bram's spare hoop has found its way into your things, sturdy and true.
+  road-cover: {"op":"record_history","category":"charm","title":"A Sturdy Hoop","text":"Bram\u0027s spare hoop has found its way into your things, sturdy and true."}.
+  [Monday, January 1, 1 09:41] A Sturdy Hoop: Bram's spare hoop has found its way into your things, sturdy and true.
+  Secret revealed: Briar Finch.
+  A Briar Finch's call repeats the shape of a forgotten hedge row.
+  road-cover: {"op":"record_history","category":"curiosity","title":"Briar Finch\u0027s Secret","text":"A Briar Finch\u0027s call repeats the shape of a forgotten hedge row."}.
+  [Monday, January 1, 1 09:41] Briar Finch's Secret: A Briar Finch's call repeats the shape of a forgotten hedge row.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_homeward_bell","value":1}.
+  trophy_homeward_bell is now 1.
+  Trophy gained: Homeward Bell.
+  A quiet bell rings back down the lane. The Homeward Bell is yours to keep.
+  road-cover: {"op":"record_history","category":"legacy","title":"Homeward Bell","text":"A quiet bell rings back down the lane. The Homeward Bell is yours to keep."}.
+  [Monday, January 1, 1 09:41] Homeward Bell: A quiet bell rings back down the lane. The Homeward Bell is yours to keep.
+  road-cover: effect_year is now .
+  road-cover: effect_career is now m38_effect_001:1|m38_effect_011:2|m38_effect_025:1|m38_effect_031:1|m38_effect_002:1|m38_effect_012:1|m38_effect_017:2|m38_effect_018:1|m38_effect_026:1|m38_effect_032:1|m38_effect_037:1.
+  road-cover: secrets_seen is now m38_secret_002,m38_secret_025.
+  road-cover: secrets_found_total is now 2.
+  road-cover: {"op":"set_variable","variable":"road-cover:secrets_found","value":2}.
+  secrets_found is now 2.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":3}.
+  charms_owned is now 3.
+  road-cover: ui_charms is now 3.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophies_owned","value":4}.
+  trophies_owned is now 4.
+  road-cover: ui_trophies is now 4.
+  road-cover: ui_bonds is now 2.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -461,9 +557,9 @@ seed 1
   planted is now 0.
   road-cover: ui_year is now 4.
   road-cover: ui_terrain is now Amberfall.
-  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"114","to":"self"}]}.
-  Wayfinder regains 5 wanderlight (114).
-  The new year begins with 114 Wanderlight: the village's 60-point reserve plus half of your unspent 54.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"120","to":"self"}]}.
+  Wayfinder regains 5 wanderlight (120).
+  The new year begins with 120 Wanderlight: the village's 60-point reserve plus half of your unspent 57. The year's weather effects add 3 more.
   The year turns. Year 4 opens in Hearthwood Village. The Deep Forest turns to Amberfall.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":47}.
   turns is now 47.
@@ -548,6 +644,76 @@ seed 1
   Received 1 Berries.
   The storehouse gains 1 Timber, 1 Berries.
   Year 4 in Hearthwood closes: 0 neighbour reunited, 2 piece(s) made, 57 turns taken.
+  road-cover: {"op":"run_event","event":"road-cover:marlow_yearly"}.
+  Marlow has set a lantern on every windowsill. “A year turns easier when someone remembers the way back.”
+  road-cover: {"op":"run_event","event":"road-cover:tansy_yearly"}.
+  Tansy has baked a ring of seed-bread for the green. “One for every neighbour still on the path,” she says.
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-rules:kettle_comfort","count":"1","to":"self"}}.
+  Received 1x Kettle Comfort.
+  Tansy shares the Kettle Comfort charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_dry_bough","value":1}.
+  trophy_dry_bough is now 1.
+  Tansy gives you the Dry Bough trophy.
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_tansy","value":2}.
+  bond_tansy is now 2.
+  Tansy sets a warm seed-ring on the sill. The kitchen smells of rain and bread.
+  road-cover: {"op":"record_history","category":"bond","title":"Tansy\u0027s Seed Ring","text":"Tansy sets a warm seed-ring on the sill. The kitchen smells of rain and bread."}.
+  [Monday, January 1, 1 09:51] Tansy's Seed Ring: Tansy sets a warm seed-ring on the sill. The kitchen smells of rain and bread.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_first_leaf","value":1}.
+  trophy_first_leaf is now 1.
+  Bram gives you the First Leaf trophy.
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_bram","value":1}.
+  bond_bram is now 1.
+  Bram has mended the old hoop. He leaves it by the gate for the road ahead.
+  road-cover: {"op":"record_history","category":"bond","title":"Bram\u0027s Mended Hoop","text":"Bram has mended the old hoop. He leaves it by the gate for the road ahead."}.
+  [Monday, January 1, 1 09:51] Bram's Mended Hoop: Bram has mended the old hoop. He leaves it by the gate for the road ahead.
+  Still Air keeps the embers steady. You bank them carefully for the next morning.
+  road-cover: {"op":"record_history","category":"weather","title":"Still Air Embers","text":"Still Air keeps the embers steady. You bank them carefully for the next morning."}.
+  [Monday, January 1, 1 09:51] Still Air Embers: Still Air keeps the embers steady. You bank them carefully for the next morning.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:timber","amount":"1","to":"self"}}.
+  Received 1 Timber.
+  The woodpile is counted twice. A few sound lengths go into the storehouse.
+  road-cover: {"op":"record_history","category":"resource","title":"Timber Tally","text":"The woodpile is counted twice. A few sound lengths go into the storehouse."}.
+  [Monday, January 1, 1 09:51] Timber Tally: The woodpile is counted twice. A few sound lengths go into the storehouse.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:berries","amount":"2","to":"self"}}.
+  Received 2 Berries.
+  Amberfall shakes loose a late crop. The baskets fill faster than expected.
+  road-cover: {"op":"record_history","category":"resource","title":"Berry Windfall","text":"Amberfall shakes loose a late crop. The baskets fill faster than expected."}.
+  [Monday, January 1, 1 09:51] Berry Windfall: Amberfall shakes loose a late crop. The baskets fill faster than expected.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:herbs","amount":"2","to":"self"}}.
+  Received 2 Herbs.
+  A tidy patch of herbs comes up beside the lane, enough to share.
+  road-cover: {"op":"record_history","category":"resource","title":"Herb Garden","text":"A tidy patch of herbs comes up beside the lane, enough to share."}.
+  [Monday, January 1, 1 09:51] Herb Garden: A tidy patch of herbs comes up beside the lane, enough to share.
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-rules:bright_thread","count":"1","to":"self"}}.
+  Received 1x Bright Thread.
+  Charm gained: Bright Thread.
+  Elowen leaves a spool of bright thread where you will see it.
+  road-cover: {"op":"record_history","category":"charm","title":"Bright Thread","text":"Elowen leaves a spool of bright thread where you will see it."}.
+  [Monday, January 1, 1 09:51] Bright Thread: Elowen leaves a spool of bright thread where you will see it.
+  Secret revealed: Dusk Carter.
+  The Dusk Carter's route is drawn out in the Almanac's quiet ink.
+  road-cover: {"op":"record_history","category":"curiosity","title":"The Dusk Carter\u0027s Road","text":"The Dusk Carter\u0027s route is drawn out in the Almanac\u0027s quiet ink."}.
+  [Monday, January 1, 1 09:51] The Dusk Carter's Road: The Dusk Carter's route is drawn out in the Almanac's quiet ink.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_pathfinders_knot","value":1}.
+  trophy_pathfinders_knot is now 1.
+  Trophy gained: Pathfinder's Knot.
+  You tie the Pathfinder's Knot from the year's own walking. It holds.
+  road-cover: {"op":"record_history","category":"legacy","title":"Pathfinder\u0027s Knot","text":"You tie the Pathfinder\u0027s Knot from the year\u0027s own walking. It holds."}.
+  [Monday, January 1, 1 09:51] Pathfinder's Knot: You tie the Pathfinder's Knot from the year's own walking. It holds.
+  road-cover: effect_year is now .
+  road-cover: effect_career is now m38_effect_001:1|m38_effect_011:2|m38_effect_025:1|m38_effect_031:1|m38_effect_026:1|m38_effect_032:1|m38_effect_037:1|m38_effect_002:2|m38_effect_003:1|m38_effect_012:2|m38_effect_017:3|m38_effect_018:2|m38_effect_019:1|m38_effect_027:1|m38_effect_033:1|m38_effect_038:1.
+  road-cover: secrets_seen is now m38_secret_002,m38_secret_025,m38_secret_046.
+  road-cover: secrets_found_total is now 3.
+  road-cover: {"op":"set_variable","variable":"road-cover:secrets_found","value":3}.
+  secrets_found is now 3.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":5}.
+  charms_owned is now 5.
+  road-cover: ui_charms is now 5.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophies_owned","value":7}.
+  trophies_owned is now 7.
+  road-cover: ui_trophies is now 7.
+  road-cover: ui_bonds is now 4.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -568,9 +734,9 @@ seed 1
   planted is now 0.
   road-cover: ui_year is now 5.
   road-cover: ui_terrain is now Amberfall.
-  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"117","to":"self"}]}.
-  Wayfinder regains 3 wanderlight (117).
-  The new year begins with 117 Wanderlight: the village's 60-point reserve plus half of your unspent 57.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"123","to":"self"}]}.
+  Wayfinder regains 3 wanderlight (123).
+  The new year begins with 123 Wanderlight: the village's 60-point reserve plus half of your unspent 60. The year's weather effects add 3 more.
   The year turns. Year 5 opens in Hearthwood Village. The Deep Forest turns to Amberfall.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":58}.
   turns is now 58.
@@ -655,6 +821,77 @@ seed 1
   Received 1 Berries.
   The storehouse gains 1 Timber, 1 Berries.
   Year 5 in Hearthwood closes: 0 neighbour reunited, 2 piece(s) made, 68 turns taken.
+  road-cover: {"op":"run_event","event":"road-cover:marlow_yearly"}.
+  Marlow has set a lantern on every windowsill. “A year turns easier when someone remembers the way back.”
+  road-cover: {"op":"run_event","event":"road-cover:tansy_yearly"}.
+  Tansy has baked a ring of seed-bread for the green. “One for every neighbour still on the path,” she says.
+  road-cover: {"op":"run_event","event":"road-cover:bram_yearly"}.
+  Bram has mended the green’s benches and gate. “A year of honest woodwork,” he says, wiping his hands.
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-rules:bent_stave","count":"1","to":"self"}}.
+  Received 1x Bent Stave.
+  Bram shares the Bent Stave charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_reed_whistle","value":1}.
+  trophy_reed_whistle is now 1.
+  Bram gives you the Reed Whistle trophy.
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_bram","value":2}.
+  bond_bram is now 2.
+  Bram has mended the old hoop. He leaves it by the gate for the road ahead.
+  road-cover: {"op":"record_history","category":"bond","title":"Bram\u0027s Mended Hoop","text":"Bram has mended the old hoop. He leaves it by the gate for the road ahead."}.
+  [Monday, January 1, 1 10:01] Bram's Mended Hoop: Bram has mended the old hoop. He leaves it by the gate for the road ahead.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_rill_stone","value":1}.
+  trophy_rill_stone is now 1.
+  Elowen gives you the Rill Stone trophy.
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_elowen","value":1}.
+  bond_elowen is now 1.
+  Elowen winds a teal thread around a spool and presses it into your hand.
+  road-cover: {"op":"record_history","category":"bond","title":"Elowen\u0027s Teal Thread","text":"Elowen winds a teal thread around a spool and presses it into your hand."}.
+  [Monday, January 1, 1 10:01] Elowen's Teal Thread: Elowen winds a teal thread around a spool and presses it into your hand.
+  Still Air keeps the embers steady. You bank them carefully for the next morning.
+  road-cover: {"op":"record_history","category":"weather","title":"Still Air Embers","text":"Still Air keeps the embers steady. You bank them carefully for the next morning."}.
+  [Monday, January 1, 1 10:01] Still Air Embers: Still Air keeps the embers steady. You bank them carefully for the next morning.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:timber","amount":"1","to":"self"}}.
+  Received 1 Timber.
+  The woodpile is counted twice. A few sound lengths go into the storehouse.
+  road-cover: {"op":"record_history","category":"resource","title":"Timber Tally","text":"The woodpile is counted twice. A few sound lengths go into the storehouse."}.
+  [Monday, January 1, 1 10:01] Timber Tally: The woodpile is counted twice. A few sound lengths go into the storehouse.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:berries","amount":"2","to":"self"}}.
+  Received 2 Berries.
+  Amberfall shakes loose a late crop. The baskets fill faster than expected.
+  road-cover: {"op":"record_history","category":"resource","title":"Berry Windfall","text":"Amberfall shakes loose a late crop. The baskets fill faster than expected."}.
+  [Monday, January 1, 1 10:01] Berry Windfall: Amberfall shakes loose a late crop. The baskets fill faster than expected.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:herbs","amount":"2","to":"self"}}.
+  Received 2 Herbs.
+  A tidy patch of herbs comes up beside the lane, enough to share.
+  road-cover: {"op":"record_history","category":"resource","title":"Herb Garden","text":"A tidy patch of herbs comes up beside the lane, enough to share."}.
+  [Monday, January 1, 1 10:01] Herb Garden: A tidy patch of herbs comes up beside the lane, enough to share.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:hearth_mark","amount":"2","to":"self"}}.
+  Received 2 Hearth Mark.
+  A neighbour leaves a Hearth Mark on the sill with no note at all.
+  road-cover: {"op":"record_history","category":"resource","title":"Hearth Mark Gift","text":"A neighbour leaves a Hearth Mark on the sill with no note at all."}.
+  [Monday, January 1, 1 10:01] Hearth Mark Gift: A neighbour leaves a Hearth Mark on the sill with no note at all.
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-rules:acorn_cap","count":"1","to":"self"}}.
+  Received 1x Acorn Cap.
+  Charm gained: Acorn Cap.
+  A little acorn cap, hard and glossy, finds a pocket in your pack.
+  road-cover: {"op":"record_history","category":"charm","title":"Acorn Cap","text":"A little acorn cap, hard and glossy, finds a pocket in your pack."}.
+  [Monday, January 1, 1 10:01] Acorn Cap: A little acorn cap, hard and glossy, finds a pocket in your pack.
+  Secret revealed: Candle Dipper.
+  A hidden page explains how the Candle Dipper keeps its flame.
+  road-cover: {"op":"record_history","category":"curiosity","title":"The Candle Dipper\u0027s Craft","text":"A hidden page explains how the Candle Dipper keeps its flame."}.
+  [Monday, January 1, 1 10:01] The Candle Dipper's Craft: A hidden page explains how the Candle Dipper keeps its flame.
+  road-cover: effect_year is now .
+  road-cover: effect_career is now m38_effect_001:1|m38_effect_011:2|m38_effect_025:1|m38_effect_031:1|m38_effect_026:1|m38_effect_032:1|m38_effect_037:1|m38_effect_002:2|m38_effect_027:1|m38_effect_033:1|m38_effect_038:1|m38_effect_003:2|m38_effect_004:1|m38_effect_012:3|m38_effect_017:4|m38_effect_018:3|m38_effect_019:2|m38_effect_020:1|m38_effect_028:1|m38_effect_034:1.
+  road-cover: secrets_seen is now m38_secret_002,m38_secret_025,m38_secret_046,m38_secret_059.
+  road-cover: secrets_found_total is now 4.
+  road-cover: {"op":"set_variable","variable":"road-cover:secrets_found","value":4}.
+  secrets_found is now 4.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":7}.
+  charms_owned is now 7.
+  road-cover: ui_charms is now 7.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophies_owned","value":9}.
+  trophies_owned is now 9.
+  road-cover: ui_trophies is now 9.
+  road-cover: ui_bonds is now 6.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -683,9 +920,9 @@ seed 1
   planted is now 0.
   road-cover: ui_year is now 6.
   road-cover: ui_terrain is now Duskwood.
-  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"118","to":"self"}]}.
-  Wayfinder regains 1 wanderlight (118).
-  The new year begins with 118 Wanderlight: the village's 60-point reserve plus half of your unspent 58.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"124","to":"self"}]}.
+  Wayfinder regains 1 wanderlight (124).
+  The new year begins with 124 Wanderlight: the village's 60-point reserve plus half of your unspent 61. The year's weather effects add 3 more.
   The year turns. Year 6 opens in Hearthwood Village. The Deep Forest turns to Duskwood. The weather turns to Deep Snow.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":69}.
   turns is now 69.
@@ -770,6 +1007,70 @@ seed 1
   Received 1 Berries.
   The storehouse gains 1 Timber, 1 Berries.
   Year 6 in Hearthwood closes: 0 neighbour reunited, 2 piece(s) made, 79 turns taken.
+  road-cover: {"op":"run_event","event":"road-cover:marlow_yearly"}.
+  Marlow has set a lantern on every windowsill. “A year turns easier when someone remembers the way back.”
+  road-cover: {"op":"run_event","event":"road-cover:tansy_yearly"}.
+  Tansy has baked a ring of seed-bread for the green. “One for every neighbour still on the path,” she says.
+  road-cover: {"op":"run_event","event":"road-cover:bram_yearly"}.
+  Bram has mended the green’s benches and gate. “A year of honest woodwork,” he says, wiping his hands.
+  road-cover: {"op":"run_event","event":"road-cover:elowen_yearly"}.
+  Elowen has woven a long teal banner for the year’s end. “For the ones who came back,” she says.
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-rules:loom_rhythm","count":"1","to":"self"}}.
+  Received 1x Loom Rhythm.
+  Elowen shares the Loom Rhythm charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_wind_chime","value":1}.
+  trophy_wind_chime is now 1.
+  Elowen gives you the Wind Chime trophy.
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_elowen","value":2}.
+  bond_elowen is now 2.
+  Elowen winds a teal thread around a spool and presses it into your hand.
+  road-cover: {"op":"record_history","category":"bond","title":"Elowen\u0027s Teal Thread","text":"Elowen winds a teal thread around a spool and presses it into your hand."}.
+  [Monday, January 1, 1 10:11] Elowen's Teal Thread: Elowen winds a teal thread around a spool and presses it into your hand.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_moth_lantern","value":1}.
+  trophy_moth_lantern is now 1.
+  Rowan gives you the Moth Lantern trophy.
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_rowan","value":1}.
+  bond_rowan is now 1.
+  Rowan hums the old walking song, and the path home seems shorter.
+  road-cover: {"op":"record_history","category":"bond","title":"Rowan\u0027s Quiet Song","text":"Rowan hums the old walking song, and the path home seems shorter."}.
+  [Monday, January 1, 1 10:11] Rowan's Quiet Song: Rowan hums the old walking song, and the path home seems shorter.
+  Deep Snow packs the roots tight. The storehouse keeps its heat through the night.
+  road-cover: {"op":"record_history","category":"weather","title":"Deep Snow Store","text":"Deep Snow packs the roots tight. The storehouse keeps its heat through the night."}.
+  [Monday, January 1, 1 10:11] Deep Snow Store: Deep Snow packs the roots tight. The storehouse keeps its heat through the night.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:hearth_mark","amount":"2","to":"self"}}.
+  Received 2 Hearth Mark.
+  A neighbour leaves a Hearth Mark on the sill with no note at all.
+  road-cover: {"op":"record_history","category":"resource","title":"Hearth Mark Gift","text":"A neighbour leaves a Hearth Mark on the sill with no note at all."}.
+  [Monday, January 1, 1 10:11] Hearth Mark Gift: A neighbour leaves a Hearth Mark on the sill with no note at all.
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-rules:mint_sprig","count":"1","to":"self"}}.
+  Received 1x Mint Sprig.
+  Charm gained: Mint Sprig.
+  Juniper tucks a mint sprig into your collar. The scent follows you all day.
+  road-cover: {"op":"record_history","category":"charm","title":"Mint Sprig","text":"Juniper tucks a mint sprig into your collar. The scent follows you all day."}.
+  [Monday, January 1, 1 10:11] Mint Sprig: Juniper tucks a mint sprig into your collar. The scent follows you all day.
+  Secret revealed: Frost Vane.
+  The frost on the vane spells a direction you had not noticed before.
+  road-cover: {"op":"record_history","category":"curiosity","title":"Frost Vane\u0027s Message","text":"The frost on the vane spells a direction you had not noticed before."}.
+  [Monday, January 1, 1 10:11] Frost Vane's Message: The frost on the vane spells a direction you had not noticed before.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_wandering_lamp","value":1}.
+  trophy_wandering_lamp is now 1.
+  Trophy gained: Wandering Lamp.
+  A wandering lamp is left burning at the edge of the green.
+  road-cover: {"op":"record_history","category":"legacy","title":"Wandering Lamp","text":"A wandering lamp is left burning at the edge of the green."}.
+  [Monday, January 1, 1 10:11] Wandering Lamp: A wandering lamp is left burning at the edge of the green.
+  road-cover: effect_year is now .
+  road-cover: effect_career is now m38_effect_001:1|m38_effect_011:2|m38_effect_025:1|m38_effect_031:1|m38_effect_026:1|m38_effect_032:1|m38_effect_037:1|m38_effect_002:2|m38_effect_027:1|m38_effect_033:1|m38_effect_038:1|m38_effect_003:2|m38_effect_012:3|m38_effect_017:4|m38_effect_018:3|m38_effect_019:2|m38_effect_028:1|m38_effect_034:1|m38_effect_004:2|m38_effect_005:1|m38_effect_013:1|m38_effect_020:2|m38_effect_029:1|m38_effect_035:1|m38_effect_039:1.
+  road-cover: secrets_seen is now m38_secret_002,m38_secret_025,m38_secret_046,m38_secret_059,m38_secret_066.
+  road-cover: secrets_found_total is now 5.
+  road-cover: {"op":"set_variable","variable":"road-cover:secrets_found","value":5}.
+  secrets_found is now 5.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":9}.
+  charms_owned is now 9.
+  road-cover: ui_charms is now 9.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophies_owned","value":12}.
+  trophies_owned is now 12.
+  road-cover: ui_trophies is now 12.
+  road-cover: ui_bonds is now 8.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -790,9 +1091,9 @@ seed 1
   planted is now 0.
   road-cover: ui_year is now 7.
   road-cover: ui_terrain is now Duskwood.
-  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"119","to":"self"}]}.
-  Wayfinder regains 1 wanderlight (119).
-  The new year begins with 119 Wanderlight: the village's 60-point reserve plus half of your unspent 59.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"128","to":"self"}]}.
+  Wayfinder regains 4 wanderlight (128).
+  The new year begins with 128 Wanderlight: the village's 60-point reserve plus half of your unspent 62. The year's weather effects add 6 more.
   The year turns. Year 7 opens in Hearthwood Village. The Deep Forest turns to Duskwood.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":80}.
   turns is now 80.
@@ -878,6 +1179,66 @@ seed 1
   Received 1 Berries.
   The storehouse gains 1 Timber, 1 Berries.
   Year 7 in Hearthwood closes: 0 neighbour reunited, 2 piece(s) made, 90 turns taken.
+  road-cover: {"op":"run_event","event":"road-cover:marlow_yearly"}.
+  Marlow has set a lantern on every windowsill. “A year turns easier when someone remembers the way back.”
+  road-cover: {"op":"run_event","event":"road-cover:tansy_yearly"}.
+  Tansy has baked a ring of seed-bread for the green. “One for every neighbour still on the path,” she says.
+  road-cover: {"op":"run_event","event":"road-cover:bram_yearly"}.
+  Bram has mended the green’s benches and gate. “A year of honest woodwork,” he says, wiping his hands.
+  road-cover: {"op":"run_event","event":"road-cover:elowen_yearly"}.
+  Elowen has woven a long teal banner for the year’s end. “For the ones who came back,” she says.
+  road-cover: {"op":"run_event","event":"road-cover:rowan_yearly"}.
+  Rowan counts the year’s saplings on his fingers. “A good row,” he says. “A good year.”
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-rules:rain_call","count":"1","to":"self"}}.
+  Received 1x Rain Call.
+  Rowan shares the Rain Call charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_frog_pond","value":1}.
+  trophy_frog_pond is now 1.
+  Rowan gives you the Frog Pond trophy.
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_rowan","value":2}.
+  bond_rowan is now 2.
+  Rowan hums the old walking song, and the path home seems shorter.
+  road-cover: {"op":"record_history","category":"bond","title":"Rowan\u0027s Quiet Song","text":"Rowan hums the old walking song, and the path home seems shorter."}.
+  [Monday, January 1, 1 10:21] Rowan's Quiet Song: Rowan hums the old walking song, and the path home seems shorter.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_briar","value":1}.
+  trophy_briar is now 1.
+  Juniper gives you the Briar trophy.
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_juniper","value":1}.
+  bond_juniper is now 1.
+  Juniper hangs a herb wreath on your door. The whole lane smells of green.
+  road-cover: {"op":"record_history","category":"bond","title":"Juniper\u0027s Herb Wreath","text":"Juniper hangs a herb wreath on your door. The whole lane smells of green."}.
+  [Monday, January 1, 1 10:21] Juniper's Herb Wreath: Juniper hangs a herb wreath on your door. The whole lane smells of green.
+  Deep Snow packs the roots tight. The storehouse keeps its heat through the night.
+  road-cover: {"op":"record_history","category":"weather","title":"Deep Snow Store","text":"Deep Snow packs the roots tight. The storehouse keeps its heat through the night."}.
+  [Monday, January 1, 1 10:21] Deep Snow Store: Deep Snow packs the roots tight. The storehouse keeps its heat through the night.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:hearth_mark","amount":"2","to":"self"}}.
+  Received 2 Hearth Mark.
+  A neighbour leaves a Hearth Mark on the sill with no note at all.
+  road-cover: {"op":"record_history","category":"resource","title":"Hearth Mark Gift","text":"A neighbour leaves a Hearth Mark on the sill with no note at all."}.
+  [Monday, January 1, 1 10:21] Hearth Mark Gift: A neighbour leaves a Hearth Mark on the sill with no note at all.
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-rules:lantern_vigil","count":"1","to":"self"}}.
+  Received 1x Lantern Vigil.
+  Charm gained: Lantern Vigil.
+  Marlow shows you how to keep a lantern burning low and steady through the night.
+  road-cover: {"op":"record_history","category":"charm","title":"Lantern Vigil","text":"Marlow shows you how to keep a lantern burning low and steady through the night."}.
+  [Monday, January 1, 1 10:21] Lantern Vigil: Marlow shows you how to keep a lantern burning low and steady through the night.
+  Secret revealed: Amber Bell.
+  One clear note from the Amber Bell writes a new line in the Almanac.
+  road-cover: {"op":"record_history","category":"curiosity","title":"The Amber Bell\u0027s Sound","text":"One clear note from the Amber Bell writes a new line in the Almanac."}.
+  [Monday, January 1, 1 10:21] The Amber Bell's Sound: One clear note from the Amber Bell writes a new line in the Almanac.
+  road-cover: effect_year is now .
+  road-cover: effect_career is now m38_effect_001:1|m38_effect_011:2|m38_effect_025:1|m38_effect_031:1|m38_effect_026:1|m38_effect_032:1|m38_effect_037:1|m38_effect_002:2|m38_effect_027:1|m38_effect_033:1|m38_effect_038:1|m38_effect_003:2|m38_effect_012:3|m38_effect_017:4|m38_effect_018:3|m38_effect_019:2|m38_effect_028:1|m38_effect_034:1|m38_effect_004:2|m38_effect_029:1|m38_effect_035:1|m38_effect_039:1|m38_effect_005:2|m38_effect_006:1|m38_effect_013:2|m38_effect_020:3|m38_effect_030:1|m38_effect_036:1.
+  road-cover: secrets_seen is now m38_secret_002,m38_secret_025,m38_secret_046,m38_secret_059,m38_secret_066,m38_secret_078.
+  road-cover: secrets_found_total is now 6.
+  road-cover: {"op":"set_variable","variable":"road-cover:secrets_found","value":6}.
+  secrets_found is now 6.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":11}.
+  charms_owned is now 11.
+  road-cover: ui_charms is now 11.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophies_owned","value":14}.
+  trophies_owned is now 14.
+  road-cover: ui_trophies is now 14.
+  road-cover: ui_bonds is now 10.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -898,8 +1259,9 @@ seed 1
   planted is now 0.
   road-cover: ui_year is now 8.
   road-cover: ui_terrain is now Duskwood.
-  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"119","to":"self"}]}.
-  The new year begins with 119 Wanderlight: the village's 60-point reserve plus half of your unspent 59.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"130","to":"self"}]}.
+  Wayfinder regains 2 wanderlight (130).
+  The new year begins with 130 Wanderlight: the village's 60-point reserve plus half of your unspent 64. The year's weather effects add 6 more.
   The year turns. Year 8 opens in Hearthwood Village. The Deep Forest turns to Duskwood.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":91}.
   turns is now 91.
@@ -984,6 +1346,52 @@ seed 1
   Received 1 Berries.
   The storehouse gains 1 Timber, 1 Berries.
   Year 8 in Hearthwood closes: 0 neighbour reunited, 2 piece(s) made, 101 turns taken.
+  road-cover: {"op":"run_event","event":"road-cover:marlow_yearly"}.
+  Marlow has set a lantern on every windowsill. “A year turns easier when someone remembers the way back.”
+  road-cover: {"op":"run_event","event":"road-cover:tansy_yearly"}.
+  Tansy has baked a ring of seed-bread for the green. “One for every neighbour still on the path,” she says.
+  road-cover: {"op":"run_event","event":"road-cover:bram_yearly"}.
+  Bram has mended the green’s benches and gate. “A year of honest woodwork,” he says, wiping his hands.
+  road-cover: {"op":"run_event","event":"road-cover:elowen_yearly"}.
+  Elowen has woven a long teal banner for the year’s end. “For the ones who came back,” she says.
+  road-cover: {"op":"run_event","event":"road-cover:rowan_yearly"}.
+  Rowan counts the year’s saplings on his fingers. “A good row,” he says. “A good year.”
+  road-cover: {"op":"run_event","event":"road-cover:juniper_yearly"}.
+  Juniper hangs a wreath of herbs over the well. “Let the new year smell of growing things,” she says.
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-rules:herb_wreath","count":"1","to":"self"}}.
+  Received 1x Herb Wreath.
+  Juniper shares the Herb Wreath charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_nest","value":1}.
+  trophy_nest is now 1.
+  Juniper gives you the Nest trophy.
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_juniper","value":2}.
+  bond_juniper is now 2.
+  Juniper hangs a herb wreath on your door. The whole lane smells of green.
+  road-cover: {"op":"record_history","category":"bond","title":"Juniper\u0027s Herb Wreath","text":"Juniper hangs a herb wreath on your door. The whole lane smells of green."}.
+  [Monday, January 1, 1 10:31] Juniper's Herb Wreath: Juniper hangs a herb wreath on your door. The whole lane smells of green.
+  Deep Snow packs the roots tight. The storehouse keeps its heat through the night.
+  road-cover: {"op":"record_history","category":"weather","title":"Deep Snow Store","text":"Deep Snow packs the roots tight. The storehouse keeps its heat through the night."}.
+  [Monday, January 1, 1 10:31] Deep Snow Store: Deep Snow packs the roots tight. The storehouse keeps its heat through the night.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:hearth_mark","amount":"2","to":"self"}}.
+  Received 2 Hearth Mark.
+  A neighbour leaves a Hearth Mark on the sill with no note at all.
+  road-cover: {"op":"record_history","category":"resource","title":"Hearth Mark Gift","text":"A neighbour leaves a Hearth Mark on the sill with no note at all."}.
+  [Monday, January 1, 1 10:31] Hearth Mark Gift: A neighbour leaves a Hearth Mark on the sill with no note at all.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_cold_hearth","value":1}.
+  trophy_cold_hearth is now 1.
+  Trophy gained: Cold Hearth.
+  The cold hearth is swept clean and named in the Almanac's margin.
+  road-cover: {"op":"record_history","category":"legacy","title":"Cold Hearth","text":"The cold hearth is swept clean and named in the Almanac\u0027s margin."}.
+  [Monday, January 1, 1 10:31] Cold Hearth: The cold hearth is swept clean and named in the Almanac's margin.
+  road-cover: effect_year is now .
+  road-cover: effect_career is now m38_effect_001:1|m38_effect_011:2|m38_effect_025:1|m38_effect_031:1|m38_effect_026:1|m38_effect_032:1|m38_effect_037:1|m38_effect_002:2|m38_effect_027:1|m38_effect_033:1|m38_effect_038:1|m38_effect_003:2|m38_effect_012:3|m38_effect_017:4|m38_effect_018:3|m38_effect_019:2|m38_effect_028:1|m38_effect_034:1|m38_effect_004:2|m38_effect_029:1|m38_effect_035:1|m38_effect_039:1|m38_effect_005:2|m38_effect_030:1|m38_effect_036:1|m38_effect_006:2|m38_effect_013:3|m38_effect_020:4|m38_effect_040:1.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":12}.
+  charms_owned is now 12.
+  road-cover: ui_charms is now 12.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophies_owned","value":16}.
+  trophies_owned is now 16.
+  road-cover: ui_trophies is now 16.
+  road-cover: ui_bonds is now 11.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -1014,60 +1422,61 @@ seed 1
   planted is now 0.
   road-cover: ui_year is now 9.
   road-cover: ui_terrain is now Frostmere.
-  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"119","to":"self"}]}.
-  The new year begins with 119 Wanderlight: the village's 60-point reserve plus half of your unspent 59.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"131","to":"self"}]}.
+  Wayfinder regains 1 wanderlight (131).
+  The new year begins with 131 Wanderlight: the village's 60-point reserve plus half of your unspent 65. The year's weather effects add 6 more.
   The year turns. Year 9 opens in Hearthwood Village. The Deep Forest turns to Frostmere. The weather turns to Blizzard.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":102}.
   turns is now 102.
 > east
   The party moves to [9, 4], facing east.
-  Wayfinder loses 1 wanderlight (118 left).
+  Wayfinder loses 1 wanderlight (130 left).
   The party is in One Clearing at [4, 6], facing north.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":103}.
   turns is now 103.
 > north
   The party moves to [4, 5], facing north.
-  Wayfinder loses 1 wanderlight (117 left).
+  Wayfinder loses 1 wanderlight (129 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":104}.
   turns is now 104.
 > north
   The party moves to [4, 4], facing north.
-  Wayfinder loses 1 wanderlight (116 left).
+  Wayfinder loses 1 wanderlight (128 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":105}.
   turns is now 105.
 > north
   The party moves to [4, 3], facing north.
-  Wayfinder loses 1 wanderlight (115 left).
+  Wayfinder loses 1 wanderlight (127 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":106}.
   turns is now 106.
 > east
   The party moves to [5, 3], facing east.
-  Wayfinder loses 1 wanderlight (114 left).
+  Wayfinder loses 1 wanderlight (126 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":107}.
   turns is now 107.
 > east
   The party moves to [6, 3], facing east.
-  Wayfinder loses 1 wanderlight (113 left).
+  Wayfinder loses 1 wanderlight (125 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":108}.
   turns is now 108.
 > east
   The party moves to [7, 3], facing east.
-  Wayfinder loses 1 wanderlight (112 left).
+  Wayfinder loses 1 wanderlight (124 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":109}.
   turns is now 109.
 > south
   The party moves to [7, 4], facing south.
-  Wayfinder loses 1 wanderlight (111 left).
+  Wayfinder loses 1 wanderlight (123 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":110}.
   turns is now 110.
 > east
   The party moves to [8, 4], facing east.
-  Wayfinder loses 1 wanderlight (110 left).
+  Wayfinder loses 1 wanderlight (122 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":111}.
   turns is now 111.
 > east
   The party moves to [9, 4], facing east.
-  Wayfinder loses 1 wanderlight (109 left).
+  Wayfinder loses 1 wanderlight (121 left).
   The party is in Deep Forest at [5, 4], facing north.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
@@ -1110,6 +1519,37 @@ seed 1
   Received 1 Berries.
   The storehouse gains 1 Timber, 1 Berries.
   Year 9 in Hearthwood closes: 0 neighbour reunited, 2 piece(s) made, 112 turns taken.
+  road-cover: {"op":"run_event","event":"road-cover:marlow_yearly"}.
+  Marlow has set a lantern on every windowsill. “A year turns easier when someone remembers the way back.”
+  road-cover: {"op":"run_event","event":"road-cover:tansy_yearly"}.
+  Tansy has baked a ring of seed-bread for the green. “One for every neighbour still on the path,” she says.
+  road-cover: {"op":"run_event","event":"road-cover:bram_yearly"}.
+  Bram has mended the green’s benches and gate. “A year of honest woodwork,” he says, wiping his hands.
+  road-cover: {"op":"run_event","event":"road-cover:elowen_yearly"}.
+  Elowen has woven a long teal banner for the year’s end. “For the ones who came back,” she says.
+  road-cover: {"op":"run_event","event":"road-cover:rowan_yearly"}.
+  Rowan counts the year’s saplings on his fingers. “A good row,” he says. “A good year.”
+  road-cover: {"op":"run_event","event":"road-cover:juniper_yearly"}.
+  Juniper hangs a wreath of herbs over the well. “Let the new year smell of growing things,” she says.
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_marlow","value":2}.
+  bond_marlow is now 2.
+  Marlow keeps a chair by the fire for you. You talk until the last ember.
+  road-cover: {"op":"record_history","category":"bond","title":"A Seat by Marlow\u0027s Hearth","text":"Marlow keeps a chair by the fire for you. You talk until the last ember."}.
+  [Monday, January 1, 1 10:41] A Seat by Marlow's Hearth: Marlow keeps a chair by the fire for you. You talk until the last ember.
+  The Blizzard howls outside, but the banked fire holds. Its warmth follows you into the new year.
+  road-cover: {"op":"record_history","category":"weather","title":"Blizzard Banked Fire","text":"The Blizzard howls outside, but the banked fire holds. Its warmth follows you into the new year."}.
+  [Monday, January 1, 1 10:41] Blizzard Banked Fire: The Blizzard howls outside, but the banked fire holds. Its warmth follows you into the new year.
+  Frostmere's meltwater runs clear. Its cold promise lingers as a bright reserve.
+  road-cover: {"op":"record_history","category":"weather","title":"Meltwater Promise","text":"Frostmere\u0027s meltwater runs clear. Its cold promise lingers as a bright reserve."}.
+  [Monday, January 1, 1 10:41] Meltwater Promise: Frostmere's meltwater runs clear. Its cold promise lingers as a bright reserve.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:timber","amount":"2","to":"self"}}.
+  Received 2 Timber.
+  Frostmere's cold cellar keeps the winter timber dry and honest.
+  road-cover: {"op":"record_history","category":"resource","title":"Frostmere Stores","text":"Frostmere\u0027s cold cellar keeps the winter timber dry and honest."}.
+  [Monday, January 1, 1 10:41] Frostmere Stores: Frostmere's cold cellar keeps the winter timber dry and honest.
+  road-cover: effect_year is now .
+  road-cover: effect_career is now m38_effect_001:1|m38_effect_011:2|m38_effect_025:1|m38_effect_031:1|m38_effect_026:1|m38_effect_032:1|m38_effect_037:1|m38_effect_002:2|m38_effect_027:1|m38_effect_033:1|m38_effect_038:1|m38_effect_003:2|m38_effect_012:3|m38_effect_017:4|m38_effect_018:3|m38_effect_019:2|m38_effect_028:1|m38_effect_034:1|m38_effect_004:2|m38_effect_029:1|m38_effect_035:1|m38_effect_039:1|m38_effect_005:2|m38_effect_030:1|m38_effect_036:1|m38_effect_006:2|m38_effect_013:3|m38_effect_020:4|m38_effect_040:1|m38_effect_007:1|m38_effect_014:1|m38_effect_015:1|m38_effect_021:1.
+  road-cover: ui_bonds is now 12.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -1130,61 +1570,61 @@ seed 1
   planted is now 0.
   road-cover: ui_year is now 10.
   road-cover: ui_terrain is now Frostmere.
-  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"114","to":"self"}]}.
-  Wayfinder regains 5 wanderlight (114).
-  The new year begins with 114 Wanderlight: the village's 60-point reserve plus half of your unspent 54.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"133","to":"self"}]}.
+  Wayfinder regains 12 wanderlight (133).
+  The new year begins with 133 Wanderlight: the village's 60-point reserve plus half of your unspent 60. The year's weather effects add 13 more.
   The year turns. Year 10 opens in Hearthwood Village. The Deep Forest turns to Frostmere.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":113}.
   turns is now 113.
 > east
   The party moves to [9, 4], facing east.
-  Wayfinder loses 1 wanderlight (113 left).
+  Wayfinder loses 1 wanderlight (132 left).
   The party is in One Clearing at [4, 6], facing north.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":114}.
   turns is now 114.
 > north
   The party moves to [4, 5], facing north.
-  Wayfinder loses 1 wanderlight (112 left).
+  Wayfinder loses 1 wanderlight (131 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":115}.
   turns is now 115.
 > north
   The party moves to [4, 4], facing north.
-  Wayfinder loses 1 wanderlight (111 left).
+  Wayfinder loses 1 wanderlight (130 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":116}.
   turns is now 116.
 > north
   The party moves to [4, 3], facing north.
-  Wayfinder loses 1 wanderlight (110 left).
+  Wayfinder loses 1 wanderlight (129 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":117}.
   turns is now 117.
 > east
   The party moves to [5, 3], facing east.
-  Wayfinder loses 1 wanderlight (109 left).
+  Wayfinder loses 1 wanderlight (128 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":118}.
   turns is now 118.
 > east
   The party moves to [6, 3], facing east.
-  Wayfinder loses 1 wanderlight (108 left).
+  Wayfinder loses 1 wanderlight (127 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":119}.
   turns is now 119.
 > east
   The party moves to [7, 3], facing east.
-  Wayfinder loses 1 wanderlight (107 left).
+  Wayfinder loses 1 wanderlight (126 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":120}.
   turns is now 120.
 > south
   The party moves to [7, 4], facing south.
-  Wayfinder loses 1 wanderlight (106 left).
+  Wayfinder loses 1 wanderlight (125 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":121}.
   turns is now 121.
 > east
   The party moves to [8, 4], facing east.
-  Wayfinder loses 1 wanderlight (105 left).
+  Wayfinder loses 1 wanderlight (124 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":122}.
   turns is now 122.
 > east
   The party moves to [9, 4], facing east.
-  Wayfinder loses 1 wanderlight (104 left).
+  Wayfinder loses 1 wanderlight (123 left).
   The party is in Deep Forest at [5, 4], facing north.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
@@ -1227,6 +1667,57 @@ seed 1
   Received 1 Berries.
   The storehouse gains 1 Timber, 1 Berries.
   Year 10 in Hearthwood closes: 0 neighbour reunited, 2 piece(s) made, 123 turns taken.
+  road-cover: {"op":"run_event","event":"road-cover:marlow_yearly"}.
+  Marlow has set a lantern on every windowsill. “A year turns easier when someone remembers the way back.”
+  road-cover: {"op":"run_event","event":"road-cover:tansy_yearly"}.
+  Tansy has baked a ring of seed-bread for the green. “One for every neighbour still on the path,” she says.
+  road-cover: {"op":"run_event","event":"road-cover:bram_yearly"}.
+  Bram has mended the green’s benches and gate. “A year of honest woodwork,” he says, wiping his hands.
+  road-cover: {"op":"run_event","event":"road-cover:elowen_yearly"}.
+  Elowen has woven a long teal banner for the year’s end. “For the ones who came back,” she says.
+  road-cover: {"op":"run_event","event":"road-cover:rowan_yearly"}.
+  Rowan counts the year’s saplings on his fingers. “A good row,” he says. “A good year.”
+  road-cover: {"op":"run_event","event":"road-cover:juniper_yearly"}.
+  Juniper hangs a wreath of herbs over the well. “Let the new year smell of growing things,” she says.
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-rules:well_wishes","count":"1","to":"self"}}.
+  Received 1x Well Wishes.
+  Hearthkeeper Marlow shares the Well Wishes charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_marlow","value":3}.
+  bond_marlow is now 3.
+  Marlow keeps a chair by the fire for you. You talk until the last ember.
+  road-cover: {"op":"record_history","category":"bond","title":"A Seat by Marlow\u0027s Hearth","text":"Marlow keeps a chair by the fire for you. You talk until the last ember."}.
+  [Monday, January 1, 1 10:51] A Seat by Marlow's Hearth: Marlow keeps a chair by the fire for you. You talk until the last ember.
+  The Blizzard howls outside, but the banked fire holds. Its warmth follows you into the new year.
+  road-cover: {"op":"record_history","category":"weather","title":"Blizzard Banked Fire","text":"The Blizzard howls outside, but the banked fire holds. Its warmth follows you into the new year."}.
+  [Monday, January 1, 1 10:51] Blizzard Banked Fire: The Blizzard howls outside, but the banked fire holds. Its warmth follows you into the new year.
+  Frostmere's meltwater runs clear. Its cold promise lingers as a bright reserve.
+  road-cover: {"op":"record_history","category":"weather","title":"Meltwater Promise","text":"Frostmere\u0027s meltwater runs clear. Its cold promise lingers as a bright reserve."}.
+  [Monday, January 1, 1 10:51] Meltwater Promise: Frostmere's meltwater runs clear. Its cold promise lingers as a bright reserve.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:timber","amount":"2","to":"self"}}.
+  Received 2 Timber.
+  Frostmere's cold cellar keeps the winter timber dry and honest.
+  road-cover: {"op":"record_history","category":"resource","title":"Frostmere Stores","text":"Frostmere\u0027s cold cellar keeps the winter timber dry and honest."}.
+  [Monday, January 1, 1 10:51] Frostmere Stores: Frostmere's cold cellar keeps the winter timber dry and honest.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:hearth_mark","amount":"3","to":"self"}}.
+  Received 3 Hearth Mark.
+  A late harvest is carried in before the first hard frost. The green pays its thanks.
+  road-cover: {"op":"record_history","category":"resource","title":"Late Harvest","text":"A late harvest is carried in before the first hard frost. The green pays its thanks."}.
+  [Monday, January 1, 1 10:51] Late Harvest: A late harvest is carried in before the first hard frost. The green pays its thanks.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_mossy_log","value":1}.
+  trophy_mossy_log is now 1.
+  Trophy gained: Mossy Log.
+  A mossy log from the old clearing is named as part of your road.
+  road-cover: {"op":"record_history","category":"legacy","title":"Mossy Log","text":"A mossy log from the old clearing is named as part of your road."}.
+  [Monday, January 1, 1 10:51] Mossy Log: A mossy log from the old clearing is named as part of your road.
+  road-cover: effect_year is now .
+  road-cover: effect_career is now m38_effect_001:1|m38_effect_011:2|m38_effect_025:1|m38_effect_031:1|m38_effect_026:1|m38_effect_032:1|m38_effect_037:1|m38_effect_002:2|m38_effect_027:1|m38_effect_033:1|m38_effect_038:1|m38_effect_003:2|m38_effect_012:3|m38_effect_017:4|m38_effect_018:3|m38_effect_019:2|m38_effect_028:1|m38_effect_034:1|m38_effect_004:2|m38_effect_029:1|m38_effect_035:1|m38_effect_039:1|m38_effect_005:2|m38_effect_030:1|m38_effect_036:1|m38_effect_006:2|m38_effect_013:3|m38_effect_020:4|m38_effect_040:1|m38_effect_007:2|m38_effect_014:2|m38_effect_015:2|m38_effect_021:2|m38_effect_024:1|m38_effect_041:1.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":13}.
+  charms_owned is now 13.
+  road-cover: ui_charms is now 13.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophies_owned","value":17}.
+  trophies_owned is now 17.
+  road-cover: ui_trophies is now 17.
+  road-cover: ui_bonds is now 13.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -1247,61 +1738,61 @@ seed 1
   planted is now 0.
   road-cover: ui_year is now 11.
   road-cover: ui_terrain is now Frostmere.
-  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"112","to":"self"}]}.
-  Wayfinder regains 8 wanderlight (112).
-  The new year begins with 112 Wanderlight: the village's 60-point reserve plus half of your unspent 52.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"134","to":"self"}]}.
+  Wayfinder regains 11 wanderlight (134).
+  The new year begins with 134 Wanderlight: the village's 60-point reserve plus half of your unspent 61. The year's weather effects add 13 more.
   The year turns. Year 11 opens in Hearthwood Village. The Deep Forest turns to Frostmere.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":124}.
   turns is now 124.
 > east
   The party moves to [9, 4], facing east.
-  Wayfinder loses 1 wanderlight (111 left).
+  Wayfinder loses 1 wanderlight (133 left).
   The party is in One Clearing at [4, 6], facing north.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":125}.
   turns is now 125.
 > north
   The party moves to [4, 5], facing north.
-  Wayfinder loses 1 wanderlight (110 left).
+  Wayfinder loses 1 wanderlight (132 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":126}.
   turns is now 126.
 > north
   The party moves to [4, 4], facing north.
-  Wayfinder loses 1 wanderlight (109 left).
+  Wayfinder loses 1 wanderlight (131 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":127}.
   turns is now 127.
 > north
   The party moves to [4, 3], facing north.
-  Wayfinder loses 1 wanderlight (108 left).
+  Wayfinder loses 1 wanderlight (130 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":128}.
   turns is now 128.
 > east
   The party moves to [5, 3], facing east.
-  Wayfinder loses 1 wanderlight (107 left).
+  Wayfinder loses 1 wanderlight (129 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":129}.
   turns is now 129.
 > east
   The party moves to [6, 3], facing east.
-  Wayfinder loses 1 wanderlight (106 left).
+  Wayfinder loses 1 wanderlight (128 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":130}.
   turns is now 130.
 > east
   The party moves to [7, 3], facing east.
-  Wayfinder loses 1 wanderlight (105 left).
+  Wayfinder loses 1 wanderlight (127 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":131}.
   turns is now 131.
 > south
   The party moves to [7, 4], facing south.
-  Wayfinder loses 1 wanderlight (104 left).
+  Wayfinder loses 1 wanderlight (126 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":132}.
   turns is now 132.
 > east
   The party moves to [8, 4], facing east.
-  Wayfinder loses 1 wanderlight (103 left).
+  Wayfinder loses 1 wanderlight (125 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":133}.
   turns is now 133.
 > east
   The party moves to [9, 4], facing east.
-  Wayfinder loses 1 wanderlight (102 left).
+  Wayfinder loses 1 wanderlight (124 left).
   The party is in Deep Forest at [5, 4], facing north.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
@@ -1344,6 +1835,25 @@ seed 1
   Received 1 Berries.
   The storehouse gains 1 Timber, 1 Berries.
   Year 11 in Hearthwood closes: 0 neighbour reunited, 2 piece(s) made, 134 turns taken.
+  road-cover: {"op":"run_event","event":"road-cover:marlow_yearly"}.
+  Marlow has set a lantern on every windowsill. “A year turns easier when someone remembers the way back.”
+  road-cover: {"op":"run_event","event":"road-cover:tansy_yearly"}.
+  Tansy has baked a ring of seed-bread for the green. “One for every neighbour still on the path,” she says.
+  road-cover: {"op":"run_event","event":"road-cover:bram_yearly"}.
+  Bram has mended the green’s benches and gate. “A year of honest woodwork,” he says, wiping his hands.
+  road-cover: {"op":"run_event","event":"road-cover:elowen_yearly"}.
+  Elowen has woven a long teal banner for the year’s end. “For the ones who came back,” she says.
+  road-cover: {"op":"run_event","event":"road-cover:rowan_yearly"}.
+  Rowan counts the year’s saplings on his fingers. “A good row,” he says. “A good year.”
+  road-cover: {"op":"run_event","event":"road-cover:juniper_yearly"}.
+  Juniper hangs a wreath of herbs over the well. “Let the new year smell of growing things,” she says.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:hearth_mark","amount":"3","to":"self"}}.
+  Received 3 Hearth Mark.
+  A late harvest is carried in before the first hard frost. The green pays its thanks.
+  road-cover: {"op":"record_history","category":"resource","title":"Late Harvest","text":"A late harvest is carried in before the first hard frost. The green pays its thanks."}.
+  [Monday, January 1, 1 11:01] Late Harvest: A late harvest is carried in before the first hard frost. The green pays its thanks.
+  road-cover: effect_year is now .
+  road-cover: effect_career is now m38_effect_001:1|m38_effect_011:2|m38_effect_025:1|m38_effect_031:1|m38_effect_026:1|m38_effect_032:1|m38_effect_037:1|m38_effect_002:2|m38_effect_027:1|m38_effect_033:1|m38_effect_038:1|m38_effect_003:2|m38_effect_012:3|m38_effect_017:4|m38_effect_018:3|m38_effect_019:2|m38_effect_028:1|m38_effect_034:1|m38_effect_004:2|m38_effect_029:1|m38_effect_035:1|m38_effect_039:1|m38_effect_005:2|m38_effect_030:1|m38_effect_036:1|m38_effect_006:2|m38_effect_013:3|m38_effect_020:4|m38_effect_040:1|m38_effect_007:2|m38_effect_014:2|m38_effect_015:2|m38_effect_021:2|m38_effect_041:1|m38_effect_024:2.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -1374,9 +1884,9 @@ seed 1
   planted is now 0.
   road-cover: ui_year is now 12.
   road-cover: ui_terrain is now Icehollow.
-  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"111","to":"self"}]}.
-  Wayfinder regains 9 wanderlight (111).
-  The new year begins with 111 Wanderlight: the village's 60-point reserve plus half of your unspent 51.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"122","to":"self"}]}.
+  Wayfinder loses 2 wanderlight (122 left).
+  The new year begins with 122 Wanderlight: the village's 60-point reserve plus half of your unspent 62.
   The year turns. Year 12 opens in Hearthwood Village. The Deep Forest turns to Icehollow. The weather turns to Deep Snow.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":135}.
   turns is now 135.
@@ -1461,6 +1971,65 @@ seed 1
   Received 1 Berries.
   The storehouse gains 1 Timber, 1 Berries.
   Year 12 in Hearthwood closes: 0 neighbour reunited, 2 piece(s) made, 145 turns taken.
+  road-cover: {"op":"run_event","event":"road-cover:marlow_yearly"}.
+  Marlow has set a lantern on every windowsill. “A year turns easier when someone remembers the way back.”
+  road-cover: {"op":"run_event","event":"road-cover:tansy_yearly"}.
+  Tansy has baked a ring of seed-bread for the green. “One for every neighbour still on the path,” she says.
+  road-cover: {"op":"run_event","event":"road-cover:bram_yearly"}.
+  Bram has mended the green’s benches and gate. “A year of honest woodwork,” he says, wiping his hands.
+  road-cover: {"op":"run_event","event":"road-cover:elowen_yearly"}.
+  Elowen has woven a long teal banner for the year’s end. “For the ones who came back,” she says.
+  road-cover: {"op":"run_event","event":"road-cover:rowan_yearly"}.
+  Rowan counts the year’s saplings on his fingers. “A good row,” he says. “A good year.”
+  road-cover: {"op":"run_event","event":"road-cover:juniper_yearly"}.
+  Juniper hangs a wreath of herbs over the well. “Let the new year smell of growing things,” she says.
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-rules:seed_bread","count":"1","to":"self"}}.
+  Received 1x Seed Bread.
+  Tansy shares the Seed Bread charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_clover_cup","value":1}.
+  trophy_clover_cup is now 1.
+  Tansy gives you the Clover Cup trophy.
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_tansy","value":3}.
+  bond_tansy is now 3.
+  Tansy's winter loaf comes out dark and sweet. She saves you the end piece.
+  road-cover: {"op":"record_history","category":"bond","title":"Tansy\u0027s Winter Loaf","text":"Tansy\u0027s winter loaf comes out dark and sweet. She saves you the end piece."}.
+  [Monday, January 1, 1 11:11] Tansy's Winter Loaf: Tansy's winter loaf comes out dark and sweet. She saves you the end piece.
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-rules:pale_timber","count":"1","to":"self"}}.
+  Received 1x Pale Timber.
+  Bram shares the Pale Timber charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_hollow_stump","value":1}.
+  trophy_hollow_stump is now 1.
+  Bram gives you the Hollow Stump trophy.
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_bram","value":3}.
+  bond_bram is now 3.
+  Bram shows you the long shelf he built for the tools he never thought he'd use.
+  road-cover: {"op":"record_history","category":"bond","title":"Bram\u0027s Long Workshop","text":"Bram shows you the long shelf he built for the tools he never thought he\u0027d use."}.
+  [Monday, January 1, 1 11:11] Bram's Long Workshop: Bram shows you the long shelf he built for the tools he never thought he'd use.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:berries","amount":"2","to":"self"}}.
+  Received 2 Berries.
+  Ishollow's blue ice yields a cache of berries, still bright from the summer before.
+  road-cover: {"op":"record_history","category":"resource","title":"Icehollow Cache","text":"Ishollow\u0027s blue ice yields a cache of berries, still bright from the summer before."}.
+  [Monday, January 1, 1 11:11] Icehollow Cache: Ishollow's blue ice yields a cache of berries, still bright from the summer before.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:hearth_mark","amount":"3","to":"self"}}.
+  Received 3 Hearth Mark.
+  A late harvest is carried in before the first hard frost. The green pays its thanks.
+  road-cover: {"op":"record_history","category":"resource","title":"Late Harvest","text":"A late harvest is carried in before the first hard frost. The green pays its thanks."}.
+  [Monday, January 1, 1 11:11] Late Harvest: A late harvest is carried in before the first hard frost. The green pays its thanks.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_stone_marker","value":1}.
+  trophy_stone_marker is now 1.
+  Trophy gained: Stone Marker.
+  A stone marker is set at the lane's edge with your year cut into it.
+  road-cover: {"op":"record_history","category":"legacy","title":"Stone Marker","text":"A stone marker is set at the lane\u0027s edge with your year cut into it."}.
+  [Monday, January 1, 1 11:11] Stone Marker: A stone marker is set at the lane's edge with your year cut into it.
+  road-cover: effect_year is now .
+  road-cover: effect_career is now m38_effect_001:1|m38_effect_011:2|m38_effect_025:1|m38_effect_031:1|m38_effect_026:1|m38_effect_032:1|m38_effect_037:1|m38_effect_002:2|m38_effect_027:1|m38_effect_033:1|m38_effect_038:1|m38_effect_003:2|m38_effect_012:3|m38_effect_017:4|m38_effect_018:3|m38_effect_019:2|m38_effect_028:1|m38_effect_034:1|m38_effect_004:2|m38_effect_029:1|m38_effect_035:1|m38_effect_039:1|m38_effect_005:2|m38_effect_030:1|m38_effect_036:1|m38_effect_006:2|m38_effect_013:3|m38_effect_020:4|m38_effect_040:1|m38_effect_007:2|m38_effect_014:2|m38_effect_015:2|m38_effect_021:2|m38_effect_041:1|m38_effect_008:1|m38_effect_009:1|m38_effect_022:1|m38_effect_024:3|m38_effect_042:1.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":15}.
+  charms_owned is now 15.
+  road-cover: ui_charms is now 15.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophies_owned","value":20}.
+  trophies_owned is now 20.
+  road-cover: ui_trophies is now 20.
+  road-cover: ui_bonds is now 15.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -1481,9 +2050,9 @@ seed 1
   planted is now 0.
   road-cover: ui_year is now 13.
   road-cover: ui_terrain is now Icehollow.
-  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"115","to":"self"}]}.
-  Wayfinder regains 4 wanderlight (115).
-  The new year begins with 115 Wanderlight: the village's 60-point reserve plus half of your unspent 55.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"121","to":"self"}]}.
+  Wayfinder loses 1 wanderlight (121 left).
+  The new year begins with 121 Wanderlight: the village's 60-point reserve plus half of your unspent 61.
   The year turns. Year 13 opens in Hearthwood Village. The Deep Forest turns to Icehollow.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":146}.
   turns is now 146.
@@ -1568,6 +2137,51 @@ seed 1
   Received 1 Berries.
   The storehouse gains 1 Timber, 1 Berries.
   Year 13 in Hearthwood closes: 0 neighbour reunited, 2 piece(s) made, 156 turns taken.
+  road-cover: {"op":"run_event","event":"road-cover:marlow_yearly"}.
+  Marlow has set a lantern on every windowsill. “A year turns easier when someone remembers the way back.”
+  road-cover: {"op":"run_event","event":"road-cover:tansy_yearly"}.
+  Tansy has baked a ring of seed-bread for the green. “One for every neighbour still on the path,” she says.
+  road-cover: {"op":"run_event","event":"road-cover:bram_yearly"}.
+  Bram has mended the green’s benches and gate. “A year of honest woodwork,” he says, wiping his hands.
+  road-cover: {"op":"run_event","event":"road-cover:elowen_yearly"}.
+  Elowen has woven a long teal banner for the year’s end. “For the ones who came back,” she says.
+  road-cover: {"op":"run_event","event":"road-cover:rowan_yearly"}.
+  Rowan counts the year’s saplings on his fingers. “A good row,” he says. “A good year.”
+  road-cover: {"op":"run_event","event":"road-cover:juniper_yearly"}.
+  Juniper hangs a wreath of herbs over the well. “Let the new year smell of growing things,” she says.
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-rules:bakers_measure","count":"1","to":"self"}}.
+  Received 1x Baker's Measure.
+  Tansy shares the Baker's Measure charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_mushroom_ring","value":1}.
+  trophy_mushroom_ring is now 1.
+  Tansy gives you the Mushroom Ring trophy.
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_tansy","value":4}.
+  bond_tansy is now 4.
+  Tansy's winter loaf comes out dark and sweet. She saves you the end piece.
+  road-cover: {"op":"record_history","category":"bond","title":"Tansy\u0027s Winter Loaf","text":"Tansy\u0027s winter loaf comes out dark and sweet. She saves you the end piece."}.
+  [Monday, January 1, 1 11:21] Tansy's Winter Loaf: Tansy's winter loaf comes out dark and sweet. She saves you the end piece.
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-rules:gate_mender","count":"1","to":"self"}}.
+  Received 1x Gate Mender.
+  Bram shares the Gate Mender charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_bram","value":4}.
+  bond_bram is now 4.
+  Bram shows you the long shelf he built for the tools he never thought he'd use.
+  road-cover: {"op":"record_history","category":"bond","title":"Bram\u0027s Long Workshop","text":"Bram shows you the long shelf he built for the tools he never thought he\u0027d use."}.
+  [Monday, January 1, 1 11:21] Bram's Long Workshop: Bram shows you the long shelf he built for the tools he never thought he'd use.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:berries","amount":"2","to":"self"}}.
+  Received 2 Berries.
+  Ishollow's blue ice yields a cache of berries, still bright from the summer before.
+  road-cover: {"op":"record_history","category":"resource","title":"Icehollow Cache","text":"Ishollow\u0027s blue ice yields a cache of berries, still bright from the summer before."}.
+  [Monday, January 1, 1 11:21] Icehollow Cache: Ishollow's blue ice yields a cache of berries, still bright from the summer before.
+  road-cover: effect_year is now .
+  road-cover: effect_career is now m38_effect_001:1|m38_effect_011:2|m38_effect_025:1|m38_effect_031:1|m38_effect_026:1|m38_effect_032:1|m38_effect_037:1|m38_effect_002:2|m38_effect_027:1|m38_effect_033:1|m38_effect_038:1|m38_effect_003:2|m38_effect_012:3|m38_effect_017:4|m38_effect_018:3|m38_effect_019:2|m38_effect_028:1|m38_effect_034:1|m38_effect_004:2|m38_effect_029:1|m38_effect_035:1|m38_effect_039:1|m38_effect_005:2|m38_effect_030:1|m38_effect_036:1|m38_effect_006:2|m38_effect_013:3|m38_effect_020:4|m38_effect_040:1|m38_effect_007:2|m38_effect_014:2|m38_effect_015:2|m38_effect_021:2|m38_effect_041:1|m38_effect_024:3|m38_effect_042:1|m38_effect_008:2|m38_effect_009:2|m38_effect_022:2.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":17}.
+  charms_owned is now 17.
+  road-cover: ui_charms is now 17.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophies_owned","value":21}.
+  trophies_owned is now 21.
+  road-cover: ui_trophies is now 21.
+  road-cover: ui_bonds is now 17.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -1588,9 +2202,9 @@ seed 1
   planted is now 0.
   road-cover: ui_year is now 14.
   road-cover: ui_terrain is now Icehollow.
-  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"117","to":"self"}]}.
-  Wayfinder regains 2 wanderlight (117).
-  The new year begins with 117 Wanderlight: the village's 60-point reserve plus half of your unspent 57.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"120","to":"self"}]}.
+  Wayfinder loses 1 wanderlight (120 left).
+  The new year begins with 120 Wanderlight: the village's 60-point reserve plus half of your unspent 60.
   The year turns. Year 14 opens in Hearthwood Village. The Deep Forest turns to Icehollow.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":157}.
   turns is now 157.
@@ -1676,6 +2290,19 @@ seed 1
   Received 1 Berries.
   The storehouse gains 1 Timber, 1 Berries.
   Year 14 in Hearthwood closes: 0 neighbour reunited, 2 piece(s) made, 167 turns taken.
+  road-cover: {"op":"run_event","event":"road-cover:marlow_yearly"}.
+  Marlow has set a lantern on every windowsill. “A year turns easier when someone remembers the way back.”
+  road-cover: {"op":"run_event","event":"road-cover:tansy_yearly"}.
+  Tansy has baked a ring of seed-bread for the green. “One for every neighbour still on the path,” she says.
+  road-cover: {"op":"run_event","event":"road-cover:bram_yearly"}.
+  Bram has mended the green’s benches and gate. “A year of honest woodwork,” he says, wiping his hands.
+  road-cover: {"op":"run_event","event":"road-cover:elowen_yearly"}.
+  Elowen has woven a long teal banner for the year’s end. “For the ones who came back,” she says.
+  road-cover: {"op":"run_event","event":"road-cover:rowan_yearly"}.
+  Rowan counts the year’s saplings on his fingers. “A good row,” he says. “A good year.”
+  road-cover: {"op":"run_event","event":"road-cover:juniper_yearly"}.
+  Juniper hangs a wreath of herbs over the well. “Let the new year smell of growing things,” she says.
+  road-cover: effect_year is now .
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -1706,61 +2333,60 @@ seed 1
   planted is now 0.
   road-cover: ui_year is now 15.
   road-cover: ui_terrain is now Weaver.
-  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"118","to":"self"}]}.
-  Wayfinder regains 1 wanderlight (118).
-  The new year begins with 118 Wanderlight: the village's 60-point reserve plus half of your unspent 58.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"120","to":"self"}]}.
+  The new year begins with 120 Wanderlight: the village's 60-point reserve plus half of your unspent 60.
   The year turns. Year 15 opens in Hearthwood Village. The Deep Forest turns to Weaver. The weather turns to Blizzard.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":168}.
   turns is now 168.
 > east
   The party moves to [9, 4], facing east.
-  Wayfinder loses 1 wanderlight (117 left).
+  Wayfinder loses 1 wanderlight (119 left).
   The party is in One Clearing at [4, 6], facing north.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":169}.
   turns is now 169.
 > north
   The party moves to [4, 5], facing north.
-  Wayfinder loses 1 wanderlight (116 left).
+  Wayfinder loses 1 wanderlight (118 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":170}.
   turns is now 170.
 > north
   The party moves to [4, 4], facing north.
-  Wayfinder loses 1 wanderlight (115 left).
+  Wayfinder loses 1 wanderlight (117 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":171}.
   turns is now 171.
 > north
   The party moves to [4, 3], facing north.
-  Wayfinder loses 1 wanderlight (114 left).
+  Wayfinder loses 1 wanderlight (116 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":172}.
   turns is now 172.
 > east
   The party moves to [5, 3], facing east.
-  Wayfinder loses 1 wanderlight (113 left).
+  Wayfinder loses 1 wanderlight (115 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":173}.
   turns is now 173.
 > east
   The party moves to [6, 3], facing east.
-  Wayfinder loses 1 wanderlight (112 left).
+  Wayfinder loses 1 wanderlight (114 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":174}.
   turns is now 174.
 > east
   The party moves to [7, 3], facing east.
-  Wayfinder loses 1 wanderlight (111 left).
+  Wayfinder loses 1 wanderlight (113 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":175}.
   turns is now 175.
 > south
   The party moves to [7, 4], facing south.
-  Wayfinder loses 1 wanderlight (110 left).
+  Wayfinder loses 1 wanderlight (112 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":176}.
   turns is now 176.
 > east
   The party moves to [8, 4], facing east.
-  Wayfinder loses 1 wanderlight (109 left).
+  Wayfinder loses 1 wanderlight (111 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":177}.
   turns is now 177.
 > east
   The party moves to [9, 4], facing east.
-  Wayfinder loses 1 wanderlight (108 left).
+  Wayfinder loses 1 wanderlight (110 left).
   The party is in Deep Forest at [5, 4], facing north.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
@@ -1803,6 +2429,46 @@ seed 1
   Received 1 Berries.
   The storehouse gains 1 Timber, 1 Berries.
   Year 15 in Hearthwood closes: 0 neighbour reunited, 2 piece(s) made, 178 turns taken.
+  road-cover: {"op":"run_event","event":"road-cover:marlow_yearly"}.
+  Marlow has set a lantern on every windowsill. “A year turns easier when someone remembers the way back.”
+  road-cover: {"op":"run_event","event":"road-cover:tansy_yearly"}.
+  Tansy has baked a ring of seed-bread for the green. “One for every neighbour still on the path,” she says.
+  road-cover: {"op":"run_event","event":"road-cover:bram_yearly"}.
+  Bram has mended the green’s benches and gate. “A year of honest woodwork,” he says, wiping his hands.
+  road-cover: {"op":"run_event","event":"road-cover:elowen_yearly"}.
+  Elowen has woven a long teal banner for the year’s end. “For the ones who came back,” she says.
+  road-cover: {"op":"run_event","event":"road-cover:rowan_yearly"}.
+  Rowan counts the year’s saplings on his fingers. “A good row,” he says. “A good year.”
+  road-cover: {"op":"run_event","event":"road-cover:juniper_yearly"}.
+  Juniper hangs a wreath of herbs over the well. “Let the new year smell of growing things,” she says.
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-rules:teal_thread","count":"1","to":"self"}}.
+  Received 1x Teal Thread.
+  Elowen shares the Teal Thread charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_bee_skep","value":1}.
+  trophy_bee_skep is now 1.
+  Elowen gives you the Bee Skep trophy.
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_elowen","value":3}.
+  bond_elowen is now 3.
+  Elowen's loom clicks into dusk. She leaves room on the bench for you.
+  road-cover: {"op":"record_history","category":"bond","title":"Elowen\u0027s Loom at Dusk","text":"Elowen\u0027s loom clicks into dusk. She leaves room on the bench for you."}.
+  [Monday, January 1, 1 11:41] Elowen's Loom at Dusk: Elowen's loom clicks into dusk. She leaves room on the bench for you.
+  The Weaver's hush settles over the lane. For one long moment, the whole wood breathes with you.
+  road-cover: {"op":"record_history","category":"weather","title":"Weaver\u0027s Hush","text":"The Weaver\u0027s hush settles over the lane. For one long moment, the whole wood breathes with you."}.
+  [Monday, January 1, 1 11:41] Weaver's Hush: The Weaver's hush settles over the lane. For one long moment, the whole wood breathes with you.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:herbs","amount":"3","to":"self"}}.
+  Received 3 Herbs.
+  The Weaver's gift is a bundle of herbs tied in violet thread.
+  road-cover: {"op":"record_history","category":"resource","title":"Weaver\u0027s Gift","text":"The Weaver\u0027s gift is a bundle of herbs tied in violet thread."}.
+  [Monday, January 1, 1 11:41] Weaver's Gift: The Weaver's gift is a bundle of herbs tied in violet thread.
+  road-cover: effect_year is now .
+  road-cover: effect_career is now m38_effect_001:1|m38_effect_011:2|m38_effect_025:1|m38_effect_031:1|m38_effect_026:1|m38_effect_032:1|m38_effect_037:1|m38_effect_002:2|m38_effect_027:1|m38_effect_033:1|m38_effect_038:1|m38_effect_003:2|m38_effect_012:3|m38_effect_017:4|m38_effect_018:3|m38_effect_019:2|m38_effect_028:1|m38_effect_034:1|m38_effect_004:2|m38_effect_029:1|m38_effect_035:1|m38_effect_039:1|m38_effect_005:2|m38_effect_030:1|m38_effect_036:1|m38_effect_006:2|m38_effect_013:3|m38_effect_020:4|m38_effect_040:1|m38_effect_007:2|m38_effect_014:2|m38_effect_015:2|m38_effect_021:2|m38_effect_041:1|m38_effect_024:3|m38_effect_042:1|m38_effect_008:2|m38_effect_009:2|m38_effect_022:2|m38_effect_010:1|m38_effect_016:1|m38_effect_023:1.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":18}.
+  charms_owned is now 18.
+  road-cover: ui_charms is now 18.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophies_owned","value":22}.
+  trophies_owned is now 22.
+  road-cover: ui_trophies is now 22.
+  road-cover: ui_bonds is now 18.
   road-cover: {"op":"set_variable","variable":"road-cover:retired","value":1}.
   retired is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:retirement_year","value":15}.

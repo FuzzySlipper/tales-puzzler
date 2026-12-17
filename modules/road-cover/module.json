@@ -18,6 +18,7 @@
     "files": [
       "scripts/catalogs.ts",
       "scripts/content_data.ts",
+      "scripts/secrets_effects.ts",
       "scripts/weather_energy.ts",
       "scripts/recipes.ts",
       "scripts/behaviors.ts",
@@ -44,7 +45,11 @@
       "ui_trophies": 1,
       "ui_falls": 0,
       "ui_weather_icon": "road-art:weather_cold_snap",
-      "crafted_total": 0
+      "crafted_total": 0,
+      "secrets_seen": "",
+      "secrets_found_total": 0,
+      "effect_year": "",
+      "effect_career": ""
     }
   },
   "provenance": "Original Road Not Taken-inspired cover campaign by FuzzySlipper. No original game text, maps, art or audio shipped. MIT."

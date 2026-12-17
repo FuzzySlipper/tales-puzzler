@@ -212,6 +212,11 @@ seed 1
   Received 1 Herbs.
   The storehouse gains 1 Timber, 1 Berries, 1 Herbs.
   Year 1 in Hearthwood closes: 1 neighbour reunited, 2 piece(s) made, 24 turns taken.
+  The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.
+  road-cover: {"op":"record_history","category":"weather","title":"Cold Snap Kindling","text":"The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead."}.
+  [Monday, January 1, 1 09:21] Cold Snap Kindling: The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.
+  road-cover: effect_year is now .
+  road-cover: effect_career is now m38_effect_011:1.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -233,9 +238,9 @@ seed 1
   road-cover: ui_year is now 2.
   road-cover: ui_terrain is now Hearthwood.
   road-cover: ui_reunited is now 0.
-  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"99","to":"self"}]}.
-  Wayfinder regains 21 wanderlight (99).
-  The new year begins with 99 Wanderlight: the village's 60-point reserve plus half of your unspent 39.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"103","to":"self"}]}.
+  Wayfinder regains 25 wanderlight (103).
+  The new year begins with 103 Wanderlight: the village's 60-point reserve plus half of your unspent 39. The year's weather effects add 4 more.
   The year turns. Year 2 opens in Hearthwood Village. The Deep Forest turns to Hearthwood.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":25}.
   turns is now 25.
@@ -250,11 +255,13 @@ seed 1
   The adventure ends. The Wayfinder lays down the lantern early. After 1 year: 1 neighbour(s) home, 2 piece(s) made, 0 fall(s). The stone is carved in the Hearthwood graveyard. The road goes on.
 > journal
   Road We Took — Hearthwood Village [8, 4] facing west (day 0, 21 steps) [ENDED]
-  Party: Wayfinder (Wayfinder 1, wanderlight 99/400, Cold Snap)
+  Party: Wayfinder (Wayfinder 1, wanderlight 103/400, Cold Snap)
   Wealth: Hearth Mark 7 | Timber 1 | Berries 1 | Herbs 1
   Status: Year=2 | Weather=Cold Snap | Reunited=0 | Turns=25 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1 | Falls=0 | Terrain=Hearthwood
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
+  History (1):
+  - [Monday, January 1, 1 09:21] (weather) Cold Snap Kindling: The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.
   Codex (14):
   - [Almanac] The Deep Forest: Beyond the east gate the paths rearrange themselves every year. Six rooms, one locked—the flowers know where the doors are.
   - [Almanac] Forest Blossoms: Three connected blossoms make a key-group. In the Deep Forest they are found in at least two rooms before the locked gate.

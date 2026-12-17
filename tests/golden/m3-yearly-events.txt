@@ -212,6 +212,11 @@ seed 1
   Received 1 Herbs.
   The storehouse gains 1 Timber, 1 Berries, 1 Herbs.
   Year 1 in Hearthwood closes: 1 neighbour reunited, 2 piece(s) made, 24 turns taken.
+  The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.
+  road-cover: {"op":"record_history","category":"weather","title":"Cold Snap Kindling","text":"The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead."}.
+  [Monday, January 1, 1 09:21] Cold Snap Kindling: The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.
+  road-cover: effect_year is now .
+  road-cover: effect_career is now m38_effect_011:1.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -233,9 +238,9 @@ seed 1
   road-cover: ui_year is now 2.
   road-cover: ui_terrain is now Hearthwood.
   road-cover: ui_reunited is now 0.
-  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"99","to":"self"}]}.
-  Wayfinder regains 21 wanderlight (99).
-  The new year begins with 99 Wanderlight: the village's 60-point reserve plus half of your unspent 39.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"103","to":"self"}]}.
+  Wayfinder regains 25 wanderlight (103).
+  The new year begins with 103 Wanderlight: the village's 60-point reserve plus half of your unspent 39. The year's weather effects add 4 more.
   The year turns. Year 2 opens in Hearthwood Village. The Deep Forest turns to Hearthwood.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":25}.
   turns is now 25.
@@ -567,6 +572,42 @@ seed 1
   Rowan counts the year’s saplings on his fingers. “A good row,” he says. “A good year.”
   road-cover: {"op":"run_event","event":"road-cover:juniper_yearly"}.
   Juniper hangs a wreath of herbs over the well. “Let the new year smell of growing things,” she says.
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-rules:lantern_vigil","count":"1","to":"self"}}.
+  Received 1x Lantern Vigil.
+  Hearthkeeper Marlow shares the Lantern Vigil charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_homeward_bell","value":1}.
+  trophy_homeward_bell is now 1.
+  Hearthkeeper Marlow gives you the Homeward Bell trophy.
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_marlow","value":2}.
+  bond_marlow is now 2.
+  Marlow leaves a lantern where the lane bends, and the year feels lighter.
+  road-cover: {"op":"record_history","category":"bond","title":"Marlow\u0027s Lantern","text":"Marlow leaves a lantern where the lane bends, and the year feels lighter."}.
+  [Monday, January 1, 1 09:45] Marlow's Lantern: Marlow leaves a lantern where the lane bends, and the year feels lighter.
+  The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.
+  road-cover: {"op":"record_history","category":"weather","title":"Cold Snap Kindling","text":"The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead."}.
+  [Monday, January 1, 1 09:45] Cold Snap Kindling: The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:timber","amount":"1","to":"self"}}.
+  Received 1 Timber.
+  The woodpile is counted twice. A few sound lengths go into the storehouse.
+  road-cover: {"op":"record_history","category":"resource","title":"Timber Tally","text":"The woodpile is counted twice. A few sound lengths go into the storehouse."}.
+  [Monday, January 1, 1 09:45] Timber Tally: The woodpile is counted twice. A few sound lengths go into the storehouse.
+  Secret revealed: Amber Thistle.
+  The Almanac opens by itself to the Amber Thistle. A note appears in the margin.
+  road-cover: {"op":"record_history","category":"curiosity","title":"Whisper of Amber Thistle","text":"The Almanac opens by itself to the Amber Thistle. A note appears in the margin."}.
+  [Monday, January 1, 1 09:45] Whisper of Amber Thistle: The Almanac opens by itself to the Amber Thistle. A note appears in the margin.
+  road-cover: effect_year is now .
+  road-cover: effect_career is now m38_effect_001:1|m38_effect_011:2|m38_effect_017:1|m38_effect_031:1.
+  road-cover: secrets_seen is now m38_secret_002.
+  road-cover: secrets_found_total is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:secrets_found","value":1}.
+  secrets_found is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":7}.
+  charms_owned is now 7.
+  road-cover: ui_charms is now 7.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophies_owned","value":8}.
+  trophies_owned is now 8.
+  road-cover: ui_trophies is now 8.
+  road-cover: ui_bonds is now 7.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -595,20 +636,26 @@ seed 1
   planted is now 0.
   road-cover: ui_year is now 3.
   road-cover: ui_terrain is now Amberfall.
-  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"109","to":"self"}]}.
-  Wayfinder regains 10 wanderlight (109).
-  The new year begins with 109 Wanderlight: the village's 60-point reserve plus half of your unspent 49.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"115","to":"self"}]}.
+  Wayfinder regains 12 wanderlight (115).
+  The new year begins with 115 Wanderlight: the village's 60-point reserve plus half of your unspent 51. The year's weather effects add 4 more.
   The year turns. Year 3 opens in Hearthwood Village. The Deep Forest turns to Amberfall. The weather turns to Still Air.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":68}.
   turns is now 68.
 > journal
   Road We Took — Hearthwood Village [8, 4] facing west (day 0, 45 steps)
-  Party: Wayfinder (Wayfinder 1, wanderlight 109/400, Still Air)
-  Wealth: Hearth Mark 7 | Timber 2 | Berries 2 | Herbs 1
-  Status: Year=3 | Weather=Still Air | Reunited=0 | Turns=68 | Planted=0 | Bonds=6 | Charms=6 | Trophies=7 | Falls=0 | Terrain=Amberfall
+  Party: Wayfinder (Wayfinder 1, wanderlight 115/400, Still Air)
+  Wealth: Hearth Mark 7 | Timber 3 | Berries 2 | Herbs 1
+  Status: Year=3 | Weather=Still Air | Reunited=0 | Turns=68 | Planted=0 | Bonds=7 | Charms=7 | Trophies=8 | Falls=0 | Terrain=Amberfall
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
-  Codex (20):
+  History (5):
+  - [Monday, January 1, 1 09:21] (weather) Cold Snap Kindling: The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.
+  - [Monday, January 1, 1 09:45] (bond) Marlow's Lantern: Marlow leaves a lantern where the lane bends, and the year feels lighter.
+  - [Monday, January 1, 1 09:45] (weather) Cold Snap Kindling: The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.
+  - [Monday, January 1, 1 09:45] (resource) Timber Tally: The woodpile is counted twice. A few sound lengths go into the storehouse.
+  - [Monday, January 1, 1 09:45] (curiosity) Whisper of Amber Thistle: The Almanac opens by itself to the Amber Thistle. A note appears in the margin.
+  Codex (21):
   - [Almanac] The Deep Forest: Beyond the east gate the paths rearrange themselves every year. Six rooms, one locked—the flowers know where the doors are.
   - [Almanac] Forest Blossoms: Three connected blossoms make a key-group. In the Deep Forest they are found in at least two rooms before the locked gate.
   - [Almanac] Mosslings: Shy mosslings hop away from a close Wayfinder. Foragers drift toward fallen branches. Both respect walls, doors and ground.
@@ -629,5 +676,6 @@ seed 1
   - [Almanac] The Long Road: A Wayfinder may serve up to fifteen years. While in Hearthwood Village or your cottage, use retire to lay down the lantern early. The village carves a stone in the Hearthwood Graveyard.
   - [Almanac] Shrine Checkpoints: A warmed forest shrine is a checkpoint for that year. If your Wanderlight fails, you return to the last shrine with Wanderlight restored, carrying cleared and the weather reapplied, at a cost of one Hearth Mark. Without a current shrine, the road returns you to Hearthwood Village.
   - [Almanac] The Six Terrains: The Deep Forest turns through six terrain families as the years pass: Hearthwood, Amberfall, Duskwood, Frostmere, Icehollow and Weaver. The Wayfinder's year tells which face the forest wears; use terrain to read it.
+  - [Almanac] The Secret Almanac: The Hearthwood keeps a second book for things noticed rather than brought home. Use discover to read the place around you; the Almanac remembers what is found.
 > friends
-  Hearthwood bonds — Marlow 1 · Tansy 1 · Bram 1 · Elowen 1 · Rowan 1 · Juniper 1
+  Hearthwood bonds — Marlow 2 · Tansy 1 · Bram 1 · Elowen 1 · Rowan 1 · Juniper 1

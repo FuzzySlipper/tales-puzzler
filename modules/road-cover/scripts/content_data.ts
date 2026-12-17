@@ -4733,3 +4733,1696 @@ const M38_OBJECT_INDEX: Record<string, M38Object> = {};
 for (const entry of M38_OBJECTS) {
     M38_OBJECT_INDEX[entry.id] = entry;
 }
+
+interface M38Secret {
+    id: string;
+    object: string;
+    name: string;
+    family: string;
+    condition: string;
+    yearlyCap: number;
+    careerCap: number;
+    text: string;
+}
+
+const M38_SECRETS: M38Secret[] = [
+    {
+        id: "m38_secret_001",
+        object: "acorn",
+        name: "Acorn",
+        family: "flora",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A fat acorn with a cap of textured scales."
+    },
+    {
+        id: "m38_secret_002",
+        object: "m38_amber_thistle",
+        name: "Amber Thistle",
+        family: "flora",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A small Hearthwood plant that holds the forest's quiet light."
+    },
+    {
+        id: "m38_secret_003",
+        object: "berry_bush",
+        name: "Berry Bush",
+        family: "flora",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "Bright berries hide among the leaves."
+    },
+    {
+        id: "m38_secret_004",
+        object: "m38_bramble_tuft",
+        name: "Bramble Tuft",
+        family: "flora",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A small Hearthwood plant that holds the forest's quiet light."
+    },
+    {
+        id: "m38_secret_005",
+        object: "m38_bright_fern",
+        name: "Bright Fern",
+        family: "flora",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A small Hearthwood plant that holds the forest's quiet light."
+    },
+    {
+        id: "m38_secret_006",
+        object: "m38_clover_reed",
+        name: "Clover Reed",
+        family: "flora",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A small Hearthwood plant that holds the forest's quiet light."
+    },
+    {
+        id: "m38_secret_007",
+        object: "m38_copper_blossom",
+        name: "Copper Blossom",
+        family: "flora",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A small Hearthwood plant that holds the forest's quiet light."
+    },
+    {
+        id: "m38_secret_008",
+        object: "m38_dawn_pod",
+        name: "Dawn Pod",
+        family: "flora",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A small Hearthwood plant that holds the forest's quiet light."
+    },
+    {
+        id: "m38_secret_009",
+        object: "m38_ember_petal",
+        name: "Ember Petal",
+        family: "flora",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A small Hearthwood plant that holds the forest's quiet light."
+    },
+    {
+        id: "m38_secret_010",
+        object: "fallen_branch",
+        name: "Fallen Branch",
+        family: "flora",
+        condition: "area",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A dry branch, light enough to carry."
+    },
+    {
+        id: "m38_secret_011",
+        object: "flower",
+        name: "Forest Blossom",
+        family: "flora",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A pale blossom that hums faintly when its kin are near."
+    },
+    {
+        id: "m38_secret_012",
+        object: "mushroom",
+        name: "Forest Mushroom",
+        family: "flora",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A mushroom with a cap as broad as a thumbprint."
+    },
+    {
+        id: "m38_secret_013",
+        object: "m38_honey_sprig",
+        name: "Honey Sprig",
+        family: "flora",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A small Hearthwood plant that holds the forest's quiet light."
+    },
+    {
+        id: "m38_secret_014",
+        object: "m38_mist_bloom",
+        name: "Mist Bloom",
+        family: "flora",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A small Hearthwood plant that holds the forest's quiet light."
+    },
+    {
+        id: "m38_secret_015",
+        object: "m38_mist_reed",
+        name: "Mist Reed",
+        family: "flora",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A small Hearthwood plant that holds the forest's quiet light."
+    },
+    {
+        id: "m38_secret_016",
+        object: "m38_moon_tendril",
+        name: "Moon Tendril",
+        family: "flora",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A small Hearthwood plant that holds the forest's quiet light."
+    },
+    {
+        id: "m38_secret_017",
+        object: "m38_mossy_cap",
+        name: "Mossy Cap",
+        family: "flora",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A small Hearthwood plant that holds the forest's quiet light."
+    },
+    {
+        id: "m38_secret_018",
+        object: "m38_pale_seed",
+        name: "Pale Seed",
+        family: "flora",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A small Hearthwood plant that holds the forest's quiet light."
+    },
+    {
+        id: "m38_secret_019",
+        object: "m38_quiet_frond",
+        name: "Quiet Frond",
+        family: "flora",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A small Hearthwood plant that holds the forest's quiet light."
+    },
+    {
+        id: "m38_secret_020",
+        object: "m38_rain_vine",
+        name: "Rain Vine",
+        family: "flora",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A small Hearthwood plant that holds the forest's quiet light."
+    },
+    {
+        id: "m38_secret_021",
+        object: "sapling",
+        name: "Sapling",
+        family: "flora",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A young Hearthwood tree. Its roots are still finding the soil."
+    },
+    {
+        id: "m38_secret_022",
+        object: "m38_sun_tuft",
+        name: "Sun Tuft",
+        family: "flora",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A small Hearthwood plant that holds the forest's quiet light."
+    },
+    {
+        id: "m38_secret_023",
+        object: "m38_sun_vine",
+        name: "Sun Vine",
+        family: "flora",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A small Hearthwood plant that holds the forest's quiet light."
+    },
+    {
+        id: "m38_secret_024",
+        object: "m38_wild_blossom",
+        name: "Wild Blossom",
+        family: "flora",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A small Hearthwood plant that holds the forest's quiet light."
+    },
+    {
+        id: "m38_secret_025",
+        object: "m38_briar_finch",
+        name: "Briar Finch",
+        family: "fauna",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A shy Hearthwood creature whose tracks fade in the soft moss."
+    },
+    {
+        id: "m38_secret_026",
+        object: "m38_copper_hare",
+        name: "Copper Hare",
+        family: "fauna",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A shy Hearthwood creature whose tracks fade in the soft moss."
+    },
+    {
+        id: "m38_secret_027",
+        object: "m38_copper_squirrel",
+        name: "Copper Squirrel",
+        family: "fauna",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A shy Hearthwood creature whose tracks fade in the soft moss."
+    },
+    {
+        id: "m38_secret_028",
+        object: "m38_dusk_hare",
+        name: "Dusk Hare",
+        family: "fauna",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A shy Hearthwood creature whose tracks fade in the soft moss."
+    },
+    {
+        id: "m38_secret_029",
+        object: "m38_dusk_heron",
+        name: "Dusk Heron",
+        family: "fauna",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A shy Hearthwood creature whose tracks fade in the soft moss."
+    },
+    {
+        id: "m38_secret_030",
+        object: "m38_dusk_owl",
+        name: "Dusk Owl",
+        family: "fauna",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A shy Hearthwood creature whose tracks fade in the soft moss."
+    },
+    {
+        id: "m38_secret_031",
+        object: "m38_dusk_shrew",
+        name: "Dusk Shrew",
+        family: "fauna",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A shy Hearthwood creature whose tracks fade in the soft moss."
+    },
+    {
+        id: "m38_secret_032",
+        object: "m38_ember_owl",
+        name: "Ember Owl",
+        family: "fauna",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A shy Hearthwood creature whose tracks fade in the soft moss."
+    },
+    {
+        id: "m38_secret_033",
+        object: "m38_ember_shrew",
+        name: "Ember Shrew",
+        family: "fauna",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A shy Hearthwood creature whose tracks fade in the soft moss."
+    },
+    {
+        id: "m38_secret_034",
+        object: "m38_frost_squirrel",
+        name: "Frost Squirrel",
+        family: "fauna",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A shy Hearthwood creature whose tracks fade in the soft moss."
+    },
+    {
+        id: "m38_secret_035",
+        object: "m38_hollow_owl",
+        name: "Hollow Owl",
+        family: "fauna",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A shy Hearthwood creature whose tracks fade in the soft moss."
+    },
+    {
+        id: "m38_secret_036",
+        object: "m38_hollow_thrush",
+        name: "Hollow Thrush",
+        family: "fauna",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A shy Hearthwood creature whose tracks fade in the soft moss."
+    },
+    {
+        id: "m38_secret_037",
+        object: "m38_hollow_wren",
+        name: "Hollow Wren",
+        family: "fauna",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A shy Hearthwood creature whose tracks fade in the soft moss."
+    },
+    {
+        id: "m38_secret_038",
+        object: "m38_mist_fox",
+        name: "Mist Fox",
+        family: "fauna",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A shy Hearthwood creature whose tracks fade in the soft moss."
+    },
+    {
+        id: "m38_secret_039",
+        object: "m38_mist_wren",
+        name: "Mist Wren",
+        family: "fauna",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A shy Hearthwood creature whose tracks fade in the soft moss."
+    },
+    {
+        id: "m38_secret_040",
+        object: "m38_mossback_otter",
+        name: "Mossback Otter",
+        family: "fauna",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A shy Hearthwood creature whose tracks fade in the soft moss."
+    },
+    {
+        id: "m38_secret_041",
+        object: "critter",
+        name: "Mossling",
+        family: "fauna",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A shy mossling that hops away when the Wayfinder comes near."
+    },
+    {
+        id: "m38_secret_042",
+        object: "m38_reed_badger",
+        name: "Reed Badger",
+        family: "fauna",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A shy Hearthwood creature whose tracks fade in the soft moss."
+    },
+    {
+        id: "m38_secret_043",
+        object: "m38_tidal_badger",
+        name: "Tidal Badger",
+        family: "fauna",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A shy Hearthwood creature whose tracks fade in the soft moss."
+    },
+    {
+        id: "m38_secret_044",
+        object: "m38_tidal_squirrel",
+        name: "Tidal Squirrel",
+        family: "fauna",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A shy Hearthwood creature whose tracks fade in the soft moss."
+    },
+    {
+        id: "m38_secret_045",
+        object: "m38_briar_weaver",
+        name: "Briar Weaver",
+        family: "lost_folk",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "Someone who lost the path when the lanterns guttered; they still remember the way home."
+    },
+    {
+        id: "m38_secret_046",
+        object: "m38_dusk_carter",
+        name: "Dusk Carter",
+        family: "lost_folk",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "Someone who lost the path when the lanterns guttered; they still remember the way home."
+    },
+    {
+        id: "m38_secret_047",
+        object: "m38_dusk_forager",
+        name: "Dusk Forager",
+        family: "lost_folk",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "Someone who lost the path when the lanterns guttered; they still remember the way home."
+    },
+    {
+        id: "m38_secret_048",
+        object: "m38_frost_carter",
+        name: "Frost Carter",
+        family: "lost_folk",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "Someone who lost the path when the lanterns guttered; they still remember the way home."
+    },
+    {
+        id: "m38_secret_049",
+        object: "m38_frost_forager",
+        name: "Frost Forager",
+        family: "lost_folk",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "Someone who lost the path when the lanterns guttered; they still remember the way home."
+    },
+    {
+        id: "m38_secret_050",
+        object: "lost_folk",
+        name: "Lost Folk",
+        family: "lost_folk",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "Someone who took a wrong turn when the light was low."
+    },
+    {
+        id: "m38_secret_051",
+        object: "m38_moss_coat_spinner",
+        name: "Moss-Coat Spinner",
+        family: "lost_folk",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "Someone who lost the path when the lanterns guttered; they still remember the way home."
+    },
+    {
+        id: "m38_secret_052",
+        object: "m38_pale_potter",
+        name: "Pale Potter",
+        family: "lost_folk",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "Someone who lost the path when the lanterns guttered; they still remember the way home."
+    },
+    {
+        id: "m38_secret_053",
+        object: "m38_pale_woodcutter",
+        name: "Pale Woodcutter",
+        family: "lost_folk",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "Someone who lost the path when the lanterns guttered; they still remember the way home."
+    },
+    {
+        id: "m38_secret_054",
+        object: "searcher",
+        name: "Searcher",
+        family: "lost_folk",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A neighbour who knows these paths by heart."
+    },
+    {
+        id: "m38_secret_055",
+        object: "m38_wandering_baker",
+        name: "Wandering Baker",
+        family: "lost_folk",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "Someone who lost the path when the lanterns guttered; they still remember the way home."
+    },
+    {
+        id: "m38_secret_056",
+        object: "m38_wandering_carter",
+        name: "Wandering Carter",
+        family: "lost_folk",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "Someone who lost the path when the lanterns guttered; they still remember the way home."
+    },
+    {
+        id: "m38_secret_057",
+        object: "m38_wandering_gardener",
+        name: "Wandering Gardener",
+        family: "lost_folk",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "Someone who lost the path when the lanterns guttered; they still remember the way home."
+    },
+    {
+        id: "m38_secret_058",
+        object: "m38_wayfaring_keeper",
+        name: "Wayfaring Keeper",
+        family: "lost_folk",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "Someone who lost the path when the lanterns guttered; they still remember the way home."
+    },
+    {
+        id: "m38_secret_059",
+        object: "m38_candle_dipper",
+        name: "Candle Dipper",
+        family: "crafted_tools",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A simple Hearthwood tool made to last many seasons."
+    },
+    {
+        id: "m38_secret_060",
+        object: "m38_pattern_shears",
+        name: "Pattern Shears",
+        family: "crafted_tools",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A simple Hearthwood tool made to last many seasons."
+    },
+    {
+        id: "m38_secret_061",
+        object: "wood_bundle",
+        name: "Wood Bundle",
+        family: "crafted_tools",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "Two fallen branches bound tightly for the winter store."
+    },
+    {
+        id: "m38_secret_062",
+        object: "m38_amber_marker",
+        name: "Amber Marker",
+        family: "terrain_weather",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A landmark that marks the forest's changing face and the weather that follows it."
+    },
+    {
+        id: "m38_secret_063",
+        object: "boulder",
+        name: "Boulder",
+        family: "terrain_weather",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A round grey stone with a cap of moss."
+    },
+    {
+        id: "m38_secret_064",
+        object: "m38_dusk_drift",
+        name: "Dusk Drift",
+        family: "terrain_weather",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A landmark that marks the forest's changing face and the weather that follows it."
+    },
+    {
+        id: "m38_secret_065",
+        object: "shrine",
+        name: "Forest Shrine",
+        family: "terrain_weather",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "An old waystone where a traveller might leave an offering."
+    },
+    {
+        id: "m38_secret_066",
+        object: "m38_frost_vane",
+        name: "Frost Vane",
+        family: "terrain_weather",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A landmark that marks the forest's changing face and the weather that follows it."
+    },
+    {
+        id: "m38_secret_067",
+        object: "graveyard_gate",
+        name: "Graveyard Path",
+        family: "terrain_weather",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "The narrow waystone path toward the Hearthwood Graveyard."
+    },
+    {
+        id: "m38_secret_068",
+        object: "m38_high_hollow",
+        name: "High Hollow",
+        family: "terrain_weather",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A landmark that marks the forest's changing face and the weather that follows it."
+    },
+    {
+        id: "m38_secret_069",
+        object: "m38_high_log",
+        name: "High Log",
+        family: "terrain_weather",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A landmark that marks the forest's changing face and the weather that follows it."
+    },
+    {
+        id: "m38_secret_070",
+        object: "m38_mist_log",
+        name: "Mist Log",
+        family: "terrain_weather",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A landmark that marks the forest's changing face and the weather that follows it."
+    },
+    {
+        id: "m38_secret_071",
+        object: "m38_mossy_marker",
+        name: "Mossy Marker",
+        family: "terrain_weather",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A landmark that marks the forest's changing face and the weather that follows it."
+    },
+    {
+        id: "m38_secret_072",
+        object: "m38_pale_root",
+        name: "Pale Root",
+        family: "terrain_weather",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A landmark that marks the forest's changing face and the weather that follows it."
+    },
+    {
+        id: "m38_secret_073",
+        object: "m38_rain_post",
+        name: "Rain Post",
+        family: "terrain_weather",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A landmark that marks the forest's changing face and the weather that follows it."
+    },
+    {
+        id: "m38_secret_074",
+        object: "m38_snow_pool",
+        name: "Snow Pool",
+        family: "terrain_weather",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A landmark that marks the forest's changing face and the weather that follows it."
+    },
+    {
+        id: "m38_secret_075",
+        object: "waystone",
+        name: "Waystone",
+        family: "terrain_weather",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "An old waystone carved with a shallow map."
+    },
+    {
+        id: "m38_secret_076",
+        object: "m38_wind_marker",
+        name: "Wind Marker",
+        family: "terrain_weather",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A landmark that marks the forest's changing face and the weather that follows it."
+    },
+    {
+        id: "m38_secret_077",
+        object: "m38_wind_root",
+        name: "Wind Root",
+        family: "terrain_weather",
+        condition: "adjacent",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A landmark that marks the forest's changing face and the weather that follows it."
+    },
+    {
+        id: "m38_secret_078",
+        object: "m38_amber_bell",
+        name: "Amber Bell",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_079",
+        object: "m38_amber_spoon",
+        name: "Amber Spoon",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_080",
+        object: "m38_briar_lattice",
+        name: "Briar Lattice",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A wide Hearthwood landmark that occupies more than one cell."
+    },
+    {
+        id: "m38_secret_081",
+        object: "m38_bright_button",
+        name: "Bright Button",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_082",
+        object: "m38_bright_pin",
+        name: "Bright Pin",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_083",
+        object: "m38_bright_spoon",
+        name: "Bright Spoon",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_084",
+        object: "m38_carved_pin",
+        name: "Carved Pin",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_085",
+        object: "m38_carved_whistle",
+        name: "Carved Whistle",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_086",
+        object: "m38_clover_seed",
+        name: "Clover Seed",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_087",
+        object: "m38_copper_mask",
+        name: "Copper Mask",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_088",
+        object: "m38_dawn_comb",
+        name: "Dawn Comb",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_089",
+        object: "m38_dusk_locket",
+        name: "Dusk Locket",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_090",
+        object: "m38_frost_cup",
+        name: "Frost Cup",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_091",
+        object: "m38_hearth_cap",
+        name: "Hearth Cap",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_092",
+        object: "m38_hearth_cup",
+        name: "Hearth Cup",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_093",
+        object: "m38_hearth_shard",
+        name: "Hearth Shard",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_094",
+        object: "m38_hollow_cap",
+        name: "Hollow Cap",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_095",
+        object: "m38_hollow_comb",
+        name: "Hollow Comb",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_096",
+        object: "m38_hollow_whistle",
+        name: "Hollow Whistle",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_097",
+        object: "m38_little_bottle",
+        name: "Little Bottle",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_098",
+        object: "m38_little_knot",
+        name: "Little Knot",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_099",
+        object: "m38_little_mask",
+        name: "Little Mask",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_100",
+        object: "m38_little_seed",
+        name: "Little Seed",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_101",
+        object: "m38_little_spoon",
+        name: "Little Spoon",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_102",
+        object: "m38_long_root_bridge",
+        name: "Long Root Bridge",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A wide Hearthwood landmark that occupies more than one cell."
+    },
+    {
+        id: "m38_secret_103",
+        object: "m38_moon_cap",
+        name: "Moon Cap",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_104",
+        object: "m38_moon_spoon",
+        name: "Moon Spoon",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_105",
+        object: "m38_mossy_shell",
+        name: "Mossy Shell",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_106",
+        object: "m38_mossy_standing_stone",
+        name: "Mossy Standing Stone",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A wide Hearthwood landmark that occupies more than one cell."
+    },
+    {
+        id: "m38_secret_107",
+        object: "m38_old_leaf",
+        name: "Old Leaf",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_108",
+        object: "m38_quiet_lamp",
+        name: "Quiet Lamp",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_109",
+        object: "m38_runed_mirror",
+        name: "Runed Mirror",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_110",
+        object: "m38_runed_pin",
+        name: "Runed Pin",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_111",
+        object: "m38_runed_stone",
+        name: "Runed Stone",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_112",
+        object: "m38_silver_button",
+        name: "Silver Button",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_113",
+        object: "m38_silver_ring",
+        name: "Silver Ring",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_114",
+        object: "m38_star_lamp",
+        name: "Star Lamp",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_115",
+        object: "m38_star_pebble",
+        name: "Star Pebble",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_116",
+        object: "m38_star_shard",
+        name: "Star Shard",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_117",
+        object: "m38_star_token",
+        name: "Star Token",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_118",
+        object: "m38_tidal_seed",
+        name: "Tidal Seed",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_119",
+        object: "m38_twin_bole_gate",
+        name: "Twin-Bole Gate",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "A wide Hearthwood landmark that occupies more than one cell."
+    },
+    {
+        id: "m38_secret_120",
+        object: "m38_whispering_lamp",
+        name: "Whispering Lamp",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_121",
+        object: "m38_whispering_ring",
+        name: "Whispering Ring",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    },
+    {
+        id: "m38_secret_122",
+        object: "m38_whispering_stone",
+        name: "Whispering Stone",
+        family: "secrets_curios",
+        condition: "carry",
+        yearlyCap: 1,
+        careerCap: 1,
+        text: "It waits in the quiet corners of Hearthwood for a careful Wayfinder."
+    }
+];
+
+interface M38EffectCondition {
+    minYear?: number;
+    maxYear?: number;
+    terrain?: string[];
+    weather?: string[];
+    minBonds?: number;
+    minCharms?: number;
+    minCareerReunited?: number;
+    minCareerMade?: number;
+    targetBondBelow?: number;
+    missingCharm?: string;
+    missingTrophy?: string;
+    missingSecret?: string;
+}
+
+interface M38EffectAction {
+    kind: string;
+    npc?: string;
+    amount?: number;
+    currency?: string;
+    item?: string;
+    trophy?: string;
+    secret?: string;
+}
+
+interface M38Effect {
+    id: string;
+    name: string;
+    family: string;
+    text: string;
+    condition: M38EffectCondition;
+    yearlyCap: number;
+    careerCap: number;
+    action: M38EffectAction;
+}
+
+const M38_EFFECTS: M38Effect[] = [
+    {
+        id: "m38_effect_001",
+        name: "Marlow's Lantern",
+        family: "bond",
+        text: "Marlow leaves a lantern where the lane bends, and the year feels lighter.",
+        condition: { minYear: 2, maxYear: 8, terrain: ["Hearthwood"], targetBondBelow: 5 },
+        yearlyCap: 1,
+        careerCap: 2,
+        action: { kind: "bond", npc: "marlow", amount: 1 }
+    },
+    {
+        id: "m38_effect_002",
+        name: "Tansy's Seed Ring",
+        family: "bond",
+        text: "Tansy sets a warm seed-ring on the sill. The kitchen smells of rain and bread.",
+        condition: { minYear: 3, maxYear: 8, weather: ["Still Air"], targetBondBelow: 5 },
+        yearlyCap: 1,
+        careerCap: 2,
+        action: { kind: "bond", npc: "tansy", amount: 1 }
+    },
+    {
+        id: "m38_effect_003",
+        name: "Bram's Mended Hoop",
+        family: "bond",
+        text: "Bram has mended the old hoop. He leaves it by the gate for the road ahead.",
+        condition: { minYear: 4, maxYear: 8, terrain: ["Amberfall"], targetBondBelow: 5 },
+        yearlyCap: 1,
+        careerCap: 2,
+        action: { kind: "bond", npc: "bram", amount: 1 }
+    },
+    {
+        id: "m38_effect_004",
+        name: "Elowen's Teal Thread",
+        family: "bond",
+        text: "Elowen winds a teal thread around a spool and presses it into your hand.",
+        condition: { minYear: 5, maxYear: 8, targetBondBelow: 5 },
+        yearlyCap: 1,
+        careerCap: 2,
+        action: { kind: "bond", npc: "elowen", amount: 1 }
+    },
+    {
+        id: "m38_effect_005",
+        name: "Rowan's Quiet Song",
+        family: "bond",
+        text: "Rowan hums the old walking song, and the path home seems shorter.",
+        condition: { minYear: 6, maxYear: 8, targetBondBelow: 5 },
+        yearlyCap: 1,
+        careerCap: 2,
+        action: { kind: "bond", npc: "rowan", amount: 1 }
+    },
+    {
+        id: "m38_effect_006",
+        name: "Juniper's Herb Wreath",
+        family: "bond",
+        text: "Juniper hangs a herb wreath on your door. The whole lane smells of green.",
+        condition: { minYear: 7, maxYear: 8, targetBondBelow: 5 },
+        yearlyCap: 1,
+        careerCap: 2,
+        action: { kind: "bond", npc: "juniper", amount: 1 }
+    },
+    {
+        id: "m38_effect_007",
+        name: "A Seat by Marlow's Hearth",
+        family: "bond",
+        text: "Marlow keeps a chair by the fire for you. You talk until the last ember.",
+        condition: { minYear: 9, terrain: ["Frostmere"], targetBondBelow: 5 },
+        yearlyCap: 1,
+        careerCap: 2,
+        action: { kind: "bond", npc: "marlow", amount: 1 }
+    },
+    {
+        id: "m38_effect_008",
+        name: "Tansy's Winter Loaf",
+        family: "bond",
+        text: "Tansy's winter loaf comes out dark and sweet. She saves you the end piece.",
+        condition: { minYear: 10, weather: ["Deep Snow"], targetBondBelow: 5 },
+        yearlyCap: 1,
+        careerCap: 2,
+        action: { kind: "bond", npc: "tansy", amount: 1 }
+    },
+    {
+        id: "m38_effect_009",
+        name: "Bram's Long Workshop",
+        family: "bond",
+        text: "Bram shows you the long shelf he built for the tools he never thought he'd use.",
+        condition: { minYear: 11, terrain: ["Icehollow"], targetBondBelow: 5 },
+        yearlyCap: 1,
+        careerCap: 2,
+        action: { kind: "bond", npc: "bram", amount: 1 }
+    },
+    {
+        id: "m38_effect_010",
+        name: "Elowen's Loom at Dusk",
+        family: "bond",
+        text: "Elowen's loom clicks into dusk. She leaves room on the bench for you.",
+        condition: { minYear: 12, terrain: ["Weaver"], targetBondBelow: 5 },
+        yearlyCap: 1,
+        careerCap: 2,
+        action: { kind: "bond", npc: "elowen", amount: 1 }
+    },
+    {
+        id: "m38_effect_011",
+        name: "Cold Snap Kindling",
+        family: "weather",
+        text: "The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.",
+        condition: { weather: ["Cold Snap"] },
+        yearlyCap: 1,
+        careerCap: 3,
+        action: { kind: "energy", amount: 4 }
+    },
+    {
+        id: "m38_effect_012",
+        name: "Still Air Embers",
+        family: "weather",
+        text: "Still Air keeps the embers steady. You bank them carefully for the next morning.",
+        condition: { weather: ["Still Air"] },
+        yearlyCap: 1,
+        careerCap: 3,
+        action: { kind: "energy", amount: 3 }
+    },
+    {
+        id: "m38_effect_013",
+        name: "Deep Snow Store",
+        family: "weather",
+        text: "Deep Snow packs the roots tight. The storehouse keeps its heat through the night.",
+        condition: { weather: ["Deep Snow"] },
+        yearlyCap: 1,
+        careerCap: 3,
+        action: { kind: "energy", amount: 6 }
+    },
+    {
+        id: "m38_effect_014",
+        name: "Blizzard Banked Fire",
+        family: "weather",
+        text: "The Blizzard howls outside, but the banked fire holds. Its warmth follows you into the new year.",
+        condition: { weather: ["Blizzard"] },
+        yearlyCap: 1,
+        careerCap: 2,
+        action: { kind: "energy", amount: 8 }
+    },
+    {
+        id: "m38_effect_015",
+        name: "Meltwater Promise",
+        family: "weather",
+        text: "Frostmere's meltwater runs clear. Its cold promise lingers as a bright reserve.",
+        condition: { minYear: 9, terrain: ["Frostmere"] },
+        yearlyCap: 1,
+        careerCap: 2,
+        action: { kind: "energy", amount: 5 }
+    },
+    {
+        id: "m38_effect_016",
+        name: "Weaver's Hush",
+        family: "weather",
+        text: "The Weaver's hush settles over the lane. For one long moment, the whole wood breathes with you.",
+        condition: { minYear: 15, terrain: ["Weaver"] },
+        yearlyCap: 1,
+        careerCap: 1,
+        action: { kind: "energy", amount: 10 }
+    },
+    {
+        id: "m38_effect_017",
+        name: "Timber Tally",
+        family: "resource",
+        text: "The woodpile is counted twice. A few sound lengths go into the storehouse.",
+        condition: { minYear: 2 },
+        yearlyCap: 1,
+        careerCap: 4,
+        action: { kind: "resource", amount: 1, currency: "timber" }
+    },
+    {
+        id: "m38_effect_018",
+        name: "Berry Windfall",
+        family: "resource",
+        text: "Amberfall shakes loose a late crop. The baskets fill faster than expected.",
+        condition: { minYear: 3, terrain: ["Amberfall"] },
+        yearlyCap: 1,
+        careerCap: 3,
+        action: { kind: "resource", amount: 2, currency: "berries" }
+    },
+    {
+        id: "m38_effect_019",
+        name: "Herb Garden",
+        family: "resource",
+        text: "A tidy patch of herbs comes up beside the lane, enough to share.",
+        condition: { minYear: 4, terrain: ["Amberfall"] },
+        yearlyCap: 1,
+        careerCap: 3,
+        action: { kind: "resource", amount: 2, currency: "herbs" }
+    },
+    {
+        id: "m38_effect_020",
+        name: "Hearth Mark Gift",
+        family: "resource",
+        text: "A neighbour leaves a Hearth Mark on the sill with no note at all.",
+        condition: { minYear: 5, minBonds: 2 },
+        yearlyCap: 1,
+        careerCap: 4,
+        action: { kind: "resource", amount: 2, currency: "hearth_mark" }
+    },
+    {
+        id: "m38_effect_021",
+        name: "Frostmere Stores",
+        family: "resource",
+        text: "Frostmere's cold cellar keeps the winter timber dry and honest.",
+        condition: { minYear: 9, terrain: ["Frostmere"] },
+        yearlyCap: 1,
+        careerCap: 2,
+        action: { kind: "resource", amount: 2, currency: "timber" }
+    },
+    {
+        id: "m38_effect_022",
+        name: "Icehollow Cache",
+        family: "resource",
+        text: "Ishollow's blue ice yields a cache of berries, still bright from the summer before.",
+        condition: { minYear: 12, terrain: ["Icehollow"] },
+        yearlyCap: 1,
+        careerCap: 2,
+        action: { kind: "resource", amount: 2, currency: "berries" }
+    },
+    {
+        id: "m38_effect_023",
+        name: "Weaver's Gift",
+        family: "resource",
+        text: "The Weaver's gift is a bundle of herbs tied in violet thread.",
+        condition: { minYear: 14, terrain: ["Weaver"] },
+        yearlyCap: 1,
+        careerCap: 1,
+        action: { kind: "resource", amount: 3, currency: "herbs" }
+    },
+    {
+        id: "m38_effect_024",
+        name: "Late Harvest",
+        family: "resource",
+        text: "A late harvest is carried in before the first hard frost. The green pays its thanks.",
+        condition: { minYear: 10 },
+        yearlyCap: 1,
+        careerCap: 3,
+        action: { kind: "resource", amount: 3, currency: "hearth_mark" }
+    },
+    {
+        id: "m38_effect_025",
+        name: "A Warm Roll",
+        family: "charm",
+        text: "A warm roll, still wrapped in cloth, waits in the pack. It carries the feel of Tansy's kitchen.",
+        condition: { minYear: 2, missingCharm: "road-rules:warm_roll" },
+        yearlyCap: 1,
+        careerCap: 1,
+        action: { kind: "charm", item: "road-rules:warm_roll" }
+    },
+    {
+        id: "m38_effect_026",
+        name: "A Sturdy Hoop",
+        family: "charm",
+        text: "Bram's spare hoop has found its way into your things, sturdy and true.",
+        condition: { minYear: 3, missingCharm: "road-rules:sturdy_hoop" },
+        yearlyCap: 1,
+        careerCap: 1,
+        action: { kind: "charm", item: "road-rules:sturdy_hoop" }
+    },
+    {
+        id: "m38_effect_027",
+        name: "Bright Thread",
+        family: "charm",
+        text: "Elowen leaves a spool of bright thread where you will see it.",
+        condition: { minYear: 4, missingCharm: "road-rules:bright_thread" },
+        yearlyCap: 1,
+        careerCap: 1,
+        action: { kind: "charm", item: "road-rules:bright_thread" }
+    },
+    {
+        id: "m38_effect_028",
+        name: "Acorn Cap",
+        family: "charm",
+        text: "A little acorn cap, hard and glossy, finds a pocket in your pack.",
+        condition: { minYear: 5, missingCharm: "road-rules:acorn_cap" },
+        yearlyCap: 1,
+        careerCap: 1,
+        action: { kind: "charm", item: "road-rules:acorn_cap" }
+    },
+    {
+        id: "m38_effect_029",
+        name: "Mint Sprig",
+        family: "charm",
+        text: "Juniper tucks a mint sprig into your collar. The scent follows you all day.",
+        condition: { minYear: 6, missingCharm: "road-rules:mint_sprig" },
+        yearlyCap: 1,
+        careerCap: 1,
+        action: { kind: "charm", item: "road-rules:mint_sprig" }
+    },
+    {
+        id: "m38_effect_030",
+        name: "Lantern Vigil",
+        family: "charm",
+        text: "Marlow shows you how to keep a lantern burning low and steady through the night.",
+        condition: { minYear: 7, missingCharm: "road-rules:lantern_vigil" },
+        yearlyCap: 1,
+        careerCap: 1,
+        action: { kind: "charm", item: "road-rules:lantern_vigil" }
+    },
+    {
+        id: "m38_effect_031",
+        name: "Whisper of Amber Thistle",
+        family: "curiosity",
+        text: "The Almanac opens by itself to the Amber Thistle. A note appears in the margin.",
+        condition: { minYear: 2, missingSecret: "m38_secret_002" },
+        yearlyCap: 1,
+        careerCap: 1,
+        action: { kind: "secret", secret: "m38_secret_002" }
+    },
+    {
+        id: "m38_effect_032",
+        name: "Briar Finch's Secret",
+        family: "curiosity",
+        text: "A Briar Finch's call repeats the shape of a forgotten hedge row.",
+        condition: { minYear: 3, missingSecret: "m38_secret_025" },
+        yearlyCap: 1,
+        careerCap: 1,
+        action: { kind: "secret", secret: "m38_secret_025" }
+    },
+    {
+        id: "m38_effect_033",
+        name: "The Dusk Carter's Road",
+        family: "curiosity",
+        text: "The Dusk Carter's route is drawn out in the Almanac's quiet ink.",
+        condition: { minYear: 4, missingSecret: "m38_secret_046" },
+        yearlyCap: 1,
+        careerCap: 1,
+        action: { kind: "secret", secret: "m38_secret_046" }
+    },
+    {
+        id: "m38_effect_034",
+        name: "The Candle Dipper's Craft",
+        family: "curiosity",
+        text: "A hidden page explains how the Candle Dipper keeps its flame.",
+        condition: { minYear: 5, missingSecret: "m38_secret_059" },
+        yearlyCap: 1,
+        careerCap: 1,
+        action: { kind: "secret", secret: "m38_secret_059" }
+    },
+    {
+        id: "m38_effect_035",
+        name: "Frost Vane's Message",
+        family: "curiosity",
+        text: "The frost on the vane spells a direction you had not noticed before.",
+        condition: { minYear: 6, missingSecret: "m38_secret_066" },
+        yearlyCap: 1,
+        careerCap: 1,
+        action: { kind: "secret", secret: "m38_secret_066" }
+    },
+    {
+        id: "m38_effect_036",
+        name: "The Amber Bell's Sound",
+        family: "curiosity",
+        text: "One clear note from the Amber Bell writes a new line in the Almanac.",
+        condition: { minYear: 7, missingSecret: "m38_secret_078" },
+        yearlyCap: 1,
+        careerCap: 1,
+        action: { kind: "secret", secret: "m38_secret_078" }
+    },
+    {
+        id: "m38_effect_037",
+        name: "Homeward Bell",
+        family: "legacy",
+        text: "A quiet bell rings back down the lane. The Homeward Bell is yours to keep.",
+        condition: { minYear: 3, missingTrophy: "homeward_bell" },
+        yearlyCap: 1,
+        careerCap: 1,
+        action: { kind: "trophy", trophy: "homeward_bell" }
+    },
+    {
+        id: "m38_effect_038",
+        name: "Pathfinder's Knot",
+        family: "legacy",
+        text: "You tie the Pathfinder's Knot from the year's own walking. It holds.",
+        condition: { minYear: 4, missingTrophy: "pathfinders_knot" },
+        yearlyCap: 1,
+        careerCap: 1,
+        action: { kind: "trophy", trophy: "pathfinders_knot" }
+    },
+    {
+        id: "m38_effect_039",
+        name: "Wandering Lamp",
+        family: "legacy",
+        text: "A wandering lamp is left burning at the edge of the green.",
+        condition: { minYear: 6, missingTrophy: "wandering_lamp" },
+        yearlyCap: 1,
+        careerCap: 1,
+        action: { kind: "trophy", trophy: "wandering_lamp" }
+    },
+    {
+        id: "m38_effect_040",
+        name: "Cold Hearth",
+        family: "legacy",
+        text: "The cold hearth is swept clean and named in the Almanac's margin.",
+        condition: { minYear: 8, missingTrophy: "cold_hearth" },
+        yearlyCap: 1,
+        careerCap: 1,
+        action: { kind: "trophy", trophy: "cold_hearth" }
+    },
+    {
+        id: "m38_effect_041",
+        name: "Mossy Log",
+        family: "legacy",
+        text: "A mossy log from the old clearing is named as part of your road.",
+        condition: { minYear: 10, missingTrophy: "mossy_log" },
+        yearlyCap: 1,
+        careerCap: 1,
+        action: { kind: "trophy", trophy: "mossy_log" }
+    },
+    {
+        id: "m38_effect_042",
+        name: "Stone Marker",
+        family: "legacy",
+        text: "A stone marker is set at the lane's edge with your year cut into it.",
+        condition: { minYear: 12, missingTrophy: "stone_marker" },
+        yearlyCap: 1,
+        careerCap: 1,
+        action: { kind: "trophy", trophy: "stone_marker" }
+    }
+];

@@ -148,6 +148,11 @@ seed 1
   Received 2 Herbs.
   The storehouse gains 2 Herbs.
   Year 1 in Hearthwood closes: 1 neighbour reunited, 1 piece(s) made, 22 turns taken.
+  The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.
+  road-cover: {"op":"record_history","category":"weather","title":"Cold Snap Kindling","text":"The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead."}.
+  [Monday, January 1, 1 09:17] Cold Snap Kindling: The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.
+  road-cover: effect_year is now .
+  road-cover: effect_career is now m38_effect_011:1.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -170,9 +175,9 @@ seed 1
   road-cover: ui_terrain is now Hearthwood.
   road-cover: ui_reunited is now 0.
   road-cover: ui_planted is now 0.
-  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"97","to":"self"}]}.
-  Wayfinder regains 23 wanderlight (97).
-  The new year begins with 97 Wanderlight: the village's 60-point reserve plus half of your unspent 37.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"101","to":"self"}]}.
+  Wayfinder regains 27 wanderlight (101).
+  The new year begins with 101 Wanderlight: the village's 60-point reserve plus half of your unspent 37. The year's weather effects add 4 more.
   The year turns. Year 2 opens in Hearthwood Village. The Deep Forest turns to Hearthwood.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":23}.
   turns is now 23.

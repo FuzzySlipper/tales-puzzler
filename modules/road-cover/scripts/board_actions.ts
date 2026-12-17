@@ -168,6 +168,8 @@ command("year-end", (_words, state) => {
     if (Number(read("vars.bond_juniper")) >= 1) {
         op({ op: "run_event", event: "road-cover:juniper_yearly" });
     }
+    const currentTerrain = String(read("vars.terrain_family"));
+    const effectEnergy = applyEffects(state, year, currentTerrain, currentWeather, careerReunited, careerMade);
     if (year >= 15) {
         finishCareer(false, year, careerReunited, careerMade);
         return;
@@ -228,9 +230,13 @@ command("year-end", (_words, state) => {
     if (state.reunited > 0) set("ui_reunited", 0);
     if (state.planted > 0) set("ui_planted", 0);
     const carriedEnergy = Math.max(0, Math.floor(wanderlightNow() * 0.5));
-    const newYearEnergy = START_ENERGY + carriedEnergy;
+    const newYearEnergy = START_ENERGY + carriedEnergy + effectEnergy;
     setWanderlight(newYearEnergy);
-    say("The new year begins with " + String(newYearEnergy) + " Wanderlight: the village's " + String(START_ENERGY) + "-point reserve plus half of your unspent " + String(carriedEnergy) + ".");
+    let energyLine = "The new year begins with " + String(newYearEnergy) + " Wanderlight: the village's " + String(START_ENERGY) + "-point reserve plus half of your unspent " + String(carriedEnergy) + ".";
+    if (effectEnergy > 0) {
+        energyLine += " The year's weather effects add " + String(effectEnergy) + " more.";
+    }
+    say(energyLine);
     let turnLine = "The year turns. Year " + String(year + 1) + " opens in Hearthwood Village. The Deep Forest turns to " + nextTerrain + ".";
     if (nextWeather !== currentWeather) {
         turnLine += " The weather turns to " + nextWeather + ".";

@@ -212,6 +212,11 @@ seed 1
   Received 1 Herbs.
   The storehouse gains 1 Timber, 1 Berries, 1 Herbs.
   Year 1 in Hearthwood closes: 1 neighbour reunited, 2 piece(s) made, 24 turns taken.
+  The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.
+  road-cover: {"op":"record_history","category":"weather","title":"Cold Snap Kindling","text":"The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead."}.
+  [Monday, January 1, 1 09:21] Cold Snap Kindling: The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.
+  road-cover: effect_year is now .
+  road-cover: effect_career is now m38_effect_011:1.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -233,9 +238,9 @@ seed 1
   road-cover: ui_year is now 2.
   road-cover: ui_terrain is now Hearthwood.
   road-cover: ui_reunited is now 0.
-  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"99","to":"self"}]}.
-  Wayfinder regains 21 wanderlight (99).
-  The new year begins with 99 Wanderlight: the village's 60-point reserve plus half of your unspent 39.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"103","to":"self"}]}.
+  Wayfinder regains 25 wanderlight (103).
+  The new year begins with 103 Wanderlight: the village's 60-point reserve plus half of your unspent 39. The year's weather effects add 4 more.
   The year turns. Year 2 opens in Hearthwood Village. The Deep Forest turns to Hearthwood.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":25}.
   turns is now 25.
@@ -396,6 +401,45 @@ seed 1
   Year 2 in Hearthwood closes: 0 neighbour reunited, 2 piece(s) made, 48 turns taken.
   road-cover: {"op":"run_event","event":"road-cover:bram_yearly"}.
   Bram has mended the green’s benches and gate. “A year of honest woodwork,” he says, wiping his hands.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_acorn_crown","value":1}.
+  trophy_acorn_crown is now 1.
+  Hearthkeeper Marlow gives you the Acorn Crown trophy.
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_marlow","value":1}.
+  bond_marlow is now 1.
+  Marlow leaves a lantern where the lane bends, and the year feels lighter.
+  road-cover: {"op":"record_history","category":"bond","title":"Marlow\u0027s Lantern","text":"Marlow leaves a lantern where the lane bends, and the year feels lighter."}.
+  [Monday, January 1, 1 09:43] Marlow's Lantern: Marlow leaves a lantern where the lane bends, and the year feels lighter.
+  The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.
+  road-cover: {"op":"record_history","category":"weather","title":"Cold Snap Kindling","text":"The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead."}.
+  [Monday, January 1, 1 09:43] Cold Snap Kindling: The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:timber","amount":"1","to":"self"}}.
+  Received 1 Timber.
+  The woodpile is counted twice. A few sound lengths go into the storehouse.
+  road-cover: {"op":"record_history","category":"resource","title":"Timber Tally","text":"The woodpile is counted twice. A few sound lengths go into the storehouse."}.
+  [Monday, January 1, 1 09:43] Timber Tally: The woodpile is counted twice. A few sound lengths go into the storehouse.
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-rules:warm_roll","count":"1","to":"self"}}.
+  Received 1x Warm Roll.
+  Charm gained: Warm Roll.
+  A warm roll, still wrapped in cloth, waits in the pack. It carries the feel of Tansy's kitchen.
+  road-cover: {"op":"record_history","category":"charm","title":"A Warm Roll","text":"A warm roll, still wrapped in cloth, waits in the pack. It carries the feel of Tansy\u0027s kitchen."}.
+  [Monday, January 1, 1 09:43] A Warm Roll: A warm roll, still wrapped in cloth, waits in the pack. It carries the feel of Tansy's kitchen.
+  Secret revealed: Amber Thistle.
+  The Almanac opens by itself to the Amber Thistle. A note appears in the margin.
+  road-cover: {"op":"record_history","category":"curiosity","title":"Whisper of Amber Thistle","text":"The Almanac opens by itself to the Amber Thistle. A note appears in the margin."}.
+  [Monday, January 1, 1 09:43] Whisper of Amber Thistle: The Almanac opens by itself to the Amber Thistle. A note appears in the margin.
+  road-cover: effect_year is now .
+  road-cover: effect_career is now m38_effect_001:1|m38_effect_011:2|m38_effect_017:1|m38_effect_025:1|m38_effect_031:1.
+  road-cover: secrets_seen is now m38_secret_002.
+  road-cover: secrets_found_total is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:secrets_found","value":1}.
+  secrets_found is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":4}.
+  charms_owned is now 4.
+  road-cover: ui_charms is now 4.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophies_owned","value":4}.
+  trophies_owned is now 4.
+  road-cover: ui_trophies is now 4.
+  road-cover: ui_bonds is now 3.
   road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
   The party is in Hearthwood Village at [8, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
@@ -424,9 +468,9 @@ seed 1
   planted is now 0.
   road-cover: ui_year is now 3.
   road-cover: ui_terrain is now Amberfall.
-  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"109","to":"self"}]}.
-  Wayfinder regains 10 wanderlight (109).
-  The new year begins with 109 Wanderlight: the village's 60-point reserve plus half of your unspent 49.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"115","to":"self"}]}.
+  Wayfinder regains 12 wanderlight (115).
+  The new year begins with 115 Wanderlight: the village's 60-point reserve plus half of your unspent 51. The year's weather effects add 4 more.
   The year turns. Year 3 opens in Hearthwood Village. The Deep Forest turns to Amberfall. The weather turns to Still Air.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":49}.
   turns is now 49.
@@ -474,13 +518,13 @@ seed 1
   road-cover: {"op":"set_variable","variable":"road-cover:trophy_mossy_log","value":1}.
   trophy_mossy_log is now 1.
   Bram gives you the Mossy Log trophy.
-  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":5}.
-  charms_owned is now 5.
-  road-cover: {"op":"set_variable","variable":"road-cover:trophies_owned","value":5}.
-  trophies_owned is now 5.
-  road-cover: ui_bonds is now 4.
-  road-cover: ui_charms is now 5.
-  road-cover: ui_trophies is now 5.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":6}.
+  charms_owned is now 6.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophies_owned","value":6}.
+  trophies_owned is now 6.
+  road-cover: ui_bonds is now 5.
+  road-cover: ui_charms is now 6.
+  road-cover: ui_trophies is now 6.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":56}.
   turns is now 56.
 > equip Wayfinder Gate Mender
@@ -509,12 +553,19 @@ seed 1
   turns is now 61.
 > journal
   Road We Took — Wayfinder's Cottage [4, 6] facing north (day 0, 51 steps)
-  Party: Wayfinder (Wayfinder 1, wanderlight 109/400, Still Air)
-  Wealth: Hearth Mark 13 | Timber 0 | Berries 2 | Herbs 1
-  Status: Year=3 | Weather=Still Air | Reunited=0 | Turns=61 | Planted=0 | Bonds=4 | Charms=5 | Trophies=5 | Falls=0 | Terrain=Amberfall
+  Party: Wayfinder (Wayfinder 1, wanderlight 115/400, Still Air)
+  Wealth: Hearth Mark 13 | Timber 1 | Berries 2 | Herbs 1
+  Status: Year=3 | Weather=Still Air | Reunited=0 | Turns=61 | Planted=0 | Bonds=5 | Charms=6 | Trophies=6 | Falls=0 | Terrain=Amberfall
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
-  Codex (16):
+  History (6):
+  - [Monday, January 1, 1 09:21] (weather) Cold Snap Kindling: The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.
+  - [Monday, January 1, 1 09:43] (bond) Marlow's Lantern: Marlow leaves a lantern where the lane bends, and the year feels lighter.
+  - [Monday, January 1, 1 09:43] (weather) Cold Snap Kindling: The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.
+  - [Monday, January 1, 1 09:43] (resource) Timber Tally: The woodpile is counted twice. A few sound lengths go into the storehouse.
+  - [Monday, January 1, 1 09:43] (charm) A Warm Roll: A warm roll, still wrapped in cloth, waits in the pack. It carries the feel of Tansy's kitchen.
+  - [Monday, January 1, 1 09:43] (curiosity) Whisper of Amber Thistle: The Almanac opens by itself to the Amber Thistle. A note appears in the margin.
+  Codex (18):
   - [Almanac] The Deep Forest: Beyond the east gate the paths rearrange themselves every year. Six rooms, one locked—the flowers know where the doors are.
   - [Almanac] Forest Blossoms: Three connected blossoms make a key-group. In the Deep Forest they are found in at least two rooms before the locked gate.
   - [Almanac] Mosslings: Shy mosslings hop away from a close Wayfinder. Foragers drift toward fallen branches. Both respect walls, doors and ground.
@@ -523,6 +574,7 @@ seed 1
   - [Almanac] Hearthwood Village: A green with two cottages, a well, a bench, and Hearthkeeper Marlow. The forest gate is east of the clearing and the village lane runs west.
   - [Almanac] Wayfinder's Cottage: The cottage grows with the years: a hearth at the first improvement, a guest bed at the second, and a Hearthwood Shelf at the third.
   - [Almanac] Hearth Marks: At the year's close Hearthwood pays two Hearth Marks, one more for every neighbour brought home, and two for every piece made from forest pieces. Marks buy cottage upgrades and small gifts.
+  - [Almanac] Hearthkeeper Marlow: Keeper of the well and green. A friendly word and a yearly gift keep the lanterns lit.
   - [Almanac] Bram: Cooper and mender of benches, barrels and gates.
   - [Almanac] Hearthwood Resources: Forest pieces become resources at the year's close: 1 Timber per Wood Bundle, 1 Berries per Berry Basket, and 1 Herbs per planted sapling or neighbour reunited. Give a Hearth Mark or one of these resources to a neighbour each year; a favourite resource builds extra bond. Use gift <neighbour> [timber|berries|herbs].
   - [Almanac] Charms of Hearthwood: Twenty-four charms: Hearth Charm, Warm Roll, Sturdy Hoop, Bright Thread, Acorn Cap, Mint Sprig, Lantern Vigil, Kettle Comfort, Bent Stave, Loom Rhythm, Rain Call, Herb Wreath, Well Wishes, Seed Bread, Pale Timber, Teal Thread, Sapling Song, Herb Basket, Kettle Welcome, Baker's Measure, Gate Mender, Teal Banner, Patient Row, Wellness. Each neighbour shares four charms as your bond grows; the Hearth Charm also rests in forest shrines. Use charms to see ownership and equip Wayfinder <charm> to wear one.
@@ -531,3 +583,4 @@ seed 1
   - [Almanac] The Long Road: A Wayfinder may serve up to fifteen years. While in Hearthwood Village or your cottage, use retire to lay down the lantern early. The village carves a stone in the Hearthwood Graveyard.
   - [Almanac] Shrine Checkpoints: A warmed forest shrine is a checkpoint for that year. If your Wanderlight fails, you return to the last shrine with Wanderlight restored, carrying cleared and the weather reapplied, at a cost of one Hearth Mark. Without a current shrine, the road returns you to Hearthwood Village.
   - [Almanac] The Six Terrains: The Deep Forest turns through six terrain families as the years pass: Hearthwood, Amberfall, Duskwood, Frostmere, Icehollow and Weaver. The Wayfinder's year tells which face the forest wears; use terrain to read it.
+  - [Almanac] The Secret Almanac: The Hearthwood keeps a second book for things noticed rather than brought home. Use discover to read the place around you; the Almanac remembers what is found.

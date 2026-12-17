@@ -61,6 +61,59 @@ def formula_record(entry: dict) -> str:
     )
 
 
+def secret_record(entry: dict) -> str:
+    return (
+        "    {\n"
+        f'        id: {json.dumps(entry["id"])},\n'
+        f'        object: {json.dumps(entry["object"])},\n'
+        f'        name: {json.dumps(entry["name"], ensure_ascii=False)},\n'
+        f'        family: {json.dumps(entry["family"])},\n'
+        f'        condition: {json.dumps(entry["condition"])},\n'
+        f'        yearlyCap: {entry["yearly_cap"]},\n'
+        f'        careerCap: {entry["career_cap"]},\n'
+        f'        text: {json.dumps(entry["text"], ensure_ascii=False)}\n'
+        "    }"
+    )
+
+
+def effect_condition_record(condition: dict) -> str:
+    parts = []
+    for source, target in (
+        ("min_year", "minYear"), ("max_year", "maxYear"),
+        ("terrain", "terrain"), ("weather", "weather"),
+        ("min_bonds", "minBonds"), ("min_charms", "minCharms"),
+        ("min_career_reunited", "minCareerReunited"), ("min_career_made", "minCareerMade"),
+        ("target_bond_below", "targetBondBelow"), ("missing_charm", "missingCharm"),
+        ("missing_trophy", "missingTrophy"), ("missing_secret", "missingSecret"),
+    ):
+        if source in condition:
+            parts.append(target + ": " + json.dumps(condition[source], ensure_ascii=False))
+    return "{ " + ", ".join(parts) + " }"
+
+
+def effect_action_record(action: dict) -> str:
+    parts = [f'kind: {json.dumps(action["kind"])}']
+    for key in ("npc", "amount", "currency", "item", "trophy", "secret"):
+        if key in action:
+            parts.append(key + ": " + json.dumps(action[key], ensure_ascii=False))
+    return "{ " + ", ".join(parts) + " }"
+
+
+def effect_record(entry: dict) -> str:
+    return (
+        "    {\n"
+        f'        id: {json.dumps(entry["id"])},\n'
+        f'        name: {json.dumps(entry["name"], ensure_ascii=False)},\n'
+        f'        family: {json.dumps(entry["family"])},\n'
+        f'        text: {json.dumps(entry["text"], ensure_ascii=False)},\n'
+        f'        condition: {effect_condition_record(entry["condition"])},\n'
+        f'        yearlyCap: {entry["yearly_cap"]},\n'
+        f'        careerCap: {entry["career_cap"]},\n'
+        f'        action: {effect_action_record(entry["action"])}\n'
+        "    }"
+    )
+
+
 def main() -> None:
     objects = json.loads((HERE / "objects.json").read_text())["objects"]
     assert len(objects) == 218
@@ -139,6 +192,65 @@ def main() -> None:
         "for (const entry of M38_OBJECTS) {",
         "    M38_OBJECT_INDEX[entry.id] = entry;",
         "}",
+        "",
+    ]
+    secrets = json.loads((HERE / "secrets.json").read_text())["secrets"]
+    effects = json.loads((HERE / "effects.json").read_text())["effects"]
+    lines += [
+        "interface M38Secret {",
+        "    id: string;",
+        "    object: string;",
+        "    name: string;",
+        "    family: string;",
+        "    condition: string;",
+        "    yearlyCap: number;",
+        "    careerCap: number;",
+        "    text: string;",
+        "}",
+        "",
+        "const M38_SECRETS: M38Secret[] = [",
+        ",\n".join(secret_record(entry) for entry in secrets),
+        "];",
+        "",
+        "interface M38EffectCondition {",
+        "    minYear?: number;",
+        "    maxYear?: number;",
+        "    terrain?: string[];",
+        "    weather?: string[];",
+        "    minBonds?: number;",
+        "    minCharms?: number;",
+        "    minCareerReunited?: number;",
+        "    minCareerMade?: number;",
+        "    targetBondBelow?: number;",
+        "    missingCharm?: string;",
+        "    missingTrophy?: string;",
+        "    missingSecret?: string;",
+        "}",
+        "",
+        "interface M38EffectAction {",
+        "    kind: string;",
+        "    npc?: string;",
+        "    amount?: number;",
+        "    currency?: string;",
+        "    item?: string;",
+        "    trophy?: string;",
+        "    secret?: string;",
+        "}",
+        "",
+        "interface M38Effect {",
+        "    id: string;",
+        "    name: string;",
+        "    family: string;",
+        "    text: string;",
+        "    condition: M38EffectCondition;",
+        "    yearlyCap: number;",
+        "    careerCap: number;",
+        "    action: M38EffectAction;",
+        "}",
+        "",
+        "const M38_EFFECTS: M38Effect[] = [",
+        ",\n".join(effect_record(entry) for entry in effects),
+        "];",
         "",
     ]
     OUT.write_text("\n".join(lines))

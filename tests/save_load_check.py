@@ -116,7 +116,7 @@ def main() -> int:
         "The weather turns to Still Air.",
         "Road We Took — Hearthwood Village [8, 4] facing west",
         "Status: Year=3 | Weather=Still Air | Reunited=0 | Turns=40 | Planted=0",
-        "wanderlight 107/400, Still Air",
+        "wanderlight 113/400, Still Air",
     ]
     missing = [line for line in career_required if line not in career_resumed]
     if missing:

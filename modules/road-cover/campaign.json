@@ -246,6 +246,13 @@
       "title": "The Six Terrains",
       "text": "The Deep Forest turns through six terrain families as the years pass: Hearthwood, Amberfall, Duskwood, Frostmere, Icehollow and Weaver. The Wayfinder's year tells which face the forest wears; use terrain to read it.",
       "when": "campaign.var.year >= 2"
+    },
+    {
+      "id": "secret_almanac",
+      "category": "Almanac",
+      "title": "The Secret Almanac",
+      "text": "The Hearthwood keeps a second book for things noticed rather than brought home. Use discover to read the place around you; the Almanac remembers what is found.",
+      "when": "campaign.var.secrets_found > 0"
     }
   ]
 }
