@@ -1,0 +1,105 @@
+{
+  "schema": "road-m38-coverage-v1",
+  "status": "complete",
+  "reviewed": "lead, 2026-12-17",
+  "calibration": {
+    "object_types": 218,
+    "placeholder_equivalents": 21,
+    "formula_classes": 91,
+    "room_equivalents": 60,
+    "secrets": 122,
+    "effects": 42,
+    "world_grid": [
+      3,
+      3
+    ]
+  },
+  "hearthwood": {
+    "objects": {
+      "total": 218,
+      "placeholder_equivalents": 21,
+      "secret_entries": 122,
+      "families": {
+        "flora": 24,
+        "fauna": 20,
+        "lost_folk": 14,
+        "village_home": 24,
+        "food_forage": 18,
+        "crafted_tools": 20,
+        "charms_trophies": 16,
+        "terrain_weather": 16,
+        "secrets_curios": 45,
+        "placeholder_equivalents": 21
+      }
+    },
+    "formulas": {
+      "total": 91,
+      "ingredient_counts": {
+        "single": 28,
+        "pair": 55,
+        "triple": 8
+      },
+      "ingredient_slots": 162,
+      "catalyst_ingredients": 45,
+      "remote_or_non_touching_ingredients": 26,
+      "priority_formulas": 14,
+      "multi_cell_formulas": 4,
+      "combination_classes": {
+        "plain": 38,
+        "catalyst_only": 26,
+        "catalyst_remote": 9,
+        "catalyst_remote_priority": 6,
+        "remote_only": 4,
+        "catalyst_priority": 4,
+        "remote_priority": 4
+      }
+    },
+    "rooms": {
+      "total": 60,
+      "grid": [
+        6,
+        8
+      ],
+      "families": {
+        "Hearthwood": 10,
+        "Amberfall": 10,
+        "Duskwood": 10,
+        "Frostmere": 10,
+        "Icehollow": 10,
+        "Weaver": 10
+      },
+      "lockless": 3,
+      "no_weather": 8,
+      "dont_teleport_objects_in": 7,
+      "rooms_with_closed_side": 43,
+      "max_placements_in_career": {
+        "1": 52,
+        "2": 3,
+        "unlimited": 3,
+        "3": 1,
+        "10": 1
+      }
+    },
+    "secrets": 122,
+    "effects": 42,
+    "effect_families": {
+      "bond": 10,
+      "weather": 6,
+      "resource": 8,
+      "charm": 6,
+      "curiosity": 6,
+      "legacy": 6
+    },
+    "world_grid": [
+      3,
+      3
+    ]
+  },
+  "source_files": {
+    "objects": "objects.json",
+    "formulas": "formulas.json",
+    "rooms": "rooms.json",
+    "secrets": "secrets.json",
+    "effects": "effects.json"
+  }
+}

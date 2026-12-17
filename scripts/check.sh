@@ -36,6 +36,9 @@ python3 tests/terrain_check.py
 echo "== weather and energy =="
 python3 tests/weather_check.py
 
+echo "== M3.8 content breadth ledger =="
+python3 tests/m38_check.py
+
 echo "== provenance audit =="
 python3 tests/provenance_check.py
 
