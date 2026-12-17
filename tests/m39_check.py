@@ -104,7 +104,25 @@ def main() -> int:
         if needle not in golden:
             print(f"m39 check: trait fixture golden lacks {needle!r}", file=sys.stderr)
             return 1
-    print("ok m39 trait contract and fixture: 29 literal flags, 218 object trait sets, grab-gated garden entry")
+    mobility = (ROOT / "tests" / "golden" / "m39-mobility.txt").read_text()
+    mobility_lines = [
+        "MoveDrop: Stag Drop slips free of the harness.",
+        "DropOneAsFreeMove: Stag Drop is set down without an extra turn.",
+        "Stalker: Mossback Otter pads west toward the Wayfinder.",
+        "RandomMove: Dusk Hare wanders north.",
+        "PredictableMove: Copper Squirrel takes its predictable south step.",
+        "Pusher: Reed Badger shoves Fallen Branch east.",
+        "SwapOnStalkerMove: Dusk Owl swaps places with Forest Blossom.",
+        "SwapWhenPushed: Briar Finch swaps places with Frost Carter.",
+        "TeleportSelf: Runed Mirror blinks to [4, 15].",
+        "FlyAndSnatch: Hollow Thrush flies to Silver Ring and snatches it.",
+        "GrabOne: Frost Squirrel grabs one Acorn.",
+    ]
+    for needle in mobility_lines:
+        if needle not in mobility:
+            print(f"m39 check: mobility golden lacks {needle!r}", file=sys.stderr)
+            return 1
+    print("ok m39 trait contract, fixture and mobility: 29 flags, 218 trait sets, 11/11 mobility behaviors")
     return 0
 
 

@@ -1,0 +1,14 @@
+behavior-garden
+south
+east
+east
+east
+east
+east
+north
+lift
+behave MoveDrop
+lift
+behave DropOneAsFreeMove
+behave mobility
+survey

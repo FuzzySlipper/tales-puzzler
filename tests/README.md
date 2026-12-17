@@ -18,6 +18,7 @@ The tests directory holds deterministic `tales play` scripts for the **Road We T
 - `m38-formulas.script` — prints the M3.8 91-formula summary and class filter, then inspects legacy, multi-cell and priority formula details.
 - `m38-secrets.script` — lists the 122-secret Almanac, discovers the nearby Fallen Branch and Lost Folk, reads the journal/history and codex unlock, then inspects the 42-effect pool and a weather effect.
 - `m39-traits-refusal.script` — prints the 29-flag literal behavior contract, inspects the Grave and Charge exemplar traits, enters the generated behavior garden and proves the grab-gated entry cannot be lifted.
+- `m39-mobility.script` — carries the MoveDrop exemplar, drops it by MoveDrop and DropOneAsFreeMove, then pulses the full mobility group: Stalker, RandomMove, PredictableMove, Pusher, both swap flags, TeleportSelf, FlyAndSnatch and GrabOne.
 - `m3-home-hub.script` — after a year's work and Hearth Mark payout, enter the Wayfinder's Cottage, buy all three house upgrades, inspect the new hearth/guest bed/shelf and leave through the door.
 - `m3-relationships.script` — in year 2, visit all six neighbours, talk before and after a yearly gift, trigger each yearly event, and check the bonds readout.
 - `m3-yearly-events.script` — the relationship run followed by a year-2 forest visit and year-end: bonded neighbours trigger their handoff events and the HUD/Almanac show six bonds.

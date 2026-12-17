@@ -62,7 +62,7 @@ Spawn constraints stay on the existing object `spawn` block (terrain family, yea
 ## Fixtures and implementation status
 
 - **M3.9.1 — trait contract and fixture:** complete. Every object has generated traits; `lift` and carried-step drain read them; `tests/m39_check.py` validates all 29 flags, the 218 trait sets and the behavior garden; `tests/m39-traits-refusal.script` (golden `tests/golden/m39-traits-refusal.txt`) proves a grab/ carry-gated object cannot be lifted at the garden entry while a Charge exemplar exposes step/weather traits.
-- **M3.9.2 — mobility and swapping:** pending handlers and fixture proofs for MoveDrop through DropOneAsFreeMove.
+- **M3.9.2 — mobility and swapping:** complete. `behave` now dispatches all 11 mobility flags in the garden: MoveDrop detaches a carried Stag Drop, DropOneAsFreeMove sets a carried piece down, Stalker/RandomMove/PredictableMove move one step, Pusher shoves Fallen Branch, SwapOnStalkerMove/SwapWhenPushed exchange cells with their helpers, TeleportSelf blinks to [4, 15], FlyAndSnatch takes Silver Ring and GrabOne takes one Acorn. The `m39-mobility.script` golden exercises all 11.
 - **M3.9.3 — mutation and environment:** pending handlers and fixture proofs for MutateIf through Ice.
 - **M3.9.4 — town, grave and presentation:** pending handlers and fixture proofs for NPC through KidAnimation.
 - **M3.9.5 — certification:** pending final 29/29 matrix, transcript and parity-board update.

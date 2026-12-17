@@ -1,0 +1,100 @@
+seed 1
+  The party is in One Clearing at [4, 6], facing north.
+> behavior-garden
+  road-cover: {"op":"event","event":{"kind":"teleport","generator":"road-cover:behavior_garden","instance":"\u0027garden_1\u0027","entry":"entry"}}.
+  The party is in Behavior Garden at [1, 1], facing east.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":1}.
+  turns is now 1.
+> south
+  The party moves to [1, 2], facing south.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":2}.
+  turns is now 2.
+> east
+  The party moves to [2, 2], facing east.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":3}.
+  turns is now 3.
+> east
+  The party moves to [3, 2], facing east.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":4}.
+  turns is now 4.
+> east
+  The party moves to [4, 2], facing east.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":5}.
+  turns is now 5.
+> east
+  The party moves to [5, 2], facing east.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":6}.
+  turns is now 6.
+> east
+  The party moves to [6, 2], facing east.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":7}.
+  turns is now 7.
+> north
+  The party moves to [6, 1], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":8}.
+  turns is now 8.
+> lift
+  road-cover: {"op":"attach_object","id":"m38_stag_drop_1"}.
+  Attached m38_stag_drop_1 at offset [1, 0].
+  road-cover: {"op":"apply","do":{"op":"apply_condition","condition":"road-rules:laden","to":"self"}}.
+  Wayfinder is Laden.
+  Lifted 1 piece(s): Stag Drop.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":9}.
+  turns is now 9.
+> behave MoveDrop
+  road-cover: {"op":"detach_object","id":"m38_stag_drop_1"}.
+  Detached m38_stag_drop_1 at [7, 1].
+  MoveDrop: Stag Drop slips free of the harness.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":10}.
+  turns is now 10.
+> lift
+  road-cover: {"op":"attach_object","id":"m38_stag_drop_1"}.
+  Attached m38_stag_drop_1 at offset [1, 0].
+  Lifted 1 piece(s): Stag Drop.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":11}.
+  turns is now 11.
+> behave DropOneAsFreeMove
+  road-cover: {"op":"detach_object","id":"m38_stag_drop_1"}.
+  Detached m38_stag_drop_1 at [7, 1].
+  DropOneAsFreeMove: Stag Drop is set down without an extra turn.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":12}.
+  turns is now 12.
+> behave mobility
+  road-cover: {"op":"move_object","object":"m38_mossback_otter_1","direction":"west","steps":"1","check_collision":true}.
+  Moved m38_mossback_otter_1 from [12, 1] to [11, 1].
+  Stalker: Mossback Otter pads west toward the Wayfinder.
+  road-cover: {"op":"move_object","object":"m38_dusk_hare_1","direction":"north","steps":"1","check_collision":true}.
+  road-cover's op move_object was refused: cannot move 'm38_dusk_hare_1' north: blocked by wall.
+  RandomMove: Dusk Hare wanders north.
+  road-cover: {"op":"set_object_state","object":"m38_copper_squirrel_1","state":"step","value":"1"}.
+  road-cover: {"op":"move_object","object":"m38_copper_squirrel_1","direction":"south","steps":"1","check_collision":true}.
+  Moved m38_copper_squirrel_1 from [2, 3] to [2, 4].
+  PredictableMove: Copper Squirrel takes its predictable south step.
+  road-cover: {"op":"move_object","object":"fallen_branch_1","direction":"east","steps":"1","check_collision":true}.
+  Moved fallen_branch_1 from [8, 3] to [9, 3].
+  Pusher: Reed Badger shoves Fallen Branch east.
+  road-cover: {"op":"move_object","object":"m38_dusk_owl_1","at":[13,3],"check_collision":false}.
+  Moved m38_dusk_owl_1 from [12, 3] to [13, 3].
+  road-cover: {"op":"move_object","object":"flower_1","at":[12,3],"check_collision":false}.
+  Moved flower_1 from [13, 3] to [12, 3].
+  SwapOnStalkerMove: Dusk Owl swaps places with Forest Blossom.
+  road-cover: {"op":"move_object","object":"m38_briar_finch_1","at":[18,3],"check_collision":false}.
+  Moved m38_briar_finch_1 from [17, 3] to [18, 3].
+  road-cover: {"op":"move_object","object":"m38_frost_carter_1","at":[17,3],"check_collision":false}.
+  Moved m38_frost_carter_1 from [18, 3] to [17, 3].
+  SwapWhenPushed: Briar Finch swaps places with Frost Carter.
+  road-cover: {"op":"move_object","object":"m38_runed_mirror_1","at":[4,15],"check_collision":false}.
+  Moved m38_runed_mirror_1 from [2, 5] to [4, 15].
+  TeleportSelf: Runed Mirror blinks to [4, 15].
+  road-cover: {"op":"destroy_object","id":"m38_silver_ring_1"}.
+  Removed m38_silver_ring_1 (m38_silver_ring) from [8, 5].
+  road-cover: {"op":"move_object","object":"m38_hollow_thrush_1","at":[8,5],"check_collision":false}.
+  Moved m38_hollow_thrush_1 from [7, 5] to [8, 5].
+  FlyAndSnatch: Hollow Thrush flies to Silver Ring and snatches it.
+  road-cover: {"op":"destroy_object","id":"acorn_1"}.
+  Removed acorn_1 (acorn) from [13, 5].
+  GrabOne: Frost Squirrel grabs one Acorn.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":13}.
+  turns is now 13.
+> survey
+  Survey — road-cover:behavior_garden_garden_1: objects berry_bush 1, fallen_branch 1, flower 1, m38_amber_bell 1, m38_briar_badge 1, m38_briar_finch 1, m38_briar_pearl 1, m38_briar_weaver 1, m38_bright_spoon 1, m38_clover_thread 1, m38_copper_mask 1, m38_copper_squirrel 1, m38_dusk_carter 1, m38_dusk_hare 1, m38_dusk_owl 1, m38_ember_owl 1, m38_frost_carter 1, m38_frost_forager 1, m38_frost_squirrel 1, m38_hollow_thrush 1, m38_little_bottle 1, m38_moon_spoon 1, m38_moss_coat_spinner 1, m38_mossback_otter 1, m38_pale_potter 1, m38_pale_woodcutter 1, m38_reed_badger 1, m38_runed_mirror 1, m38_stag_drop 1, m38_star_lamp 1, m38_wandering_baker 1, m38_wandering_carter 1, m38_wayfaring_keeper 1, m38_whispering_stone 1; actors none.
