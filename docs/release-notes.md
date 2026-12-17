@@ -1,22 +1,22 @@
 ---
-title: Release Notes — Road We Took 0.1.0
+title: Release Notes — Road We Took 1.0.0
 type: reference
 status: active
 tags: [m4, release, notes, version]
 summary: Release notes for the three-module Road We Took cover, including supported features, known limits, placeholders, upgrade notes and validation commands.
 ---
 
-# Release Notes — Road We Took 0.1.0
+# Release Notes — Road We Took 1.0.0
 
-**Road We Took** is a faithful mechanical cover of Spry Fox's *Road Not Taken* (2014), built as a three-module Rusty Tales workspace with original writing, art, audio and interface. This release closes M1–M3, including M3.10, and the M4 extension/ledger work. The release-ready packaging and clean-clone path are finalized in M4.3.
+**Road We Took** is a faithful mechanical cover of Spry Fox's *Road Not Taken* (2014), built as a three-module Rusty Tales workspace with original writing, art, audio and interface. This 1.0.0 release closes M1–M3, including M3.10, and the M4 extension, ledger and release-packaging work. The three shipped modules are versioned 1.0.0; the optional M4.4 content expansion pass is not required for release.
 
 ## What ships
 
 | Module | Kind | Version | Role |
 | --- | --- | --- | --- |
-| `road-rules` | ruleset | 0.1.0 | Campaign-free mechanics: Wayfinder/Wanderlight, conditions, currencies, items/charms, classes, actions and puzzle rules. |
-| `road-art` | assets | 0.1.0 | Original Hearthwood art, tiles, figures, skins, ambient/weather audio and replaceable SFX cue pools. |
-| `road-cover` | campaign | 0.1.0 | The Hearthwood cover: 15-year career, village/cottage, neighbours, resources, Almanac, content breadth, object behaviors, NPC progression, 57 awards, HUD and scripts. |
+| `road-rules` | ruleset | 1.0.0 | Campaign-free mechanics: Wayfinder/Wanderlight, conditions, currencies, items/charms, classes, actions and puzzle rules. |
+| `road-art` | assets | 1.0.0 | Original Hearthwood art, tiles, figures, skins, ambient/weather audio and replaceable SFX cue pools. |
+| `road-cover` | campaign | 1.0.0 | The Hearthwood cover: 15-year career, village/cottage, neighbours, resources, Almanac, content breadth, object behaviors, NPC progression, 57 awards, HUD and scripts. |
 
 The workspace also contains the worked [River Spin example](../examples/river_spin/README.md), which requires only `road-rules` and `road-art` and shares no `road-cover` data.
 
@@ -39,11 +39,36 @@ The workspace also contains the worked [River Spin example](../examples/river_sp
 
 ## Upgrade notes
 
-- The cover and its dependencies are versioned at `0.1.0`; downstream campaigns can require `road-rules` `^0.1.0` and `road-art` `^0.1.0` without requiring `road-cover`.
+- The cover and its dependencies are versioned at `1.0.0`; downstream campaigns can require `road-rules` `^1.0.0` and `road-art` `^1.0.0` without requiring `road-cover`.
 - The paired upstream Rusty Tales checkout is pinned in `tales.json` at `7f0280e8c7556190c6e2022c86eb5102afffe893`.
 - Replace SFX by keeping the asset IDs/cue wiring and updating the replacement manifest; replace art through the source generators and revalidate modules before regenerating goldens.
 - New covers or RPG spins should start with [extension-guide.md](extension-guide.md); keep campaign names, story and HUD out of `road-rules` and `road-art`.
-- The M4.3 packaging/clean-clone changes are recorded on the release line; this note stays the feature-and-limits summary for the 0.1.0 cover.
+- The M4.3 release line records packaging and the clean-clone check below; this note stays the feature-and-limits summary for the 1.0.0 cover.
+
+## Packaging and clean-clone validation
+
+M4.3 makes the modules release-ready:
+
+- `modules/road-rules/module.json`, `modules/road-art/module.json` and `modules/road-cover/module.json` are version `1.0.0`; `road-cover` requires `road-rules ^1.0.0` and `road-art ^1.0.0`.
+- `scripts/release.sh` validates the versions and dependencies, packs each module as `<id>-1.0.0.rpak`, merges their generated indexes into a single `module-index.json`, and writes `SHA256SUMS`. The default output is `exports/release/` (ignored build output).
+- `tests/release_check.py` runs the release script in a temporary directory, verifies the three packages and merged index, then installs `road-cover` into an empty `TALES_MODULE_LIBRARY` with `module get`, proving both required modules resolve and install too.
+- `scripts/clean_clone_check.sh` clones the committed repository into a temporary directory and runs the full `scripts/check.sh` gate there. It uses `TALES_SOURCE` when a sibling `../rusty-tales` checkout exists; otherwise `tales.mjs` syncs the recorded upstream pair.
+
+```bash
+bash scripts/release.sh
+# exports/release/road-rules-1.0.0.rpak
+# exports/release/road-art-1.0.0.rpak
+# exports/release/road-cover-1.0.0.rpak
+# exports/release/module-index.json
+# exports/release/SHA256SUMS
+
+TALES_MODULE_LIBRARY=/tmp/road-modules \
+  node tales.mjs tales module get exports/release --id road-cover
+
+bash scripts/clean_clone_check.sh
+```
+
+The example module `examples/river_spin` stays outside the root authoring list, requires `road-rules ^1.0.0` and `road-art ^1.0.0`, and is validated separately by `tests/example_spin_check.py`.
 
 ## Quick validation
 

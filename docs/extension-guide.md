@@ -125,7 +125,7 @@ The full project gate remains:
 bash scripts/check.sh
 ```
 
-That gate validates the three shipped modules, builds the workspace, runs all seeded transcripts, runs save/load and generator checks, and runs the extension-example check (`tests/example_spin_check.py`). The M4.2 final ledger and M4.3 release notes will record the support matrix, intentional deviations and packaging steps.
+That gate validates the three shipped modules, builds the workspace, runs all seeded transcripts, runs save/load and generator checks, runs the extension-example check (`tests/example_spin_check.py`) and runs the release-packaging/clean-install check (`tests/release_check.py`). The [final parity ledger](final-parity-ledger.md) and [release notes](release-notes.md) record the support matrix, intentional deviations, packaging and clean-clone validation steps.
 
 ## Related docs
 

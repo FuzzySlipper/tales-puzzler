@@ -12,7 +12,7 @@ The cover exists to do three things:
 
 ## Status
 
-**M1–M3 are complete; M3.6.3 hard/timed modes remain deferred and M4 shareable base is underway (extension guide and final parity ledger done; release packaging next).** The three modules validate and build. **One Clearing** is the M1 board loop:
+**M1–M3 are complete; M3.6.3 hard/timed modes remain deferred and M4.3 release-ready modules are done, with only the optional M4.4 content expansion pass remaining.** The three modules validate and build. **One Clearing** is the M1 board loop:
 
 - `lift` picks up every adjacent liftable piece; `fling` keeps each piece on the side it was lifted from and slides it until wall, edge, or blocker.
 - Weather now follows the four-state scale: Cold Snap is free to walk and costs 1 while carrying; Still Air is free; Deep Snow costs 2 while carrying; Blizzard costs 1 to walk and 2 while carrying. The energy conditions are `road-rules:laden`, `heavy_load` and `blizzard_step`.
@@ -31,7 +31,7 @@ The P0 Hearthwood art is generated from its own source scripts and wired into th
 - **Almanac and summary** — six new Almanac entries unlock as the forest, shrine, charm and village are discovered; `year-end` reports neighbours reunited, pieces made and turns taken.
 - **P1/M2 art** — wood bundle, berry basket, well, bench, cottage and Hearth Charm sprites in `modules/road-art/`; the review board is [road_p1_style_board.png](modules/road-art/source/generated/road_p1_style_board.png).
 
-The generator is checked across eight seeds for rooms, budgets, pre-lock keys, reachable exits, recipe pairs, shrine checkpoint entries and deterministic output. **Twenty-nine** seeded golden transcripts, six save/load round trips (including generated areas, the 3×3 content world, formula-mutated object state, mid-career, neighbour progression and award claims), forest and 3×3 generator checks, terrain/audio, weather/energy, the M3.8 catalog/world/formula/effect checks, the M3.9 29/29 literal-behavior proofs, the M3.10 neighbour, 57-award and SFX checks and the extension-example check pass under `bash scripts/check.sh`.
+The generator is checked across eight seeds for rooms, budgets, pre-lock keys, reachable exits, recipe pairs, shrine checkpoint entries and deterministic output. **Twenty-nine** seeded golden transcripts, six save/load round trips (including generated areas, the 3×3 content world, formula-mutated object state, mid-career, neighbour progression and award claims), forest and 3×3 generator checks, terrain/audio, weather/energy, the M3.8 catalog/world/formula/effect checks, the M3.9 29/29 literal-behavior proofs, the M3.10 neighbour, 57-award and SFX checks, the extension-example check and the release-packaging/clean-install check pass under `bash scripts/check.sh`.
 
 **Runtime generation is restored.** The clearing's east gate generates the **Deep Forest** through `forest_world`; script commands and hooks survive the generated area via the `#11802` fix, and the workspace is pinned to `7f0280e8`. The eight-seed generator check still runs the generator directly.
 
@@ -82,11 +82,13 @@ The generator is checked across eight seeds for rooms, budgets, pre-lock keys, r
 
 **M3.10 — neighbour meta, 57 awards and replaceable SFX** is complete (M3.10.1–M3.10.4). Six Hearthwood archetypes grow through a bond-integrated 1–9 curve with 18 schedule-driven room-presence slots and level-gated gift/errand limits. A 57-award ledger (54 level awards plus 3 shared) covers keepsakes, resources, charms, trophies, relationship and house effects; the HUD shows available awards and `awards`/`award`/`claim` expose the pool. Nineteen temporary SFX clips (15 new UI/action/object plus 4 weather) are wired through four sound banks, seven skin UI cues, default action cues and item-object cues, with a replacement manifest. M3.10 close gate: **29/29** goldens, **463** tracked files, **264** runtime assets, **12** proof boards, **96** campaign variables, **43** items and **0** module-graph issues. Achievements, leaderboards, ghost-child, Twitch and the basement remain out of scope for M3.10. Evidence: [m310-npcs.md](docs/m310-npcs.md), [m310-awards.md](docs/m310-awards.md), [sfx-replacement.md](docs/sfx-replacement.md), [m310-meta.md](docs/m310-meta.md).
 
-**Remaining path:** M4.3 release-ready packaging, clean-clone validation and release notes, then M4.4 optional content expansion pass. M3.6.3 hard/timed modes remain deferred under M3.6. Scope and exit criteria: [m3-parity-plan.md](docs/m3-parity-plan.md).
+**Remaining path:** M4.4 optional content expansion pass. M3.6.3 hard/timed modes remain deferred under M3.6. Scope and exit criteria: [m3-parity-plan.md](docs/m3-parity-plan.md).
 
 **M4.1 — extension guide and worked example** is complete. A new campaign can require only `road-rules` and `road-art`; the guide is [docs/extension-guide.md](docs/extension-guide.md) and the runnable example is [examples/river_spin/README.md](examples/river_spin/README.md). River Spin imports no `road-cover` data. `tests/example_spin_check.py` validates the module in isolation and plays its demo.
 
 **M4.2 — final parity ledger and release notes** are complete: [docs/final-parity-ledger.md](docs/final-parity-ledger.md) records supported features, intentional deviations, placeholder inventory and upgrade notes; [docs/release-notes.md](docs/release-notes.md) is the release-facing summary. Current M4.2 gate: **29/29** goldens, **476** tracked files, **264** runtime assets, **12** proof boards, **96** campaign variables, **43** items, **4** sound banks and **0** module-graph issues.
+
+**M4.3 — release-ready modules** are complete. `road-rules`, `road-art` and `road-cover` are versioned **1.0.0**; `scripts/release.sh` builds the three `.rpak` packages, merged `module-index.json` and `SHA256SUMS` into `exports/release/`; `tests/release_check.py` proves a clean module-library install resolves all three; and `scripts/clean_clone_check.sh` runs the full gate from a fresh clone. M4.3 gate: **29/29** goldens, **479** tracked files, **264** runtime assets, **12** proof boards, **96** campaign variables, **43** items, **4** sound banks and **0** module-graph issues.
 
 **Board UI polish (post-certification, updated by M3.7):** the campaign now uses the `road-art:hearthwood_board` cutout skin — full-bleed board, compact journal/map/status, with the generic party strip, hotbar and controls hidden — plus the bespoke `wayfinder_board_hud` center panel (live Year/Weather/Terrain and progression stats, a weather tile with Lift/Fling/Survey/Friends/Charms/Trophies quick actions) and a `wayfinder_vitality_hud` bottom meter for live Wanderlight. The original sidebar skin remains as a fallback. Live playtest screenshots are in [docs/ui-layout.md](docs/ui-layout.md) and on the [M3.7 Workbench feed](http://192.168.1.10:8960/feed/feed-20261217023654967-87ad2116). `tests/ui_check.py` now guards the layout in `scripts/check.sh`.
 
@@ -117,7 +119,7 @@ The generator is checked across eight seeds for rooms, budgets, pre-lock keys, r
 - [M3.7–M3.10 parity plan](docs/m3-parity-plan.md) — weather/energy, content breadth, literal behavior, NPC levels/SFX, and the follow-on M4 path.
 - [Extension guide](docs/extension-guide.md) — require `road-rules` + `road-art`, ship a new campaign or RPG spin, and run the [River Spin example](examples/river_spin/README.md).
 - [Final parity ledger](docs/final-parity-ledger.md) — supported features, intentional deviations, placeholder inventory and upgrade notes.
-- [Release notes](docs/release-notes.md) — the 0.1.0 feature summary, known limits and validation commands.
+- [Release notes](docs/release-notes.md) — the 1.0.0 feature summary, known limits, packaging and clean-clone validation commands.
 - [Art & audio direction](docs/art-direction.md) — the original **Hearthwood Storybook** look and the Asset Studio pipeline.
 - [Provenance](PROVENANCE.md) — attribution, licensing, and the no-copied-material boundary.
 - [Agent guidance](AGENTS.md) — rules for working in this workspace.

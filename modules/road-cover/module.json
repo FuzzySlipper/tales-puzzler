@@ -2,16 +2,16 @@
   "format": 1,
   "id": "road-cover",
   "kind": "campaign",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "title": "Road We Took — Hearthwood Cover",
   "requires": [
     {
       "id": "road-rules",
-      "version": "^0.1.0"
+      "version": "^1.0.0"
     },
     {
       "id": "road-art",
-      "version": "^0.1.0"
+      "version": "^1.0.0"
     }
   ],
   "scripts": {

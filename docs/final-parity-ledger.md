@@ -8,14 +8,14 @@ summary: The final supported-feature matrix, intentional deviations, placeholder
 
 # Final Parity Ledger — Road We Took
 
-**Status:** final parity ledger, M4.2. **Version basis:** 0.1.0 modules; M4.3 records the release-ready packaging and clean-clone path. **Workspace:** three modules (`road-rules` ruleset, `road-art` assets, `road-cover` campaign) plus the worked `examples/river_spin` example outside the root authoring list.
+**Status:** final parity ledger, M4.3 release. **Version basis:** 1.0.0 modules; release packaging and the clean-clone path are recorded in [release-notes.md](release-notes.md). **Workspace:** three modules (`road-rules` ruleset, `road-art` assets, `road-cover` campaign) plus the worked `examples/river_spin` example outside the root authoring list.
 
-## Gate and counts (M4.2)
+## Gate and counts (M4.3)
 
 | Measure | Value |
 | --- | ---: |
 | Seeded golden transcripts | 29/29 |
-| Tracked files | 476 |
+| Tracked files | 479 |
 | Runtime assets declared | 264 |
 | Proof boards | 12 |
 | Campaign variables | 96 |
@@ -68,12 +68,12 @@ The 21 placeholder-equivalents are content-slot markers, not missing art: each h
 ## Upgrade notes
 
 - **Upstream pin:** `tales.json` pins `../rusty-tales` at `7f0280e8c7556190c6e2022c86eb5102afffe893`. Re-pin only after validating a fresh clone and the workspace build.
-- **Dependencies:** `road-cover` requires `road-rules` and `road-art` at `^0.1.0`; the River Spin example requires only those two modules. `road-rules` stays campaign-free and `road-art` stays presentation-only.
+- **Dependencies:** `road-cover` requires `road-rules` and `road-art` at `^1.0.0`; the River Spin example requires only those two modules. `road-rules` stays campaign-free and `road-art` stays presentation-only.
 - **Replacing audio:** follow [sfx-replacement.md](sfx-replacement.md). Keep asset IDs and cue/bank references, update the manifest duration, and re-run `bash scripts/check.sh`. Gameplay transcripts never reference placeholder clip IDs.
 - **Replacing or adding content:** use the source generators under `modules/road-cover/source/content/` and `modules/road-art/source/generated/`, then validate modules before regenerating goldens. Do not hand-edit generated `content_data.ts`.
 - **New campaigns or RPG spins:** use [extension-guide.md](extension-guide.md); start from `examples/river_spin`, require `road-rules` + `road-art`, and put reusable new mechanics in an extension module rather than in the campaign.
 - **Deferred features:** do not expect M3.6.3 hard/timed modes or the out-of-scope meta systems. They remain deliberately absent; add them as new tasks if the release is reopened.
-- **Release packaging:** M4.3 records module versions, package layout and the clean-clone installation path in [release-notes.md](release-notes.md).
+- **Release packaging:** M4.3 versions the three modules at `1.0.0`; `scripts/release.sh` writes the three `.rpak` containers, merged `module-index.json` and `SHA256SUMS` to `exports/release/`, `tests/release_check.py` proves clean installation and dependency resolution, and `scripts/clean_clone_check.sh` runs the full gate in a fresh clone. See [release-notes.md](release-notes.md).
 
 ## Proof index
 

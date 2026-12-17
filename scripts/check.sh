@@ -63,6 +63,9 @@ python3 tests/m310_sfx_check.py
 echo "== M4.1 extension example =="
 python3 tests/example_spin_check.py
 
+echo "== release packaging and clean installation =="
+python3 tests/release_check.py
+
 echo "== provenance audit =="
 python3 tests/provenance_check.py
 

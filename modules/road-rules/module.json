@@ -2,7 +2,7 @@
   "format": 1,
   "id": "road-rules",
   "kind": "ruleset",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "title": "Road We Took — Ruleset",
   "requires": [],
   "provenance": "Original campaign-agnostic grid-puzzle rules by FuzzySlipper; inspired by Spry Fox's Road Not Taken (2014). No original game data shipped. MIT."
