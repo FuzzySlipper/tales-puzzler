@@ -1,0 +1,822 @@
+{
+  "type": "generator",
+  "id": "behavior_garden",
+  "name": "Behavior Garden",
+  "size": [
+    20,
+    17
+  ],
+  "terrain": {
+    "wall": {
+      "glyph": "#",
+      "solid": true
+    },
+    "floor": {
+      "glyph": "f"
+    }
+  },
+  "attempts": 1,
+  "layers": [
+    {
+      "id": "walls",
+      "step": "fill",
+      "terrain": "wall"
+    },
+    {
+      "id": "floor",
+      "step": "fill",
+      "terrain": "floor",
+      "where": "cell.x >= 1 and cell.x <= 18 and cell.y >= 1 and cell.y <= 15"
+    },
+    {
+      "id": "place_entry",
+      "step": "place",
+      "feature": "entry",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 1 and cell.y == 1 then 1 else 0"
+    },
+    {
+      "id": "place_m38_pale_woodcutter",
+      "step": "place",
+      "feature": "m38_pale_woodcutter",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 2 and cell.y == 1 then 1 else 0"
+    },
+    {
+      "id": "place_m38_stag_drop",
+      "step": "place",
+      "feature": "m38_stag_drop",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 7 and cell.y == 1 then 1 else 0"
+    },
+    {
+      "id": "place_m38_mossback_otter",
+      "step": "place",
+      "feature": "m38_mossback_otter",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 12 and cell.y == 1 then 1 else 0"
+    },
+    {
+      "id": "place_m38_dusk_hare",
+      "step": "place",
+      "feature": "m38_dusk_hare",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 17 and cell.y == 1 then 1 else 0"
+    },
+    {
+      "id": "place_m38_copper_squirrel",
+      "step": "place",
+      "feature": "m38_copper_squirrel",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 2 and cell.y == 3 then 1 else 0"
+    },
+    {
+      "id": "place_m38_reed_badger",
+      "step": "place",
+      "feature": "m38_reed_badger",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 7 and cell.y == 3 then 1 else 0"
+    },
+    {
+      "id": "place_fallen_branch",
+      "step": "place",
+      "feature": "fallen_branch",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 8 and cell.y == 3 then 1 else 0"
+    },
+    {
+      "id": "place_m38_dusk_owl",
+      "step": "place",
+      "feature": "m38_dusk_owl",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 12 and cell.y == 3 then 1 else 0"
+    },
+    {
+      "id": "place_flower",
+      "step": "place",
+      "feature": "flower",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 13 and cell.y == 3 then 1 else 0"
+    },
+    {
+      "id": "place_m38_briar_finch",
+      "step": "place",
+      "feature": "m38_briar_finch",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 17 and cell.y == 3 then 1 else 0"
+    },
+    {
+      "id": "place_m38_frost_carter",
+      "step": "place",
+      "feature": "m38_frost_carter",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 18 and cell.y == 3 then 1 else 0"
+    },
+    {
+      "id": "place_m38_runed_mirror",
+      "step": "place",
+      "feature": "m38_runed_mirror",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 2 and cell.y == 5 then 1 else 0"
+    },
+    {
+      "id": "place_m38_hollow_thrush",
+      "step": "place",
+      "feature": "m38_hollow_thrush",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 7 and cell.y == 5 then 1 else 0"
+    },
+    {
+      "id": "place_m38_silver_ring",
+      "step": "place",
+      "feature": "m38_silver_ring",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 8 and cell.y == 5 then 1 else 0"
+    },
+    {
+      "id": "place_m38_frost_squirrel",
+      "step": "place",
+      "feature": "m38_frost_squirrel",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 12 and cell.y == 5 then 1 else 0"
+    },
+    {
+      "id": "place_acorn",
+      "step": "place",
+      "feature": "acorn",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 13 and cell.y == 5 then 1 else 0"
+    },
+    {
+      "id": "place_m38_briar_pearl",
+      "step": "place",
+      "feature": "m38_briar_pearl",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 17 and cell.y == 5 then 1 else 0"
+    },
+    {
+      "id": "place_m38_briar_badge",
+      "step": "place",
+      "feature": "m38_briar_badge",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 2 and cell.y == 7 then 1 else 0"
+    },
+    {
+      "id": "place_m38_clover_thread",
+      "step": "place",
+      "feature": "m38_clover_thread",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 7 and cell.y == 7 then 1 else 0"
+    },
+    {
+      "id": "place_m38_copper_mask",
+      "step": "place",
+      "feature": "m38_copper_mask",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 12 and cell.y == 7 then 1 else 0"
+    },
+    {
+      "id": "place_m38_ember_owl",
+      "step": "place",
+      "feature": "m38_ember_owl",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 17 and cell.y == 7 then 1 else 0"
+    },
+    {
+      "id": "place_berry_bush",
+      "step": "place",
+      "feature": "berry_bush",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 18 and cell.y == 7 then 1 else 0"
+    },
+    {
+      "id": "place_m38_little_bottle",
+      "step": "place",
+      "feature": "m38_little_bottle",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 2 and cell.y == 9 then 1 else 0"
+    },
+    {
+      "id": "place_m38_star_lamp",
+      "step": "place",
+      "feature": "m38_star_lamp",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 7 and cell.y == 9 then 1 else 0"
+    },
+    {
+      "id": "place_m38_whispering_stone",
+      "step": "place",
+      "feature": "m38_whispering_stone",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 12 and cell.y == 9 then 1 else 0"
+    },
+    {
+      "id": "place_m38_moon_spoon",
+      "step": "place",
+      "feature": "m38_moon_spoon",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 17 and cell.y == 9 then 1 else 0"
+    },
+    {
+      "id": "place_m38_amber_bell",
+      "step": "place",
+      "feature": "m38_amber_bell",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 2 and cell.y == 11 then 1 else 0"
+    },
+    {
+      "id": "place_m38_dusk_carter",
+      "step": "place",
+      "feature": "m38_dusk_carter",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 7 and cell.y == 11 then 1 else 0"
+    },
+    {
+      "id": "place_m38_wayfaring_keeper",
+      "step": "place",
+      "feature": "m38_wayfaring_keeper",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 12 and cell.y == 11 then 1 else 0"
+    },
+    {
+      "id": "place_m38_wandering_baker",
+      "step": "place",
+      "feature": "m38_wandering_baker",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 17 and cell.y == 11 then 1 else 0"
+    },
+    {
+      "id": "place_m38_frost_forager",
+      "step": "place",
+      "feature": "m38_frost_forager",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 2 and cell.y == 13 then 1 else 0"
+    },
+    {
+      "id": "place_m38_briar_weaver",
+      "step": "place",
+      "feature": "m38_briar_weaver",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 3 and cell.y == 13 then 1 else 0"
+    },
+    {
+      "id": "place_m38_pale_potter",
+      "step": "place",
+      "feature": "m38_pale_potter",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 7 and cell.y == 13 then 1 else 0"
+    },
+    {
+      "id": "place_m38_bright_spoon",
+      "step": "place",
+      "feature": "m38_bright_spoon",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 12 and cell.y == 13 then 1 else 0"
+    },
+    {
+      "id": "place_m38_wandering_carter",
+      "step": "place",
+      "feature": "m38_wandering_carter",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 17 and cell.y == 13 then 1 else 0"
+    },
+    {
+      "id": "place_m38_moss_coat_spinner",
+      "step": "place",
+      "feature": "m38_moss_coat_spinner",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 2 and cell.y == 15 then 1 else 0"
+    }
+  ],
+  "emit": {
+    "view": "overhead",
+    "id": "behavior_garden",
+    "tileset": "deep_forest_terrain",
+    "door": "g",
+    "area": {
+      "name": "Behavior Garden",
+      "turn_mode": "per_action",
+      "board": {
+        "objects_block": true,
+        "carry_across_areas": true
+      },
+      "atmosphere": {
+        "ambient": {
+          "sound": "road-art:terrain_ambience",
+          "volume": 0.4,
+          "pitch": 1.0
+        }
+      }
+    },
+    "entries": {
+      "entry": "entry"
+    },
+    "objects": {
+      "acorn": {
+        "kind": "acorn",
+        "name": "Acorn",
+        "blocking": true,
+        "movable": true,
+        "description": "A fat acorn with a cap of textured scales.",
+        "tags": [
+          "seed",
+          "acorn",
+          "liftable"
+        ],
+        "sprite": "road-art:prop_acorn"
+      },
+      "berry_bush": {
+        "kind": "berry_bush",
+        "name": "Berry Bush",
+        "blocking": true,
+        "movable": true,
+        "description": "Bright berries hide among the leaves.",
+        "tags": [
+          "plant",
+          "berry",
+          "liftable"
+        ],
+        "sprite": "road-art:prop_berry_bush"
+      },
+      "fallen_branch": {
+        "kind": "fallen_branch",
+        "name": "Fallen Branch",
+        "blocking": false,
+        "movable": true,
+        "description": "A dry branch, light enough to carry.",
+        "tags": [
+          "wood",
+          "liftable"
+        ],
+        "sprite": "road-art:prop_fallen_branch"
+      },
+      "flower": {
+        "kind": "flower",
+        "name": "Forest Blossom",
+        "blocking": true,
+        "movable": true,
+        "description": "A pale blossom that hums faintly when its kin are near.",
+        "tags": [
+          "flower",
+          "plant",
+          "liftable",
+          "key"
+        ],
+        "sprite": "road-art:prop_flower"
+      },
+      "m38_amber_bell": {
+        "kind": "m38_amber_bell",
+        "name": "Amber Bell",
+        "blocking": true,
+        "movable": true,
+        "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+        "tags": [
+          "curio",
+          "secret",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_amber_bell"
+      },
+      "m38_briar_badge": {
+        "kind": "m38_briar_badge",
+        "name": "Briar Badge",
+        "blocking": false,
+        "movable": true,
+        "description": "A small keepsake carried by Hearthwood folk who remember the road.",
+        "tags": [
+          "keepsake",
+          "charm",
+          "trophy"
+        ],
+        "sprite": "road-art:m38_prop_briar_badge"
+      },
+      "m38_briar_finch": {
+        "kind": "m38_briar_finch",
+        "name": "Briar Finch",
+        "blocking": true,
+        "movable": true,
+        "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+        "tags": [
+          "creature",
+          "wild",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_briar_finch"
+      },
+      "m38_briar_pearl": {
+        "kind": "m38_briar_pearl",
+        "name": "Briar Pearl",
+        "blocking": false,
+        "movable": true,
+        "description": "A small keepsake carried by Hearthwood folk who remember the road.",
+        "tags": [
+          "keepsake",
+          "charm",
+          "trophy"
+        ],
+        "sprite": "road-art:m38_prop_briar_pearl"
+      },
+      "m38_briar_weaver": {
+        "kind": "m38_briar_weaver",
+        "name": "Briar Weaver",
+        "blocking": true,
+        "movable": true,
+        "description": "Someone who lost the path when the lanterns guttered; they still remember the way home.",
+        "tags": [
+          "person",
+          "lost",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_briar_weaver"
+      },
+      "m38_bright_spoon": {
+        "kind": "m38_bright_spoon",
+        "name": "Bright Spoon",
+        "blocking": true,
+        "movable": true,
+        "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+        "tags": [
+          "curio",
+          "secret",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_bright_spoon"
+      },
+      "m38_clover_thread": {
+        "kind": "m38_clover_thread",
+        "name": "Clover Thread",
+        "blocking": false,
+        "movable": true,
+        "description": "A small keepsake carried by Hearthwood folk who remember the road.",
+        "tags": [
+          "keepsake",
+          "charm",
+          "trophy"
+        ],
+        "sprite": "road-art:m38_prop_clover_thread"
+      },
+      "m38_copper_mask": {
+        "kind": "m38_copper_mask",
+        "name": "Copper Mask",
+        "blocking": true,
+        "movable": true,
+        "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+        "tags": [
+          "curio",
+          "secret",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_copper_mask"
+      },
+      "m38_copper_squirrel": {
+        "kind": "m38_copper_squirrel",
+        "name": "Copper Squirrel",
+        "blocking": true,
+        "movable": true,
+        "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+        "tags": [
+          "creature",
+          "wild",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_copper_squirrel"
+      },
+      "m38_dusk_carter": {
+        "kind": "m38_dusk_carter",
+        "name": "Dusk Carter",
+        "blocking": true,
+        "movable": true,
+        "description": "Someone who lost the path when the lanterns guttered; they still remember the way home.",
+        "tags": [
+          "person",
+          "lost",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_dusk_carter"
+      },
+      "m38_dusk_hare": {
+        "kind": "m38_dusk_hare",
+        "name": "Dusk Hare",
+        "blocking": true,
+        "movable": true,
+        "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+        "tags": [
+          "creature",
+          "wild",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_dusk_hare"
+      },
+      "m38_dusk_owl": {
+        "kind": "m38_dusk_owl",
+        "name": "Dusk Owl",
+        "blocking": true,
+        "movable": true,
+        "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+        "tags": [
+          "creature",
+          "wild",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_dusk_owl"
+      },
+      "m38_ember_owl": {
+        "kind": "m38_ember_owl",
+        "name": "Ember Owl",
+        "blocking": true,
+        "movable": true,
+        "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+        "tags": [
+          "creature",
+          "wild",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_ember_owl"
+      },
+      "m38_frost_carter": {
+        "kind": "m38_frost_carter",
+        "name": "Frost Carter",
+        "blocking": true,
+        "movable": true,
+        "description": "Someone who lost the path when the lanterns guttered; they still remember the way home.",
+        "tags": [
+          "person",
+          "lost",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_frost_carter"
+      },
+      "m38_frost_forager": {
+        "kind": "m38_frost_forager",
+        "name": "Frost Forager",
+        "blocking": true,
+        "movable": true,
+        "description": "Someone who lost the path when the lanterns guttered; they still remember the way home.",
+        "tags": [
+          "person",
+          "lost",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_frost_forager"
+      },
+      "m38_frost_squirrel": {
+        "kind": "m38_frost_squirrel",
+        "name": "Frost Squirrel",
+        "blocking": true,
+        "movable": true,
+        "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+        "tags": [
+          "creature",
+          "wild",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_frost_squirrel"
+      },
+      "m38_hollow_thrush": {
+        "kind": "m38_hollow_thrush",
+        "name": "Hollow Thrush",
+        "blocking": true,
+        "movable": true,
+        "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+        "tags": [
+          "creature",
+          "wild",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_hollow_thrush"
+      },
+      "m38_little_bottle": {
+        "kind": "m38_little_bottle",
+        "name": "Little Bottle",
+        "blocking": true,
+        "movable": true,
+        "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+        "tags": [
+          "curio",
+          "secret",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_little_bottle"
+      },
+      "m38_moon_spoon": {
+        "kind": "m38_moon_spoon",
+        "name": "Moon Spoon",
+        "blocking": true,
+        "movable": true,
+        "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+        "tags": [
+          "curio",
+          "secret",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_moon_spoon"
+      },
+      "m38_moss_coat_spinner": {
+        "kind": "m38_moss_coat_spinner",
+        "name": "Moss-Coat Spinner",
+        "blocking": true,
+        "movable": true,
+        "description": "Someone who lost the path when the lanterns guttered; they still remember the way home.",
+        "tags": [
+          "person",
+          "lost",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_moss_coat_spinner"
+      },
+      "m38_mossback_otter": {
+        "kind": "m38_mossback_otter",
+        "name": "Mossback Otter",
+        "blocking": true,
+        "movable": true,
+        "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+        "tags": [
+          "creature",
+          "wild",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_mossback_otter"
+      },
+      "m38_pale_potter": {
+        "kind": "m38_pale_potter",
+        "name": "Pale Potter",
+        "blocking": true,
+        "movable": true,
+        "description": "Someone who lost the path when the lanterns guttered; they still remember the way home.",
+        "tags": [
+          "person",
+          "lost",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_pale_potter"
+      },
+      "m38_pale_woodcutter": {
+        "kind": "m38_pale_woodcutter",
+        "name": "Pale Woodcutter",
+        "blocking": true,
+        "movable": true,
+        "description": "Someone who lost the path when the lanterns guttered; they still remember the way home.",
+        "tags": [
+          "person",
+          "lost",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_pale_woodcutter"
+      },
+      "m38_reed_badger": {
+        "kind": "m38_reed_badger",
+        "name": "Reed Badger",
+        "blocking": true,
+        "movable": true,
+        "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+        "tags": [
+          "creature",
+          "wild",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_reed_badger"
+      },
+      "m38_runed_mirror": {
+        "kind": "m38_runed_mirror",
+        "name": "Runed Mirror",
+        "blocking": true,
+        "movable": true,
+        "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+        "tags": [
+          "curio",
+          "secret",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_runed_mirror"
+      },
+      "m38_silver_ring": {
+        "kind": "m38_silver_ring",
+        "name": "Silver Ring",
+        "blocking": true,
+        "movable": true,
+        "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+        "tags": [
+          "curio",
+          "secret",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_silver_ring"
+      },
+      "m38_stag_drop": {
+        "kind": "m38_stag_drop",
+        "name": "Stag Drop",
+        "blocking": false,
+        "movable": true,
+        "description": "A small keepsake carried by Hearthwood folk who remember the road.",
+        "tags": [
+          "keepsake",
+          "charm",
+          "trophy"
+        ],
+        "sprite": "road-art:m38_prop_stag_drop"
+      },
+      "m38_star_lamp": {
+        "kind": "m38_star_lamp",
+        "name": "Star Lamp",
+        "blocking": true,
+        "movable": true,
+        "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+        "tags": [
+          "curio",
+          "secret",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_star_lamp"
+      },
+      "m38_wandering_baker": {
+        "kind": "m38_wandering_baker",
+        "name": "Wandering Baker",
+        "blocking": true,
+        "movable": true,
+        "description": "Someone who lost the path when the lanterns guttered; they still remember the way home.",
+        "tags": [
+          "person",
+          "lost",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_wandering_baker"
+      },
+      "m38_wandering_carter": {
+        "kind": "m38_wandering_carter",
+        "name": "Wandering Carter",
+        "blocking": true,
+        "movable": true,
+        "description": "Someone who lost the path when the lanterns guttered; they still remember the way home.",
+        "tags": [
+          "person",
+          "lost",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_wandering_carter"
+      },
+      "m38_wayfaring_keeper": {
+        "kind": "m38_wayfaring_keeper",
+        "name": "Wayfaring Keeper",
+        "blocking": true,
+        "movable": true,
+        "description": "Someone who lost the path when the lanterns guttered; they still remember the way home.",
+        "tags": [
+          "person",
+          "lost",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_wayfaring_keeper"
+      },
+      "m38_whispering_stone": {
+        "kind": "m38_whispering_stone",
+        "name": "Whispering Stone",
+        "blocking": true,
+        "movable": true,
+        "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+        "tags": [
+          "curio",
+          "secret",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_whispering_stone"
+      }
+    }
+  }
+}

@@ -272,6 +272,42 @@ def main() -> None:
             crafted_seen += 1
     # The multi-cell landmarks are already in secrets_curios and marked above.
 
+    # Data-first object traits. Every object carries grab/carry, step-energy and
+    # per-weather step values; behavior exemplars add one literal reference flag
+    # and its parameters from the behavior contract.
+    behavior_contract = json.loads((HERE / "behaviors.json").read_text())["flags"]
+    weather_names = ("Cold Snap", "Still Air", "Deep Snow", "Blizzard")
+    for entry in entries:
+        entry["traits"] = {
+            "grab": entry["movable"] and "liftable" in entry["tags"],
+            "carry": entry["movable"],
+            "stepEnergy": 0,
+            "weather": {name: 0 for name in weather_names},
+            "behaviors": [],
+            "behaviorTarget": None,
+            "behaviorProduct": None,
+            "behaviorAmount": 0,
+            "behaviorCondition": None,
+        }
+    by_id = {entry["id"]: entry for entry in entries}
+    assert len(behavior_contract) == 29
+    flagged: set[str] = set()
+    for spec in behavior_contract:
+        entry = by_id.get(spec["exemplar"])
+        assert entry is not None, spec["exemplar"]
+        assert spec["flag"] not in flagged, spec["flag"]
+        flagged.add(spec["flag"])
+        traits = entry["traits"]
+        traits["behaviors"] = [spec["flag"]]
+        traits["behaviorTarget"] = spec["target"] or None
+        traits["behaviorProduct"] = spec["product"] or None
+        traits["behaviorAmount"] = spec["amount"]
+        traits["behaviorCondition"] = spec["condition"] or None
+        for key, value in spec.get("trait_overrides", {}).items():
+            assert key in traits, key
+            traits[key] = value
+    assert len(flagged) == 29
+
     # --- validate the generated catalog ---
     from collections import Counter
     counts = Counter(entry["family"] for entry in entries)
@@ -295,6 +331,7 @@ def main() -> None:
             "generated_art": sum(1 for e in entries if e["art_source"] == "generated"),
             "existing_art": sum(1 for e in entries if e["art_source"] == "existing"),
             "multi_cell": sum(1 for e in entries if e["spawn"]["footprint"] != [1, 1]),
+            "behavior_exemplars": sum(1 for e in entries if e["traits"]["behaviors"]),
         },
         "objects": entries,
     }

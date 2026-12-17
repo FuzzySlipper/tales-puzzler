@@ -1,0 +1,63 @@
+seed 1
+  The party is in One Clearing at [4, 6], facing north.
+> literal-behaviors
+  Behaviors — all 29 literal flags (29).
+  mobility 11
+  mutation 4
+  environment 5
+  town 4
+  grave 2
+  presentation 3
+  MoveDrop — m38_stag_drop · mobility · A carried piece slips free when the Wayfinder moves on.
+  Stalker — m38_mossback_otter · mobility · The piece follows the nearest traveller.
+  RandomMove — m38_dusk_hare · mobility · The piece wanders one step in a seeded direction.
+  PredictableMove — m38_copper_squirrel · mobility · The piece walks a repeating clockwise pattern.
+  Pusher — m38_reed_badger · mobility · The piece shoves one loose neighbour a cell away.
+  SwapOnStalkerMove — m38_dusk_owl · mobility · When the piece moves it swaps places with its neighbour.
+  SwapWhenPushed — m38_briar_finch · mobility · The piece swaps places with the piece that pushes it.
+  TeleportSelf — m38_runed_mirror · mobility · The piece blinks to another clear cell in the garden.
+  FlyAndSnatch — m38_hollow_thrush · mobility · The piece flies to a loose token and snatches it.
+  GrabOne — m38_frost_squirrel · mobility · The piece grabs exactly one adjacent loose piece.
+  DropOneAsFreeMove — m38_briar_pearl · mobility · The piece drops one carried item without an extra turn.
+  MutateIf — m38_briar_badge · mutation · After the party has moved, the piece changes kind.
+  MutateWhenPushed — m38_clover_thread · mutation · A shove changes the piece's kind.
+  MutateAfter — m38_copper_mask · mutation · The piece changes kind after its pulse count is reached.
+  EatAndPoop — m38_ember_owl · mutation · The piece eats a berry bush and leaves a mushroom behind.
+  Potion — m38_little_bottle · environment · The phial restores Wanderlight when pulsed.
+  Charge — m38_star_lamp · environment · A charged lamp adds one point to each carried step.
+  Web — m38_whispering_stone · environment · The stone spins a web token into an adjacent cell.
+  WalkOnWeb — m38_moon_spoon · environment · The moon spoon tests the web and costs one Wanderlight.
+  Ice — m38_amber_bell · environment · The bell leaves a cold ice token in an adjacent cell.
+  NPC — m38_dusk_carter · town · A neighbour of the Hearthwood speaks an original line.
+  Mayor — m38_wayfaring_keeper · town · The keeper of the green pays one Hearth Mark.
+  Doctor — m38_wandering_baker · town · The wandering baker restores fifteen Wanderlight.
+  Rescue — m38_frost_forager · town · The forager brings one lost helper home.
+  Grave — m38_pale_woodcutter · grave · The woodcutter's marker records a grave line.
+  NPCGrave — m38_pale_potter · grave · The potter's marker records a named grave line.
+  ViewCredits — m38_bright_spoon · presentation · The spoon turns the Almanac to its closing page.
+  ChatterOnEnter — m38_wandering_carter · presentation · The carter calls a greeting on entering the garden.
+  KidAnimation — m38_moss_coat_spinner · presentation · The little spinner plays a two-beat hopping animation.
+> literal-behavior MoveDrop
+  Behavior — MoveDrop [mobility]
+  Exemplar: m38_stag_drop (Stag Drop) · proof m39-behaviors
+  Trait: grab true · carry true · step energy 0
+  A carried piece slips free when the Wayfinder moves on.
+> object-traits m38_pale_woodcutter
+  Traits — Pale Woodcutter [m38_pale_woodcutter]
+  grab false · carry false · step energy 0
+  weather step values: Cold Snap 0, Still Air 0, Deep Snow 0, Blizzard 0
+  behavior: Grave
+> object-traits m38_star_lamp
+  Traits — Star Lamp [m38_star_lamp]
+  grab true · carry true · step energy 1
+  weather step values: Cold Snap 1, Still Air 0, Deep Snow 1, Blizzard 1
+  behavior: Charge · amount 1
+> behavior-garden
+  road-cover: {"op":"event","event":{"kind":"teleport","generator":"road-cover:behavior_garden","instance":"\u0027garden_1\u0027","entry":"entry"}}.
+  The party is in Behavior Garden at [1, 1], facing east.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":1}.
+  turns is now 1.
+> look
+  Behavior Garden [1, 1], facing east. east: open; south: open; west: wall; north: wall; Objects: Pale Woodcutter (look).
+> lift
+  Can't: nothing adjacent to lift.

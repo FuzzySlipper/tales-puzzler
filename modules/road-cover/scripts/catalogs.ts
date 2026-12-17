@@ -7,9 +7,13 @@ function readVar(name: string): number | boolean | string {
 }
 
 function isLiftable(object: BoardPiece, partyX: number, partyY: number): boolean {
+    const entry = M38_OBJECT_INDEX[object.kind];
+    const grab = entry ? entry.traits.grab : object.movable && object.tags.indexOf("liftable") >= 0;
+    const carry = entry ? entry.traits.carry : object.movable;
     return !object.attached
         && object.movable
-        && object.tags.indexOf("liftable") >= 0
+        && grab
+        && carry
         && Math.abs(object.x - partyX) + Math.abs(object.y - partyY) === 1;
 }
 

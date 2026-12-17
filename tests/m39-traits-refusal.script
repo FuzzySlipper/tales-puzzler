@@ -1,0 +1,7 @@
+literal-behaviors
+literal-behavior MoveDrop
+object-traits m38_pale_woodcutter
+object-traits m38_star_lamp
+behavior-garden
+look
+lift

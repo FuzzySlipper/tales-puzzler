@@ -1,0 +1,356 @@
+{
+  "schema": "road-m39-behaviors-v1",
+  "counts": {
+    "total": 29,
+    "families": {
+      "mobility": 11,
+      "mutation": 4,
+      "environment": 5,
+      "town": 4,
+      "grave": 2,
+      "presentation": 3
+    }
+  },
+  "flags": [
+    {
+      "flag": "MoveDrop",
+      "family": "mobility",
+      "exemplar": "m38_stag_drop",
+      "summary": "A carried piece slips free when the Wayfinder moves on.",
+      "target": "",
+      "product": "",
+      "amount": 0,
+      "condition": "",
+      "proof": "m39-behaviors",
+      "trait_overrides": {
+        "grab": true,
+        "carry": true
+      }
+    },
+    {
+      "flag": "Stalker",
+      "family": "mobility",
+      "exemplar": "m38_mossback_otter",
+      "summary": "The piece follows the nearest traveller.",
+      "target": "",
+      "product": "",
+      "amount": 0,
+      "condition": "",
+      "proof": "m39-behaviors"
+    },
+    {
+      "flag": "RandomMove",
+      "family": "mobility",
+      "exemplar": "m38_dusk_hare",
+      "summary": "The piece wanders one step in a seeded direction.",
+      "target": "",
+      "product": "",
+      "amount": 0,
+      "condition": "",
+      "proof": "m39-behaviors"
+    },
+    {
+      "flag": "PredictableMove",
+      "family": "mobility",
+      "exemplar": "m38_copper_squirrel",
+      "summary": "The piece walks a repeating clockwise pattern.",
+      "target": "",
+      "product": "",
+      "amount": 0,
+      "condition": "",
+      "proof": "m39-behaviors"
+    },
+    {
+      "flag": "Pusher",
+      "family": "mobility",
+      "exemplar": "m38_reed_badger",
+      "summary": "The piece shoves one loose neighbour a cell away.",
+      "target": "fallen_branch",
+      "product": "",
+      "amount": 1,
+      "condition": "",
+      "proof": "m39-behaviors"
+    },
+    {
+      "flag": "SwapOnStalkerMove",
+      "family": "mobility",
+      "exemplar": "m38_dusk_owl",
+      "summary": "When the piece moves it swaps places with its neighbour.",
+      "target": "flower",
+      "product": "",
+      "amount": 1,
+      "condition": "",
+      "proof": "m39-behaviors"
+    },
+    {
+      "flag": "SwapWhenPushed",
+      "family": "mobility",
+      "exemplar": "m38_briar_finch",
+      "summary": "The piece swaps places with the piece that pushes it.",
+      "target": "m38_frost_carter",
+      "product": "",
+      "amount": 1,
+      "condition": "",
+      "proof": "m39-behaviors"
+    },
+    {
+      "flag": "TeleportSelf",
+      "family": "mobility",
+      "exemplar": "m38_runed_mirror",
+      "summary": "The piece blinks to another clear cell in the garden.",
+      "target": "",
+      "product": "",
+      "amount": 0,
+      "condition": "",
+      "proof": "m39-behaviors"
+    },
+    {
+      "flag": "FlyAndSnatch",
+      "family": "mobility",
+      "exemplar": "m38_hollow_thrush",
+      "summary": "The piece flies to a loose token and snatches it.",
+      "target": "m38_silver_ring",
+      "product": "",
+      "amount": 1,
+      "condition": "",
+      "proof": "m39-behaviors"
+    },
+    {
+      "flag": "GrabOne",
+      "family": "mobility",
+      "exemplar": "m38_frost_squirrel",
+      "summary": "The piece grabs exactly one adjacent loose piece.",
+      "target": "acorn",
+      "product": "",
+      "amount": 1,
+      "condition": "",
+      "proof": "m39-behaviors"
+    },
+    {
+      "flag": "DropOneAsFreeMove",
+      "family": "mobility",
+      "exemplar": "m38_briar_pearl",
+      "summary": "The piece drops one carried item without an extra turn.",
+      "target": "",
+      "product": "",
+      "amount": 1,
+      "condition": "",
+      "proof": "m39-behaviors",
+      "trait_overrides": {
+        "grab": true,
+        "carry": true
+      }
+    },
+    {
+      "flag": "MutateIf",
+      "family": "mutation",
+      "exemplar": "m38_briar_badge",
+      "summary": "After the party has moved, the piece changes kind.",
+      "target": "m38_little_mask",
+      "product": "",
+      "amount": 1,
+      "condition": "party_moved",
+      "proof": "m39-behaviors"
+    },
+    {
+      "flag": "MutateWhenPushed",
+      "family": "mutation",
+      "exemplar": "m38_clover_thread",
+      "summary": "A shove changes the piece's kind.",
+      "target": "m38_little_mask",
+      "product": "",
+      "amount": 1,
+      "condition": "pushed",
+      "proof": "m39-behaviors"
+    },
+    {
+      "flag": "MutateAfter",
+      "family": "mutation",
+      "exemplar": "m38_copper_mask",
+      "summary": "The piece changes kind after its pulse count is reached.",
+      "target": "m38_little_mask",
+      "product": "",
+      "amount": 1,
+      "condition": "pulse_count",
+      "proof": "m39-behaviors"
+    },
+    {
+      "flag": "EatAndPoop",
+      "family": "mutation",
+      "exemplar": "m38_ember_owl",
+      "summary": "The piece eats a berry bush and leaves a mushroom behind.",
+      "target": "berry_bush",
+      "product": "mushroom",
+      "amount": 1,
+      "condition": "",
+      "proof": "m39-behaviors"
+    },
+    {
+      "flag": "Potion",
+      "family": "environment",
+      "exemplar": "m38_little_bottle",
+      "summary": "The phial restores Wanderlight when pulsed.",
+      "target": "",
+      "product": "",
+      "amount": 20,
+      "condition": "",
+      "proof": "m39-behaviors"
+    },
+    {
+      "flag": "Charge",
+      "family": "environment",
+      "exemplar": "m38_star_lamp",
+      "summary": "A charged lamp adds one point to each carried step.",
+      "target": "",
+      "product": "",
+      "amount": 1,
+      "condition": "",
+      "proof": "m39-behaviors",
+      "trait_overrides": {
+        "stepEnergy": 1,
+        "weather": {
+          "Cold Snap": 1,
+          "Still Air": 0,
+          "Deep Snow": 1,
+          "Blizzard": 1
+        }
+      }
+    },
+    {
+      "flag": "Web",
+      "family": "environment",
+      "exemplar": "m38_whispering_stone",
+      "summary": "The stone spins a web token into an adjacent cell.",
+      "target": "",
+      "product": "m38_hedge_ladle",
+      "amount": 1,
+      "condition": "",
+      "proof": "m39-behaviors"
+    },
+    {
+      "flag": "WalkOnWeb",
+      "family": "environment",
+      "exemplar": "m38_moon_spoon",
+      "summary": "The moon spoon tests the web and costs one Wanderlight.",
+      "target": "m38_hedge_ladle",
+      "product": "",
+      "amount": 1,
+      "condition": "",
+      "proof": "m39-behaviors"
+    },
+    {
+      "flag": "Ice",
+      "family": "environment",
+      "exemplar": "m38_amber_bell",
+      "summary": "The bell leaves a cold ice token in an adjacent cell.",
+      "target": "",
+      "product": "m38_carved_whistle",
+      "amount": 1,
+      "condition": "",
+      "proof": "m39-behaviors"
+    },
+    {
+      "flag": "NPC",
+      "family": "town",
+      "exemplar": "m38_dusk_carter",
+      "summary": "A neighbour of the Hearthwood speaks an original line.",
+      "target": "",
+      "product": "",
+      "amount": 0,
+      "condition": "",
+      "proof": "m39-behaviors"
+    },
+    {
+      "flag": "Mayor",
+      "family": "town",
+      "exemplar": "m38_wayfaring_keeper",
+      "summary": "The keeper of the green pays one Hearth Mark.",
+      "target": "",
+      "product": "",
+      "amount": 1,
+      "condition": "",
+      "proof": "m39-behaviors"
+    },
+    {
+      "flag": "Doctor",
+      "family": "town",
+      "exemplar": "m38_wandering_baker",
+      "summary": "The wandering baker restores fifteen Wanderlight.",
+      "target": "",
+      "product": "",
+      "amount": 15,
+      "condition": "",
+      "proof": "m39-behaviors"
+    },
+    {
+      "flag": "Rescue",
+      "family": "town",
+      "exemplar": "m38_frost_forager",
+      "summary": "The forager brings one lost helper home.",
+      "target": "m38_briar_weaver",
+      "product": "",
+      "amount": 1,
+      "condition": "",
+      "proof": "m39-behaviors"
+    },
+    {
+      "flag": "Grave",
+      "family": "grave",
+      "exemplar": "m38_pale_woodcutter",
+      "summary": "The woodcutter's marker records a grave line.",
+      "target": "",
+      "product": "",
+      "amount": 0,
+      "condition": "",
+      "proof": "m39-behaviors",
+      "trait_overrides": {
+        "grab": false,
+        "carry": false
+      }
+    },
+    {
+      "flag": "NPCGrave",
+      "family": "grave",
+      "exemplar": "m38_pale_potter",
+      "summary": "The potter's marker records a named grave line.",
+      "target": "",
+      "product": "",
+      "amount": 0,
+      "condition": "",
+      "proof": "m39-behaviors"
+    },
+    {
+      "flag": "ViewCredits",
+      "family": "presentation",
+      "exemplar": "m38_bright_spoon",
+      "summary": "The spoon turns the Almanac to its closing page.",
+      "target": "",
+      "product": "",
+      "amount": 0,
+      "condition": "",
+      "proof": "m39-behaviors"
+    },
+    {
+      "flag": "ChatterOnEnter",
+      "family": "presentation",
+      "exemplar": "m38_wandering_carter",
+      "summary": "The carter calls a greeting on entering the garden.",
+      "target": "",
+      "product": "",
+      "amount": 0,
+      "condition": "",
+      "proof": "m39-behaviors"
+    },
+    {
+      "flag": "KidAnimation",
+      "family": "presentation",
+      "exemplar": "m38_moss_coat_spinner",
+      "summary": "The little spinner plays a two-beat hopping animation.",
+      "target": "",
+      "product": "",
+      "amount": 2,
+      "condition": "",
+      "proof": "m39-behaviors"
+    }
+  ]
+}

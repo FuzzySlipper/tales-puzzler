@@ -48,6 +48,9 @@ python3 tests/m38_world_check.py
 echo "== M3.8 effects and secrets =="
 python3 tests/m38_effect_check.py
 
+echo "== M3.9 traits and literal contract =="
+python3 tests/m39_check.py
+
 echo "== provenance audit =="
 python3 tests/provenance_check.py
 

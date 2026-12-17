@@ -16,6 +16,9 @@ def object_record(entry: dict) -> str:
     terrains = json.dumps(spawn["terrains"], ensure_ascii=False)
     placements = json.dumps(spawn["placements"], ensure_ascii=False)
     footprint = json.dumps(spawn["footprint"], ensure_ascii=False)
+    traits = entry["traits"]
+    weather = json.dumps(traits["weather"], ensure_ascii=False)
+    behaviors = json.dumps(traits["behaviors"], ensure_ascii=False)
     return (
         "    {\n"
         f'        id: {json.dumps(entry["id"])},\n'
@@ -29,7 +32,8 @@ def object_record(entry: dict) -> str:
         f'        placeholder: {str(entry["placeholder"]).lower()},\n'
         f'        blocking: {str(entry["blocking"]).lower()},\n'
         f'        movable: {str(entry["movable"]).lower()},\n'
-        f'        spawn: {{ terrains: {terrains}, placements: {placements}, minYear: {spawn["min_year"]}, maxYear: {spawn["max_year"]}, weight: {spawn["weight"]}, maxPerRegion: {spawn["max_per_region"]}, footprint: {footprint} }}\n'
+        f'        spawn: {{ terrains: {terrains}, placements: {placements}, minYear: {spawn["min_year"]}, maxYear: {spawn["max_year"]}, weight: {spawn["weight"]}, maxPerRegion: {spawn["max_per_region"]}, footprint: {footprint} }},\n'
+        f'        traits: {{ grab: {str(traits["grab"]).lower()}, carry: {str(traits["carry"]).lower()}, stepEnergy: {traits["stepEnergy"]}, weather: {weather}, behaviors: {behaviors}, behaviorTarget: {json.dumps(traits["behaviorTarget"])}, behaviorProduct: {json.dumps(traits["behaviorProduct"])}, behaviorAmount: {traits["behaviorAmount"]}, behaviorCondition: {json.dumps(traits["behaviorCondition"])} }}\n'
         "    }"
     )
 
@@ -114,6 +118,22 @@ def effect_record(entry: dict) -> str:
     )
 
 
+def behavior_record(entry: dict) -> str:
+    return (
+        "    {\n"
+        f'        flag: {json.dumps(entry["flag"])},\n'
+        f'        family: {json.dumps(entry["family"])},\n'
+        f'        exemplar: {json.dumps(entry["exemplar"])},\n'
+        f'        summary: {json.dumps(entry["summary"], ensure_ascii=False)},\n'
+        f'        target: {json.dumps(entry["target"])},\n'
+        f'        product: {json.dumps(entry["product"])},\n'
+        f'        amount: {entry["amount"]},\n'
+        f'        condition: {json.dumps(entry["condition"])},\n'
+        f'        proof: {json.dumps(entry["proof"])}\n'
+        "    }"
+    )
+
+
 def main() -> None:
     objects = json.loads((HERE / "objects.json").read_text())["objects"]
     assert len(objects) == 218
@@ -141,6 +161,17 @@ def main() -> None:
         "        weight: number;",
         "        maxPerRegion: number;",
         "        footprint: [number, number];",
+        "    };",
+        "    traits: {",
+        "        grab: boolean;",
+        "        carry: boolean;",
+        "        stepEnergy: number;",
+        "        weather: Record<string, number>;",
+        "        behaviors: string[];",
+        "        behaviorTarget: string | null;",
+        "        behaviorProduct: string | null;",
+        "        behaviorAmount: number;",
+        "        behaviorCondition: string | null;",
         "    };",
         "}",
         "",
@@ -250,6 +281,25 @@ def main() -> None:
         "",
         "const M38_EFFECTS: M38Effect[] = [",
         ",\n".join(effect_record(entry) for entry in effects),
+        "];",
+        "",
+    ]
+    behaviors = json.loads((HERE / "behaviors.json").read_text())["flags"]
+    lines += [
+        "interface M39Behavior {",
+        "    flag: string;",
+        "    family: string;",
+        "    exemplar: string;",
+        "    summary: string;",
+        "    target: string;",
+        "    product: string;",
+        "    amount: number;",
+        "    condition: string;",
+        "    proof: string;",
+        "}",
+        "",
+        "const M39_BEHAVIORS: M39Behavior[] = [",
+        ",\n".join(behavior_record(entry) for entry in behaviors),
         "];",
         "",
     ]

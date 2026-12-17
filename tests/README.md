@@ -17,6 +17,7 @@ The tests directory holds deterministic `tales play` scripts for the **Road We T
 - `m38-catalog.script` — prints the M3.8 218-object catalog summary, then inspects existing, generated and placeholder entries with their tags, art and spawn constraints.
 - `m38-formulas.script` — prints the M3.8 91-formula summary and class filter, then inspects legacy, multi-cell and priority formula details.
 - `m38-secrets.script` — lists the 122-secret Almanac, discovers the nearby Fallen Branch and Lost Folk, reads the journal/history and codex unlock, then inspects the 42-effect pool and a weather effect.
+- `m39-traits-refusal.script` — prints the 29-flag literal behavior contract, inspects the Grave and Charge exemplar traits, enters the generated behavior garden and proves the grab-gated entry cannot be lifted.
 - `m3-home-hub.script` — after a year's work and Hearth Mark payout, enter the Wayfinder's Cottage, buy all three house upgrades, inspect the new hearth/guest bed/shelf and leave through the door.
 - `m3-relationships.script` — in year 2, visit all six neighbours, talk before and after a yearly gift, trigger each yearly event, and check the bonds readout.
 - `m3-yearly-events.script` — the relationship run followed by a year-2 forest visit and year-end: bonded neighbours trigger their handoff events and the HUD/Almanac show six bonds.
@@ -42,6 +43,8 @@ Scripts ending in `-refusal` intentionally contain a refused command and are run
 `tests/generator_check.py` checks `forest_world` over seeds 1..8 twice for identical output, six rooms, required counts, recipe pairs and budgets, then runs each seed's generator output and verifies with real blocking-object reachability that the key flowers and lost folk are reachable before the lock and the exit is behind it.
 
 `tests/terrain_check.py` verifies the P4 terrain sheet, all six family `tile_when` conditions, the forest generator's tileset/ambient wiring, the six-clip ambient bank and every four-second WAV.
+
+`tests/m39_check.py` validates the 29-flag behavior contract, every object trait set, the behavior-garden fixture placement and the trait-gating transcript.
 
 `tests/m38_effect_check.py` parses the 15-year full-career transcript to verify every one of the 42 effects triggers at least once and no effect exceeds its career cap; it also checks the secret command/history/codex proof in the secrets transcript.
 

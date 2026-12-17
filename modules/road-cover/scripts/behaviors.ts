@@ -72,6 +72,7 @@ on("area.entered", (event, _state) => {
 
 on("turn.after", (event, state) => {
     op({ op: "set_variable", variable: "road-cover:turns", value: event.turn });
+    carriedTraitStepDrain(String(read("vars.weather")), event.action);
     const b = slice("board");
     if (!b) {
         return;

@@ -19,6 +19,7 @@
       "scripts/catalogs.ts",
       "scripts/content_data.ts",
       "scripts/secrets_effects.ts",
+      "scripts/object_behaviors.ts",
       "scripts/weather_energy.ts",
       "scripts/recipes.ts",
       "scripts/behaviors.ts",

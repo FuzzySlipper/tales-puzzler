@@ -22,6 +22,17 @@ interface M38Object {
         maxPerRegion: number;
         footprint: [number, number];
     };
+    traits: {
+        grab: boolean;
+        carry: boolean;
+        stepEnergy: number;
+        weather: Record<string, number>;
+        behaviors: string[];
+        behaviorTarget: string | null;
+        behaviorProduct: string | null;
+        behaviorAmount: number;
+        behaviorCondition: string | null;
+    };
 }
 
 const M38_OBJECTS: M38Object[] = [
@@ -37,7 +48,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_amber_thistle",
@@ -51,7 +63,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "berry_bush",
@@ -65,7 +78,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_bramble_tuft",
@@ -79,7 +93,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_bright_fern",
@@ -93,7 +108,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_clover_reed",
@@ -107,7 +123,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_copper_blossom",
@@ -121,7 +138,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_dawn_pod",
@@ -135,7 +153,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_ember_petal",
@@ -149,7 +168,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "fallen_branch",
@@ -163,7 +183,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: false,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "flower",
@@ -177,7 +198,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "mushroom",
@@ -191,7 +213,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_honey_sprig",
@@ -205,7 +228,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_mist_bloom",
@@ -219,7 +243,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_mist_reed",
@@ -233,7 +258,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_moon_tendril",
@@ -247,7 +273,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_mossy_cap",
@@ -261,7 +288,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_pale_seed",
@@ -275,7 +303,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_quiet_frond",
@@ -289,7 +318,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_rain_vine",
@@ -303,7 +333,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "sapling",
@@ -317,7 +348,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_sun_tuft",
@@ -331,7 +363,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_sun_vine",
@@ -345,7 +378,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_wild_blossom",
@@ -359,7 +393,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_briar_finch",
@@ -373,7 +408,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: ["SwapWhenPushed"], behaviorTarget: "m38_frost_carter", behaviorProduct: null, behaviorAmount: 1, behaviorCondition: null }
     },
     {
         id: "m38_copper_hare",
@@ -387,7 +423,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_copper_squirrel",
@@ -401,7 +438,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: ["PredictableMove"], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_dusk_hare",
@@ -415,7 +453,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: ["RandomMove"], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_dusk_heron",
@@ -429,7 +468,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_dusk_owl",
@@ -443,7 +483,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: ["SwapOnStalkerMove"], behaviorTarget: "flower", behaviorProduct: null, behaviorAmount: 1, behaviorCondition: null }
     },
     {
         id: "m38_dusk_shrew",
@@ -457,7 +498,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_ember_owl",
@@ -471,7 +513,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: ["EatAndPoop"], behaviorTarget: "berry_bush", behaviorProduct: "mushroom", behaviorAmount: 1, behaviorCondition: null }
     },
     {
         id: "m38_ember_shrew",
@@ -485,7 +528,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_frost_squirrel",
@@ -499,7 +543,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: ["GrabOne"], behaviorTarget: "acorn", behaviorProduct: null, behaviorAmount: 1, behaviorCondition: null }
     },
     {
         id: "m38_hollow_owl",
@@ -513,7 +558,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_hollow_thrush",
@@ -527,7 +573,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: ["FlyAndSnatch"], behaviorTarget: "m38_silver_ring", behaviorProduct: null, behaviorAmount: 1, behaviorCondition: null }
     },
     {
         id: "m38_hollow_wren",
@@ -541,7 +588,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_mist_fox",
@@ -555,7 +603,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_mist_wren",
@@ -569,7 +618,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_mossback_otter",
@@ -583,7 +633,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: ["Stalker"], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "critter",
@@ -597,7 +648,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_reed_badger",
@@ -611,7 +663,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: ["Pusher"], behaviorTarget: "fallen_branch", behaviorProduct: null, behaviorAmount: 1, behaviorCondition: null }
     },
     {
         id: "m38_tidal_badger",
@@ -625,7 +678,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_tidal_squirrel",
@@ -639,7 +693,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_briar_weaver",
@@ -653,7 +708,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_dusk_carter",
@@ -667,7 +723,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: ["NPC"], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_dusk_forager",
@@ -681,7 +738,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_frost_carter",
@@ -695,7 +753,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_frost_forager",
@@ -709,7 +768,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: ["Rescue"], behaviorTarget: "m38_briar_weaver", behaviorProduct: null, behaviorAmount: 1, behaviorCondition: null }
     },
     {
         id: "lost_folk",
@@ -723,7 +783,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_moss_coat_spinner",
@@ -737,7 +798,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: ["KidAnimation"], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 2, behaviorCondition: null }
     },
     {
         id: "m38_pale_potter",
@@ -751,7 +813,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: ["NPCGrave"], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_pale_woodcutter",
@@ -765,7 +828,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: ["Grave"], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "searcher",
@@ -779,7 +843,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: false,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_wandering_baker",
@@ -793,7 +858,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: ["Doctor"], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 15, behaviorCondition: null }
     },
     {
         id: "m38_wandering_carter",
@@ -807,7 +873,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: ["ChatterOnEnter"], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_wandering_gardener",
@@ -821,7 +888,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_wayfaring_keeper",
@@ -835,7 +903,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: ["Mayor"], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 1, behaviorCondition: null }
     },
     {
         id: "m38_carved_press",
@@ -849,7 +918,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: [], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_clay_rack",
@@ -863,7 +933,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: [], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_door_kettle",
@@ -877,7 +948,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: [], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "bench",
@@ -891,7 +963,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: false,
-        spawn: { terrains: [], placements: ["village"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["village"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "hearth",
@@ -905,7 +978,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: false,
-        spawn: { terrains: [], placements: ["home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "shelf",
@@ -919,7 +993,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: [], placements: ["home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "signpost",
@@ -933,7 +1008,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: false,
-        spawn: { terrains: [], placements: ["forest", "village"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["forest", "village"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "well",
@@ -947,7 +1023,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: false,
-        spawn: { terrains: [], placements: ["village"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["village"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_herb_oven",
@@ -961,7 +1038,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: [], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "table",
@@ -975,7 +1053,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: [], placements: ["home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "lantern",
@@ -989,7 +1068,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: false,
         movable: true,
-        spawn: { terrains: [], placements: ["forest", "village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["forest", "village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_linen_mat",
@@ -1003,7 +1083,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: [], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_linen_stool",
@@ -1017,7 +1098,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: [], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_oak_box",
@@ -1031,7 +1113,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: [], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_oak_crock",
@@ -1045,7 +1128,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: [], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_pantry_mat",
@@ -1059,7 +1143,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: [], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_rain_barrel",
@@ -1073,7 +1158,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: [], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_rain_box",
@@ -1087,7 +1173,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: [], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_sweeping_barrel",
@@ -1101,7 +1188,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: [], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_sweeping_box",
@@ -1115,7 +1203,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: [], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_sweeping_stand",
@@ -1129,7 +1218,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: [], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "bed",
@@ -1143,7 +1233,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: [], placements: ["home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "cottage",
@@ -1157,7 +1248,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: false,
-        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_woven_rug",
@@ -1171,7 +1263,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: [], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_apple_pot",
@@ -1185,7 +1278,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "berry_basket",
@@ -1199,7 +1293,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest", "village"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest", "village"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_berry_bundle",
@@ -1213,7 +1308,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_bramble_cake",
@@ -1227,7 +1323,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_bramble_pesto",
@@ -1241,7 +1338,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_bramble_sugar",
@@ -1255,7 +1353,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_cress_loaf",
@@ -1269,7 +1368,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_cress_pot",
@@ -1283,7 +1383,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_dried_apple_bundle",
@@ -1297,7 +1398,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_hazelnut_cake",
@@ -1311,7 +1413,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_herb_pesto",
@@ -1325,7 +1428,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_herb_sugar",
@@ -1339,7 +1443,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_maple_bundle",
@@ -1353,7 +1458,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_maple_drops",
@@ -1367,7 +1473,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_mint_pot",
@@ -1381,7 +1488,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_mushroom_bundle",
@@ -1395,7 +1503,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_rose_hip_tea",
@@ -1409,7 +1518,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_seed_pesto",
@@ -1423,7 +1533,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 2, maxPerRegion: 2, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_apple_tokens",
@@ -1437,7 +1548,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_brass_latch",
@@ -1451,7 +1563,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_brass_pick",
@@ -1465,7 +1578,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_brass_press",
@@ -1479,7 +1593,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_candle_dipper",
@@ -1493,7 +1608,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_garden_tokens",
@@ -1507,7 +1623,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_hedge_ladle",
@@ -1521,7 +1638,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_herb_pick",
@@ -1535,7 +1653,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_honey_latch",
@@ -1549,7 +1668,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_honey_stone",
@@ -1563,7 +1683,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_kindling_pouch",
@@ -1577,7 +1698,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_lock_basket",
@@ -1591,7 +1713,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_mending_pouch",
@@ -1605,7 +1728,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_pattern_shears",
@@ -1619,7 +1743,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_pitch_tokens",
@@ -1633,7 +1758,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_seed_case",
@@ -1647,7 +1773,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_whet_ladle",
@@ -1661,7 +1788,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_whet_tokens",
@@ -1675,7 +1803,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "wood_bundle",
@@ -1689,7 +1818,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest", "village"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest", "village"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_woven_latch",
@@ -1703,7 +1833,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_acorn_drop",
@@ -1717,7 +1848,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: false,
         movable: true,
-        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_briar_badge",
@@ -1731,7 +1863,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: false,
         movable: true,
-        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: ["MutateIf"], behaviorTarget: "m38_little_mask", behaviorProduct: null, behaviorAmount: 1, behaviorCondition: "party_moved" }
     },
     {
         id: "m38_briar_pearl",
@@ -1745,7 +1878,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: false,
         movable: true,
-        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: ["DropOneAsFreeMove"], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 1, behaviorCondition: null }
     },
     {
         id: "m38_briar_seal",
@@ -1759,7 +1893,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: false,
         movable: true,
-        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_clover_star",
@@ -1773,7 +1908,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: false,
         movable: true,
-        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_clover_thread",
@@ -1787,7 +1923,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: false,
         movable: true,
-        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: ["MutateWhenPushed"], behaviorTarget: "m38_little_mask", behaviorProduct: null, behaviorAmount: 1, behaviorCondition: "pushed" }
     },
     {
         id: "m38_copper_drop",
@@ -1801,7 +1938,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: false,
         movable: true,
-        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_honey_mark",
@@ -1815,7 +1953,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: false,
         movable: true,
-        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_honey_pearl",
@@ -1829,7 +1968,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: false,
         movable: true,
-        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_lantern_medallion",
@@ -1843,7 +1983,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: false,
         movable: true,
-        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_rain_badge",
@@ -1857,7 +1998,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: false,
         movable: true,
-        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_rain_stone",
@@ -1871,7 +2013,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: false,
         movable: true,
-        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_stag_drop",
@@ -1885,7 +2028,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: false,
         movable: true,
-        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: ["MoveDrop"], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_wayfinder_s_pin",
@@ -1899,7 +2043,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: false,
         movable: true,
-        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_wayfinder_s_stone",
@@ -1913,7 +2058,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: false,
         movable: true,
-        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_woven_knot",
@@ -1927,7 +2073,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: false,
         movable: true,
-        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: [], placements: ["village", "home"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_amber_marker",
@@ -1941,7 +2088,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: false,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "boulder",
@@ -1955,7 +2103,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: false,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_dusk_drift",
@@ -1969,7 +2118,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: false,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "shrine",
@@ -1983,7 +2133,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: false,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_frost_vane",
@@ -1997,7 +2148,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: false,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "graveyard_gate",
@@ -2011,7 +2163,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: false,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["village"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["village"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_high_hollow",
@@ -2025,7 +2178,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: false,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_high_log",
@@ -2039,7 +2193,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: false,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_mist_log",
@@ -2053,7 +2208,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: false,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_mossy_marker",
@@ -2067,7 +2223,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: false,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_pale_root",
@@ -2081,7 +2238,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: false,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_rain_post",
@@ -2095,7 +2253,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: false,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_snow_pool",
@@ -2109,7 +2268,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: false,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "waystone",
@@ -2123,7 +2283,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: false,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest", "village"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest", "village"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_wind_marker",
@@ -2137,7 +2298,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: false,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_wind_root",
@@ -2151,7 +2313,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: false,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 1, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_amber_bell",
@@ -2165,7 +2328,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: ["Ice"], behaviorTarget: null, behaviorProduct: "m38_carved_whistle", behaviorAmount: 1, behaviorCondition: null }
     },
     {
         id: "m38_amber_spoon",
@@ -2179,7 +2343,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_briar_lattice",
@@ -2193,7 +2358,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 2] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 2] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_bright_button",
@@ -2207,7 +2373,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_bright_pin",
@@ -2221,7 +2388,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_bright_spoon",
@@ -2235,7 +2403,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: ["ViewCredits"], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_carved_pin",
@@ -2249,7 +2418,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_carved_whistle",
@@ -2263,7 +2433,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_clover_seed",
@@ -2277,7 +2448,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_copper_mask",
@@ -2291,7 +2463,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: ["MutateAfter"], behaviorTarget: "m38_little_mask", behaviorProduct: null, behaviorAmount: 1, behaviorCondition: "pulse_count" }
     },
     {
         id: "m38_dawn_comb",
@@ -2305,7 +2478,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_dusk_locket",
@@ -2319,7 +2493,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_frost_cup",
@@ -2333,7 +2508,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_hearth_cap",
@@ -2347,7 +2523,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_hearth_cup",
@@ -2361,7 +2538,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_hearth_shard",
@@ -2375,7 +2553,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_hollow_cap",
@@ -2389,7 +2568,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_hollow_comb",
@@ -2403,7 +2583,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_hollow_whistle",
@@ -2417,7 +2598,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_little_bottle",
@@ -2431,7 +2613,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: ["Potion"], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 20, behaviorCondition: null }
     },
     {
         id: "m38_little_knot",
@@ -2445,7 +2628,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_little_mask",
@@ -2459,7 +2643,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_little_seed",
@@ -2473,7 +2658,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_little_spoon",
@@ -2487,7 +2673,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_long_root_bridge",
@@ -2501,7 +2688,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 2] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 2] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_moon_cap",
@@ -2515,7 +2703,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_moon_spoon",
@@ -2529,7 +2718,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: ["WalkOnWeb"], behaviorTarget: "m38_hedge_ladle", behaviorProduct: null, behaviorAmount: 1, behaviorCondition: null }
     },
     {
         id: "m38_mossy_shell",
@@ -2543,7 +2733,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_mossy_standing_stone",
@@ -2557,7 +2748,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [2, 2] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [2, 2] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_old_leaf",
@@ -2571,7 +2763,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_quiet_lamp",
@@ -2585,7 +2778,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_runed_mirror",
@@ -2599,7 +2793,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: ["TeleportSelf"], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_runed_pin",
@@ -2613,7 +2808,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_runed_stone",
@@ -2627,7 +2823,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_silver_button",
@@ -2641,7 +2838,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_silver_ring",
@@ -2655,7 +2853,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_star_lamp",
@@ -2669,7 +2868,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 1, weather: {"Cold Snap": 1, "Still Air": 0, "Deep Snow": 1, "Blizzard": 1}, behaviors: ["Charge"], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 1, behaviorCondition: null }
     },
     {
         id: "m38_star_pebble",
@@ -2683,7 +2883,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_star_shard",
@@ -2697,7 +2898,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_star_token",
@@ -2711,7 +2913,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_tidal_seed",
@@ -2725,7 +2928,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_twin_bole_gate",
@@ -2739,7 +2943,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [2, 2] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [2, 2] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_whispering_lamp",
@@ -2753,7 +2958,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_whispering_ring",
@@ -2767,7 +2973,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_whispering_stone",
@@ -2781,7 +2988,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: false,
         blocking: true,
         movable: true,
-        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] }
+        spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: ["Web"], behaviorTarget: null, behaviorProduct: "m38_hedge_ladle", behaviorAmount: 1, behaviorCondition: null }
     },
     {
         id: "m38_placeholder_01",
@@ -2795,7 +3003,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: true,
         blocking: false,
         movable: false,
-        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] }
+        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_placeholder_02",
@@ -2809,7 +3018,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: true,
         blocking: false,
         movable: false,
-        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] }
+        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_placeholder_03",
@@ -2823,7 +3033,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: true,
         blocking: false,
         movable: false,
-        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] }
+        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_placeholder_04",
@@ -2837,7 +3048,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: true,
         blocking: false,
         movable: false,
-        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] }
+        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_placeholder_05",
@@ -2851,7 +3063,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: true,
         blocking: false,
         movable: false,
-        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] }
+        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_placeholder_06",
@@ -2865,7 +3078,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: true,
         blocking: false,
         movable: false,
-        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] }
+        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_placeholder_07",
@@ -2879,7 +3093,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: true,
         blocking: false,
         movable: false,
-        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] }
+        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_placeholder_08",
@@ -2893,7 +3108,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: true,
         blocking: false,
         movable: false,
-        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] }
+        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_placeholder_09",
@@ -2907,7 +3123,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: true,
         blocking: false,
         movable: false,
-        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] }
+        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_placeholder_10",
@@ -2921,7 +3138,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: true,
         blocking: false,
         movable: false,
-        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] }
+        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_placeholder_11",
@@ -2935,7 +3153,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: true,
         blocking: false,
         movable: false,
-        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] }
+        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_placeholder_12",
@@ -2949,7 +3168,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: true,
         blocking: false,
         movable: false,
-        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] }
+        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_placeholder_13",
@@ -2963,7 +3183,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: true,
         blocking: false,
         movable: false,
-        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] }
+        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_placeholder_14",
@@ -2977,7 +3198,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: true,
         blocking: false,
         movable: false,
-        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] }
+        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_placeholder_15",
@@ -2991,7 +3213,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: true,
         blocking: false,
         movable: false,
-        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] }
+        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_placeholder_16",
@@ -3005,7 +3228,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: true,
         blocking: false,
         movable: false,
-        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] }
+        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_placeholder_17",
@@ -3019,7 +3243,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: true,
         blocking: false,
         movable: false,
-        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] }
+        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_placeholder_18",
@@ -3033,7 +3258,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: true,
         blocking: false,
         movable: false,
-        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] }
+        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_placeholder_19",
@@ -3047,7 +3273,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: true,
         blocking: false,
         movable: false,
-        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] }
+        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_placeholder_20",
@@ -3061,7 +3288,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: true,
         blocking: false,
         movable: false,
-        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] }
+        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     },
     {
         id: "m38_placeholder_21",
@@ -3075,7 +3303,8 @@ const M38_OBJECTS: M38Object[] = [
         placeholder: true,
         blocking: false,
         movable: false,
-        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] }
+        spawn: { terrains: [], placements: [], minYear: 0, maxYear: 0, weight: 0, maxPerRegion: 0, footprint: [1, 1] },
+        traits: { grab: false, carry: false, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: [], behaviorTarget: null, behaviorProduct: null, behaviorAmount: 0, behaviorCondition: null }
     }
 ];
 
@@ -6424,5 +6653,339 @@ const M38_EFFECTS: M38Effect[] = [
         yearlyCap: 1,
         careerCap: 1,
         action: { kind: "trophy", trophy: "stone_marker" }
+    }
+];
+
+interface M39Behavior {
+    flag: string;
+    family: string;
+    exemplar: string;
+    summary: string;
+    target: string;
+    product: string;
+    amount: number;
+    condition: string;
+    proof: string;
+}
+
+const M39_BEHAVIORS: M39Behavior[] = [
+    {
+        flag: "MoveDrop",
+        family: "mobility",
+        exemplar: "m38_stag_drop",
+        summary: "A carried piece slips free when the Wayfinder moves on.",
+        target: "",
+        product: "",
+        amount: 0,
+        condition: "",
+        proof: "m39-behaviors"
+    },
+    {
+        flag: "Stalker",
+        family: "mobility",
+        exemplar: "m38_mossback_otter",
+        summary: "The piece follows the nearest traveller.",
+        target: "",
+        product: "",
+        amount: 0,
+        condition: "",
+        proof: "m39-behaviors"
+    },
+    {
+        flag: "RandomMove",
+        family: "mobility",
+        exemplar: "m38_dusk_hare",
+        summary: "The piece wanders one step in a seeded direction.",
+        target: "",
+        product: "",
+        amount: 0,
+        condition: "",
+        proof: "m39-behaviors"
+    },
+    {
+        flag: "PredictableMove",
+        family: "mobility",
+        exemplar: "m38_copper_squirrel",
+        summary: "The piece walks a repeating clockwise pattern.",
+        target: "",
+        product: "",
+        amount: 0,
+        condition: "",
+        proof: "m39-behaviors"
+    },
+    {
+        flag: "Pusher",
+        family: "mobility",
+        exemplar: "m38_reed_badger",
+        summary: "The piece shoves one loose neighbour a cell away.",
+        target: "fallen_branch",
+        product: "",
+        amount: 1,
+        condition: "",
+        proof: "m39-behaviors"
+    },
+    {
+        flag: "SwapOnStalkerMove",
+        family: "mobility",
+        exemplar: "m38_dusk_owl",
+        summary: "When the piece moves it swaps places with its neighbour.",
+        target: "flower",
+        product: "",
+        amount: 1,
+        condition: "",
+        proof: "m39-behaviors"
+    },
+    {
+        flag: "SwapWhenPushed",
+        family: "mobility",
+        exemplar: "m38_briar_finch",
+        summary: "The piece swaps places with the piece that pushes it.",
+        target: "m38_frost_carter",
+        product: "",
+        amount: 1,
+        condition: "",
+        proof: "m39-behaviors"
+    },
+    {
+        flag: "TeleportSelf",
+        family: "mobility",
+        exemplar: "m38_runed_mirror",
+        summary: "The piece blinks to another clear cell in the garden.",
+        target: "",
+        product: "",
+        amount: 0,
+        condition: "",
+        proof: "m39-behaviors"
+    },
+    {
+        flag: "FlyAndSnatch",
+        family: "mobility",
+        exemplar: "m38_hollow_thrush",
+        summary: "The piece flies to a loose token and snatches it.",
+        target: "m38_silver_ring",
+        product: "",
+        amount: 1,
+        condition: "",
+        proof: "m39-behaviors"
+    },
+    {
+        flag: "GrabOne",
+        family: "mobility",
+        exemplar: "m38_frost_squirrel",
+        summary: "The piece grabs exactly one adjacent loose piece.",
+        target: "acorn",
+        product: "",
+        amount: 1,
+        condition: "",
+        proof: "m39-behaviors"
+    },
+    {
+        flag: "DropOneAsFreeMove",
+        family: "mobility",
+        exemplar: "m38_briar_pearl",
+        summary: "The piece drops one carried item without an extra turn.",
+        target: "",
+        product: "",
+        amount: 1,
+        condition: "",
+        proof: "m39-behaviors"
+    },
+    {
+        flag: "MutateIf",
+        family: "mutation",
+        exemplar: "m38_briar_badge",
+        summary: "After the party has moved, the piece changes kind.",
+        target: "m38_little_mask",
+        product: "",
+        amount: 1,
+        condition: "party_moved",
+        proof: "m39-behaviors"
+    },
+    {
+        flag: "MutateWhenPushed",
+        family: "mutation",
+        exemplar: "m38_clover_thread",
+        summary: "A shove changes the piece's kind.",
+        target: "m38_little_mask",
+        product: "",
+        amount: 1,
+        condition: "pushed",
+        proof: "m39-behaviors"
+    },
+    {
+        flag: "MutateAfter",
+        family: "mutation",
+        exemplar: "m38_copper_mask",
+        summary: "The piece changes kind after its pulse count is reached.",
+        target: "m38_little_mask",
+        product: "",
+        amount: 1,
+        condition: "pulse_count",
+        proof: "m39-behaviors"
+    },
+    {
+        flag: "EatAndPoop",
+        family: "mutation",
+        exemplar: "m38_ember_owl",
+        summary: "The piece eats a berry bush and leaves a mushroom behind.",
+        target: "berry_bush",
+        product: "mushroom",
+        amount: 1,
+        condition: "",
+        proof: "m39-behaviors"
+    },
+    {
+        flag: "Potion",
+        family: "environment",
+        exemplar: "m38_little_bottle",
+        summary: "The phial restores Wanderlight when pulsed.",
+        target: "",
+        product: "",
+        amount: 20,
+        condition: "",
+        proof: "m39-behaviors"
+    },
+    {
+        flag: "Charge",
+        family: "environment",
+        exemplar: "m38_star_lamp",
+        summary: "A charged lamp adds one point to each carried step.",
+        target: "",
+        product: "",
+        amount: 1,
+        condition: "",
+        proof: "m39-behaviors"
+    },
+    {
+        flag: "Web",
+        family: "environment",
+        exemplar: "m38_whispering_stone",
+        summary: "The stone spins a web token into an adjacent cell.",
+        target: "",
+        product: "m38_hedge_ladle",
+        amount: 1,
+        condition: "",
+        proof: "m39-behaviors"
+    },
+    {
+        flag: "WalkOnWeb",
+        family: "environment",
+        exemplar: "m38_moon_spoon",
+        summary: "The moon spoon tests the web and costs one Wanderlight.",
+        target: "m38_hedge_ladle",
+        product: "",
+        amount: 1,
+        condition: "",
+        proof: "m39-behaviors"
+    },
+    {
+        flag: "Ice",
+        family: "environment",
+        exemplar: "m38_amber_bell",
+        summary: "The bell leaves a cold ice token in an adjacent cell.",
+        target: "",
+        product: "m38_carved_whistle",
+        amount: 1,
+        condition: "",
+        proof: "m39-behaviors"
+    },
+    {
+        flag: "NPC",
+        family: "town",
+        exemplar: "m38_dusk_carter",
+        summary: "A neighbour of the Hearthwood speaks an original line.",
+        target: "",
+        product: "",
+        amount: 0,
+        condition: "",
+        proof: "m39-behaviors"
+    },
+    {
+        flag: "Mayor",
+        family: "town",
+        exemplar: "m38_wayfaring_keeper",
+        summary: "The keeper of the green pays one Hearth Mark.",
+        target: "",
+        product: "",
+        amount: 1,
+        condition: "",
+        proof: "m39-behaviors"
+    },
+    {
+        flag: "Doctor",
+        family: "town",
+        exemplar: "m38_wandering_baker",
+        summary: "The wandering baker restores fifteen Wanderlight.",
+        target: "",
+        product: "",
+        amount: 15,
+        condition: "",
+        proof: "m39-behaviors"
+    },
+    {
+        flag: "Rescue",
+        family: "town",
+        exemplar: "m38_frost_forager",
+        summary: "The forager brings one lost helper home.",
+        target: "m38_briar_weaver",
+        product: "",
+        amount: 1,
+        condition: "",
+        proof: "m39-behaviors"
+    },
+    {
+        flag: "Grave",
+        family: "grave",
+        exemplar: "m38_pale_woodcutter",
+        summary: "The woodcutter's marker records a grave line.",
+        target: "",
+        product: "",
+        amount: 0,
+        condition: "",
+        proof: "m39-behaviors"
+    },
+    {
+        flag: "NPCGrave",
+        family: "grave",
+        exemplar: "m38_pale_potter",
+        summary: "The potter's marker records a named grave line.",
+        target: "",
+        product: "",
+        amount: 0,
+        condition: "",
+        proof: "m39-behaviors"
+    },
+    {
+        flag: "ViewCredits",
+        family: "presentation",
+        exemplar: "m38_bright_spoon",
+        summary: "The spoon turns the Almanac to its closing page.",
+        target: "",
+        product: "",
+        amount: 0,
+        condition: "",
+        proof: "m39-behaviors"
+    },
+    {
+        flag: "ChatterOnEnter",
+        family: "presentation",
+        exemplar: "m38_wandering_carter",
+        summary: "The carter calls a greeting on entering the garden.",
+        target: "",
+        product: "",
+        amount: 0,
+        condition: "",
+        proof: "m39-behaviors"
+    },
+    {
+        flag: "KidAnimation",
+        family: "presentation",
+        exemplar: "m38_moss_coat_spinner",
+        summary: "The little spinner plays a two-beat hopping animation.",
+        target: "",
+        product: "",
+        amount: 2,
+        condition: "",
+        proof: "m39-behaviors"
     }
 ];

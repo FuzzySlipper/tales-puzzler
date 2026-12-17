@@ -111,6 +111,30 @@ function applyWeatherMarker(weather: string): void {
     }
 }
 
+function carriedTraitStepDrain(weather: string, action: string): void {
+    if (action !== "move") {
+        return;
+    }
+    const b = slice("board");
+    if (!b) {
+        return;
+    }
+    let drain = 0;
+    for (const attached of b.attached) {
+        const entry = M38_OBJECT_INDEX[attached.kind];
+        if (!entry) {
+            continue;
+        }
+        drain += entry.traits.stepEnergy;
+        drain += entry.traits.weather[weather] ?? 0;
+    }
+    if (drain <= 0) {
+        return;
+    }
+    setWanderlight(Math.max(0, wanderlightNow() - drain));
+    say("Carried object traits draw " + String(drain) + " Wanderlight.");
+}
+
 function applyWeatherEnergy(weather: string, carrying: boolean): void {
     const info = WEATHER_INFO[weather] ?? FALLBACK_WEATHER;
     const bentStave = isCharmEquipped("road-rules:bent_stave");
