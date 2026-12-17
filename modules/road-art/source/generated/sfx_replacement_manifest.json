@@ -1,0 +1,201 @@
+{
+  "schema": "road-m310-sfx-replacement-manifest-v1",
+  "note": "Temporary deterministic placeholder SFX. No sampled or copied audio; every clip is replaceable.",
+  "generated_by": "modules/road-art/source/generated/generate_sfx_placeholders.py",
+  "clips": [
+    {
+      "asset": "road-art:sfx_ui_click",
+      "file": "audio/sfx_ui_click.wav",
+      "purpose": "UI button click",
+      "bus": "ui",
+      "seconds": 0.08,
+      "temporary": true,
+      "replaceable": true,
+      "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
+    },
+    {
+      "asset": "road-art:sfx_ui_open",
+      "file": "audio/sfx_ui_open.wav",
+      "purpose": "UI panel open",
+      "bus": "ui",
+      "seconds": 0.18,
+      "temporary": true,
+      "replaceable": true,
+      "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
+    },
+    {
+      "asset": "road-art:sfx_ui_close",
+      "file": "audio/sfx_ui_close.wav",
+      "purpose": "UI panel close",
+      "bus": "ui",
+      "seconds": 0.16,
+      "temporary": true,
+      "replaceable": true,
+      "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
+    },
+    {
+      "asset": "road-art:sfx_ui_buy",
+      "file": "audio/sfx_ui_buy.wav",
+      "purpose": "UI purchase or award confirmation",
+      "bus": "ui",
+      "seconds": 0.22,
+      "temporary": true,
+      "replaceable": true,
+      "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
+    },
+    {
+      "asset": "road-art:sfx_ui_sell",
+      "file": "audio/sfx_ui_sell.wav",
+      "purpose": "UI sale or trade confirmation",
+      "bus": "ui",
+      "seconds": 0.2,
+      "temporary": true,
+      "replaceable": true,
+      "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
+    },
+    {
+      "asset": "road-art:sfx_ui_page",
+      "file": "audio/sfx_ui_page.wav",
+      "purpose": "UI page turn",
+      "bus": "ui",
+      "seconds": 0.14,
+      "temporary": true,
+      "replaceable": true,
+      "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
+    },
+    {
+      "asset": "road-art:sfx_ui_refuse",
+      "file": "audio/sfx_ui_refuse.wav",
+      "purpose": "UI refusal or invalid action",
+      "bus": "ui",
+      "seconds": 0.18,
+      "temporary": true,
+      "replaceable": true,
+      "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
+    },
+    {
+      "asset": "road-art:sfx_action_step",
+      "file": "audio/sfx_action_step.wav",
+      "purpose": "Exploration footstep",
+      "bus": "sfx",
+      "seconds": 0.1,
+      "temporary": true,
+      "replaceable": true,
+      "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
+    },
+    {
+      "asset": "road-art:sfx_action_door",
+      "file": "audio/sfx_action_door.wav",
+      "purpose": "Door opening",
+      "bus": "sfx",
+      "seconds": 0.3,
+      "temporary": true,
+      "replaceable": true,
+      "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
+    },
+    {
+      "asset": "road-art:sfx_action_equip",
+      "file": "audio/sfx_action_equip.wav",
+      "purpose": "Item equipped",
+      "bus": "sfx",
+      "seconds": 0.16,
+      "temporary": true,
+      "replaceable": true,
+      "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
+    },
+    {
+      "asset": "road-art:sfx_action_unequip",
+      "file": "audio/sfx_action_unequip.wav",
+      "purpose": "Item unequipped",
+      "bus": "sfx",
+      "seconds": 0.15,
+      "temporary": true,
+      "replaceable": true,
+      "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
+    },
+    {
+      "asset": "road-art:sfx_action_use",
+      "file": "audio/sfx_action_use.wav",
+      "purpose": "Item or charm used",
+      "bus": "sfx",
+      "seconds": 0.22,
+      "temporary": true,
+      "replaceable": true,
+      "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
+    },
+    {
+      "asset": "road-art:sfx_object_charm",
+      "file": "audio/sfx_object_charm.wav",
+      "purpose": "Charm object interaction",
+      "bus": "sfx",
+      "seconds": 0.24,
+      "temporary": true,
+      "replaceable": true,
+      "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
+    },
+    {
+      "asset": "road-art:sfx_object_item",
+      "file": "audio/sfx_object_item.wav",
+      "purpose": "Keepsake object interaction",
+      "bus": "sfx",
+      "seconds": 0.18,
+      "temporary": true,
+      "replaceable": true,
+      "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
+    },
+    {
+      "asset": "road-art:sfx_object_swap",
+      "file": "audio/sfx_object_swap.wav",
+      "purpose": "Board object swap",
+      "bus": "sfx",
+      "seconds": 0.16,
+      "temporary": true,
+      "replaceable": true,
+      "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
+    },
+    {
+      "asset": "road-art:sfx_weather_cold_snap",
+      "file": "audio/sfx_weather_cold_snap.wav",
+      "purpose": "Weather cue: Cold Snap",
+      "bus": "sfx",
+      "seconds": 0.9,
+      "temporary": true,
+      "replaceable": true,
+      "origin": "M3.7 generate_weather.py",
+      "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
+    },
+    {
+      "asset": "road-art:sfx_weather_still_air",
+      "file": "audio/sfx_weather_still_air.wav",
+      "purpose": "Weather cue: Still Air",
+      "bus": "sfx",
+      "seconds": 0.9,
+      "temporary": true,
+      "replaceable": true,
+      "origin": "M3.7 generate_weather.py",
+      "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
+    },
+    {
+      "asset": "road-art:sfx_weather_deep_snow",
+      "file": "audio/sfx_weather_deep_snow.wav",
+      "purpose": "Weather cue: Deep Snow",
+      "bus": "sfx",
+      "seconds": 0.9,
+      "temporary": true,
+      "replaceable": true,
+      "origin": "M3.7 generate_weather.py",
+      "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
+    },
+    {
+      "asset": "road-art:sfx_weather_blizzard",
+      "file": "audio/sfx_weather_blizzard.wav",
+      "purpose": "Weather cue: Blizzard",
+      "bus": "sfx",
+      "seconds": 0.9,
+      "temporary": true,
+      "replaceable": true,
+      "origin": "M3.7 generate_weather.py",
+      "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
+    }
+  ]
+}

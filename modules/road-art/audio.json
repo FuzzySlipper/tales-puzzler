@@ -21,5 +21,71 @@
     ],
     "bus": "ambient",
     "cooldown_ms": 60000
+  },
+  {
+    "type": "sound_bank",
+    "id": "ui_sounds",
+    "name": "Hearthwood UI Placeholders",
+    "clips": [
+      "sfx_ui_click",
+      "sfx_ui_open",
+      "sfx_ui_close",
+      "sfx_ui_buy",
+      "sfx_ui_sell",
+      "sfx_ui_page",
+      "sfx_ui_refuse"
+    ],
+    "volume": [
+      0.55,
+      0.8
+    ],
+    "pitch": [
+      0.98,
+      1.02
+    ],
+    "bus": "ui",
+    "cooldown_ms": 25
+  },
+  {
+    "type": "sound_bank",
+    "id": "action_sounds",
+    "name": "Hearthwood Action Placeholders",
+    "clips": [
+      "sfx_action_step",
+      "sfx_action_door",
+      "sfx_action_equip",
+      "sfx_action_unequip",
+      "sfx_action_use"
+    ],
+    "volume": [
+      0.65,
+      0.9
+    ],
+    "pitch": [
+      0.97,
+      1.03
+    ],
+    "bus": "sfx",
+    "cooldown_ms": 20
+  },
+  {
+    "type": "sound_bank",
+    "id": "object_sounds",
+    "name": "Hearthwood Object Placeholders",
+    "clips": [
+      "sfx_object_charm",
+      "sfx_object_item",
+      "sfx_object_swap"
+    ],
+    "volume": [
+      0.7,
+      0.95
+    ],
+    "pitch": [
+      0.95,
+      1.05
+    ],
+    "bus": "sfx",
+    "cooldown_ms": 40
   }
 ]

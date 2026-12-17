@@ -57,6 +57,9 @@ python3 tests/m310_check.py
 echo "== M3.10.2 57-award NPC pool =="
 python3 tests/m310_awards_check.py
 
+echo "== M3.10.3 placeholder SFX and cues =="
+python3 tests/m310_sfx_check.py
+
 echo "== provenance audit =="
 python3 tests/provenance_check.py
 

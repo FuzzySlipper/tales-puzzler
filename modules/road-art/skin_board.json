@@ -14,5 +14,14 @@
     "map_scale": 0.78,
     "text_scale": 1.05,
     "log_text_scale": 1.0
+  },
+  "sounds": {
+    "click": "sfx_ui_click",
+    "menu_open": "sfx_ui_open",
+    "menu_close": "sfx_ui_close",
+    "buy": "sfx_ui_buy",
+    "sell": "sfx_ui_sell",
+    "page_turn": "sfx_ui_page",
+    "refuse": "sfx_ui_refuse"
   }
 }

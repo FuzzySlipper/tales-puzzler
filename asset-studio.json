@@ -120,7 +120,7 @@
       },
       {
         "id": "audio",
-        "label": "Hearthwood Audio (P4/P5)",
+        "label": "Hearthwood Audio (P4/P5/M3.10 placeholders)",
         "runtime": "modules/road-art/audio",
         "extensions": [
           ".wav"

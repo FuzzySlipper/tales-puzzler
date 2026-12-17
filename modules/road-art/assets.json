@@ -6512,5 +6512,95 @@
         "loop": true
       }
     }
+  },
+  {
+    "type": "asset",
+    "id": "sfx_ui_click",
+    "media": "audio",
+    "file": "audio/sfx_ui_click.wav"
+  },
+  {
+    "type": "asset",
+    "id": "sfx_ui_open",
+    "media": "audio",
+    "file": "audio/sfx_ui_open.wav"
+  },
+  {
+    "type": "asset",
+    "id": "sfx_ui_close",
+    "media": "audio",
+    "file": "audio/sfx_ui_close.wav"
+  },
+  {
+    "type": "asset",
+    "id": "sfx_ui_buy",
+    "media": "audio",
+    "file": "audio/sfx_ui_buy.wav"
+  },
+  {
+    "type": "asset",
+    "id": "sfx_ui_sell",
+    "media": "audio",
+    "file": "audio/sfx_ui_sell.wav"
+  },
+  {
+    "type": "asset",
+    "id": "sfx_ui_page",
+    "media": "audio",
+    "file": "audio/sfx_ui_page.wav"
+  },
+  {
+    "type": "asset",
+    "id": "sfx_ui_refuse",
+    "media": "audio",
+    "file": "audio/sfx_ui_refuse.wav"
+  },
+  {
+    "type": "asset",
+    "id": "sfx_action_step",
+    "media": "audio",
+    "file": "audio/sfx_action_step.wav"
+  },
+  {
+    "type": "asset",
+    "id": "sfx_action_door",
+    "media": "audio",
+    "file": "audio/sfx_action_door.wav"
+  },
+  {
+    "type": "asset",
+    "id": "sfx_action_equip",
+    "media": "audio",
+    "file": "audio/sfx_action_equip.wav"
+  },
+  {
+    "type": "asset",
+    "id": "sfx_action_unequip",
+    "media": "audio",
+    "file": "audio/sfx_action_unequip.wav"
+  },
+  {
+    "type": "asset",
+    "id": "sfx_action_use",
+    "media": "audio",
+    "file": "audio/sfx_action_use.wav"
+  },
+  {
+    "type": "asset",
+    "id": "sfx_object_charm",
+    "media": "audio",
+    "file": "audio/sfx_object_charm.wav"
+  },
+  {
+    "type": "asset",
+    "id": "sfx_object_item",
+    "media": "audio",
+    "file": "audio/sfx_object_item.wav"
+  },
+  {
+    "type": "asset",
+    "id": "sfx_object_swap",
+    "media": "audio",
+    "file": "audio/sfx_object_swap.wav"
   }
 ]

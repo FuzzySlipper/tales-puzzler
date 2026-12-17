@@ -1,0 +1,26 @@
+[
+  {
+    "type": "sound_cue",
+    "id": "action_defaults",
+    "defaults": true,
+    "footstep": "road-art:sfx_action_step",
+    "door": "road-art:sfx_action_door",
+    "equip": "road-art:sfx_action_equip",
+    "unequip": "road-art:sfx_action_unequip",
+    "use": "road-art:sfx_action_use"
+  },
+  {
+    "type": "sound_cue",
+    "id": "object_hearth_charm",
+    "item": "road-rules:hearth_charm",
+    "equip": "road-art:object_sounds",
+    "unequip": "road-art:object_sounds"
+  },
+  {
+    "type": "sound_cue",
+    "id": "object_warm_roll",
+    "item": "road-rules:warm_roll",
+    "equip": "road-art:object_sounds",
+    "unequip": "road-art:object_sounds"
+  }
+]
