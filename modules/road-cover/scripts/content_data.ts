@@ -6989,3 +6989,124 @@ const M39_BEHAVIORS: M39Behavior[] = [
         proof: "m39-town"
     }
 ];
+
+interface M310NpcLevel {
+    level: number;
+    title: string;
+    minBond: number;
+    giftLimit: number;
+    missionLimit: number;
+}
+
+const M310_NPC_LEVELS: M310NpcLevel[] = [
+    { level: 1, title: "New Neighbour", minBond: 0, giftLimit: 1, missionLimit: 1 },
+    { level: 2, title: "Green Friend", minBond: 1, giftLimit: 1, missionLimit: 1 },
+    { level: 3, title: "Trusted Hand", minBond: 2, giftLimit: 1, missionLimit: 1 },
+    { level: 4, title: "Hearthbound", minBond: 3, giftLimit: 2, missionLimit: 2 },
+    { level: 5, title: "Story-Keeper", minBond: 4, giftLimit: 2, missionLimit: 2 },
+    { level: 6, title: "Road Companion", minBond: 5, giftLimit: 2, missionLimit: 2 },
+    { level: 7, title: "Elder Voice", minBond: 6, giftLimit: 3, missionLimit: 3 },
+    { level: 8, title: "Lantern-Kin", minBond: 7, giftLimit: 3, missionLimit: 3 },
+    { level: 9, title: "Hearthwood Legend", minBond: 8, giftLimit: 3, missionLimit: 3 }
+];
+
+interface M310NpcPresence {
+    minLevel: number;
+    maxLevel: number;
+    area: string;
+    room: string;
+    at: [number, number];
+}
+
+interface M310NpcMission {
+    summary: string;
+    kind: string;
+    field: string;
+    min: number;
+    bondGain: number;
+}
+
+interface M310Npc {
+    key: string;
+    id: string;
+    name: string;
+    archetype: string;
+    role: string;
+    mission: M310NpcMission;
+    presence: M310NpcPresence[];
+}
+
+const M310_NPCS: M310Npc[] = [
+    {
+        key: "marlow",
+        id: "hearthkeeper",
+        name: "Hearthkeeper Marlow",
+        archetype: "Hearthkeeper",
+        role: "Keeper of the well and the green.",
+        mission: { summary: "Bring one lost neighbour home this year.", kind: "state", field: "reunited", min: 1, bondGain: 1 },
+        presence: [
+            { minLevel: 1, maxLevel: 6, area: "hearthwood_village", room: "Green — well", at: [4, 5] },
+            { minLevel: 7, maxLevel: 9, area: "wayfinder_home", room: "Cottage — fireside", at: [3, 3] }
+        ]
+    },
+    {
+        key: "tansy",
+        id: "tansy",
+        name: "Tansy",
+        archetype: "Baker",
+        role: "Keeper of grain and the warm hearth.",
+        mission: { summary: "Bring a handful of berries to the market this year.", kind: "balance", field: "berries", min: 1, bondGain: 1 },
+        presence: [
+            { minLevel: 1, maxLevel: 5, area: "hearthwood_village", room: "Green — market", at: [4, 3] },
+            { minLevel: 6, maxLevel: 9, area: "wayfinder_home", room: "Cottage — kitchen", at: [4, 1] }
+        ]
+    },
+    {
+        key: "bram",
+        id: "bram",
+        name: "Bram",
+        archetype: "Cooper",
+        role: "Mender of barrels, gates and frames.",
+        mission: { summary: "Bind one Wood Bundle this year.", kind: "state", field: "wood_bundles", min: 1, bondGain: 1 },
+        presence: [
+            { minLevel: 1, maxLevel: 5, area: "hearthwood_village", room: "Green — workshop", at: [2, 5] },
+            { minLevel: 6, maxLevel: 9, area: "clearing", room: "Clearing — north gate", at: [3, 1] }
+        ]
+    },
+    {
+        key: "elowen",
+        id: "elowen",
+        name: "Elowen",
+        archetype: "Weaver",
+        role: "Keeper of thread and pattern.",
+        mission: { summary: "Weave one Berry Basket this year.", kind: "state", field: "berry_baskets", min: 1, bondGain: 1 },
+        presence: [
+            { minLevel: 1, maxLevel: 6, area: "hearthwood_village", room: "Green — loom", at: [8, 2] },
+            { minLevel: 7, maxLevel: 9, area: "wayfinder_home", room: "Cottage — loom corner", at: [5, 1] }
+        ]
+    },
+    {
+        key: "rowan",
+        id: "rowan",
+        name: "Rowan",
+        archetype: "Seedkeeper",
+        role: "Tender of rows and saplings.",
+        mission: { summary: "Plant one sapling this year.", kind: "state", field: "planted", min: 1, bondGain: 1 },
+        presence: [
+            { minLevel: 1, maxLevel: 5, area: "hearthwood_village", room: "Green — seed stall", at: [8, 5] },
+            { minLevel: 6, maxLevel: 9, area: "clearing", room: "Clearing — north rows", at: [5, 1] }
+        ]
+    },
+    {
+        key: "juniper",
+        id: "juniper",
+        name: "Juniper",
+        archetype: "Herbalist",
+        role: "Keeper of leaves and remedies.",
+        mission: { summary: "Bring one Herb to the herb bench this year.", kind: "balance", field: "herbs", min: 1, bondGain: 1 },
+        presence: [
+            { minLevel: 1, maxLevel: 5, area: "hearthwood_village", room: "Green — herb bench", at: [1, 4] },
+            { minLevel: 6, maxLevel: 9, area: "clearing", room: "Clearing — herb path", at: [3, 2] }
+        ]
+    }
+];

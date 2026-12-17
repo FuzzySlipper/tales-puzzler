@@ -265,6 +265,8 @@ seed 1
   Paid 1 Berries.
   road-cover: {"op":"set_variable","variable":"road-cover:gift_tansy","value":2}.
   gift_tansy is now 2.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_count_tansy","value":1}.
+  gift_count_tansy is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:bond_tansy","value":2}.
   bond_tansy is now 2.
   You give Tansy some Berries and share a moment. Bond 2.

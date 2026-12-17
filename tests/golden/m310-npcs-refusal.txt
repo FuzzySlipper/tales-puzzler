@@ -1,0 +1,128 @@
+seed 1
+  The party is in One Clearing at [4, 6], facing north.
+> npc-trial tansy 0 supply
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_tansy","value":0}.
+  bond_tansy is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_tansy","value":0}.
+  gift_tansy is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_count_tansy","value":0}.
+  gift_count_tansy is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:mission_tansy","value":0}.
+  mission_tansy is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:mission_count_tansy","value":0}.
+  mission_count_tansy is now 0.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:hearth_mark","amount":"5","to":"self"}}.
+  Received 5 Hearth Mark.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:timber","amount":"2","to":"self"}}.
+  Received 2 Timber.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:berries","amount":"2","to":"self"}}.
+  Received 2 Berries.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:herbs","amount":"2","to":"self"}}.
+  Received 2 Herbs.
+  NPC fixture supplied 5 Hearth Marks, 2 Timber, 2 Berries and 2 Herbs.
+  NPC fixture: Tansy bond 0 (level 1).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":1}.
+  turns is now 1.
+> north
+  The party moves to [4, 5], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":2}.
+  turns is now 2.
+> north
+  The party moves to [4, 4], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":3}.
+  turns is now 3.
+> north
+  The party moves to [4, 3], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":4}.
+  turns is now 4.
+> west
+  The party moves to [3, 3], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":5}.
+  turns is now 5.
+> west
+  The party moves to [2, 3], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":6}.
+  turns is now 6.
+> west
+  The party moves to [1, 3], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":7}.
+  turns is now 7.
+> south
+  The party moves to [1, 4], facing south.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":8}.
+  turns is now 8.
+> west
+  The party moves to [0, 4], facing west.
+  The party is in Hearthwood Village at [8, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
+  village is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":9}.
+  turns is now 9.
+> west
+  The party moves to [7, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":10}.
+  turns is now 10.
+> west
+  The party moves to [6, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":11}.
+  turns is now 11.
+> west
+  The party moves to [5, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":12}.
+  turns is now 12.
+> north
+  The party moves to [5, 3], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":13}.
+  turns is now 13.
+> gift Tansy
+  road-cover: {"op":"apply","do":{"op":"take_currency","currency":"road-rules:hearth_mark","amount":"1"}}.
+  Paid 1 Hearth Mark.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_tansy","value":1}.
+  gift_tansy is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_count_tansy","value":1}.
+  gift_count_tansy is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_tansy","value":1}.
+  bond_tansy is now 1.
+  You give Tansy a Hearth Mark and share a moment. Bond 1.
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-rules:warm_roll","count":"1","to":"self"}}.
+  Received 1x Warm Roll.
+  Tansy shares the Warm Roll charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_berry_bramble","value":1}.
+  trophy_berry_bramble is now 1.
+  Tansy gives you the Berry Bramble trophy.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":1}.
+  charms_owned is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophies_owned","value":2}.
+  trophies_owned is now 2.
+  road-cover: ui_bonds is now 1.
+  road-cover: ui_charms is now 1.
+  road-cover: ui_trophies is now 2.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":14}.
+  turns is now 14.
+> gift Tansy
+  Can't: Tansy has already accepted a gift this year.
+> mission Tansy
+  road-cover: {"op":"set_variable","variable":"road-cover:mission_tansy","value":1}.
+  mission_tansy is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:mission_count_tansy","value":1}.
+  mission_count_tansy is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_tansy","value":2}.
+  bond_tansy is now 2.
+  Errand complete for Tansy: Bring a handful of berries to the market this year. Bond 2.
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-rules:kettle_comfort","count":"1","to":"self"}}.
+  Received 1x Kettle Comfort.
+  Tansy shares the Kettle Comfort charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_dry_bough","value":1}.
+  trophy_dry_bough is now 1.
+  Tansy gives you the Dry Bough trophy.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":2}.
+  charms_owned is now 2.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophies_owned","value":3}.
+  trophies_owned is now 3.
+  road-cover: ui_bonds is now 2.
+  road-cover: ui_charms is now 2.
+  road-cover: ui_trophies is now 3.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":15}.
+  turns is now 15.
+> mission Tansy
+  Can't: Tansy has no more errands for you this year.

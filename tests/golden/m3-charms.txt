@@ -273,6 +273,8 @@ seed 1
   Paid 1 Timber.
   road-cover: {"op":"set_variable","variable":"road-cover:gift_bram","value":2}.
   gift_bram is now 2.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_count_bram","value":1}.
+  gift_count_bram is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:bond_bram","value":2}.
   bond_bram is now 2.
   You give Bram some Timber and share a moment. Bond 2.
@@ -503,6 +505,8 @@ seed 1
   Paid 1 Timber.
   road-cover: {"op":"set_variable","variable":"road-cover:gift_bram","value":3}.
   gift_bram is now 3.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_count_bram","value":1}.
+  gift_count_bram is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:bond_bram","value":4}.
   bond_bram is now 4.
   You give Bram some Timber and share a moment. Bond 4.

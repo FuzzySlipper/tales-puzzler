@@ -134,6 +134,34 @@ def behavior_record(entry: dict) -> str:
     )
 
 
+def npc_level_record(entry: dict) -> str:
+    return (
+        f'    {{ level: {entry["level"]}, title: {json.dumps(entry["title"])}, minBond: {entry["min_bond"]}, '
+        f'giftLimit: {entry["gift_limit"]}, missionLimit: {entry["mission_limit"]} }}'
+    )
+
+
+def npc_record(entry: dict) -> str:
+    mission = entry["mission"]
+    presence = ",\n".join(
+        f'            {{ minLevel: {p["min_level"]}, maxLevel: {p["max_level"]}, area: {json.dumps(p["area"])}, '
+        f'room: {json.dumps(p["room"], ensure_ascii=False)}, at: {json.dumps(p["at"])} }}'
+        for p in entry["presence"]
+    )
+    return (
+        "    {\n"
+        f'        key: {json.dumps(entry["key"])},\n'
+        f'        id: {json.dumps(entry["id"])},\n'
+        f'        name: {json.dumps(entry["name"], ensure_ascii=False)},\n'
+        f'        archetype: {json.dumps(entry["archetype"])},\n'
+        f'        role: {json.dumps(entry["role"], ensure_ascii=False)},\n'
+        f'        mission: {{ summary: {json.dumps(mission["summary"], ensure_ascii=False)}, kind: {json.dumps(mission["kind"])}, '
+        f'field: {json.dumps(mission["field"])}, min: {mission["min"]}, bondGain: {mission["bond_gain"]} }},\n'
+        "        presence: [\n" + presence + "\n        ]\n"
+        "    }"
+    )
+
+
 def main() -> None:
     objects = json.loads((HERE / "objects.json").read_text())["objects"]
     assert len(objects) == 218
@@ -300,6 +328,51 @@ def main() -> None:
         "",
         "const M39_BEHAVIORS: M39Behavior[] = [",
         ",\n".join(behavior_record(entry) for entry in behaviors),
+        "];",
+        "",
+    ]
+    npc_doc = json.loads((HERE / "npcs.json").read_text())
+    lines += [
+        "interface M310NpcLevel {",
+        "    level: number;",
+        "    title: string;",
+        "    minBond: number;",
+        "    giftLimit: number;",
+        "    missionLimit: number;",
+        "}",
+        "",
+        "const M310_NPC_LEVELS: M310NpcLevel[] = [",
+        ",\n".join(npc_level_record(entry) for entry in npc_doc["level_curve"]),
+        "];",
+        "",
+        "interface M310NpcPresence {",
+        "    minLevel: number;",
+        "    maxLevel: number;",
+        "    area: string;",
+        "    room: string;",
+        "    at: [number, number];",
+        "}",
+        "",
+        "interface M310NpcMission {",
+        "    summary: string;",
+        "    kind: string;",
+        "    field: string;",
+        "    min: number;",
+        "    bondGain: number;",
+        "}",
+        "",
+        "interface M310Npc {",
+        "    key: string;",
+        "    id: string;",
+        "    name: string;",
+        "    archetype: string;",
+        "    role: string;",
+        "    mission: M310NpcMission;",
+        "    presence: M310NpcPresence[];",
+        "}",
+        "",
+        "const M310_NPCS: M310Npc[] = [",
+        ",\n".join(npc_record(entry) for entry in npc_doc["npcs"]),
         "];",
         "",
     ]

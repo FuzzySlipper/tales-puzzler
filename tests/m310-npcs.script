@@ -1,0 +1,35 @@
+npc-trial tansy 3 supply
+neighbours
+neighbours Tansy
+north
+north
+north
+west
+west
+west
+south
+west
+west
+west
+west
+north
+neighbours Tansy
+mission Tansy
+mission Tansy
+neighbours Tansy
+west
+north
+west
+north
+enter home
+north
+north
+north
+west
+north
+north
+neighbours Tansy
+gift Tansy
+gift Tansy
+mission Tansy
+neighbours Tansy

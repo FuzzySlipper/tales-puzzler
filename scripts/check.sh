@@ -51,6 +51,9 @@ python3 tests/m38_effect_check.py
 echo "== M3.9 traits and literal contract =="
 python3 tests/m39_check.py
 
+echo "== M3.10 neighbour archetypes and progression =="
+python3 tests/m310_check.py
+
 echo "== provenance audit =="
 python3 tests/provenance_check.py
 

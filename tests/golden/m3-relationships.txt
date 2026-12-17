@@ -253,6 +253,8 @@ seed 1
   Paid 1 Hearth Mark.
   road-cover: {"op":"set_variable","variable":"road-cover:gift_rowan","value":2}.
   gift_rowan is now 2.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_count_rowan","value":1}.
+  gift_count_rowan is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:bond_rowan","value":1}.
   bond_rowan is now 1.
   You give Rowan a Hearth Mark and share a moment. Bond 1.
@@ -288,6 +290,8 @@ seed 1
   Paid 1 Hearth Mark.
   road-cover: {"op":"set_variable","variable":"road-cover:gift_elowen","value":2}.
   gift_elowen is now 2.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_count_elowen","value":1}.
+  gift_count_elowen is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:bond_elowen","value":1}.
   bond_elowen is now 1.
   You give Elowen a Hearth Mark and share a moment. Bond 1.
@@ -339,6 +343,8 @@ seed 1
   Paid 1 Hearth Mark.
   road-cover: {"op":"set_variable","variable":"road-cover:gift_marlow","value":2}.
   gift_marlow is now 2.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_count_marlow","value":1}.
+  gift_count_marlow is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:bond_marlow","value":1}.
   bond_marlow is now 1.
   You give Hearthkeeper Marlow a Hearth Mark and share a moment. Bond 1.
@@ -364,6 +370,8 @@ seed 1
   Paid 1 Hearth Mark.
   road-cover: {"op":"set_variable","variable":"road-cover:gift_tansy","value":2}.
   gift_tansy is now 2.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_count_tansy","value":1}.
+  gift_count_tansy is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:bond_tansy","value":1}.
   bond_tansy is now 1.
   You give Tansy a Hearth Mark and share a moment. Bond 1.
@@ -403,6 +411,8 @@ seed 1
   Paid 1 Hearth Mark.
   road-cover: {"op":"set_variable","variable":"road-cover:gift_bram","value":2}.
   gift_bram is now 2.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_count_bram","value":1}.
+  gift_count_bram is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:bond_bram","value":1}.
   bond_bram is now 1.
   You give Bram a Hearth Mark and share a moment. Bond 1.
@@ -434,6 +444,8 @@ seed 1
   Paid 1 Hearth Mark.
   road-cover: {"op":"set_variable","variable":"road-cover:gift_juniper","value":2}.
   gift_juniper is now 2.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_count_juniper","value":1}.
+  gift_count_juniper is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:bond_juniper","value":1}.
   bond_juniper is now 1.
   You give Juniper a Hearth Mark and share a moment. Bond 1.

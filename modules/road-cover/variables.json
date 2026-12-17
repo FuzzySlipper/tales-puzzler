@@ -495,5 +495,131 @@
     "value_type": "number",
     "initial": "0",
     "description": "Secrets found and written into the Almanac. Unlocks the secret Almanac entry."
+  },
+  {
+    "type": "variable",
+    "id": "gift_count_marlow",
+    "value_type": "number",
+    "initial": "0",
+    "description": "The number of gifts this neighbour has accepted in the current year."
+  },
+  {
+    "type": "variable",
+    "id": "mission_marlow",
+    "value_type": "number",
+    "initial": "0",
+    "description": "The most recent year this neighbour gave the Wayfinder an errand."
+  },
+  {
+    "type": "variable",
+    "id": "mission_count_marlow",
+    "value_type": "number",
+    "initial": "0",
+    "description": "The number of errands this neighbour has given in the current year."
+  },
+  {
+    "type": "variable",
+    "id": "gift_count_tansy",
+    "value_type": "number",
+    "initial": "0",
+    "description": "The number of gifts this neighbour has accepted in the current year."
+  },
+  {
+    "type": "variable",
+    "id": "mission_tansy",
+    "value_type": "number",
+    "initial": "0",
+    "description": "The most recent year this neighbour gave the Wayfinder an errand."
+  },
+  {
+    "type": "variable",
+    "id": "mission_count_tansy",
+    "value_type": "number",
+    "initial": "0",
+    "description": "The number of errands this neighbour has given in the current year."
+  },
+  {
+    "type": "variable",
+    "id": "gift_count_bram",
+    "value_type": "number",
+    "initial": "0",
+    "description": "The number of gifts this neighbour has accepted in the current year."
+  },
+  {
+    "type": "variable",
+    "id": "mission_bram",
+    "value_type": "number",
+    "initial": "0",
+    "description": "The most recent year this neighbour gave the Wayfinder an errand."
+  },
+  {
+    "type": "variable",
+    "id": "mission_count_bram",
+    "value_type": "number",
+    "initial": "0",
+    "description": "The number of errands this neighbour has given in the current year."
+  },
+  {
+    "type": "variable",
+    "id": "gift_count_elowen",
+    "value_type": "number",
+    "initial": "0",
+    "description": "The number of gifts this neighbour has accepted in the current year."
+  },
+  {
+    "type": "variable",
+    "id": "mission_elowen",
+    "value_type": "number",
+    "initial": "0",
+    "description": "The most recent year this neighbour gave the Wayfinder an errand."
+  },
+  {
+    "type": "variable",
+    "id": "mission_count_elowen",
+    "value_type": "number",
+    "initial": "0",
+    "description": "The number of errands this neighbour has given in the current year."
+  },
+  {
+    "type": "variable",
+    "id": "gift_count_rowan",
+    "value_type": "number",
+    "initial": "0",
+    "description": "The number of gifts this neighbour has accepted in the current year."
+  },
+  {
+    "type": "variable",
+    "id": "mission_rowan",
+    "value_type": "number",
+    "initial": "0",
+    "description": "The most recent year this neighbour gave the Wayfinder an errand."
+  },
+  {
+    "type": "variable",
+    "id": "mission_count_rowan",
+    "value_type": "number",
+    "initial": "0",
+    "description": "The number of errands this neighbour has given in the current year."
+  },
+  {
+    "type": "variable",
+    "id": "gift_count_juniper",
+    "value_type": "number",
+    "initial": "0",
+    "description": "The number of gifts this neighbour has accepted in the current year."
+  },
+  {
+    "type": "variable",
+    "id": "mission_juniper",
+    "value_type": "number",
+    "initial": "0",
+    "description": "The most recent year this neighbour gave the Wayfinder an errand."
+  },
+  {
+    "type": "variable",
+    "id": "mission_count_juniper",
+    "value_type": "number",
+    "initial": "0",
+    "description": "The number of errands this neighbour has given in the current year."
   }
 ]

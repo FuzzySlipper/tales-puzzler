@@ -63,6 +63,9 @@ def main() -> int:
         enter_content = work / "enter-content.script"
         resume_content = work / "resume-content.script"
         content_save = work / "content.save.json"
+        progression_script = ROOT / "tests" / "m310-npcs.script"
+        resume_progression = work / "resume-progression.script"
+        progression_save = work / "progression.save.json"
         first.write_text("east\nlift\n")
         second.write_text("journal\nfling\njournal\n")
         enter_forest.write_text(
@@ -81,6 +84,9 @@ def main() -> int:
         career_resumed = run(base, resume_career, "--load", str(career_save))
         content_entered = run(base, enter_content, "--save", str(content_save))
         content_resumed = run(base, resume_content, "--load", str(content_save))
+        resume_progression.write_text("neighbours Tansy\ntalk Tansy\n")
+        run(base, progression_script, "--save", str(progression_save))
+        progression_resumed = run(base, resume_progression, "--load", str(progression_save))
 
     required = [
         "wanderlight 60/400, Cold Snap, Laden",
@@ -138,7 +144,18 @@ def main() -> int:
         for line in missing:
             print(f"  {line}", file=sys.stderr)
         return 1
-    print("ok save/load preserves carrying, turns, generated areas, script commands and years")
+    progression_required = [
+        "Level 9 (Hearthwood Legend) · bond 8/8 · gifts 2/3 · missions 3/3",
+        "Presence levels 6-9: Cottage — kitchen (wayfinder_home) at [4, 1].",
+        "Tansy tucks a small honey roll into your pack.",
+    ]
+    missing = [line for line in progression_required if line not in progression_resumed]
+    if missing:
+        print("neighbouring progression save/load check missing expected state:", file=sys.stderr)
+        for line in missing:
+            print(f"  {line}", file=sys.stderr)
+        return 1
+    print("ok save/load preserves carrying, turns, generated areas, script commands, years and neighbour progression")
     return 0
 
 

@@ -72,12 +72,12 @@ command("gift", (words, _state) => {
         return npc.name + " is not close enough for a gift.";
     }
     const year = Number(read("vars.year"));
-    const last = Number(readVar("gift_" + npc.key));
-    if (last === year) {
+    const usedGifts = npcUsedGifts(npc.key);
+    if (usedGifts >= npcGiftLimit(npc.key)) {
         return npc.name + " has already accepted a gift this year.";
     }
     const bond = Number(readVar("bond_" + npc.key));
-    if (bond >= 5) {
+    if (bond >= npcMaxBond()) {
         return npc.name + " already holds you close.";
     }
     let resource = "mark";
@@ -132,10 +132,12 @@ command("gift", (words, _state) => {
     if (resource !== "mark" && resource === npc.preferred && isCharmEquipped("road-rules:wellness")) {
         gain += 1;
     }
-    const next = Math.min(bond + gain, 5);
+    const next = Math.min(bond + gain, npcMaxBond());
     const giftVar = ("road-cover:gift_" + npc.key) as Ids["variable"];
+    const giftCountVar = ("road-cover:gift_count_" + npc.key) as Ids["variable"];
     const bondVar = ("road-cover:bond_" + npc.key) as Ids["variable"];
     op({ op: "set_variable", variable: giftVar, value: year });
+    op({ op: "set_variable", variable: giftCountVar, value: usedGifts + 1 });
     op({ op: "set_variable", variable: bondVar, value: next });
     if (resource === "mark" && markFree) {
         say("You give " + npc.name + " a gift of time and share a moment. Bond " + String(next) + ".");

@@ -1,0 +1,287 @@
+{
+  "schema": "road-m310-npcs-v1",
+  "max_bond": 8,
+  "level_curve": [
+    {
+      "level": 1,
+      "title": "New Neighbour",
+      "min_bond": 0,
+      "gift_limit": 1,
+      "mission_limit": 1
+    },
+    {
+      "level": 2,
+      "title": "Green Friend",
+      "min_bond": 1,
+      "gift_limit": 1,
+      "mission_limit": 1
+    },
+    {
+      "level": 3,
+      "title": "Trusted Hand",
+      "min_bond": 2,
+      "gift_limit": 1,
+      "mission_limit": 1
+    },
+    {
+      "level": 4,
+      "title": "Hearthbound",
+      "min_bond": 3,
+      "gift_limit": 2,
+      "mission_limit": 2
+    },
+    {
+      "level": 5,
+      "title": "Story-Keeper",
+      "min_bond": 4,
+      "gift_limit": 2,
+      "mission_limit": 2
+    },
+    {
+      "level": 6,
+      "title": "Road Companion",
+      "min_bond": 5,
+      "gift_limit": 2,
+      "mission_limit": 2
+    },
+    {
+      "level": 7,
+      "title": "Elder Voice",
+      "min_bond": 6,
+      "gift_limit": 3,
+      "mission_limit": 3
+    },
+    {
+      "level": 8,
+      "title": "Lantern-Kin",
+      "min_bond": 7,
+      "gift_limit": 3,
+      "mission_limit": 3
+    },
+    {
+      "level": 9,
+      "title": "Hearthwood Legend",
+      "min_bond": 8,
+      "gift_limit": 3,
+      "mission_limit": 3
+    }
+  ],
+  "npcs": [
+    {
+      "key": "marlow",
+      "id": "hearthkeeper",
+      "name": "Hearthkeeper Marlow",
+      "archetype": "Hearthkeeper",
+      "role": "Keeper of the well and the green.",
+      "mission": {
+        "summary": "Bring one lost neighbour home this year.",
+        "kind": "state",
+        "field": "reunited",
+        "min": 1,
+        "bond_gain": 1
+      },
+      "presence": [
+        {
+          "min_level": 1,
+          "max_level": 6,
+          "area": "hearthwood_village",
+          "room": "Green — well",
+          "at": [
+            4,
+            5
+          ]
+        },
+        {
+          "min_level": 7,
+          "max_level": 9,
+          "area": "wayfinder_home",
+          "room": "Cottage — fireside",
+          "at": [
+            3,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tansy",
+      "id": "tansy",
+      "name": "Tansy",
+      "archetype": "Baker",
+      "role": "Keeper of grain and the warm hearth.",
+      "mission": {
+        "summary": "Bring a handful of berries to the market this year.",
+        "kind": "balance",
+        "field": "berries",
+        "min": 1,
+        "bond_gain": 1
+      },
+      "presence": [
+        {
+          "min_level": 1,
+          "max_level": 5,
+          "area": "hearthwood_village",
+          "room": "Green — market",
+          "at": [
+            4,
+            3
+          ]
+        },
+        {
+          "min_level": 6,
+          "max_level": 9,
+          "area": "wayfinder_home",
+          "room": "Cottage — kitchen",
+          "at": [
+            4,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "key": "bram",
+      "id": "bram",
+      "name": "Bram",
+      "archetype": "Cooper",
+      "role": "Mender of barrels, gates and frames.",
+      "mission": {
+        "summary": "Bind one Wood Bundle this year.",
+        "kind": "state",
+        "field": "wood_bundles",
+        "min": 1,
+        "bond_gain": 1
+      },
+      "presence": [
+        {
+          "min_level": 1,
+          "max_level": 5,
+          "area": "hearthwood_village",
+          "room": "Green — workshop",
+          "at": [
+            2,
+            5
+          ]
+        },
+        {
+          "min_level": 6,
+          "max_level": 9,
+          "area": "clearing",
+          "room": "Clearing — north gate",
+          "at": [
+            3,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "key": "elowen",
+      "id": "elowen",
+      "name": "Elowen",
+      "archetype": "Weaver",
+      "role": "Keeper of thread and pattern.",
+      "mission": {
+        "summary": "Weave one Berry Basket this year.",
+        "kind": "state",
+        "field": "berry_baskets",
+        "min": 1,
+        "bond_gain": 1
+      },
+      "presence": [
+        {
+          "min_level": 1,
+          "max_level": 6,
+          "area": "hearthwood_village",
+          "room": "Green — loom",
+          "at": [
+            8,
+            2
+          ]
+        },
+        {
+          "min_level": 7,
+          "max_level": 9,
+          "area": "wayfinder_home",
+          "room": "Cottage — loom corner",
+          "at": [
+            5,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rowan",
+      "id": "rowan",
+      "name": "Rowan",
+      "archetype": "Seedkeeper",
+      "role": "Tender of rows and saplings.",
+      "mission": {
+        "summary": "Plant one sapling this year.",
+        "kind": "state",
+        "field": "planted",
+        "min": 1,
+        "bond_gain": 1
+      },
+      "presence": [
+        {
+          "min_level": 1,
+          "max_level": 5,
+          "area": "hearthwood_village",
+          "room": "Green — seed stall",
+          "at": [
+            8,
+            5
+          ]
+        },
+        {
+          "min_level": 6,
+          "max_level": 9,
+          "area": "clearing",
+          "room": "Clearing — north rows",
+          "at": [
+            5,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "key": "juniper",
+      "id": "juniper",
+      "name": "Juniper",
+      "archetype": "Herbalist",
+      "role": "Keeper of leaves and remedies.",
+      "mission": {
+        "summary": "Bring one Herb to the herb bench this year.",
+        "kind": "balance",
+        "field": "herbs",
+        "min": 1,
+        "bond_gain": 1
+      },
+      "presence": [
+        {
+          "min_level": 1,
+          "max_level": 5,
+          "area": "hearthwood_village",
+          "room": "Green — herb bench",
+          "at": [
+            1,
+            4
+          ]
+        },
+        {
+          "min_level": 6,
+          "max_level": 9,
+          "area": "clearing",
+          "room": "Clearing — herb path",
+          "at": [
+            3,
+            2
+          ]
+        }
+      ]
+    }
+  ]
+}

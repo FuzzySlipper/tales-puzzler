@@ -24,6 +24,7 @@
       "scripts/recipes.ts",
       "scripts/behaviors.ts",
       "scripts/board_actions.ts",
+      "scripts/npc_progression.ts",
       "scripts/village_meta.ts",
       "scripts/actors.ts",
       "scripts/catalog.ts"

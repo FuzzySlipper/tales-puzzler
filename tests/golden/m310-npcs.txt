@@ -1,0 +1,240 @@
+seed 1
+  The party is in One Clearing at [4, 6], facing north.
+> npc-trial tansy 3 supply
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_tansy","value":3}.
+  bond_tansy is now 3.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_tansy","value":0}.
+  gift_tansy is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_count_tansy","value":0}.
+  gift_count_tansy is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:mission_tansy","value":0}.
+  mission_tansy is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:mission_count_tansy","value":0}.
+  mission_count_tansy is now 0.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:hearth_mark","amount":"5","to":"self"}}.
+  Received 5 Hearth Mark.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:timber","amount":"2","to":"self"}}.
+  Received 2 Timber.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:berries","amount":"2","to":"self"}}.
+  Received 2 Berries.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:herbs","amount":"2","to":"self"}}.
+  Received 2 Herbs.
+  NPC fixture supplied 5 Hearth Marks, 2 Timber, 2 Berries and 2 Herbs.
+  NPC fixture: Tansy bond 3 (level 4).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":1}.
+  turns is now 1.
+> neighbours
+  Hearthwood neighbours — 6 archetypes, 9 levels, bond 8
+  Hearthkeeper Marlow — Hearthkeeper · L1 New Neighbour · bond 0/8 · gifts 0/1 · missions 0/1 · Green — well [hearthwood_village]
+  Tansy — Baker · L4 Hearthbound · bond 3/8 · gifts 0/2 · missions 0/2 · Green — market [hearthwood_village]
+  Bram — Cooper · L1 New Neighbour · bond 0/8 · gifts 0/1 · missions 0/1 · Green — workshop [hearthwood_village]
+  Elowen — Weaver · L1 New Neighbour · bond 0/8 · gifts 0/1 · missions 0/1 · Green — loom [hearthwood_village]
+  Rowan — Seedkeeper · L1 New Neighbour · bond 0/8 · gifts 0/1 · missions 0/1 · Green — seed stall [hearthwood_village]
+  Juniper — Herbalist · L1 New Neighbour · bond 0/8 · gifts 0/1 · missions 0/1 · Green — herb bench [hearthwood_village]
+> neighbours Tansy
+  Tansy — Baker: Keeper of grain and the warm hearth.
+  Level 4 (Hearthbound) · bond 3/8 · gifts 0/2 · missions 0/2
+  Next level: 5 (Story-Keeper) at bond 4.
+  Presence levels 1-5: Green — market (hearthwood_village) at [4, 3].
+  Presence levels 6-9: Cottage — kitchen (wayfinder_home) at [4, 1].
+  Mission: Bring a handful of berries to the market this year. — berries >= 1, +1 bond.
+> north
+  The party moves to [4, 5], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":2}.
+  turns is now 2.
+> north
+  The party moves to [4, 4], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":3}.
+  turns is now 3.
+> north
+  The party moves to [4, 3], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":4}.
+  turns is now 4.
+> west
+  The party moves to [3, 3], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":5}.
+  turns is now 5.
+> west
+  The party moves to [2, 3], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":6}.
+  turns is now 6.
+> west
+  The party moves to [1, 3], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":7}.
+  turns is now 7.
+> south
+  The party moves to [1, 4], facing south.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":8}.
+  turns is now 8.
+> west
+  The party moves to [0, 4], facing west.
+  The party is in Hearthwood Village at [8, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
+  village is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":9}.
+  turns is now 9.
+> west
+  The party moves to [7, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":10}.
+  turns is now 10.
+> west
+  The party moves to [6, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":11}.
+  turns is now 11.
+> west
+  The party moves to [5, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":12}.
+  turns is now 12.
+> north
+  The party moves to [5, 3], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":13}.
+  turns is now 13.
+> neighbours Tansy
+  Tansy — Baker: Keeper of grain and the warm hearth.
+  Level 4 (Hearthbound) · bond 3/8 · gifts 0/2 · missions 0/2
+  Next level: 5 (Story-Keeper) at bond 4.
+  Presence levels 1-5: Green — market (hearthwood_village) at [4, 3].
+  Presence levels 6-9: Cottage — kitchen (wayfinder_home) at [4, 1].
+  Mission: Bring a handful of berries to the market this year. — berries >= 1, +1 bond.
+> mission Tansy
+  road-cover: {"op":"set_variable","variable":"road-cover:mission_tansy","value":1}.
+  mission_tansy is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:mission_count_tansy","value":1}.
+  mission_count_tansy is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_tansy","value":4}.
+  bond_tansy is now 4.
+  Errand complete for Tansy: Bring a handful of berries to the market this year. Bond 4.
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-rules:bakers_measure","count":"1","to":"self"}}.
+  Received 1x Baker's Measure.
+  Tansy shares the Baker's Measure charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_mushroom_ring","value":1}.
+  trophy_mushroom_ring is now 1.
+  Tansy gives you the Mushroom Ring trophy.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":1}.
+  charms_owned is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophies_owned","value":2}.
+  trophies_owned is now 2.
+  road-cover: ui_bonds is now 4.
+  road-cover: ui_charms is now 1.
+  road-cover: ui_trophies is now 2.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":14}.
+  turns is now 14.
+> mission Tansy
+  road-cover: {"op":"set_variable","variable":"road-cover:mission_tansy","value":1}.
+  mission_tansy is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:mission_count_tansy","value":2}.
+  mission_count_tansy is now 2.
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_tansy","value":5}.
+  bond_tansy is now 5.
+  Errand complete for Tansy: Bring a handful of berries to the market this year. Bond 5.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_fern_frond","value":1}.
+  trophy_fern_frond is now 1.
+  Tansy gives you the Fern Frond trophy.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophies_owned","value":3}.
+  trophies_owned is now 3.
+  road-cover: ui_bonds is now 5.
+  road-cover: ui_trophies is now 3.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":15}.
+  turns is now 15.
+> neighbours Tansy
+  Tansy — Baker: Keeper of grain and the warm hearth.
+  Level 6 (Road Companion) · bond 5/8 · gifts 0/2 · missions 2/2
+  Next level: 7 (Elder Voice) at bond 6.
+  Presence levels 1-5: Green — market (hearthwood_village) at [4, 3].
+  Presence levels 6-9: Cottage — kitchen (wayfinder_home) at [4, 1].
+  Mission: Bring a handful of berries to the market this year. — berries >= 1, +1 bond.
+> west
+  The party moves to [4, 3], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":16}.
+  turns is now 16.
+> north
+  The party moves to [4, 2], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":17}.
+  turns is now 17.
+> west
+  The party moves to [3, 2], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":18}.
+  turns is now 18.
+> north
+  The party moves to [3, 1], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":19}.
+  turns is now 19.
+> enter home
+  The party is in Wayfinder's Cottage at [4, 6], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":20}.
+  turns is now 20.
+> north
+  The party moves to [4, 5], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":21}.
+  turns is now 21.
+> north
+  The party moves to [4, 4], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":22}.
+  turns is now 22.
+> north
+  The party moves to [4, 3], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":23}.
+  turns is now 23.
+> west
+  The party moves to [3, 3], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":24}.
+  turns is now 24.
+> north
+  The party moves to [3, 2], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":25}.
+  turns is now 25.
+> north
+  The party moves to [3, 1], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":26}.
+  turns is now 26.
+> neighbours Tansy
+  Tansy — Baker: Keeper of grain and the warm hearth.
+  Level 6 (Road Companion) · bond 5/8 · gifts 0/2 · missions 2/2
+  Next level: 7 (Elder Voice) at bond 6.
+  Presence levels 1-5: Green — market (hearthwood_village) at [4, 3].
+  Presence levels 6-9: Cottage — kitchen (wayfinder_home) at [4, 1].
+  Mission: Bring a handful of berries to the market this year. — berries >= 1, +1 bond.
+> gift Tansy
+  road-cover: {"op":"apply","do":{"op":"take_currency","currency":"road-rules:hearth_mark","amount":"1"}}.
+  Paid 1 Hearth Mark.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_tansy","value":1}.
+  gift_tansy is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_count_tansy","value":1}.
+  gift_count_tansy is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_tansy","value":6}.
+  bond_tansy is now 6.
+  You give Tansy a Hearth Mark and share a moment. Bond 6.
+  road-cover: ui_bonds is now 6.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":27}.
+  turns is now 27.
+> gift Tansy
+  road-cover: {"op":"apply","do":{"op":"take_currency","currency":"road-rules:hearth_mark","amount":"1"}}.
+  Paid 1 Hearth Mark.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_tansy","value":1}.
+  gift_tansy is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_count_tansy","value":2}.
+  gift_count_tansy is now 2.
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_tansy","value":7}.
+  bond_tansy is now 7.
+  You give Tansy a Hearth Mark and share a moment. Bond 7.
+  road-cover: ui_bonds is now 7.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":28}.
+  turns is now 28.
+> mission Tansy
+  road-cover: {"op":"set_variable","variable":"road-cover:mission_tansy","value":1}.
+  mission_tansy is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:mission_count_tansy","value":3}.
+  mission_count_tansy is now 3.
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_tansy","value":8}.
+  bond_tansy is now 8.
+  Errand complete for Tansy: Bring a handful of berries to the market this year. Bond 8.
+  road-cover: ui_bonds is now 8.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":29}.
+  turns is now 29.
+> neighbours Tansy
+  Tansy — Baker: Keeper of grain and the warm hearth.
+  Level 9 (Hearthwood Legend) · bond 8/8 · gifts 2/3 · missions 3/3
+  This neighbour has reached the top of the nine-level curve.
+  Presence levels 1-5: Green — market (hearthwood_village) at [4, 3].
+  Presence levels 6-9: Cottage — kitchen (wayfinder_home) at [4, 1].
+  Mission: Bring a handful of berries to the market this year. — berries >= 1, +1 bond.
