@@ -22,6 +22,7 @@ The tests directory holds deterministic `tales play` scripts for the **Road We T
 - `m39-mutation.script` — proves MutateIf waits for a party move, then pulses mutation and environment behaviors: MutateWhenPushed, two-pulse MutateAfter, EatAndPoop, Potion, Charge, Web, WalkOnWeb and Ice.
 - `m39-town.script` — enters the garden (ChatterOnEnter fires from `area.entered`), then pulses town, grave and presentation behaviors: NPC, Mayor, Doctor, Rescue, Grave, NPCGrave, ViewCredits and KidAnimation, with journal history and status readouts.
 - `m310-npcs.script` — raises Tansy from bond 3 to level 9 through real errands and gifts, follows her schedule from the green to the cottage, and shows the nine-level limits. `m310-npcs-refusal.script` proves the yearly gift and errand caps.
+- `m310-awards.script` — inspects the 57-award ledger, claims a level-1 relationship award, raises all six neighbours to level 9 with the hidden fixture, claims all remaining 56 awards and ends at 57/57 claimed with 13/36 charms and 9/38 trophies.
 - `m3-home-hub.script` — after a year's work and Hearth Mark payout, enter the Wayfinder's Cottage, buy all three house upgrades, inspect the new hearth/guest bed/shelf and leave through the door.
 - `m3-relationships.script` — in year 2, visit all six neighbours, talk before and after a yearly gift, trigger each yearly event, and check the bonds readout.
 - `m3-yearly-events.script` — the relationship run followed by a year-2 forest visit and year-end: bonded neighbours trigger their handoff events and the HUD/Almanac show six bonds.
@@ -48,7 +49,7 @@ Scripts ending in `-refusal` intentionally contain a refused command and are run
 
 `tests/terrain_check.py` verifies the P4 terrain sheet, all six family `tile_when` conditions, the forest generator's tileset/ambient wiring, the six-clip ambient bank and every four-second WAV.
 
-`tests/m39_check.py` validates the 29-flag behavior contract, every object trait set, the behavior-garden fixture placement, the proof-board file and the trait, mobility, mutation/environment and town/grave/presentation transcripts. `tests/m310_check.py` validates the six archetypes, nine-level curve, presence schedules, progression variables and the gift/errand limit transcripts.
+`tests/m39_check.py` validates the 29-flag behavior contract, every object trait set, the behavior-garden fixture placement, the proof-board file and the trait, mobility, mutation/environment and town/grave/presentation transcripts. `tests/m310_check.py` validates the six archetypes, nine-level curve, presence schedules, progression variables and the gift/errand limit transcripts. `tests/m310_awards_check.py` validates the 57-award ledger, the six reward types, the 19 new items, 36 charms, 38 trophies, HUD wiring and the full claim transcript.
 
 `tests/m38_effect_check.py` parses the 15-year full-career transcript to verify every one of the 42 effects triggers at least once and no effect exceeds its career cap; it also checks the secret command/history/codex proof in the secrets transcript.
 

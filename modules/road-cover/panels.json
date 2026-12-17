@@ -54,6 +54,11 @@
           {
             "kind": "text",
             "style": "note",
+            "text": "Awards {$scripts.road-cover.ui_awards}"
+          },
+          {
+            "kind": "text",
+            "style": "note",
             "text": "Falls {$scripts.road-cover.ui_falls}"
           }
         ]
@@ -96,6 +101,11 @@
             "label": "Trophies",
             "command": "trophies",
             "tip": "Read the trophy collection and bans"
+          },
+          {
+            "label": "Awards",
+            "command": "awards",
+            "tip": "Inspect and claim available neighbour awards"
           }
         ]
       }

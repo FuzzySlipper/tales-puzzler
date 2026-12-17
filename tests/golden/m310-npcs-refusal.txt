@@ -83,6 +83,7 @@ seed 1
   gift_count_tansy is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:bond_tansy","value":1}.
   bond_tansy is now 1.
+  road-cover: ui_awards is now 7.
   You give Tansy a Hearth Mark and share a moment. Bond 1.
   road-cover: {"op":"apply","do":{"op":"give_item","item":"road-rules:warm_roll","count":"1","to":"self"}}.
   Received 1x Warm Roll.
@@ -108,6 +109,7 @@ seed 1
   mission_count_tansy is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:bond_tansy","value":2}.
   bond_tansy is now 2.
+  road-cover: ui_awards is now 8.
   Errand complete for Tansy: Bring a handful of berries to the market this year. Bond 2.
   road-cover: {"op":"apply","do":{"op":"give_item","item":"road-rules:kettle_comfort","count":"1","to":"self"}}.
   Received 1x Kettle Comfort.

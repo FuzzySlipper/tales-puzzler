@@ -18,13 +18,14 @@
     "files": [
       "scripts/catalogs.ts",
       "scripts/content_data.ts",
+      "scripts/npc_progression.ts",
       "scripts/secrets_effects.ts",
       "scripts/object_behaviors.ts",
       "scripts/weather_energy.ts",
       "scripts/recipes.ts",
       "scripts/behaviors.ts",
       "scripts/board_actions.ts",
-      "scripts/npc_progression.ts",
+      "scripts/awards.ts",
       "scripts/village_meta.ts",
       "scripts/actors.ts",
       "scripts/catalog.ts"
@@ -51,7 +52,15 @@
       "secrets_seen": "",
       "secrets_found_total": 0,
       "effect_year": "",
-      "effect_career": ""
+      "effect_career": "",
+      "awards_marlow": 0,
+      "awards_tansy": 0,
+      "awards_bram": 0,
+      "awards_elowen": 0,
+      "awards_rowan": 0,
+      "awards_juniper": 0,
+      "awards_all": 0,
+      "ui_awards": 6
     }
   },
   "provenance": "Original Road Not Taken-inspired cover campaign by FuzzySlipper. No original game text, maps, art or audio shipped. MIT."

@@ -1,0 +1,340 @@
+[
+  {
+    "type": "item",
+    "id": "award_marlow_dipper",
+    "name": "Well-Worn Dipper",
+    "kind": "keepsake",
+    "cost": 0,
+    "currency": "road-rules:hearth_mark",
+    "weight": 0,
+    "tags": [
+      "award",
+      "keepsake",
+      "hearthwood"
+    ]
+  },
+  {
+    "type": "item",
+    "id": "award_charm_marlow_lantern",
+    "name": "Hearth Lantern Charm",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "road-rules:hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "award",
+      "hearthwood"
+    ],
+    "modifiers": [
+      {
+        "stat": "rescue_warmth",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "award_charm_marlow_hearthwatch",
+    "name": "Hearthwatch Charm",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "road-rules:hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "award",
+      "hearthwood"
+    ],
+    "modifiers": [
+      {
+        "stat": "rescue_warmth",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "award_tansy_bread_stamp",
+    "name": "Bread Stamp",
+    "kind": "keepsake",
+    "cost": 0,
+    "currency": "road-rules:hearth_mark",
+    "weight": 0,
+    "tags": [
+      "award",
+      "keepsake",
+      "hearthwood"
+    ]
+  },
+  {
+    "type": "item",
+    "id": "award_charm_tansy_honeycrust",
+    "name": "Honey-Crust Charm",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "road-rules:hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "award",
+      "hearthwood"
+    ],
+    "modifiers": [
+      {
+        "stat": "rescue_warmth",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "award_charm_tansy_slowrise",
+    "name": "Slow-Rise Charm",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "road-rules:hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "award",
+      "hearthwood"
+    ],
+    "modifiers": [
+      {
+        "stat": "rescue_warmth",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "award_bram_mallet",
+    "name": "Cooper's Mallet",
+    "kind": "keepsake",
+    "cost": 0,
+    "currency": "road-rules:hearth_mark",
+    "weight": 0,
+    "tags": [
+      "award",
+      "keepsake",
+      "hearthwood"
+    ]
+  },
+  {
+    "type": "item",
+    "id": "award_charm_bram_hoopbound",
+    "name": "Hoop-Bound Charm",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "road-rules:hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "award",
+      "hearthwood"
+    ],
+    "modifiers": [
+      {
+        "stat": "rescue_warmth",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "award_charm_bram_barrelsong",
+    "name": "Barrel-Song Charm",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "road-rules:hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "award",
+      "hearthwood"
+    ],
+    "modifiers": [
+      {
+        "stat": "rescue_warmth",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "award_elowen_sampler",
+    "name": "Woven Sampler",
+    "kind": "keepsake",
+    "cost": 0,
+    "currency": "road-rules:hearth_mark",
+    "weight": 0,
+    "tags": [
+      "award",
+      "keepsake",
+      "hearthwood"
+    ]
+  },
+  {
+    "type": "item",
+    "id": "award_charm_elowen_threadlight",
+    "name": "Threadlight Charm",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "road-rules:hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "award",
+      "hearthwood"
+    ],
+    "modifiers": [
+      {
+        "stat": "rescue_warmth",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "award_charm_elowen_patternkeeper",
+    "name": "Pattern-Keeper Charm",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "road-rules:hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "award",
+      "hearthwood"
+    ],
+    "modifiers": [
+      {
+        "stat": "rescue_warmth",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "award_rowan_seed_pouch",
+    "name": "Seed Pouch",
+    "kind": "keepsake",
+    "cost": 0,
+    "currency": "road-rules:hearth_mark",
+    "weight": 0,
+    "tags": [
+      "award",
+      "keepsake",
+      "hearthwood"
+    ]
+  },
+  {
+    "type": "item",
+    "id": "award_charm_rowan_greensprout",
+    "name": "Green-Sprout Charm",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "road-rules:hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "award",
+      "hearthwood"
+    ],
+    "modifiers": [
+      {
+        "stat": "rescue_warmth",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "award_charm_rowan_deeproot",
+    "name": "Deep-Root Charm",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "road-rules:hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "award",
+      "hearthwood"
+    ],
+    "modifiers": [
+      {
+        "stat": "rescue_warmth",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "award_juniper_pressing_board",
+    "name": "Pressing Board",
+    "kind": "keepsake",
+    "cost": 0,
+    "currency": "road-rules:hearth_mark",
+    "weight": 0,
+    "tags": [
+      "award",
+      "keepsake",
+      "hearthwood"
+    ]
+  },
+  {
+    "type": "item",
+    "id": "award_charm_juniper_leafwise",
+    "name": "Leaf-Wise Charm",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "road-rules:hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "award",
+      "hearthwood"
+    ],
+    "modifiers": [
+      {
+        "stat": "rescue_warmth",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "award_charm_juniper_greenbreath",
+    "name": "Green-Breath Charm",
+    "kind": "charm",
+    "cost": 0,
+    "currency": "road-rules:hearth_mark",
+    "weight": 0,
+    "tags": [
+      "charm",
+      "award",
+      "hearthwood"
+    ],
+    "modifiers": [
+      {
+        "stat": "rescue_warmth",
+        "value": "1"
+      }
+    ]
+  },
+  {
+    "type": "item",
+    "id": "award_hearthwood_almanac",
+    "name": "The Hearthwood Almanac",
+    "kind": "keepsake",
+    "cost": 0,
+    "currency": "road-rules:hearth_mark",
+    "weight": 0,
+    "tags": [
+      "award",
+      "keepsake",
+      "hearthwood"
+    ]
+  }
+]

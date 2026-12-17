@@ -86,6 +86,87 @@ function npcMissionValue(kind: string, field: string, state: State): number {
     return 0;
 }
 
+interface AwardLedger {
+    marlow: number;
+    tansy: number;
+    bram: number;
+    elowen: number;
+    rowan: number;
+    juniper: number;
+    all: number;
+}
+
+function awardLedgerFromState(state: State): AwardLedger {
+    return {
+        marlow: Number(state.awards_marlow),
+        tansy: Number(state.awards_tansy),
+        bram: Number(state.awards_bram),
+        elowen: Number(state.awards_elowen),
+        rowan: Number(state.awards_rowan),
+        juniper: Number(state.awards_juniper),
+        all: Number(state.awards_all)
+    };
+}
+
+function awardIsClaimed(ledger: AwardLedger, award: M310Award): boolean {
+    const owner = award.owner as keyof AwardLedger;
+    return (ledger[owner] & (1 << award.bit)) !== 0;
+}
+
+function markAwardClaimed(ledger: AwardLedger, award: M310Award): void {
+    const owner = award.owner as keyof AwardLedger;
+    ledger[owner] = ledger[owner] | (1 << award.bit);
+}
+
+function claimedAwardCount(ledger: AwardLedger): number {
+    let count = 0;
+    for (const value of [ledger.marlow, ledger.tansy, ledger.bram, ledger.elowen,
+        ledger.rowan, ledger.juniper, ledger.all]) {
+        let bits = value;
+        while (bits > 0) {
+            if ((bits & 1) !== 0) {
+                count += 1;
+            }
+            bits = bits >> 1;
+        }
+    }
+    return count;
+}
+
+function npcLevelWithOverrides(key: string, overrides: Record<string, number> | null): number {
+    if (overrides && overrides[key] !== undefined) {
+        return npcLevelForBond(overrides[key]!).level;
+    }
+    return npcLevel(key);
+}
+
+function awardIsAvailable(award: M310Award, ledger: AwardLedger, overrides: Record<string, number> | null): boolean {
+    if (awardIsClaimed(ledger, award)) {
+        return false;
+    }
+    if (award.owner === "all") {
+        for (const npc of M310_NPCS) {
+            if (npcLevelWithOverrides(npc.key, overrides) < award.level) {
+                return false;
+            }
+        }
+        return true;
+    }
+    return npcLevelWithOverrides(award.owner, overrides) >= award.level;
+}
+
+function availableAwards(ledger: AwardLedger, overrides: Record<string, number> | null): M310Award[] {
+    return M310_AWARDS.filter((award) => awardIsAvailable(award, ledger, overrides));
+}
+
+function refreshAwardHud(state: State, ledgerOverride?: AwardLedger, bondOverrides?: Record<string, number>): void {
+    const ledger = ledgerOverride ?? awardLedgerFromState(state);
+    const count = availableAwards(ledger, bondOverrides ?? null).length;
+    if (Number(state.ui_awards) !== count) {
+        set("ui_awards", count);
+    }
+}
+
 command("neighbours", (words, _state) => {
     let args = words.map((word) => word.toLowerCase());
     if (args[0] === "neighbours") {
@@ -176,6 +257,7 @@ command("mission", (words, state) => {
     op({ op: "set_variable", variable: missionYearVar, value: year });
     op({ op: "set_variable", variable: missionCountVar, value: used + 1 });
     op({ op: "set_variable", variable: bondVar, value: next });
+    refreshAwardHud(state, undefined, { [npc.key]: next });
     say("Errand complete for " + npc.name + ": " + npc.mission.summary + " Bond " + String(next) + ".");
     if (neighbour) {
         grantBondRewards(neighbour, bond, next);
@@ -183,7 +265,7 @@ command("mission", (words, state) => {
     return;
 });
 
-command("npc-trial", (words, _state) => {
+command("npc-trial", (words, state) => {
     let args = words.map((word) => word.toLowerCase());
     if (args[0] === "npc-trial") {
         args = args.slice(1);
@@ -225,6 +307,7 @@ command("npc-trial", (words, _state) => {
         });
         say("NPC fixture supplied 5 Hearth Marks, 2 Timber, 2 Berries and 2 Herbs.");
     }
+    refreshAwardHud(state, undefined, { [npc.key]: target });
     say("NPC fixture: " + npc.name + " bond " + String(target) + " (level " + String(npcLevelForBond(target).level) + ").");
     return;
 }, { hidden: true });

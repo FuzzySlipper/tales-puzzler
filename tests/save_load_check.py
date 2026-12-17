@@ -66,6 +66,9 @@ def main() -> int:
         progression_script = ROOT / "tests" / "m310-npcs.script"
         resume_progression = work / "resume-progression.script"
         progression_save = work / "progression.save.json"
+        award_first = work / "award-first.script"
+        resume_award = work / "resume-award.script"
+        award_save = work / "award.save.json"
         first.write_text("east\nlift\n")
         second.write_text("journal\nfling\njournal\n")
         enter_forest.write_text(
@@ -87,6 +90,10 @@ def main() -> int:
         resume_progression.write_text("neighbours Tansy\ntalk Tansy\n")
         run(base, progression_script, "--save", str(progression_save))
         progression_resumed = run(base, resume_progression, "--load", str(progression_save))
+        award_first.write_text("npc-trial marlow 0\nclaim award_marlow_l1_wellside_welcome\n")
+        resume_award.write_text("awards Marlow\n")
+        run(base, award_first, "--save", str(award_save))
+        award_resumed = run(base, resume_award, "--load", str(award_save))
 
     required = [
         "wanderlight 60/400, Cold Snap, Laden",
@@ -155,7 +162,17 @@ def main() -> int:
         for line in missing:
             print(f"  {line}", file=sys.stderr)
         return 1
-    print("ok save/load preserves carrying, turns, generated areas, script commands, years and neighbour progression")
+    award_required = [
+        "[claimed] award_marlow_l1_wellside_welcome — Wellside Welcome (Hearthkeeper Marlow L1 · relationship)",
+        "[available] award_marlow_l2_bundled_herbs — Bundled Herbs (Hearthkeeper Marlow L2 · resource)",
+    ]
+    missing = [line for line in award_required if line not in award_resumed]
+    if missing:
+        print("award-ledger save/load check missing expected state:", file=sys.stderr)
+        for line in missing:
+            print(f"  {line}", file=sys.stderr)
+        return 1
+    print("ok save/load preserves carrying, turns, generated areas, script commands, years, neighbour progression and awards")
     return 0
 
 

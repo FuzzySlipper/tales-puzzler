@@ -56,9 +56,13 @@ def main() -> int:
         if isinstance(action, dict)
     ]
     labels = {action.get("label") for action in actions}
-    required = {"Lift", "Fling", "Survey", "Friends", "Charms", "Trophies", "Weather"}
+    required = {"Lift", "Fling", "Survey", "Friends", "Charms", "Trophies", "Awards", "Weather"}
     if not required.issubset(labels):
         print(f"ui check: board HUD is missing actions: {sorted(required - labels)}", file=sys.stderr)
+        return 1
+    awards = next((action for action in actions if action.get("command") == "awards"), None)
+    if not awards or awards.get("label") != "Awards":
+        print("ui check: the HUD has no Awards inspection action", file=sys.stderr)
         return 1
     weather = next((action for action in actions if action.get("command") == "weather"), None)
     if not weather or weather.get("icon") != "{ui_weather_icon}":
@@ -67,6 +71,9 @@ def main() -> int:
     module = load("modules/road-cover/module.json")
     if module.get("scripts", {}).get("state", {}).get("ui_weather_icon") != "road-art:weather_cold_snap":
         print("ui check: weather HUD icon state is not initialized", file=sys.stderr)
+        return 1
+    if module.get("scripts", {}).get("state", {}).get("ui_awards") != 6:
+        print("ui check: awards HUD count is not initialized", file=sys.stderr)
         return 1
     vitality = next((entry for entry in panels if entry.get("id") == "wayfinder_vitality_hud"), None)
     if not vitality or vitality.get("source") != "party" or vitality.get("dock") != "bottom_hotbar":

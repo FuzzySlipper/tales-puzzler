@@ -75,11 +75,12 @@ seed 1
   Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=10 | Planted=0 | Bonds=0 | Charms=0 | Trophies=1 | Falls=0 | Terrain=Hearthwood
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
-  Codex (4):
+  Codex (5):
   - [Almanac] The Deep Forest: Beyond the east gate the paths rearrange themselves every year. Six rooms, one locked—the flowers know where the doors are.
   - [Almanac] Forest Blossoms: Three connected blossoms make a key-group. In the Deep Forest they are found in at least two rooms before the locked gate.
   - [Almanac] Mosslings: Shy mosslings hop away from a close Wayfinder. Foragers drift toward fallen branches. Both respect walls, doors and ground.
   - [Almanac] The Wayfinder's Almanac: This book fills as you walk: places you enter, people you befriend, charms you collect, trophies you earn, shrines you warm and roads you lay down are written here. Use codex <title> or journal to read it.
+  - [Almanac] Neighbour Awards: Fifty-seven awards wait as neighbours grow from level 1 to level 9: seven keepsakes, thirteen resource gifts, twelve charms, seven trophies, twelve relationship deepenings and six cottage improvements. Use awards to inspect them and claim <award> to collect one. The HUD shows how many are available.
 > map
       0123456789012345678901234567
 00   #########                  
@@ -107,8 +108,9 @@ Legend: @=Party at [5, 4] facing north | #=Hedge (blocked) | f=Forest Floor | g=
   Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=10 | Planted=0 | Bonds=0 | Charms=0 | Trophies=1 | Falls=0 | Terrain=Hearthwood
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
-  Codex (4):
+  Codex (5):
   - [Almanac] The Deep Forest: Beyond the east gate the paths rearrange themselves every year. Six rooms, one locked—the flowers know where the doors are.
   - [Almanac] Forest Blossoms: Three connected blossoms make a key-group. In the Deep Forest they are found in at least two rooms before the locked gate.
   - [Almanac] Mosslings: Shy mosslings hop away from a close Wayfinder. Foragers drift toward fallen branches. Both respect walls, doors and ground.
   - [Almanac] The Wayfinder's Almanac: This book fills as you walk: places you enter, people you befriend, charms you collect, trophies you earn, shrines you warm and roads you lay down are written here. Use codex <title> or journal to read it.
+  - [Almanac] Neighbour Awards: Fifty-seven awards wait as neighbours grow from level 1 to level 9: seven keepsakes, thirteen resource gifts, twelve charms, seven trophies, twelve relationship deepenings and six cottage improvements. Use awards to inspect them and claim <award> to collect one. The HUD shows how many are available.

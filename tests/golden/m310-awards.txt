@@ -1,0 +1,788 @@
+seed 1
+  The party is in One Clearing at [4, 6], facing north.
+> npc-trial marlow 0
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_marlow","value":0}.
+  bond_marlow is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_marlow","value":0}.
+  gift_marlow is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_count_marlow","value":0}.
+  gift_count_marlow is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:mission_marlow","value":0}.
+  mission_marlow is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:mission_count_marlow","value":0}.
+  mission_count_marlow is now 0.
+  NPC fixture: Hearthkeeper Marlow bond 0 (level 1).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":1}.
+  turns is now 1.
+> awards
+  Awards — 57 total · 0 claimed · 6 available.
+  [available] award_marlow_l1_wellside_welcome — Wellside Welcome (Hearthkeeper Marlow L1 · relationship)
+  [available] award_tansy_l1_oven_warm_welcome — Oven-Warm Welcome (Tansy L1 · relationship)
+  [available] award_bram_l1_workshop_nod — Workshop Nod (Bram L1 · relationship)
+  [available] award_elowen_l1_loomside_hello — Loomside Hello (Elowen L1 · relationship)
+  [available] award_rowan_l1_seedbed_salute — Seedbed Salute (Rowan L1 · relationship)
+  [available] award_juniper_l1_herb_bench_hello — Herb-Bench Hello (Juniper L1 · relationship)
+> awards Marlow
+  [available] award_marlow_l1_wellside_welcome — Wellside Welcome (Hearthkeeper Marlow L1 · relationship)
+  [locked] award_marlow_l2_bundled_herbs — Bundled Herbs (Hearthkeeper Marlow L2 · resource)
+  [locked] award_marlow_l3_well_worn_dipper — Well-Worn Dipper (Hearthkeeper Marlow L3 · item)
+  [locked] award_marlow_l4_hearth_lantern_charm — Hearth Lantern Charm (Hearthkeeper Marlow L4 · charm)
+  [locked] award_marlow_l5_marlows_kettle_bell — Marlow's Kettle Bell (Hearthkeeper Marlow L5 · trophy)
+  [locked] award_marlow_l6_fireside_lintel — Fireside Lintel (Hearthkeeper Marlow L6 · house)
+  [locked] award_marlow_l7_the_keepers_trust — The Keeper's Trust (Hearthkeeper Marlow L7 · relationship)
+  [locked] award_marlow_l8_greenhouse_tithe — Greenhouse Tithe (Hearthkeeper Marlow L8 · resource)
+  [locked] award_marlow_l9_hearthwatch_charm — Hearthwatch Charm (Hearthkeeper Marlow L9 · charm)
+> award award_marlow_l1_wellside_welcome
+  Wellside Welcome — Hearthkeeper Marlow level 1 (New Neighbour) · relationship · available
+  ID: award_marlow_l1_wellside_welcome
+  A Hearthwood award for Hearthkeeper Marlow reaching level 1 (New Neighbour). Claim it to strengthen the bond by 1.
+  Reward: bond with Hearthkeeper Marlow +1.
+> claim award_marlow_l1_wellside_welcome
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_marlow","value":1}.
+  bond_marlow is now 1.
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-rules:hearth_charm","count":"1","to":"self"}}.
+  Received 1x Hearth Charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:charm","value":1}.
+  charm is now 1.
+  Hearthkeeper Marlow shares the Hearth Charm charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_acorn_crown","value":1}.
+  trophy_acorn_crown is now 1.
+  Hearthkeeper Marlow gives you the Acorn Crown trophy.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":1}.
+  charms_owned is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophies_owned","value":2}.
+  trophies_owned is now 2.
+  road-cover: ui_bonds is now 1.
+  road-cover: ui_charms is now 1.
+  road-cover: ui_trophies is now 2.
+  road-cover: awards_marlow is now 1.
+  Award claimed: Wellside Welcome — bond with Hearthkeeper Marlow +1.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":2}.
+  turns is now 2.
+> awards Marlow
+  [claimed] award_marlow_l1_wellside_welcome — Wellside Welcome (Hearthkeeper Marlow L1 · relationship)
+  [available] award_marlow_l2_bundled_herbs — Bundled Herbs (Hearthkeeper Marlow L2 · resource)
+  [locked] award_marlow_l3_well_worn_dipper — Well-Worn Dipper (Hearthkeeper Marlow L3 · item)
+  [locked] award_marlow_l4_hearth_lantern_charm — Hearth Lantern Charm (Hearthkeeper Marlow L4 · charm)
+  [locked] award_marlow_l5_marlows_kettle_bell — Marlow's Kettle Bell (Hearthkeeper Marlow L5 · trophy)
+  [locked] award_marlow_l6_fireside_lintel — Fireside Lintel (Hearthkeeper Marlow L6 · house)
+  [locked] award_marlow_l7_the_keepers_trust — The Keeper's Trust (Hearthkeeper Marlow L7 · relationship)
+  [locked] award_marlow_l8_greenhouse_tithe — Greenhouse Tithe (Hearthkeeper Marlow L8 · resource)
+  [locked] award_marlow_l9_hearthwatch_charm — Hearthwatch Charm (Hearthkeeper Marlow L9 · charm)
+> npc-trial marlow 8
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_marlow","value":8}.
+  bond_marlow is now 8.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_marlow","value":0}.
+  gift_marlow is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_count_marlow","value":0}.
+  gift_count_marlow is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:mission_marlow","value":0}.
+  mission_marlow is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:mission_count_marlow","value":0}.
+  mission_count_marlow is now 0.
+  road-cover: ui_awards is now 13.
+  NPC fixture: Hearthkeeper Marlow bond 8 (level 9).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":3}.
+  turns is now 3.
+> npc-trial tansy 8
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_tansy","value":8}.
+  bond_tansy is now 8.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_tansy","value":0}.
+  gift_tansy is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_count_tansy","value":0}.
+  gift_count_tansy is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:mission_tansy","value":0}.
+  mission_tansy is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:mission_count_tansy","value":0}.
+  mission_count_tansy is now 0.
+  road-cover: ui_awards is now 21.
+  NPC fixture: Tansy bond 8 (level 9).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":4}.
+  turns is now 4.
+> npc-trial bram 8
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_bram","value":8}.
+  bond_bram is now 8.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_bram","value":0}.
+  gift_bram is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_count_bram","value":0}.
+  gift_count_bram is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:mission_bram","value":0}.
+  mission_bram is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:mission_count_bram","value":0}.
+  mission_count_bram is now 0.
+  road-cover: ui_awards is now 29.
+  NPC fixture: Bram bond 8 (level 9).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":5}.
+  turns is now 5.
+> npc-trial elowen 8
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_elowen","value":8}.
+  bond_elowen is now 8.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_elowen","value":0}.
+  gift_elowen is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_count_elowen","value":0}.
+  gift_count_elowen is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:mission_elowen","value":0}.
+  mission_elowen is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:mission_count_elowen","value":0}.
+  mission_count_elowen is now 0.
+  road-cover: ui_awards is now 37.
+  NPC fixture: Elowen bond 8 (level 9).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":6}.
+  turns is now 6.
+> npc-trial rowan 8
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_rowan","value":8}.
+  bond_rowan is now 8.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_rowan","value":0}.
+  gift_rowan is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_count_rowan","value":0}.
+  gift_count_rowan is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:mission_rowan","value":0}.
+  mission_rowan is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:mission_count_rowan","value":0}.
+  mission_count_rowan is now 0.
+  road-cover: ui_awards is now 45.
+  NPC fixture: Rowan bond 8 (level 9).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":7}.
+  turns is now 7.
+> npc-trial juniper 8
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_juniper","value":8}.
+  bond_juniper is now 8.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_juniper","value":0}.
+  gift_juniper is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_count_juniper","value":0}.
+  gift_count_juniper is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:mission_juniper","value":0}.
+  mission_juniper is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:mission_count_juniper","value":0}.
+  mission_count_juniper is now 0.
+  road-cover: ui_awards is now 56.
+  NPC fixture: Juniper bond 8 (level 9).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":8}.
+  turns is now 8.
+> awards all
+  [claimed] award_marlow_l1_wellside_welcome — Wellside Welcome (Hearthkeeper Marlow L1 · relationship)
+  [available] award_marlow_l2_bundled_herbs — Bundled Herbs (Hearthkeeper Marlow L2 · resource)
+  [available] award_marlow_l3_well_worn_dipper — Well-Worn Dipper (Hearthkeeper Marlow L3 · item)
+  [available] award_marlow_l4_hearth_lantern_charm — Hearth Lantern Charm (Hearthkeeper Marlow L4 · charm)
+  [available] award_marlow_l5_marlows_kettle_bell — Marlow's Kettle Bell (Hearthkeeper Marlow L5 · trophy)
+  [available] award_marlow_l6_fireside_lintel — Fireside Lintel (Hearthkeeper Marlow L6 · house)
+  [available] award_marlow_l7_the_keepers_trust — The Keeper's Trust (Hearthkeeper Marlow L7 · relationship)
+  [available] award_marlow_l8_greenhouse_tithe — Greenhouse Tithe (Hearthkeeper Marlow L8 · resource)
+  [available] award_marlow_l9_hearthwatch_charm — Hearthwatch Charm (Hearthkeeper Marlow L9 · charm)
+  [available] award_tansy_l1_oven_warm_welcome — Oven-Warm Welcome (Tansy L1 · relationship)
+  [available] award_tansy_l2_berry_preserve_jar — Berry Preserve Jar (Tansy L2 · resource)
+  [available] award_tansy_l3_bread_stamp — Bread Stamp (Tansy L3 · item)
+  [available] award_tansy_l4_honey_crust_charm — Honey-Crust Charm (Tansy L4 · charm)
+  [available] award_tansy_l5_tansys_copper_whisk — Tansy's Copper Whisk (Tansy L5 · trophy)
+  [available] award_tansy_l6_kitchen_shelf — Kitchen Shelf (Tansy L6 · house)
+  [available] award_tansy_l7_the_bakers_confidence — The Baker's Confidence (Tansy L7 · relationship)
+  [available] award_tansy_l8_market_purse — Market Purse (Tansy L8 · resource)
+  [available] award_tansy_l9_slow_rise_charm — Slow-Rise Charm (Tansy L9 · charm)
+  [available] award_bram_l1_workshop_nod — Workshop Nod (Bram L1 · relationship)
+  [available] award_bram_l2_cut_timber_bundle — Cut Timber Bundle (Bram L2 · resource)
+  [available] award_bram_l3_coopers_mallet — Cooper's Mallet (Bram L3 · item)
+  [available] award_bram_l4_hoop_bound_charm — Hoop-Bound Charm (Bram L4 · charm)
+  [available] award_bram_l5_brams_gate_pin — Bram's Gate Pin (Bram L5 · trophy)
+  [available] award_bram_l6_mended_doorframe — Mended Doorframe (Bram L6 · house)
+  [available] award_bram_l7_the_coopers_trust — The Cooper's Trust (Bram L7 · relationship)
+  [available] award_bram_l8_workshop_purse — Workshop Purse (Bram L8 · resource)
+  [available] award_bram_l9_barrel_song_charm — Barrel-Song Charm (Bram L9 · charm)
+  [available] award_elowen_l1_loomside_hello — Loomside Hello (Elowen L1 · relationship)
+  [available] award_elowen_l2_berry_dye_flask — Berry Dye Flask (Elowen L2 · resource)
+  [available] award_elowen_l3_woven_sampler — Woven Sampler (Elowen L3 · item)
+  [available] award_elowen_l4_threadlight_charm — Threadlight Charm (Elowen L4 · charm)
+  [available] award_elowen_l5_elowens_shuttle — Elowen's Shuttle (Elowen L5 · trophy)
+  [available] award_elowen_l6_loom_room — Loom Room (Elowen L6 · house)
+  [available] award_elowen_l7_the_weavers_confidence — The Weaver's Confidence (Elowen L7 · relationship)
+  [available] award_elowen_l8_loom_purse — Loom Purse (Elowen L8 · resource)
+  [available] award_elowen_l9_pattern_keeper_charm — Pattern-Keeper Charm (Elowen L9 · charm)
+  [available] award_rowan_l1_seedbed_salute — Seedbed Salute (Rowan L1 · relationship)
+  [available] award_rowan_l2_sawn_seed_frames — Sawn Seed-Frames (Rowan L2 · resource)
+  [available] award_rowan_l3_seed_pouch — Seed Pouch (Rowan L3 · item)
+  [available] award_rowan_l4_green_sprout_charm — Green-Sprout Charm (Rowan L4 · charm)
+  [available] award_rowan_l5_rowans_planting_pin — Rowan's Planting Pin (Rowan L5 · trophy)
+  [available] award_rowan_l6_garden_threshold — Garden Threshold (Rowan L6 · house)
+  [available] award_rowan_l7_the_seedkeepers_trust — The Seedkeeper's Trust (Rowan L7 · relationship)
+  [available] award_rowan_l8_seed_stall_purse — Seed-Stall Purse (Rowan L8 · resource)
+  [available] award_rowan_l9_deep_root_charm — Deep-Root Charm (Rowan L9 · charm)
+  [available] award_juniper_l1_herb_bench_hello — Herb-Bench Hello (Juniper L1 · relationship)
+  [available] award_juniper_l2_garden_herb_sheaf — Garden Herb Sheaf (Juniper L2 · resource)
+  [available] award_juniper_l3_pressing_board — Pressing Board (Juniper L3 · item)
+  [available] award_juniper_l4_leaf_wise_charm — Leaf-Wise Charm (Juniper L4 · charm)
+  [available] award_juniper_l5_junipers_herb_shears — Juniper's Herb Shears (Juniper L5 · trophy)
+  [available] award_juniper_l6_stillroom_shelf — Stillroom Shelf (Juniper L6 · house)
+  [available] award_juniper_l7_the_herbalists_confidence — The Herbalist's Confidence (Juniper L7 · relationship)
+  [available] award_juniper_l8_remedy_purse — Remedy Purse (Juniper L8 · resource)
+  [available] award_juniper_l9_green_breath_charm — Green-Breath Charm (Juniper L9 · charm)
+  [available] award_all_l3_the_threefold_green — The Threefold Green (All six neighbours L3 · resource)
+  [available] award_all_l6_the_hearthwood_almanac — The Hearthwood Almanac (All six neighbours L6 · item)
+  [available] award_all_l9_the_long_green — The Long Green (All six neighbours L9 · trophy)
+> claim award_marlow_l2_bundled_herbs
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:herbs","amount":"2","to":"self"}}.
+  Received 2 Herbs.
+  road-cover: awards_marlow is now 3.
+  road-cover: ui_awards is now 55.
+  Award claimed: Bundled Herbs — 2 Herbs.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":9}.
+  turns is now 9.
+> claim award_marlow_l3_well_worn_dipper
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-cover:award_marlow_dipper","count":"1","to":"self"}}.
+  Received 1x Well-Worn Dipper.
+  road-cover: awards_marlow is now 7.
+  road-cover: ui_awards is now 54.
+  Award claimed: Well-Worn Dipper — keepsake Well-Worn Dipper.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":10}.
+  turns is now 10.
+> claim award_marlow_l4_hearth_lantern_charm
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-cover:award_charm_marlow_lantern","count":"1","to":"self"}}.
+  Received 1x Hearth Lantern Charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":2}.
+  charms_owned is now 2.
+  road-cover: ui_charms is now 2.
+  road-cover: awards_marlow is now 15.
+  road-cover: ui_awards is now 53.
+  Award claimed: Hearth Lantern Charm — charm Hearth Lantern Charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":11}.
+  turns is now 11.
+> claim award_marlow_l5_marlows_kettle_bell
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_award_marlow_kettle_bell","value":1}.
+  trophy_award_marlow_kettle_bell is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophies_owned","value":3}.
+  trophies_owned is now 3.
+  road-cover: ui_trophies is now 3.
+  road-cover: awards_marlow is now 31.
+  road-cover: ui_awards is now 52.
+  Award claimed: Marlow's Kettle Bell — trophy Marlow's Kettle Bell.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":12}.
+  turns is now 12.
+> claim award_marlow_l6_fireside_lintel
+  road-cover: {"op":"set_variable","variable":"road-cover:home_level","value":1}.
+  home_level is now 1.
+  The Wayfinder's Cottage gains an improvement from Fireside Lintel.
+  road-cover: awards_marlow is now 63.
+  road-cover: ui_awards is now 51.
+  Award claimed: Fireside Lintel — one free cottage improvement.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":13}.
+  turns is now 13.
+> claim award_marlow_l7_the_keepers_trust
+  road-cover: awards_marlow is now 127.
+  road-cover: ui_awards is now 50.
+  Award claimed: The Keeper's Trust — bond with Hearthkeeper Marlow +1.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":14}.
+  turns is now 14.
+> claim award_marlow_l8_greenhouse_tithe
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:hearth_mark","amount":"4","to":"self"}}.
+  Received 4 Hearth Mark.
+  road-cover: awards_marlow is now 255.
+  road-cover: ui_awards is now 49.
+  Award claimed: Greenhouse Tithe — 4 Hearth Mark.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":15}.
+  turns is now 15.
+> claim award_marlow_l9_hearthwatch_charm
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-cover:award_charm_marlow_hearthwatch","count":"1","to":"self"}}.
+  Received 1x Hearthwatch Charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":3}.
+  charms_owned is now 3.
+  road-cover: ui_charms is now 3.
+  road-cover: awards_marlow is now 511.
+  road-cover: ui_awards is now 48.
+  Award claimed: Hearthwatch Charm — charm Hearthwatch Charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":16}.
+  turns is now 16.
+> claim award_tansy_l1_oven_warm_welcome
+  road-cover: awards_tansy is now 1.
+  road-cover: ui_awards is now 47.
+  Award claimed: Oven-Warm Welcome — bond with Tansy +1.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":17}.
+  turns is now 17.
+> claim award_tansy_l2_berry_preserve_jar
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:berries","amount":"2","to":"self"}}.
+  Received 2 Berries.
+  road-cover: awards_tansy is now 3.
+  road-cover: ui_awards is now 46.
+  Award claimed: Berry Preserve Jar — 2 Berries.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":18}.
+  turns is now 18.
+> claim award_tansy_l3_bread_stamp
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-cover:award_tansy_bread_stamp","count":"1","to":"self"}}.
+  Received 1x Bread Stamp.
+  road-cover: awards_tansy is now 7.
+  road-cover: ui_awards is now 45.
+  Award claimed: Bread Stamp — keepsake Bread Stamp.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":19}.
+  turns is now 19.
+> claim award_tansy_l4_honey_crust_charm
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-cover:award_charm_tansy_honeycrust","count":"1","to":"self"}}.
+  Received 1x Honey-Crust Charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":4}.
+  charms_owned is now 4.
+  road-cover: ui_charms is now 4.
+  road-cover: awards_tansy is now 15.
+  road-cover: ui_awards is now 44.
+  Award claimed: Honey-Crust Charm — charm Honey-Crust Charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":20}.
+  turns is now 20.
+> claim award_tansy_l5_tansys_copper_whisk
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_award_tansy_copper_whisk","value":1}.
+  trophy_award_tansy_copper_whisk is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophies_owned","value":4}.
+  trophies_owned is now 4.
+  road-cover: ui_trophies is now 4.
+  road-cover: awards_tansy is now 31.
+  road-cover: ui_awards is now 43.
+  Award claimed: Tansy's Copper Whisk — trophy Tansy's Copper Whisk.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":21}.
+  turns is now 21.
+> claim award_tansy_l6_kitchen_shelf
+  road-cover: {"op":"set_variable","variable":"road-cover:home_level","value":2}.
+  home_level is now 2.
+  The Wayfinder's Cottage gains an improvement from Kitchen Shelf.
+  road-cover: awards_tansy is now 63.
+  road-cover: ui_awards is now 42.
+  Award claimed: Kitchen Shelf — one free cottage improvement.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":22}.
+  turns is now 22.
+> claim award_tansy_l7_the_bakers_confidence
+  road-cover: awards_tansy is now 127.
+  road-cover: ui_awards is now 41.
+  Award claimed: The Baker's Confidence — bond with Tansy +1.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":23}.
+  turns is now 23.
+> claim award_tansy_l8_market_purse
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:hearth_mark","amount":"4","to":"self"}}.
+  Received 4 Hearth Mark.
+  road-cover: awards_tansy is now 255.
+  road-cover: ui_awards is now 40.
+  Award claimed: Market Purse — 4 Hearth Mark.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":24}.
+  turns is now 24.
+> claim award_tansy_l9_slow_rise_charm
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-cover:award_charm_tansy_slowrise","count":"1","to":"self"}}.
+  Received 1x Slow-Rise Charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":5}.
+  charms_owned is now 5.
+  road-cover: ui_charms is now 5.
+  road-cover: awards_tansy is now 511.
+  road-cover: ui_awards is now 39.
+  Award claimed: Slow-Rise Charm — charm Slow-Rise Charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":25}.
+  turns is now 25.
+> claim award_bram_l1_workshop_nod
+  road-cover: awards_bram is now 1.
+  road-cover: ui_awards is now 38.
+  Award claimed: Workshop Nod — bond with Bram +1.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":26}.
+  turns is now 26.
+> claim award_bram_l2_cut_timber_bundle
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:timber","amount":"2","to":"self"}}.
+  Received 2 Timber.
+  road-cover: awards_bram is now 3.
+  road-cover: ui_awards is now 37.
+  Award claimed: Cut Timber Bundle — 2 Timber.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":27}.
+  turns is now 27.
+> claim award_bram_l3_coopers_mallet
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-cover:award_bram_mallet","count":"1","to":"self"}}.
+  Received 1x Cooper's Mallet.
+  road-cover: awards_bram is now 7.
+  road-cover: ui_awards is now 36.
+  Award claimed: Cooper's Mallet — keepsake Cooper's Mallet.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":28}.
+  turns is now 28.
+> claim award_bram_l4_hoop_bound_charm
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-cover:award_charm_bram_hoopbound","count":"1","to":"self"}}.
+  Received 1x Hoop-Bound Charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":6}.
+  charms_owned is now 6.
+  road-cover: ui_charms is now 6.
+  road-cover: awards_bram is now 15.
+  road-cover: ui_awards is now 35.
+  Award claimed: Hoop-Bound Charm — charm Hoop-Bound Charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":29}.
+  turns is now 29.
+> claim award_bram_l5_brams_gate_pin
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_award_bram_gate_pin","value":1}.
+  trophy_award_bram_gate_pin is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophies_owned","value":5}.
+  trophies_owned is now 5.
+  road-cover: ui_trophies is now 5.
+  road-cover: awards_bram is now 31.
+  road-cover: ui_awards is now 34.
+  Award claimed: Bram's Gate Pin — trophy Bram's Gate Pin.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":30}.
+  turns is now 30.
+> claim award_bram_l6_mended_doorframe
+  road-cover: {"op":"set_variable","variable":"road-cover:home_level","value":3}.
+  home_level is now 3.
+  The Wayfinder's Cottage gains an improvement from Mended Doorframe.
+  road-cover: awards_bram is now 63.
+  road-cover: ui_awards is now 33.
+  Award claimed: Mended Doorframe — one free cottage improvement.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":31}.
+  turns is now 31.
+> claim award_bram_l7_the_coopers_trust
+  road-cover: awards_bram is now 127.
+  road-cover: ui_awards is now 32.
+  Award claimed: The Cooper's Trust — bond with Bram +1.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":32}.
+  turns is now 32.
+> claim award_bram_l8_workshop_purse
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:hearth_mark","amount":"4","to":"self"}}.
+  Received 4 Hearth Mark.
+  road-cover: awards_bram is now 255.
+  road-cover: ui_awards is now 31.
+  Award claimed: Workshop Purse — 4 Hearth Mark.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":33}.
+  turns is now 33.
+> claim award_bram_l9_barrel_song_charm
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-cover:award_charm_bram_barrelsong","count":"1","to":"self"}}.
+  Received 1x Barrel-Song Charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":7}.
+  charms_owned is now 7.
+  road-cover: ui_charms is now 7.
+  road-cover: awards_bram is now 511.
+  road-cover: ui_awards is now 30.
+  Award claimed: Barrel-Song Charm — charm Barrel-Song Charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":34}.
+  turns is now 34.
+> claim award_elowen_l1_loomside_hello
+  road-cover: awards_elowen is now 1.
+  road-cover: ui_awards is now 29.
+  Award claimed: Loomside Hello — bond with Elowen +1.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":35}.
+  turns is now 35.
+> claim award_elowen_l2_berry_dye_flask
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:berries","amount":"2","to":"self"}}.
+  Received 2 Berries.
+  road-cover: awards_elowen is now 3.
+  road-cover: ui_awards is now 28.
+  Award claimed: Berry Dye Flask — 2 Berries.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":36}.
+  turns is now 36.
+> claim award_elowen_l3_woven_sampler
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-cover:award_elowen_sampler","count":"1","to":"self"}}.
+  Received 1x Woven Sampler.
+  road-cover: awards_elowen is now 7.
+  road-cover: ui_awards is now 27.
+  Award claimed: Woven Sampler — keepsake Woven Sampler.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":37}.
+  turns is now 37.
+> claim award_elowen_l4_threadlight_charm
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-cover:award_charm_elowen_threadlight","count":"1","to":"self"}}.
+  Received 1x Threadlight Charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":8}.
+  charms_owned is now 8.
+  road-cover: ui_charms is now 8.
+  road-cover: awards_elowen is now 15.
+  road-cover: ui_awards is now 26.
+  Award claimed: Threadlight Charm — charm Threadlight Charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":38}.
+  turns is now 38.
+> claim award_elowen_l5_elowens_shuttle
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_award_elowen_shuttle","value":1}.
+  trophy_award_elowen_shuttle is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophies_owned","value":6}.
+  trophies_owned is now 6.
+  road-cover: ui_trophies is now 6.
+  road-cover: awards_elowen is now 31.
+  road-cover: ui_awards is now 25.
+  Award claimed: Elowen's Shuttle — trophy Elowen's Shuttle.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":39}.
+  turns is now 39.
+> claim award_elowen_l6_loom_room
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:hearth_mark","amount":"2","to":"self"}}.
+  Received 2 Hearth Mark.
+  The cottage is already complete; Loom Room pays 2 Hearth Marks instead.
+  road-cover: awards_elowen is now 63.
+  road-cover: ui_awards is now 24.
+  Award claimed: Loom Room — one free cottage improvement.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":40}.
+  turns is now 40.
+> claim award_elowen_l7_the_weavers_confidence
+  road-cover: awards_elowen is now 127.
+  road-cover: ui_awards is now 23.
+  Award claimed: The Weaver's Confidence — bond with Elowen +1.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":41}.
+  turns is now 41.
+> claim award_elowen_l8_loom_purse
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:hearth_mark","amount":"4","to":"self"}}.
+  Received 4 Hearth Mark.
+  road-cover: awards_elowen is now 255.
+  road-cover: ui_awards is now 22.
+  Award claimed: Loom Purse — 4 Hearth Mark.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":42}.
+  turns is now 42.
+> claim award_elowen_l9_pattern_keeper_charm
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-cover:award_charm_elowen_patternkeeper","count":"1","to":"self"}}.
+  Received 1x Pattern-Keeper Charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":9}.
+  charms_owned is now 9.
+  road-cover: ui_charms is now 9.
+  road-cover: awards_elowen is now 511.
+  road-cover: ui_awards is now 21.
+  Award claimed: Pattern-Keeper Charm — charm Pattern-Keeper Charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":43}.
+  turns is now 43.
+> claim award_rowan_l1_seedbed_salute
+  road-cover: awards_rowan is now 1.
+  road-cover: ui_awards is now 20.
+  Award claimed: Seedbed Salute — bond with Rowan +1.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":44}.
+  turns is now 44.
+> claim award_rowan_l2_sawn_seed_frames
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:timber","amount":"2","to":"self"}}.
+  Received 2 Timber.
+  road-cover: awards_rowan is now 3.
+  road-cover: ui_awards is now 19.
+  Award claimed: Sawn Seed-Frames — 2 Timber.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":45}.
+  turns is now 45.
+> claim award_rowan_l3_seed_pouch
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-cover:award_rowan_seed_pouch","count":"1","to":"self"}}.
+  Received 1x Seed Pouch.
+  road-cover: awards_rowan is now 7.
+  road-cover: ui_awards is now 18.
+  Award claimed: Seed Pouch — keepsake Seed Pouch.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":46}.
+  turns is now 46.
+> claim award_rowan_l4_green_sprout_charm
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-cover:award_charm_rowan_greensprout","count":"1","to":"self"}}.
+  Received 1x Green-Sprout Charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":10}.
+  charms_owned is now 10.
+  road-cover: ui_charms is now 10.
+  road-cover: awards_rowan is now 15.
+  road-cover: ui_awards is now 17.
+  Award claimed: Green-Sprout Charm — charm Green-Sprout Charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":47}.
+  turns is now 47.
+> claim award_rowan_l5_rowans_planting_pin
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_award_rowan_planting_pin","value":1}.
+  trophy_award_rowan_planting_pin is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophies_owned","value":7}.
+  trophies_owned is now 7.
+  road-cover: ui_trophies is now 7.
+  road-cover: awards_rowan is now 31.
+  road-cover: ui_awards is now 16.
+  Award claimed: Rowan's Planting Pin — trophy Rowan's Planting Pin.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":48}.
+  turns is now 48.
+> claim award_rowan_l6_garden_threshold
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:hearth_mark","amount":"2","to":"self"}}.
+  Received 2 Hearth Mark.
+  The cottage is already complete; Garden Threshold pays 2 Hearth Marks instead.
+  road-cover: awards_rowan is now 63.
+  road-cover: ui_awards is now 15.
+  Award claimed: Garden Threshold — one free cottage improvement.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":49}.
+  turns is now 49.
+> claim award_rowan_l7_the_seedkeepers_trust
+  road-cover: awards_rowan is now 127.
+  road-cover: ui_awards is now 14.
+  Award claimed: The Seedkeeper's Trust — bond with Rowan +1.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":50}.
+  turns is now 50.
+> claim award_rowan_l8_seed_stall_purse
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:hearth_mark","amount":"4","to":"self"}}.
+  Received 4 Hearth Mark.
+  road-cover: awards_rowan is now 255.
+  road-cover: ui_awards is now 13.
+  Award claimed: Seed-Stall Purse — 4 Hearth Mark.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":51}.
+  turns is now 51.
+> claim award_rowan_l9_deep_root_charm
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-cover:award_charm_rowan_deeproot","count":"1","to":"self"}}.
+  Received 1x Deep-Root Charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":11}.
+  charms_owned is now 11.
+  road-cover: ui_charms is now 11.
+  road-cover: awards_rowan is now 511.
+  road-cover: ui_awards is now 12.
+  Award claimed: Deep-Root Charm — charm Deep-Root Charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":52}.
+  turns is now 52.
+> claim award_juniper_l1_herb_bench_hello
+  road-cover: awards_juniper is now 1.
+  road-cover: ui_awards is now 11.
+  Award claimed: Herb-Bench Hello — bond with Juniper +1.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":53}.
+  turns is now 53.
+> claim award_juniper_l2_garden_herb_sheaf
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:herbs","amount":"2","to":"self"}}.
+  Received 2 Herbs.
+  road-cover: awards_juniper is now 3.
+  road-cover: ui_awards is now 10.
+  Award claimed: Garden Herb Sheaf — 2 Herbs.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":54}.
+  turns is now 54.
+> claim award_juniper_l3_pressing_board
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-cover:award_juniper_pressing_board","count":"1","to":"self"}}.
+  Received 1x Pressing Board.
+  road-cover: awards_juniper is now 7.
+  road-cover: ui_awards is now 9.
+  Award claimed: Pressing Board — keepsake Pressing Board.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":55}.
+  turns is now 55.
+> claim award_juniper_l4_leaf_wise_charm
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-cover:award_charm_juniper_leafwise","count":"1","to":"self"}}.
+  Received 1x Leaf-Wise Charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":12}.
+  charms_owned is now 12.
+  road-cover: ui_charms is now 12.
+  road-cover: awards_juniper is now 15.
+  road-cover: ui_awards is now 8.
+  Award claimed: Leaf-Wise Charm — charm Leaf-Wise Charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":56}.
+  turns is now 56.
+> claim award_juniper_l5_junipers_herb_shears
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_award_juniper_herb_shears","value":1}.
+  trophy_award_juniper_herb_shears is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophies_owned","value":8}.
+  trophies_owned is now 8.
+  road-cover: ui_trophies is now 8.
+  road-cover: awards_juniper is now 31.
+  road-cover: ui_awards is now 7.
+  Award claimed: Juniper's Herb Shears — trophy Juniper's Herb Shears.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":57}.
+  turns is now 57.
+> claim award_juniper_l6_stillroom_shelf
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:hearth_mark","amount":"2","to":"self"}}.
+  Received 2 Hearth Mark.
+  The cottage is already complete; Stillroom Shelf pays 2 Hearth Marks instead.
+  road-cover: awards_juniper is now 63.
+  road-cover: ui_awards is now 6.
+  Award claimed: Stillroom Shelf — one free cottage improvement.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":58}.
+  turns is now 58.
+> claim award_juniper_l7_the_herbalists_confidence
+  road-cover: awards_juniper is now 127.
+  road-cover: ui_awards is now 5.
+  Award claimed: The Herbalist's Confidence — bond with Juniper +1.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":59}.
+  turns is now 59.
+> claim award_juniper_l8_remedy_purse
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:hearth_mark","amount":"4","to":"self"}}.
+  Received 4 Hearth Mark.
+  road-cover: awards_juniper is now 255.
+  road-cover: ui_awards is now 4.
+  Award claimed: Remedy Purse — 4 Hearth Mark.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":60}.
+  turns is now 60.
+> claim award_juniper_l9_green_breath_charm
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-cover:award_charm_juniper_greenbreath","count":"1","to":"self"}}.
+  Received 1x Green-Breath Charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":13}.
+  charms_owned is now 13.
+  road-cover: ui_charms is now 13.
+  road-cover: awards_juniper is now 511.
+  road-cover: ui_awards is now 3.
+  Award claimed: Green-Breath Charm — charm Green-Breath Charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":61}.
+  turns is now 61.
+> claim award_all_l3_the_threefold_green
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:hearth_mark","amount":"5","to":"self"}}.
+  Received 5 Hearth Mark.
+  road-cover: awards_all is now 1.
+  road-cover: ui_awards is now 2.
+  Award claimed: The Threefold Green — 5 Hearth Mark.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":62}.
+  turns is now 62.
+> claim award_all_l6_the_hearthwood_almanac
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-cover:award_hearthwood_almanac","count":"1","to":"self"}}.
+  Received 1x The Hearthwood Almanac.
+  road-cover: awards_all is now 3.
+  road-cover: ui_awards is now 1.
+  Award claimed: The Hearthwood Almanac — keepsake The Hearthwood Almanac.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":63}.
+  turns is now 63.
+> claim award_all_l9_the_long_green
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_award_long_green","value":1}.
+  trophy_award_long_green is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophies_owned","value":9}.
+  trophies_owned is now 9.
+  road-cover: ui_trophies is now 9.
+  road-cover: awards_all is now 7.
+  road-cover: ui_awards is now 0.
+  Award claimed: The Long Green — trophy The Long Green.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":64}.
+  turns is now 64.
+> awards
+  Awards — 57 total · 57 claimed · 0 available.
+> charms
+  Charms 13/36 — equipped: none.
+  [owned] Hearth Charm — +5 rescue warmth (Marlow bond 1 or forest shrine)
+  [locked] Lantern Vigil — each step, recover 1 Wanderlight (Marlow bond 2)
+  [locked] Well Wishes — year-end: +1 Hearth Mark (Marlow bond 3)
+  [locked] Kettle Welcome — gifts build +1 extra bond (Marlow bond 4)
+  [locked] Warm Roll — +10 rescue warmth (Tansy bond 1)
+  [locked] Kettle Comfort — each turn, recover 1 Wanderlight (Tansy bond 2)
+  [locked] Seed Bread — year-end: +2 Hearth Marks (Tansy bond 3)
+  [locked] Baker's Measure — Hearth Mark gifts cost 0 (Tansy bond 4)
+  [locked] Sturdy Hoop — +15 rescue warmth (Bram bond 1)
+  [locked] Bent Stave — carrying no longer applies Laden (Bram bond 2)
+  [locked] Pale Timber — year-end: +1 Timber (Bram bond 3)
+  [locked] Gate Mender — cottage upgrades cost 0 Hearth Marks (Bram bond 4)
+  [locked] Bright Thread — +20 rescue warmth (Elowen bond 1)
+  [locked] Loom Rhythm — each step, recover 2 Wanderlight (Elowen bond 2)
+  [locked] Teal Thread — year-end: +1 Berries (Elowen bond 3)
+  [locked] Teal Banner — resource gifts build +1 extra bond (Elowen bond 4)
+  [locked] Acorn Cap — +25 rescue warmth (Rowan bond 1)
+  [locked] Rain Call — each turn, recover 2 Wanderlight (Rowan bond 2)
+  [locked] Sapling Song — year-end: +1 Herbs (Rowan bond 3)
+  [locked] Patient Row — +1 object-ban slot (Rowan bond 4)
+  [locked] Mint Sprig — +30 rescue warmth (Juniper bond 1)
+  [locked] Herb Wreath — each step and turn, recover 1 Wanderlight (Juniper bond 2)
+  [locked] Herb Basket — year-end: +1 Berries and +1 Herbs (Juniper bond 3)
+  [locked] Wellness — preferred-resource gifts build +1 extra bond (Juniper bond 4)
+  [owned] Hearth Lantern Charm — +1 rescue warmth (Marlow level 4 award)
+  [owned] Hearthwatch Charm — +1 rescue warmth (Marlow level 9 award)
+  [owned] Honey-Crust Charm — +1 rescue warmth (Tansy level 4 award)
+  [owned] Slow-Rise Charm — +1 rescue warmth (Tansy level 9 award)
+  [owned] Hoop-Bound Charm — +1 rescue warmth (Bram level 4 award)
+  [owned] Barrel-Song Charm — +1 rescue warmth (Bram level 9 award)
+  [owned] Threadlight Charm — +1 rescue warmth (Elowen level 4 award)
+  [owned] Pattern-Keeper Charm — +1 rescue warmth (Elowen level 9 award)
+  [owned] Green-Sprout Charm — +1 rescue warmth (Rowan level 4 award)
+  [owned] Deep-Root Charm — +1 rescue warmth (Rowan level 9 award)
+  [owned] Leaf-Wise Charm — +1 rescue warmth (Juniper level 4 award)
+  [owned] Green-Breath Charm — +1 rescue warmth (Juniper level 9 award)
+> trophies
+  Trophies 9/38 — object bans 0/1.
+  [owned] First Stone — bans boulder (Starting trophy)
+  [owned] Acorn Crown — bans acorn (Marlow bond 1)
+  [locked] Homeward Bell — bans lost_folk (Marlow bond 2)
+  [locked] Pathfinder's Knot — bans searcher (Marlow bond 3)
+  [locked] Cold Hearth — bans shrine (Marlow bond 4)
+  [locked] Wandering Lamp — bans lantern (Marlow bond 5)
+  [locked] Berry Bramble — bans berry_bush (Tansy bond 1)
+  [locked] Dry Bough — bans fallen_branch (Tansy bond 2)
+  [locked] Clover Cup — bans clover_patch (Tansy bond 3)
+  [locked] Mushroom Ring — bans mushroom_ring (Tansy bond 4)
+  [locked] Fern Frond — bans fern_clump (Tansy bond 5)
+  [locked] First Leaf — bans sapling (Bram bond 1)
+  [locked] Reed Whistle — bans reed_clump (Bram bond 2)
+  [locked] Hollow Stump — bans hollow_stump (Bram bond 3)
+  [locked] Mossy Log — bans mossy_log (Bram bond 4)
+  [locked] Pebble Trail — bans pebble_trail (Bram bond 5)
+  [locked] Rill Stone — bans rill_stone (Elowen bond 1)
+  [locked] Wind Chime — bans wind_chime (Elowen bond 2)
+  [locked] Bee Skep — bans bee_skep (Elowen bond 3)
+  [locked] Bramble Knot — bans bramble_knot (Elowen bond 4)
+  [locked] Dew Cup — bans dew_cup (Elowen bond 5)
+  [locked] Moth Lantern — bans moth_lantern (Rowan bond 1)
+  [locked] Frog Pond — bans frog_pond (Rowan bond 2)
+  [locked] Heron Post — bans heron_post (Rowan bond 3)
+  [locked] Foxglove — bans foxglove (Rowan bond 4)
+  [locked] Thistle — bans thistle (Rowan bond 5)
+  [locked] Briar — bans briar (Juniper bond 1)
+  [locked] Nest — bans nest (Juniper bond 2)
+  [locked] Hollow — bans hollow (Juniper bond 3)
+  [locked] Wren House — bans wren_house (Juniper bond 4)
+  [locked] Stone Marker — bans stone_marker (Juniper bond 5)
+  [owned] Marlow's Kettle Bell — bans m38_dusk_forager (Marlow level 5 award)
+  [owned] Tansy's Copper Whisk — bans m38_wandering_gardener (Tansy level 5 award)
+  [owned] Bram's Gate Pin — bans m38_mist_wren (Bram level 5 award)
+  [owned] Elowen's Shuttle — bans m38_dusk_carter (Elowen level 5 award)
+  [owned] Rowan's Planting Pin — bans m38_frost_carter (Rowan level 5 award)
+  [owned] Juniper's Herb Shears — bans m38_wandering_baker (Juniper level 5 award)
+  [owned] The Long Green — bans m38_briar_weaver (All neighbours level 9)

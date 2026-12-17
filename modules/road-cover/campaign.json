@@ -196,14 +196,14 @@
       "id": "charms_of_hearthwood",
       "category": "Almanac",
       "title": "Charms of Hearthwood",
-      "text": "Twenty-four charms: Hearth Charm, Warm Roll, Sturdy Hoop, Bright Thread, Acorn Cap, Mint Sprig, Lantern Vigil, Kettle Comfort, Bent Stave, Loom Rhythm, Rain Call, Herb Wreath, Well Wishes, Seed Bread, Pale Timber, Teal Thread, Sapling Song, Herb Basket, Kettle Welcome, Baker's Measure, Gate Mender, Teal Banner, Patient Row, Wellness. Each neighbour shares four charms as your bond grows; the Hearth Charm also rests in forest shrines. Use charms to see ownership and equip Wayfinder <charm> to wear one.",
+      "text": "Thirty-six charms: Hearth Charm, Lantern Vigil, Well Wishes, Kettle Welcome, Warm Roll, Kettle Comfort, Seed Bread, Baker's Measure, Sturdy Hoop, Bent Stave, Pale Timber, Gate Mender, Bright Thread, Loom Rhythm, Teal Thread, Teal Banner, Acorn Cap, Rain Call, Sapling Song, Patient Row, Mint Sprig, Herb Wreath, Herb Basket, Wellness, Hearth Lantern Charm, Hearthwatch Charm, Honey-Crust Charm, Slow-Rise Charm, Hoop-Bound Charm, Barrel-Song Charm, Threadlight Charm, Pattern-Keeper Charm, Green-Sprout Charm, Deep-Root Charm, Leaf-Wise Charm, Green-Breath Charm. Each neighbour shares four bond charms as your bond grows, and twelve more arrive through the neighbour award pool. The Hearth Charm also rests in forest shrines. Use charms to see ownership and equip Wayfinder <charm> to wear one.",
       "when": "campaign.var.charms_owned > 0"
     },
     {
       "id": "trophies_of_hearthwood",
       "category": "Almanac",
       "title": "Trophies of Hearthwood",
-      "text": "Thirty-one trophies: First Stone, Acorn Crown, Homeward Bell, Pathfinder's Knot, Cold Hearth, Wandering Lamp, Berry Bramble, Dry Bough, Clover Cup, Mushroom Ring, Fern Frond, First Leaf, Reed Whistle, Hollow Stump, Mossy Log, Pebble Trail, Rill Stone, Wind Chime, Bee Skep, Bramble Knot, Dew Cup, Moth Lantern, Frog Pond, Heron Post, Foxglove, Thistle, Briar, Nest, Hollow, Wren House, Stone Marker. Every trophy you earn can ban its forest object from future Deep Forest visits. Use trophies to see the collection and ban <trophy> to set an object ban.",
+      "text": "Thirty-eight trophies: First Stone, Acorn Crown, Homeward Bell, Pathfinder's Knot, Cold Hearth, Wandering Lamp, Berry Bramble, Dry Bough, Clover Cup, Mushroom Ring, Fern Frond, First Leaf, Reed Whistle, Hollow Stump, Mossy Log, Pebble Trail, Rill Stone, Wind Chime, Bee Skep, Bramble Knot, Dew Cup, Moth Lantern, Frog Pond, Heron Post, Foxglove, Thistle, Briar, Nest, Hollow, Wren House, Stone Marker, Marlow's Kettle Bell, Tansy's Copper Whisk, Bram's Gate Pin, Elowen's Shuttle, Rowan's Planting Pin, Juniper's Herb Shears, The Long Green. Every trophy you earn can ban its forest object from future Deep Forest visits. Use trophies to see the collection and ban <trophy> to set an object ban.",
       "when": "campaign.var.trophies_owned > 1"
     },
     {
@@ -253,6 +253,13 @@
       "title": "The Secret Almanac",
       "text": "The Hearthwood keeps a second book for things noticed rather than brought home. Use discover to read the place around you; the Almanac remembers what is found.",
       "when": "campaign.var.secrets_found > 0"
+    },
+    {
+      "id": "neighbour_awards",
+      "category": "Almanac",
+      "title": "Neighbour Awards",
+      "text": "Fifty-seven awards wait as neighbours grow from level 1 to level 9: seven keepsakes, thirteen resource gifts, twelve charms, seven trophies, twelve relationship deepenings and six cottage improvements. Use awards to inspect them and claim <award> to collect one. The HUD shows how many are available.",
+      "when": "campaign.var.year >= 1"
     }
   ]
 }

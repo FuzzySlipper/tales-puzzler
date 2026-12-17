@@ -621,5 +621,54 @@
     "value_type": "number",
     "initial": "0",
     "description": "The number of errands this neighbour has given in the current year."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_award_marlow_kettle_bell",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Marlow's Kettle Bell (bans m38_dusk_forager; Marlow level 5 award)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_award_tansy_copper_whisk",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Tansy's Copper Whisk (bans m38_wandering_gardener; Tansy level 5 award)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_award_bram_gate_pin",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Bram's Gate Pin (bans m38_mist_wren; Bram level 5 award)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_award_elowen_shuttle",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Elowen's Shuttle (bans m38_dusk_carter; Elowen level 5 award)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_award_rowan_planting_pin",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Rowan's Planting Pin (bans m38_frost_carter; Rowan level 5 award)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_award_juniper_herb_shears",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: Juniper's Herb Shears (bans m38_wandering_baker; Juniper level 5 award)."
+  },
+  {
+    "type": "variable",
+    "id": "trophy_award_long_green",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Trophy: The Long Green (bans m38_briar_weaver; All neighbours level 9)."
   }
 ]

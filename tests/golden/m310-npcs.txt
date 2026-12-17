@@ -20,6 +20,7 @@ seed 1
   road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:herbs","amount":"2","to":"self"}}.
   Received 2 Herbs.
   NPC fixture supplied 5 Hearth Marks, 2 Timber, 2 Berries and 2 Herbs.
+  road-cover: ui_awards is now 9.
   NPC fixture: Tansy bond 3 (level 4).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":1}.
   turns is now 1.
@@ -103,6 +104,7 @@ seed 1
   mission_count_tansy is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:bond_tansy","value":4}.
   bond_tansy is now 4.
+  road-cover: ui_awards is now 10.
   Errand complete for Tansy: Bring a handful of berries to the market this year. Bond 4.
   road-cover: {"op":"apply","do":{"op":"give_item","item":"road-rules:bakers_measure","count":"1","to":"self"}}.
   Received 1x Baker's Measure.
@@ -126,6 +128,7 @@ seed 1
   mission_count_tansy is now 2.
   road-cover: {"op":"set_variable","variable":"road-cover:bond_tansy","value":5}.
   bond_tansy is now 5.
+  road-cover: ui_awards is now 11.
   Errand complete for Tansy: Bring a handful of berries to the market this year. Bond 5.
   road-cover: {"op":"set_variable","variable":"road-cover:trophy_fern_frond","value":1}.
   trophy_fern_frond is now 1.
@@ -203,6 +206,7 @@ seed 1
   gift_count_tansy is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:bond_tansy","value":6}.
   bond_tansy is now 6.
+  road-cover: ui_awards is now 12.
   You give Tansy a Hearth Mark and share a moment. Bond 6.
   road-cover: ui_bonds is now 6.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":27}.
@@ -216,6 +220,7 @@ seed 1
   gift_count_tansy is now 2.
   road-cover: {"op":"set_variable","variable":"road-cover:bond_tansy","value":7}.
   bond_tansy is now 7.
+  road-cover: ui_awards is now 13.
   You give Tansy a Hearth Mark and share a moment. Bond 7.
   road-cover: ui_bonds is now 7.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":28}.
@@ -227,6 +232,7 @@ seed 1
   mission_count_tansy is now 3.
   road-cover: {"op":"set_variable","variable":"road-cover:bond_tansy","value":8}.
   bond_tansy is now 8.
+  road-cover: ui_awards is now 14.
   Errand complete for Tansy: Bring a handful of berries to the market this year. Bond 8.
   road-cover: ui_bonds is now 8.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":29}.

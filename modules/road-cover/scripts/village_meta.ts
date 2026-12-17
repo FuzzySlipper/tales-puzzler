@@ -46,7 +46,7 @@ command("home-upgrade", (_words, _state) => {
     return;
 });
 
-command("gift", (words, _state) => {
+command("gift", (words, state) => {
     const b = slice("board");
     if (!b) {
         return "there is no board here.";
@@ -139,6 +139,7 @@ command("gift", (words, _state) => {
     op({ op: "set_variable", variable: giftVar, value: year });
     op({ op: "set_variable", variable: giftCountVar, value: usedGifts + 1 });
     op({ op: "set_variable", variable: bondVar, value: next });
+    refreshAwardHud(state, undefined, { [npc.key]: next });
     if (resource === "mark" && markFree) {
         say("You give " + npc.name + " a gift of time and share a moment. Bond " + String(next) + ".");
     } else if (resource === "mark") {

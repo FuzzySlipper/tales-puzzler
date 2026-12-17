@@ -71,7 +71,19 @@ const CHARM_INFO: CharmInfo[] = [
     { id: "road-rules:mint_sprig", name: "Mint Sprig", source: "Juniper bond 1", effect: "+30 rescue warmth" },
     { id: "road-rules:herb_wreath", name: "Herb Wreath", source: "Juniper bond 2", effect: "each step and turn, recover 1 Wanderlight" },
     { id: "road-rules:herb_basket", name: "Herb Basket", source: "Juniper bond 3", effect: "year-end: +1 Berries and +1 Herbs" },
-    { id: "road-rules:wellness", name: "Wellness", source: "Juniper bond 4", effect: "preferred-resource gifts build +1 extra bond" }
+    { id: "road-rules:wellness", name: "Wellness", source: "Juniper bond 4", effect: "preferred-resource gifts build +1 extra bond" },
+    { id: "road-cover:award_charm_marlow_lantern", name: "Hearth Lantern Charm", source: "Marlow level 4 award", effect: "+1 rescue warmth" },
+    { id: "road-cover:award_charm_marlow_hearthwatch", name: "Hearthwatch Charm", source: "Marlow level 9 award", effect: "+1 rescue warmth" },
+    { id: "road-cover:award_charm_tansy_honeycrust", name: "Honey-Crust Charm", source: "Tansy level 4 award", effect: "+1 rescue warmth" },
+    { id: "road-cover:award_charm_tansy_slowrise", name: "Slow-Rise Charm", source: "Tansy level 9 award", effect: "+1 rescue warmth" },
+    { id: "road-cover:award_charm_bram_hoopbound", name: "Hoop-Bound Charm", source: "Bram level 4 award", effect: "+1 rescue warmth" },
+    { id: "road-cover:award_charm_bram_barrelsong", name: "Barrel-Song Charm", source: "Bram level 9 award", effect: "+1 rescue warmth" },
+    { id: "road-cover:award_charm_elowen_threadlight", name: "Threadlight Charm", source: "Elowen level 4 award", effect: "+1 rescue warmth" },
+    { id: "road-cover:award_charm_elowen_patternkeeper", name: "Pattern-Keeper Charm", source: "Elowen level 9 award", effect: "+1 rescue warmth" },
+    { id: "road-cover:award_charm_rowan_greensprout", name: "Green-Sprout Charm", source: "Rowan level 4 award", effect: "+1 rescue warmth" },
+    { id: "road-cover:award_charm_rowan_deeproot", name: "Deep-Root Charm", source: "Rowan level 9 award", effect: "+1 rescue warmth" },
+    { id: "road-cover:award_charm_juniper_leafwise", name: "Leaf-Wise Charm", source: "Juniper level 4 award", effect: "+1 rescue warmth" },
+    { id: "road-cover:award_charm_juniper_greenbreath", name: "Green-Breath Charm", source: "Juniper level 9 award", effect: "+1 rescue warmth" },
 ];
 
 const TROPHY_INFO: TrophyInfo[] = [
@@ -105,7 +117,14 @@ const TROPHY_INFO: TrophyInfo[] = [
     { id: "nest", name: "Nest", ban: "nest", source: "Juniper bond 2" },
     { id: "hollow", name: "Hollow", ban: "hollow", source: "Juniper bond 3" },
     { id: "wren_house", name: "Wren House", ban: "wren_house", source: "Juniper bond 4" },
-    { id: "stone_marker", name: "Stone Marker", ban: "stone_marker", source: "Juniper bond 5" }
+    { id: "stone_marker", name: "Stone Marker", ban: "stone_marker", source: "Juniper bond 5" },
+    { id: "award_marlow_kettle_bell", name: "Marlow's Kettle Bell", ban: "m38_dusk_forager", source: "Marlow level 5 award" },
+    { id: "award_tansy_copper_whisk", name: "Tansy's Copper Whisk", ban: "m38_wandering_gardener", source: "Tansy level 5 award" },
+    { id: "award_bram_gate_pin", name: "Bram's Gate Pin", ban: "m38_mist_wren", source: "Bram level 5 award" },
+    { id: "award_elowen_shuttle", name: "Elowen's Shuttle", ban: "m38_dusk_carter", source: "Elowen level 5 award" },
+    { id: "award_rowan_planting_pin", name: "Rowan's Planting Pin", ban: "m38_frost_carter", source: "Rowan level 5 award" },
+    { id: "award_juniper_herb_shears", name: "Juniper's Herb Shears", ban: "m38_wandering_baker", source: "Juniper level 5 award" },
+    { id: "award_long_green", name: "The Long Green", ban: "m38_briar_weaver", source: "All neighbours level 9" },
 ];
 
 const CHARM_GRANTS: Record<string, Array<string | null>> = {

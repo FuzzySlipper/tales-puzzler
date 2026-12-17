@@ -162,6 +162,19 @@ def npc_record(entry: dict) -> str:
     )
 
 
+def award_record(entry: dict) -> str:
+    return (
+        "    { id: " + json.dumps(entry["id"])
+        + ", name: " + json.dumps(entry["name"], ensure_ascii=False)
+        + ", owner: " + json.dumps(entry["owner"])
+        + f', level: {entry["level"]}, bit: {entry["bit"]}'
+        + ", type: " + json.dumps(entry["type"])
+        + ", description: " + json.dumps(entry["description"], ensure_ascii=False)
+        + ", reward: " + json.dumps(entry["reward"], ensure_ascii=False)
+        + " }"
+    )
+
+
 def main() -> None:
     objects = json.loads((HERE / "objects.json").read_text())["objects"]
     assert len(objects) == 218
@@ -376,8 +389,36 @@ def main() -> None:
         "];",
         "",
     ]
+    awards_doc = json.loads((HERE / "awards.json").read_text())
+    lines += [
+        "interface M310AwardReward {",
+        "    kind: string;",
+        "    npc?: string;",
+        "    amount?: number;",
+        "    currency?: string;",
+        "    item?: string;",
+        "    trophy?: string;",
+        "    levels?: number;",
+        "}",
+        "",
+        "interface M310Award {",
+        "    id: string;",
+        "    name: string;",
+        "    owner: string;",
+        "    level: number;",
+        "    bit: number;",
+        "    type: string;",
+        "    description: string;",
+        "    reward: M310AwardReward;",
+        "}",
+        "",
+        "const M310_AWARDS: M310Award[] = [",
+        ",\n".join(award_record(entry) for entry in awards_doc["awards"]),
+        "];",
+        "",
+    ]
     OUT.write_text("\n".join(lines))
-    print(f"wrote {OUT} ({len(objects)} objects, {OUT.stat().st_size} bytes)")
+    print(f"wrote {OUT} ({len(objects)} objects, {len(awards_doc['awards'])} awards, {OUT.stat().st_size} bytes)")
 
 
 if __name__ == "__main__":
