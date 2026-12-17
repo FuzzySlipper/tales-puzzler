@@ -85,7 +85,7 @@
           {
             "label": "Fling",
             "command": "fling",
-            "tip": "Fling everything you carry on its pickup side"
+            "tip": "Fling everything you carry; add north|east|south|west to choose a direction"
           },
           {
             "label": "Survey",

@@ -74,6 +74,12 @@
       "label": "Terrain",
       "value": "campaign.var.terrain_family",
       "slot": "context"
+    },
+    {
+      "id": "carrying",
+      "label": "Carrying",
+      "value": "script_state(\"road-cover\", \"ui_carrying\")",
+      "slot": "context"
     }
   ],
   "clock": {
@@ -91,7 +97,7 @@
       "id": "clearing_gates",
       "category": "Almanac",
       "title": "Clearing Gates",
-      "text": "The east gate of One Clearing leads into the Deep Forest. The west gate leads to Hearthwood Village. The north gate opens when two acorns stand together.",
+      "text": "The east gate of One Clearing leads into the Deep Forest. The west gate leads to Hearthwood Village. The north gate is the old acorn gate; two acorns open it, and it leads no further. A sapling can be lifted aside if it blocks a path.",
       "when": "campaign.var.reunited >= 1 and campaign.var.planted >= 1"
     },
     {

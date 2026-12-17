@@ -26,7 +26,7 @@ seed 1
   Formula — Acorn Sapling [m38_formula_001]
   Product: Sapling [sapling] · class plain · 1 ingredient(s)
     Acorn [acorn] · 3-999
-  Three acorns take root and become a sapling.
+  Three acorns take root and become a sapling. A sapling can be lifted aside if it blocks a path.
 > catalog formula m38_formula_004
   Formula — Bake Mushroom Bundle [m38_formula_004]
   Product: Mushroom Bundle [m38_mushroom_bundle] · class plain · 1 ingredient(s) · multi-cell

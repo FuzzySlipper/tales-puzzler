@@ -40,10 +40,24 @@ command("lift", (_words, _state) => {
     return;
 });
 
-command("fling", (_words, _state) => {
+command("fling", (words, _state) => {
     const b = slice("board");
     if (!b || b.attached.length === 0) {
         return "carrying nothing to fling.";
+    }
+    const args = words.map((word) => word.toLowerCase());
+    if (args[0] === "fling") args.shift();
+    const names: Record<string, "north" | "east" | "south" | "west"> = {
+        north: "north", n: "north", east: "east", e: "east",
+        south: "south", s: "south", west: "west", w: "west"
+    };
+    let typed: "north" | "east" | "south" | "west" | null = null;
+    if (args.length > 0) {
+        const first = args[0] ?? "";
+        typed = names[first] ?? null;
+        if (!typed) {
+            return "fling [north|east|south|west] — already carrying " + carriedDescription(b.attached) + ".";
+        }
     }
     for (const attached of b.attached) {
         const dx = attached.dx ?? 0;
@@ -53,10 +67,11 @@ command("fling", (_words, _state) => {
         else if (dx < 0) direction = "west";
         else if (dy > 0) direction = "south";
         else if (dy < 0) direction = "north";
+        if (typed) direction = typed;
         op({ op: "slide_object", id: attached.id, direction, max_distance: 999 });
     }
     applyWeatherEnergy(String(read("vars.weather")), false);
-    say("Flung all carried pieces.");
+    say("Flung all carried pieces" + (typed ? " " + typed : "") + ".");
     return;
 });
 

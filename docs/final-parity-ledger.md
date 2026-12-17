@@ -22,7 +22,7 @@ summary: The final supported-feature matrix, intentional deviations, placeholder
 | Item definitions in the module graph | 43 |
 | Sound banks | 4 |
 | Module graph | 4 areas, 31 events, 0 issues |
-| Full-career transcript | 2,482 lines · SHA-256 `8a8b56c616e33aac99b20366bd603bcc7ea5a0476963f9ef04518a25c3f63023` |
+| Full-career transcript | 2,484 lines · SHA-256 `c8fe02ba673d5031e5f89bf3f501daf6c181972ff4876a4b1ea1ec78c2d99ae3` |
 
 `bash scripts/check.sh` validates all three modules, builds the workspace, runs all 29 seeded transcripts, save/load, the 8-seed forest and 12/8 content-world generators, terrain/audio, weather/energy, M3.8/M3.9/M3.10 checks, the River Spin example and the provenance/UI checks. It must remain green.
 

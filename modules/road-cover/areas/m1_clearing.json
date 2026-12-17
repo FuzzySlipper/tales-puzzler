@@ -217,7 +217,7 @@
         "sign",
         "signpost"
       ],
-      "description": "A wooden signpost pointing toward the deeper wood. A note beneath reads: lift a loose neighbouring piece, then fling <direction> to slide it. The east gate leads to the Deep Forest; the west gate leads to Hearthwood Village; the north gate opens when two acorns stand together.",
+      "description": "A wooden signpost pointing toward the deeper wood. A note beneath reads: lift a loose neighbouring piece, then fling [direction] to slide it (with no direction, a piece slides the way it is carried). The east gate leads to the Deep Forest; the west gate leads to Hearthwood Village. The north gate is the old acorn gate; two acorns open it, but it leads no further. A sapling can be lifted aside if it blocks a path.",
       "tags": [
         "sign"
       ],

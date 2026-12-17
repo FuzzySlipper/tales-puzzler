@@ -476,7 +476,7 @@
       "priority": false,
       "class": "plain",
       "ingredient_count": 1,
-      "message": "Three acorns take root and become a sapling.",
+      "message": "Three acorns take root and become a sapling. A sapling can be lifted aside if it blocks a path.",
       "counter": "planted",
       "ui_field": "ui_planted",
       "campaign_variable": "road-cover:planted",

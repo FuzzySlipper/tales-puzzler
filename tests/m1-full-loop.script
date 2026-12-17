@@ -3,7 +3,7 @@ west
 east
 east
 lift
-fling
+fling east
 north
 west
 north
@@ -19,6 +19,6 @@ south
 south
 east
 lift
-fling
+fling east
 codex
 year-end

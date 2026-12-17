@@ -77,6 +77,11 @@ def main() -> int:
     if "Carrying {$scripts.road-cover.ui_carrying}" not in notes:
         print("ui check: board HUD has no Carrying readout", file=sys.stderr)
         return 1
+    campaign = load("modules/road-cover/campaign.json")
+    carrying = next((entry for entry in campaign.get("hud", []) if entry.get("id") == "carrying"), None)
+    if not carrying or "ui_carrying" not in carrying.get("value", ""):
+        print("ui check: campaign HUD does not mirror the carrying script state", file=sys.stderr)
+        return 1
     module = load("modules/road-cover/module.json")
     if module.get("scripts", {}).get("state", {}).get("ui_carrying") != "nothing":
         print("ui check: carrying HUD state is not initialized", file=sys.stderr)

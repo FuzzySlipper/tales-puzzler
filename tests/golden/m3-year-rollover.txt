@@ -132,13 +132,13 @@ seed 1
   Removed acorn_east (acorn) from [8, 5].
   road-cover: {"op":"destroy_object","id":"acorn_south"}.
   Removed acorn_south (acorn) from [8, 6].
-  road-cover: {"op":"spawn_object","id":"sapling_1","kind":"sapling","name":"Sapling","at":[8,4],"blocking":true,"movable":true,"tags":["plant","wood","liftable","sapling"],"sprite":"road-art:prop_sapling"}.
-  Spawned sapling_1 (sapling) at [8, 4].
+  road-cover: {"op":"spawn_object","id":"sapling_1","kind":"sapling","name":"Sapling","at":[8,5],"blocking":true,"movable":true,"tags":["plant","wood","liftable","sapling"],"sprite":"road-art:prop_sapling"}.
+  Spawned sapling_1 (sapling) at [8, 5].
   road-cover: planted is now 1.
   road-cover: ui_planted is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":1}.
   planted is now 1.
-  Three acorns take root and become a sapling.
+  Three acorns take root and become a sapling. A sapling can be lifted aside if it blocks a path.
   road-cover: crafted_total is now 1.
 > year-end
   road-cover: career_reunited is now 1.
@@ -191,7 +191,7 @@ seed 1
   Road We Took — Hearthwood Village [8, 4] facing west (day 0, 17 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 101/400, Cold Snap)
   Wealth: Hearth Mark 5 | Timber 0 | Berries 0 | Herbs 2
-  Status: Year=2 | Weather=Cold Snap | Reunited=0 | Turns=23 | Planted=0 | Bonds=0 | Charms=0 | Trophies=1 | Falls=0 | Terrain=Hearthwood
+  Status: Year=2 | Weather=Cold Snap | Reunited=0 | Turns=23 | Planted=0 | Bonds=0 | Charms=0 | Trophies=1 | Falls=0 | Terrain=Hearthwood | Carrying=nothing
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
   History (1):
@@ -237,54 +237,36 @@ seed 1
   The party moves to [7, 4], facing south.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":31}.
   turns is now 31.
+> east
+  The party moves to [8, 4], facing east.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":32}.
+  turns is now 32.
 > lift
   road-cover: {"op":"attach_object","id":"sapling_1"}.
-  Attached sapling_1 at offset [1, 0].
+  Attached sapling_1 at offset [0, 1].
   road-cover: {"op":"apply","do":{"op":"apply_condition","condition":"road-rules:laden","to":"self"}}.
   Wayfinder is Laden.
   Lifted 1 piece(s): Sapling.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":32}.
-  turns is now 32.
-  road-cover: ui_carrying is now Sapling (E).
-> west
-  The party moves to [6, 4], facing west.
-  Wayfinder loses 1 wanderlight (100 left).
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":33}.
   turns is now 33.
-> north
-  The party moves to [6, 3], facing north.
-  Wayfinder loses 1 wanderlight (99 left).
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":34}.
-  turns is now 34.
-> fling
+  road-cover: ui_carrying is now Sapling (S).
+> fling east
   road-cover: {"op":"slide_object","id":"sapling_1","direction":"east","max_distance":999}.
-  Slid sapling_1 from [7, 3] to [7, 3] (0 cells, stopped by object:mossling_east).
+  Slid sapling_1 from [8, 5] to [8, 5] (0 cells, stopped by wall).
   road-cover: {"op":"apply","do":{"op":"remove_condition","condition":"road-rules:laden","to":"self"}}.
   Wayfinder is no longer Laden.
-  Flung all carried pieces.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":35}.
-  turns is now 35.
+  Flung all carried pieces east.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":34}.
+  turns is now 34.
   road-cover: ui_carrying is now nothing.
-> south
-  The party moves to [6, 4], facing south.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":36}.
-  turns is now 36.
-> east
-  The party moves to [7, 4], facing east.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":37}.
-  turns is now 37.
-> east
-  The party moves to [8, 4], facing east.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":38}.
-  turns is now 38.
 > east
   The party moves to [9, 4], facing east.
   The party is in Deep Forest at [5, 4], facing north.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
   road-cover: {"op":"move_actor","actor":"forager_1","direction":"north","steps":1}.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":39}.
-  turns is now 39.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":35}.
+  turns is now 35.
   road-cover: {"op":"destroy_object","id":"fallen_branch_4"}.
   Removed fallen_branch_4 (fallen_branch) from [25, 4].
   road-cover: {"op":"destroy_object","id":"fallen_branch_5"}.
@@ -305,10 +287,10 @@ seed 1
 > look
   Deep Forest [5, 4], facing north. north: open; east: open; south: open; west: open; Objects: Lost Folk (look).
 > journal
-  Road We Took — Deep Forest [5, 4] facing north (day 0, 31 steps)
-  Party: Wayfinder (Wayfinder 1, wanderlight 99/400, Cold Snap)
+  Road We Took — Deep Forest [5, 4] facing north (day 0, 27 steps)
+  Party: Wayfinder (Wayfinder 1, wanderlight 101/400, Cold Snap)
   Wealth: Hearth Mark 5 | Timber 0 | Berries 0 | Herbs 2
-  Status: Year=2 | Weather=Cold Snap | Reunited=0 | Turns=39 | Planted=0 | Bonds=0 | Charms=0 | Trophies=1 | Falls=0 | Terrain=Hearthwood
+  Status: Year=2 | Weather=Cold Snap | Reunited=0 | Turns=35 | Planted=0 | Bonds=0 | Charms=0 | Trophies=1 | Falls=0 | Terrain=Hearthwood | Carrying=nothing
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
   History (1):

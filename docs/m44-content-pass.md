@@ -38,7 +38,7 @@ The second worked spin is [examples/orchard_watch/README.md](../examples/orchard
 - **Proof boards:** 12.
 - **Campaign variables:** 96; **items:** 43; **sound banks:** 4.
 - **Placeholder-equivalent objects:** 0; **expansion curios:** 21; **secrets:** 122.
-- **Full-career:** 2,482 lines, SHA-256 `8a8b56c616e33aac99b20366bd603bcc7ea5a0476963f9ef04518a25c3f63023`.
+- **Full-career:** 2,484 lines, SHA-256 `c8fe02ba673d5031e5f89bf3f501daf6c181972ff4876a4b1ea1ec78c2d99ae3`.
 - **Module graph:** 4 areas, 31 events, 0 issues.
 - **Release gate:** `bash scripts/check.sh` passes all checks, including release packaging/clean-install and both extension examples.
 

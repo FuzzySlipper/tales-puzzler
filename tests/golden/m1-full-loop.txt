@@ -43,12 +43,12 @@ seed 1
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":5}.
   turns is now 5.
   road-cover: ui_carrying is now Acorn (E).
-> fling
+> fling east
   road-cover: {"op":"slide_object","id":"acorn_south","direction":"east","max_distance":999}.
   Slid acorn_south from [6, 6] to [8, 6] (2 cells, stopped by wall).
   road-cover: {"op":"apply","do":{"op":"remove_condition","condition":"road-rules:laden","to":"self"}}.
   Wayfinder is no longer Laden.
-  Flung all carried pieces.
+  Flung all carried pieces east.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":6}.
   turns is now 6.
   road-cover: ui_carrying is now nothing.
@@ -117,12 +117,12 @@ seed 1
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":21}.
   turns is now 21.
   road-cover: ui_carrying is now Acorn (E).
-> fling
+> fling east
   road-cover: {"op":"slide_object","id":"acorn_center","direction":"east","max_distance":999}.
   Slid acorn_center from [6, 4] to [8, 4] (2 cells, stopped by door).
   road-cover: {"op":"apply","do":{"op":"remove_condition","condition":"road-rules:laden","to":"self"}}.
   Wayfinder is no longer Laden.
-  Flung all carried pieces.
+  Flung all carried pieces east.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":22}.
   turns is now 22.
   road-cover: ui_carrying is now nothing.
@@ -132,17 +132,17 @@ seed 1
   Removed acorn_east (acorn) from [8, 5].
   road-cover: {"op":"destroy_object","id":"acorn_south"}.
   Removed acorn_south (acorn) from [8, 6].
-  road-cover: {"op":"spawn_object","id":"sapling_1","kind":"sapling","name":"Sapling","at":[8,4],"blocking":true,"movable":true,"tags":["plant","wood","liftable","sapling"],"sprite":"road-art:prop_sapling"}.
-  Spawned sapling_1 (sapling) at [8, 4].
+  road-cover: {"op":"spawn_object","id":"sapling_1","kind":"sapling","name":"Sapling","at":[8,5],"blocking":true,"movable":true,"tags":["plant","wood","liftable","sapling"],"sprite":"road-art:prop_sapling"}.
+  Spawned sapling_1 (sapling) at [8, 5].
   road-cover: planted is now 1.
   road-cover: ui_planted is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:planted","value":1}.
   planted is now 1.
-  Three acorns take root and become a sapling.
+  Three acorns take root and become a sapling. A sapling can be lifted aside if it blocks a path.
   road-cover: crafted_total is now 1.
 > codex
   [Almanac | DONE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
-  [Almanac] Clearing Gates: The east gate of One Clearing leads into the Deep Forest. The west gate leads to Hearthwood Village. The north gate opens when two acorns stand together.
+  [Almanac] Clearing Gates: The east gate of One Clearing leads into the Deep Forest. The west gate leads to Hearthwood Village. The north gate is the old acorn gate; two acorns open it, and it leads no further. A sapling can be lifted aside if it blocks a path.
   [Almanac] The Wayfinder's Almanac: This book fills as you walk: places you enter, people you befriend, charms you collect, trophies you earn, shrines you warm and roads you lay down are written here. Use codex <title> or journal to read it.
   [Almanac] Neighbour Awards: Fifty-seven awards wait as neighbours grow from level 1 to level 9: seven keepsakes, thirteen resource gifts, twelve charms, seven trophies, twelve relationship deepenings and six cottage improvements. Use awards to inspect them and claim <award> to collect one. The HUD shows how many are available.
 > year-end

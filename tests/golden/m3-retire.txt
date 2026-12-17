@@ -103,7 +103,7 @@ seed 1
   Road We Took — Deep Forest [2, 3] facing north (day 0, 13 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 60/400, Cold Snap)
   Wealth: Hearth Mark 0 | Timber 0 | Berries 0 | Herbs 0
-  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=15 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1 | Falls=0 | Terrain=Hearthwood
+  Status: Year=1 | Weather=Cold Snap | Reunited=0 | Turns=15 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1 | Falls=0 | Terrain=Hearthwood | Carrying=nothing
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
   Codex (9):
@@ -175,7 +175,7 @@ seed 1
   Road We Took — Deep Forest [4, 5] facing west (day 0, 21 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 78/400, Cold Snap)
   Wealth: Hearth Mark 0 | Timber 0 | Berries 0 | Herbs 0
-  Status: Year=1 | Weather=Cold Snap | Reunited=1 | Turns=24 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1 | Falls=0 | Terrain=Hearthwood
+  Status: Year=1 | Weather=Cold Snap | Reunited=1 | Turns=24 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1 | Falls=0 | Terrain=Hearthwood | Carrying=nothing
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
   Codex (9):
@@ -262,7 +262,7 @@ seed 1
   Road We Took — Hearthwood Village [8, 4] facing west (day 0, 21 steps) [ENDED]
   Party: Wayfinder (Wayfinder 1, wanderlight 103/400, Cold Snap)
   Wealth: Hearth Mark 7 | Timber 1 | Berries 1 | Herbs 1
-  Status: Year=2 | Weather=Cold Snap | Reunited=0 | Turns=25 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1 | Falls=0 | Terrain=Hearthwood
+  Status: Year=2 | Weather=Cold Snap | Reunited=0 | Turns=25 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1 | Falls=0 | Terrain=Hearthwood | Carrying=nothing
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
   History (1):

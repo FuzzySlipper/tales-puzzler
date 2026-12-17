@@ -1,6 +1,15 @@
 // Hearthwood formula engine. One board_groups query per turn feeds all 91
 // data-first formulas. Legacy group recipes are formula_001..003.
 
+function isClearingGateCell(area: string, x: number, y: number): boolean {
+    if (area.indexOf("clearing") < 0) {
+        return false;
+    }
+    return (x === 9 && y === 4) || (x === 8 && y === 4)
+        || (x === 0 && y === 4) || (x === 1 && y === 4)
+        || (x === 3 && y === 0) || (x === 3 && y === 1);
+}
+
 type FormulaObject = BoardSlice["objects"][number];
 
 function formulaTouchesGroup(object: FormulaObject, group: BoardGroupInfo): boolean {
@@ -60,7 +69,7 @@ function applyFormulas(state: State): boolean {
             if (alreadyClaimed) {
                 continue;
             }
-            const anchor = group.cells[0];
+            let anchor = group.cells[0];
             if (!anchor) {
                 return false;
             }
@@ -103,6 +112,15 @@ function applyFormulas(state: State): boolean {
             if (!product) {
                 continue;
             }
+            let spawnBlocking = product.blocking;
+            if (spawnBlocking && isClearingGateCell(b.area, anchor.x, anchor.y)) {
+                const safe = group.cells.find((cell) => !isClearingGateCell(b.area, cell.x, cell.y));
+                if (safe) {
+                    anchor = safe;
+                } else {
+                    spawnBlocking = false;
+                }
+            }
             for (const id of consume) {
                 if (claimed[id]) {
                     valid = false;
@@ -125,7 +143,7 @@ function applyFormulas(state: State): boolean {
                 kind: product.id,
                 name: product.name,
                 at: [anchor.x, anchor.y],
-                blocking: product.blocking,
+                blocking: spawnBlocking,
                 movable: product.movable,
                 tags: product.tags,
                 sprite: product.sprite

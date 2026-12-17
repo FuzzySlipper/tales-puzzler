@@ -3600,7 +3600,7 @@ const M38_FORMULAS: M38Formula[] = [
         priority: false,
         class: "plain",
         ingredientCount: 1,
-        message: "Three acorns take root and become a sapling.",
+        message: "Three acorns take root and become a sapling. A sapling can be lifted aside if it blocks a path.",
         counter: "planted",
         uiField: "ui_planted",
         campaignVariable: "road-cover:planted",
