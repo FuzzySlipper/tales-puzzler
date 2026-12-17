@@ -12,7 +12,7 @@ CONTRACT = json.loads((HERE / "behaviors.json").read_text())["flags"]
 OUT = ROOT / "modules" / "road-cover" / "generators" / "behavior_garden.json"
 
 MUTATION_FLAGS = {"MutateIf", "MutateWhenPushed", "MutateAfter"}
-SPAWNED_TARGET_FLAGS = {"WalkOnWeb"}
+SPAWNED_TARGET_FLAGS: set[str] = set()
 WIDTH, HEIGHT = 20, 17
 
 

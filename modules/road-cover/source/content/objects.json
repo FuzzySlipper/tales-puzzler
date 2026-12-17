@@ -8847,7 +8847,7 @@
         ],
         "behaviorTarget": "m38_little_mask",
         "behaviorProduct": null,
-        "behaviorAmount": 1,
+        "behaviorAmount": 2,
         "behaviorCondition": "pulse_count"
       }
     },

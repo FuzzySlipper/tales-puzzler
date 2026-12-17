@@ -2464,7 +2464,7 @@ const M38_OBJECTS: M38Object[] = [
         blocking: true,
         movable: true,
         spawn: { terrains: ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"], placements: ["forest"], minYear: 2, maxYear: 15, weight: 1, maxPerRegion: 1, footprint: [1, 1] },
-        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: ["MutateAfter"], behaviorTarget: "m38_little_mask", behaviorProduct: null, behaviorAmount: 1, behaviorCondition: "pulse_count" }
+        traits: { grab: true, carry: true, stepEnergy: 0, weather: {"Cold Snap": 0, "Still Air": 0, "Deep Snow": 0, "Blizzard": 0}, behaviors: ["MutateAfter"], behaviorTarget: "m38_little_mask", behaviorProduct: null, behaviorAmount: 2, behaviorCondition: "pulse_count" }
     },
     {
         id: "m38_dawn_comb",
@@ -6819,7 +6819,7 @@ const M39_BEHAVIORS: M39Behavior[] = [
         summary: "The piece changes kind after its pulse count is reached.",
         target: "m38_little_mask",
         product: "",
-        amount: 1,
+        amount: 2,
         condition: "pulse_count",
         proof: "m39-behaviors"
     },

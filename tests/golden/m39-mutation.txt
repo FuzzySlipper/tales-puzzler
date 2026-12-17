@@ -1,0 +1,59 @@
+seed 1
+  The party is in One Clearing at [4, 6], facing north.
+> behavior-garden
+  road-cover: {"op":"event","event":{"kind":"teleport","generator":"road-cover:behavior_garden","instance":"\u0027garden_1\u0027","entry":"entry"}}.
+  The party is in Behavior Garden at [1, 1], facing east.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":1}.
+  turns is now 1.
+> behave MutateIf
+  No implemented behavior could act here.
+> pass
+  You pass a turn.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":2}.
+  turns is now 2.
+> behave mutation
+  road-cover: {"op":"set_object_state","object":"m38_briar_badge_1","kind":"m38_little_mask","name":"Little Mask","sprite":"road-art:m38_prop_little_mask","blocking":true,"movable":true}.
+  MutateIf: Briar Badge becomes Little Mask after the party's move.
+  road-cover: {"op":"move_object","object":"m38_clover_thread_1","direction":"north","steps":"1","check_collision":true}.
+  Moved m38_clover_thread_1 from [7, 7] to [7, 6].
+  road-cover: {"op":"set_object_state","object":"m38_clover_thread_1","kind":"m38_little_mask","name":"Little Mask","sprite":"road-art:m38_prop_little_mask","blocking":true,"movable":true}.
+  MutateWhenPushed: Clover Thread is shoved north and becomes Little Mask.
+  road-cover: {"op":"set_object_state","object":"m38_copper_mask_1","state":"pulse","value":"1"}.
+  MutateAfter: Copper Mask holds its shape (1/2).
+  road-cover: {"op":"destroy_object","id":"berry_bush_1"}.
+  Removed berry_bush_1 (berry_bush) from [18, 7].
+  road-cover: {"op":"spawn_object","id":"mushroom_behavior_m38_ember_owl_1","kind":"mushroom","name":"Forest Mushroom","at":[18,7],"blocking":true,"movable":true,"tags":["plant","mushroom","food"],"sprite":"road-art:prop_mushroom","force":true}.
+  Spawned mushroom_behavior_m38_ember_owl_1 (mushroom) at [18, 7].
+  EatAndPoop: Ember Owl eats Berry Bush and leaves Forest Mushroom.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":3}.
+  turns is now 3.
+> behave environment
+  road-cover: {"op":"destroy_object","id":"m38_little_bottle_1"}.
+  Removed m38_little_bottle_1 (m38_little_bottle) from [2, 9].
+  Potion: Little Bottle restores 20 Wanderlight.
+  road-cover: {"op":"set_object_state","object":"m38_star_lamp_1","state":"charged","value":"1"}.
+  Charge: Star Lamp holds a 1-point carried-step charge.
+  road-cover: {"op":"spawn_object","id":"m38_hedge_ladle_behavior_m38_whispering_stone_1","kind":"m38_hedge_ladle","name":"Hedge Ladle","at":[12,8],"blocking":true,"movable":true,"tags":["crafted","tool","liftable"],"sprite":"road-art:m38_prop_hedge_ladle","force":true}.
+  Spawned m38_hedge_ladle_behavior_m38_whispering_stone_1 (m38_hedge_ladle) at [12, 8].
+  Web: Whispering Stone spins a web into [12, 8].
+  road-cover: {"op":"destroy_object","id":"m38_hedge_ladle_1"}.
+  Removed m38_hedge_ladle_1 (m38_hedge_ladle) from [18, 9].
+  road-cover: {"op":"move_object","object":"m38_moon_spoon_1","at":[18,9],"check_collision":false}.
+  Moved m38_moon_spoon_1 from [17, 9] to [18, 9].
+  WalkOnWeb: Moon Spoon steps onto the web at [18, 9] and spends 1 Wanderlight.
+  road-cover: {"op":"spawn_object","id":"m38_carved_whistle_behavior_m38_amber_bell_1","kind":"m38_carved_whistle","name":"Carved Whistle","at":[2,10],"blocking":true,"movable":true,"tags":["curio","secret","liftable"],"sprite":"road-art:m38_prop_carved_whistle","force":true}.
+  Spawned m38_carved_whistle_behavior_m38_amber_bell_1 (m38_carved_whistle) at [2, 10].
+  Ice: Amber Bell leaves a cold token at [2, 10].
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"79","to":"self"}]}.
+  Wayfinder regains 19 wanderlight (79).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":4}.
+  turns is now 4.
+> behave MutateAfter
+  road-cover: {"op":"set_object_state","object":"m38_copper_mask_1","kind":"m38_little_mask","name":"Little Mask","sprite":"road-art:m38_prop_little_mask","blocking":true,"movable":true}.
+  MutateAfter: Copper Mask becomes Little Mask after 2 pulse(s).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":5}.
+  turns is now 5.
+> survey
+  Survey — road-cover:behavior_garden_garden_1: objects acorn 1, fallen_branch 1, flower 1, m38_amber_bell 1, m38_briar_finch 1, m38_briar_pearl 1, m38_briar_weaver 1, m38_bright_spoon 1, m38_carved_whistle 1, m38_copper_squirrel 1, m38_dusk_carter 1, m38_dusk_hare 1, m38_dusk_owl 1, m38_ember_owl 1, m38_frost_carter 1, m38_frost_forager 1, m38_frost_squirrel 1, m38_hedge_ladle 1, m38_hollow_thrush 1, m38_little_mask 3, m38_moon_spoon 1, m38_moss_coat_spinner 1, m38_mossback_otter 1, m38_pale_potter 1, m38_pale_woodcutter 1, m38_reed_badger 1, m38_runed_mirror 1, m38_silver_ring 1, m38_stag_drop 1, m38_star_lamp 1, m38_wandering_baker 1, m38_wandering_carter 1, m38_wayfaring_keeper 1, m38_whispering_stone 1, mushroom 1; actors none.
+> status
+  Wayfinder (wanderlight 79/400, 0 xp) | hearth mark 0 | timber 0 | berries 0 | herbs 0

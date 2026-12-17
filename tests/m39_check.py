@@ -122,7 +122,25 @@ def main() -> int:
         if needle not in mobility:
             print(f"m39 check: mobility golden lacks {needle!r}", file=sys.stderr)
             return 1
-    print("ok m39 trait contract, fixture and mobility: 29 flags, 218 trait sets, 11/11 mobility behaviors")
+    mutation = (ROOT / "tests" / "golden" / "m39-mutation.txt").read_text()
+    mutation_lines = [
+        "No implemented behavior could act here.",
+        "MutateIf: Briar Badge becomes Little Mask after the party's move.",
+        "MutateWhenPushed: Clover Thread is shoved north and becomes Little Mask.",
+        "MutateAfter: Copper Mask holds its shape (1/2).",
+        "EatAndPoop: Ember Owl eats Berry Bush and leaves Forest Mushroom.",
+        "Potion: Little Bottle restores 20 Wanderlight.",
+        "Charge: Star Lamp holds a 1-point carried-step charge.",
+        "Web: Whispering Stone spins a web into [12, 8].",
+        "WalkOnWeb: Moon Spoon steps onto the web at [18, 9] and spends 1 Wanderlight.",
+        "Ice: Amber Bell leaves a cold token at [2, 10].",
+        "MutateAfter: Copper Mask becomes Little Mask after 2 pulse(s).",
+    ]
+    for needle in mutation_lines:
+        if needle not in mutation:
+            print(f"m39 check: mutation golden lacks {needle!r}", file=sys.stderr)
+            return 1
+    print("ok m39 trait contract and 20/29 literal flags: 29 flags, 218 trait sets, 11 mobility and 9 mutation/environment")
     return 0
 
 

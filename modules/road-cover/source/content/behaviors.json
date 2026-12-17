@@ -170,7 +170,7 @@
       "summary": "The piece changes kind after its pulse count is reached.",
       "target": "m38_little_mask",
       "product": "",
-      "amount": 1,
+      "amount": 2,
       "condition": "pulse_count",
       "proof": "m39-behaviors"
     },

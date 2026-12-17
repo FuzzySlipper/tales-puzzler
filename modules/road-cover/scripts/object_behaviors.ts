@@ -279,6 +279,208 @@ function runMobilityBehavior(flag: string, b: BoardSlice): boolean {
     return false;
 }
 
+
+function behaviorSpec(flag: string): M39Behavior | null {
+    return M39_BEHAVIORS.find((behavior) => behavior.flag === flag) ?? null;
+}
+
+function freeNeighborCell(b: BoardSlice, piece: BoardPiece): [number, number] | null {
+    const offsets = [[0, -1], [1, 0], [0, 1], [-1, 0]];
+    for (const offset of offsets) {
+        const x = piece.x + offset[0]!;
+        const y = piece.y + offset[1]!;
+        if (x < 1 || y < 1 || x > b.width - 2 || y > b.height - 2) {
+            continue;
+        }
+        if (b.party.x === x && b.party.y === y) {
+            continue;
+        }
+        if (b.objects.some((other) => other.x === x && other.y === y)) {
+            continue;
+        }
+        return [x, y];
+    }
+    return null;
+}
+
+function spawnBehaviorObject(kind: string, at: [number, number], suffix: string): boolean {
+    const entry = M38_OBJECT_INDEX[kind];
+    if (!entry) {
+        return false;
+    }
+    op({
+        op: "spawn_object",
+        id: entry.id + "_behavior_" + suffix,
+        kind: entry.id,
+        name: entry.name,
+        at,
+        blocking: entry.blocking,
+        movable: entry.movable,
+        tags: entry.tags,
+        sprite: entry.sprite,
+        force: true
+    });
+    return true;
+}
+
+function mutateBehaviorPiece(piece: BoardPiece, targetKind: string): boolean {
+    const target = M38_OBJECT_INDEX[targetKind];
+    if (!target) {
+        return false;
+    }
+    op({
+        op: "set_object_state",
+        object: piece.id,
+        kind: target.id,
+        name: target.name,
+        sprite: target.sprite,
+        blocking: target.blocking,
+        movable: target.movable
+    });
+    return true;
+}
+
+function runMutationBehavior(flag: string, b: BoardSlice, playerEnergy: { value: number; changed: boolean }): boolean {
+    const spec = behaviorSpec(flag);
+    if (!spec) {
+        return false;
+    }
+    if (flag === "MutateIf") {
+        const piece = looseBehaviorPiece(b, spec.exemplar);
+        if (!piece) {
+            return false;
+        }
+        if (spec.condition === "party_moved" && b.turns < 2) {
+            return false;
+        }
+        if (!mutateBehaviorPiece(piece, spec.target)) {
+            return false;
+        }
+        say("MutateIf: " + piece.name + " becomes " + (M38_OBJECT_INDEX[spec.target]?.name ?? spec.target)
+            + " after the party's move.");
+        return true;
+    }
+    if (flag === "MutateWhenPushed") {
+        const piece = looseBehaviorPiece(b, spec.exemplar);
+        if (!piece) {
+            return false;
+        }
+        const cell = freeNeighborCell(b, piece);
+        if (!cell) {
+            return false;
+        }
+        const direction = directionFromTo(piece.x, piece.y, cell[0], cell[1]);
+        op({ op: "move_object", object: piece.id, direction, steps: "1", check_collision: true });
+        if (!mutateBehaviorPiece(piece, spec.target)) {
+            return false;
+        }
+        say("MutateWhenPushed: " + piece.name + " is shoved " + direction + " and becomes "
+            + (M38_OBJECT_INDEX[spec.target]?.name ?? spec.target) + ".");
+        return true;
+    }
+    if (flag === "MutateAfter") {
+        const piece = looseBehaviorPiece(b, spec.exemplar);
+        if (!piece) {
+            return false;
+        }
+        const count = Number(piece.state["pulse"] ?? 0) + 1;
+        const amount = spec.amount > 0 ? spec.amount : 1;
+        if (count >= amount) {
+            if (!mutateBehaviorPiece(piece, spec.target)) {
+                return false;
+            }
+            say("MutateAfter: " + piece.name + " becomes " + (M38_OBJECT_INDEX[spec.target]?.name ?? spec.target)
+                + " after " + String(amount) + " pulse(s).");
+        } else {
+            op({ op: "set_object_state", object: piece.id, state: "pulse", value: String(count) });
+            say("MutateAfter: " + piece.name + " holds its shape (" + String(count) + "/" + String(amount) + ").");
+        }
+        return true;
+    }
+    if (flag === "EatAndPoop") {
+        const piece = looseBehaviorPiece(b, spec.exemplar);
+        const food = looseBehaviorPiece(b, spec.target);
+        if (!piece || !food) {
+            return false;
+        }
+        const at: [number, number] = [food.x, food.y];
+        op({ op: "destroy_object", id: food.id });
+        if (!spawnBehaviorObject(spec.product, at, piece.id)) {
+            return false;
+        }
+        say("EatAndPoop: " + piece.name + " eats " + food.name + " and leaves "
+            + (M38_OBJECT_INDEX[spec.product]?.name ?? spec.product) + ".");
+        return true;
+    }
+    if (flag === "Potion") {
+        const piece = looseBehaviorPiece(b, spec.exemplar);
+        if (!piece) {
+            return false;
+        }
+        playerEnergy.value = Math.min(400, playerEnergy.value + spec.amount);
+        playerEnergy.changed = true;
+        op({ op: "destroy_object", id: piece.id });
+        say("Potion: " + piece.name + " restores " + String(spec.amount) + " Wanderlight.");
+        return true;
+    }
+    if (flag === "Charge") {
+        const piece = looseBehaviorPiece(b, spec.exemplar);
+        if (!piece) {
+            return false;
+        }
+        op({ op: "set_object_state", object: piece.id, state: "charged", value: "1" });
+        say("Charge: " + piece.name + " holds a " + String(spec.amount) + "-point carried-step charge.");
+        return true;
+    }
+    if (flag === "Web") {
+        const piece = looseBehaviorPiece(b, spec.exemplar);
+        if (!piece) {
+            return false;
+        }
+        const cell = freeNeighborCell(b, piece);
+        if (!cell) {
+            return false;
+        }
+        if (!spawnBehaviorObject(spec.product, cell, piece.id)) {
+            return false;
+        }
+        say("Web: " + piece.name + " spins a web into [" + String(cell[0]) + ", " + String(cell[1]) + "].");
+        return true;
+    }
+    if (flag === "WalkOnWeb") {
+        const piece = looseBehaviorPiece(b, spec.exemplar);
+        const web = looseBehaviorPiece(b, spec.target);
+        if (!piece || !web) {
+            return false;
+        }
+        const webX = web.x;
+        const webY = web.y;
+        op({ op: "destroy_object", id: web.id });
+        op({ op: "move_object", object: piece.id, at: [webX, webY], check_collision: false });
+        playerEnergy.value = Math.max(0, playerEnergy.value - spec.amount);
+        playerEnergy.changed = true;
+        say("WalkOnWeb: " + piece.name + " steps onto the web at [" + String(webX) + ", " + String(webY)
+            + "] and spends " + String(spec.amount) + " Wanderlight.");
+        return true;
+    }
+    if (flag === "Ice") {
+        const piece = looseBehaviorPiece(b, spec.exemplar);
+        if (!piece) {
+            return false;
+        }
+        const cell = freeNeighborCell(b, piece);
+        if (!cell) {
+            return false;
+        }
+        if (!spawnBehaviorObject(spec.product, cell, piece.id)) {
+            return false;
+        }
+        say("Ice: " + piece.name + " leaves a cold token at [" + String(cell[0]) + ", " + String(cell[1]) + "].");
+        return true;
+    }
+    return false;
+}
+
 command("behave", (words, _state) => {
     let args = words.map((word) => word.toLowerCase());
     if (args[0] === "behave") {
@@ -305,16 +507,28 @@ command("behave", (words, _state) => {
         return "there is no board here.";
     }
     let ran = 0;
+    const playerEnergy = { value: wanderlightNow(), changed: false };
     for (const behavior of selected) {
         const mobility = ["MoveDrop", "Stalker", "RandomMove", "PredictableMove", "Pusher",
             "SwapOnStalkerMove", "SwapWhenPushed", "TeleportSelf", "FlyAndSnatch",
             "GrabOne", "DropOneAsFreeMove"];
-        if (mobility.indexOf(behavior.flag) >= 0 && runMobilityBehavior(behavior.flag, b)) {
-            ran += 1;
+        const mutation = ["MutateIf", "MutateWhenPushed", "MutateAfter", "EatAndPoop",
+            "Potion", "Charge", "Web", "WalkOnWeb", "Ice"];
+        if (mobility.indexOf(behavior.flag) >= 0) {
+            if (runMobilityBehavior(behavior.flag, b)) {
+                ran += 1;
+            }
+        } else if (mutation.indexOf(behavior.flag) >= 0) {
+            if (runMutationBehavior(behavior.flag, b, playerEnergy)) {
+                ran += 1;
+            }
         }
     }
     if (ran === 0) {
         say("No implemented behavior could act here.");
+    }
+    if (playerEnergy.changed) {
+        setWanderlight(playerEnergy.value);
     }
     return;
 });

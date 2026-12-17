@@ -245,6 +245,14 @@
       "weight": "if cell.x == 17 and cell.y == 9 then 1 else 0"
     },
     {
+      "id": "place_m38_hedge_ladle",
+      "step": "place",
+      "feature": "m38_hedge_ladle",
+      "count": "1",
+      "pick": "best",
+      "weight": "if cell.x == 18 and cell.y == 9 then 1 else 0"
+    },
+    {
       "id": "place_m38_amber_bell",
       "step": "place",
       "feature": "m38_amber_bell",
@@ -608,6 +616,19 @@
           "liftable"
         ],
         "sprite": "road-art:m38_prop_frost_squirrel"
+      },
+      "m38_hedge_ladle": {
+        "kind": "m38_hedge_ladle",
+        "name": "Hedge Ladle",
+        "blocking": true,
+        "movable": true,
+        "description": "A simple Hearthwood tool made to last many seasons.",
+        "tags": [
+          "crafted",
+          "tool",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_hedge_ladle"
       },
       "m38_hollow_thrush": {
         "kind": "m38_hollow_thrush",
