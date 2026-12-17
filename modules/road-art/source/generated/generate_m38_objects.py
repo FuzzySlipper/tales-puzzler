@@ -29,7 +29,7 @@ PARCHMENT = p0.PARCHMENT
 FAMILY_ORDER = [
     "flora", "fauna", "lost_folk", "village_home", "food_forage",
     "crafted_tools", "charms_trophies", "terrain_weather", "secrets_curios",
-    "placeholder_equivalents",
+    "expansion_curios",
 ]
 FAMILY_LABELS = {
     "flora": "Flora",
@@ -41,7 +41,7 @@ FAMILY_LABELS = {
     "charms_trophies": "Charms and trophies",
     "terrain_weather": "Terrain, weather and landmarks",
     "secrets_curios": "Secrets and curios",
-    "placeholder_equivalents": "Placeholder-equivalents",
+    "expansion_curios": "Expansion curios",
 }
 PALETTES = {
     "flora": [p0.MOSS, p0.MEADOW, p0.MOSS_DEEP, p0.HONEY, p0.BERRY, p0.CREAM],
@@ -53,7 +53,7 @@ PALETTES = {
     "charms_trophies": [p0.HONEY, p0.BERRY, p0.TEAL, p0.OCHRE, p0.PLUM, p0.CREAM],
     "terrain_weather": [p0.STONE, p0.TEAL, p0.CREAM, p0.PLUM, p0.OCHRE, p0.MOSS],
     "secrets_curios": [p0.TEAL, p0.BERRY, p0.HONEY, p0.PLUM, p0.STONE, p0.CREAM],
-    "placeholder_equivalents": [p0.STONE, p0.STONE, p0.STONE],
+    "expansion_curios": [p0.TEAL, p0.BERRY, p0.HONEY, p0.PLUM, p0.STONE, p0.CREAM],
 }
 
 
@@ -341,13 +341,18 @@ def draw_secret(d: ImageDraw.ImageDraw, name: str, rng: int) -> None:
         line(d, [(16, 5), (16, 11)], INK)
 
 
-def draw_placeholder(d: ImageDraw.ImageDraw, name: str, rng: int) -> None:
-    d.rectangle((5, 5, 26, 26), fill=p0.STONE, outline=INK)
-    d.rectangle((8, 8, 23, 23), outline=CREAM)
-    # A small broken-question motif, not lettering.
-    d.arc((12, 10, 21, 18), 180, 300, fill=INK, width=2)
-    line(d, [(17, 17), (17, 21)], INK)
-    ell(d, (16, 23, 18, 25), INK)
+def draw_expansion(d: ImageDraw.ImageDraw, name: str, rng: int) -> None:
+    low = name.lower()
+    if any(w in low for w in ("loaf", "jam")):
+        draw_food(d, name, rng)
+    elif any(w in low for w in ("box", "pouch", "trowel", "dipper", "thread", "compass", "whistle")):
+        draw_crafted(d, name, rng)
+    elif any(w in low for w in ("kettle", "cup", "garland", "windchime", "basket", "apron", "map")):
+        draw_village_home(d, name, rng)
+    elif any(w in low for w in ("pinecone", "clover", "seed")):
+        draw_flora(d, name, rng)
+    else:
+        draw_secret(d, name, rng)
 
 
 DRAW = {
@@ -360,7 +365,7 @@ DRAW = {
     "charms_trophies": draw_charm,
     "terrain_weather": draw_terrain,
     "secrets_curios": draw_secret,
-    "placeholder_equivalents": draw_placeholder,
+    "expansion_curios": draw_expansion,
 }
 
 
@@ -435,6 +440,27 @@ def sync_assets(generated: list[dict]) -> None:
     ASSETS.write_text(json.dumps(assets, indent=2, ensure_ascii=False) + "\n")
 
 
+def prune_generated(generated: list[dict]) -> None:
+    keep_assets = {entry["sprite"].split(":", 1)[1] for entry in generated}
+    keep_files = {asset_id.removeprefix("m38_prop_") + ".png" for asset_id in keep_assets}
+    assets = json.loads(ASSETS.read_text())
+    kept = []
+    removed = []
+    for entry in assets:
+        if entry.get("type") == "asset" and entry.get("id", "").startswith("m38_prop_") and entry["id"] not in keep_assets:
+            removed.append(entry)
+        else:
+            kept.append(entry)
+    ASSETS.write_text(json.dumps(kept, indent=2, ensure_ascii=False) + "\n")
+    for entry in removed:
+        stale = OUT_DIR / (entry["id"].removeprefix("m38_prop_") + ".png")
+        if stale.exists():
+            stale.unlink()
+    for stale in OUT_DIR.glob("*.png"):
+        if stale.name not in keep_files:
+            stale.unlink()
+
+
 def main() -> None:
     document = json.loads(CATALOG.read_text())
     objects = document["objects"]
@@ -448,6 +474,7 @@ def main() -> None:
         filename = asset_id.removeprefix("m38_prop_") + ".png"
         image.save(OUT_DIR / filename, "PNG")
     sync_assets(generated)
+    prune_generated(generated)
     proof = board(generated)
     proof.save(PROOF, "PNG")
     print(f"wrote {len(generated)} icons under {OUT_DIR.relative_to(ROOT)} and {PROOF.relative_to(ROOT)} {proof.size}")

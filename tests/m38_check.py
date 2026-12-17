@@ -41,18 +41,17 @@ def main() -> int:
     if sum(families.values()) != 218 or objects.get("total") != 218:
         print("m38 check: object family counts do not sum to 218", file=sys.stderr)
         return 1
-    if objects.get("placeholder_equivalents") != 21:
-        print("m38 check: object placeholder-equivalent target must be 21", file=sys.stderr)
+    if objects.get("placeholder_equivalents") != 0:
+        print("m38 check: all placeholder-equivalents must be replaced by the M4.4 expansion", file=sys.stderr)
         return 1
-    if families.get("placeholder_equivalents") != 21:
-        print("m38 check: placeholder-equivalents must have their own object family", file=sys.stderr)
+    if families.get("expansion_curios") != 21 or objects.get("expansion_entries") != 21:
+        print("m38 check: expansion_curios must contain 21 original entries", file=sys.stderr)
         return 1
     if objects.get("secret_entries") != 122:
         print("m38 check: object secret-entry target must be 122", file=sys.stderr)
         return 1
-    non_placeholder = 218 - 21
-    if objects["secret_entries"] > non_placeholder:
-        print("m38 check: secret entries must come from authored (non-placeholder) object entries", file=sys.stderr)
+    if objects["secret_entries"] > 218:
+        print("m38 check: secret entries must come from the object catalog", file=sys.stderr)
         return 1
 
     formulas = hearthwood.get("formulas", {})
@@ -128,8 +127,11 @@ def main() -> int:
     if len(set(ids)) != 218 or len(set(names)) != 218:
         print("m38 check: object ids and names must be unique", file=sys.stderr)
         return 1
-    if sum(1 for entry in objects if entry.get("placeholder")) != 21:
-        print("m38 check: object catalog must contain 21 placeholder-equivalents", file=sys.stderr)
+    if sum(1 for entry in objects if entry.get("placeholder")) != 0:
+        print("m38 check: object catalog must contain no placeholder-equivalents after M4.4", file=sys.stderr)
+        return 1
+    if sum(1 for entry in objects if entry.get("family") == "expansion_curios") != 21:
+        print("m38 check: object catalog must contain 21 M4.4 expansion entries", file=sys.stderr)
         return 1
     if sum(1 for entry in objects if entry.get("secret")) != 122:
         print("m38 check: object catalog must contain 122 secret entries", file=sys.stderr)
@@ -206,10 +208,13 @@ def main() -> int:
         if not isinstance(spawn["placements"], list) or not isinstance(spawn["footprint"], list) or len(spawn["footprint"]) != 2:
             print(f"m38 check: object {oid} has malformed placement/footprint constraints", file=sys.stderr)
             return 1
-        if entry["placeholder"]:
-            if not entry["spawn"].get("weight") == 0 or entry.get("secret"):
-                print(f"m38 check: placeholder {oid} must be non-secret and have no spawn weight", file=sys.stderr)
+        if entry["family"] == "expansion_curios":
+            if spawn.get("weight") != 0 or spawn.get("placements") or entry.get("secret"):
+                print(f"m38 check: expansion entry {oid} must be catalog-only, non-secret and weightless", file=sys.stderr)
                 return 1
+        elif entry["placeholder"]:
+            print(f"m38 check: placeholder {oid} should have been replaced in M4.4", file=sys.stderr)
+            return 1
         elif not spawn["placements"] or spawn["weight"] <= 0:
             print(f"m38 check: authored object {oid} needs a spawn placement and weight", file=sys.stderr)
             return 1
@@ -369,8 +374,8 @@ def main() -> int:
                 print(f"m38 check: room {rid} feature {feature} is not in the object catalog", file=sys.stderr)
                 return 1
             entry = next(entry for entry in objects if entry["id"] == feature)
-            if entry.get("placeholder") or feature in formula_ingredients:
-                print(f"m38 check: room {rid} feature {feature} must not be a placeholder or formula ingredient", file=sys.stderr)
+            if entry.get("placeholder") or entry.get("family") == "expansion_curios" or feature in formula_ingredients:
+                print(f"m38 check: room {rid} feature {feature} must not be a placeholder, expansion entry or formula ingredient", file=sys.stderr)
                 return 1
             room_feature_ids.add(feature)
         if (room.get("lock_legend") is None) != bool(room["flags"]["lockless"]):
@@ -552,7 +557,7 @@ def main() -> int:
         print("m38 check: generated content_data.ts has no secret/effect arrays", file=sys.stderr)
         return 1
 
-    print("ok m38 coverage ledger, catalogs and worlds: 218 objects, 21 placeholders, 122 secrets, 194 new icons, 91 formulas, 60 rooms, 3x3 generator, 42 effects")
+    print("ok m38 coverage ledger, catalogs and worlds: 218 objects, 0 placeholders, 21 expansion entries, 122 secrets, 194 new icons, 91 formulas, 60 rooms, 3x3 generator, 42 effects")
     return 0
 
 

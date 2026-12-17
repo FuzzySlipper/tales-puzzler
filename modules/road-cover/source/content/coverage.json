@@ -17,7 +17,7 @@
   "hearthwood": {
     "objects": {
       "total": 218,
-      "placeholder_equivalents": 21,
+      "placeholder_equivalents": 0,
       "secret_entries": 122,
       "families": {
         "flora": 24,
@@ -29,8 +29,9 @@
         "charms_trophies": 16,
         "terrain_weather": 16,
         "secrets_curios": 45,
-        "placeholder_equivalents": 21
-      }
+        "expansion_curios": 21
+      },
+      "expansion_entries": 21
     },
     "formulas": {
       "total": 91,

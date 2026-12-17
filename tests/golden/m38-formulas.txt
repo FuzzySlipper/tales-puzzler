@@ -11,7 +11,7 @@ seed 1
   charms_trophies: 16
   terrain_weather: 16
   secrets_curios: 45
-  placeholder_equivalents: 21
+  expansion_curios: 21
   Use catalog objects <family> or catalog object <name-or-id>.
   Use catalog formulas [class] or catalog formula <name-or-id>.
 > catalog formulas catalyst_remote_priority

@@ -8,7 +8,7 @@ summary: Release notes for the three-module Road We Took cover, including suppor
 
 # Release Notes — Road We Took 1.0.0
 
-**Road We Took** is a faithful mechanical cover of Spry Fox's *Road Not Taken* (2014), built as a three-module Rusty Tales workspace with original writing, art, audio and interface. This 1.0.0 release closes M1–M3, including M3.10, and the M4 extension, ledger and release-packaging work. The three shipped modules are versioned 1.0.0; the optional M4.4 content expansion pass is not required for release.
+**Road We Took** is a faithful mechanical cover of Spry Fox's *Road Not Taken* (2014), built as a three-module Rusty Tales workspace with original writing, art, audio and interface. This 1.0.0 release closes M1–M3, including M3.10, the M4 extension/ledger/release-packaging work and the optional M4.4 content pass. The three shipped modules are versioned 1.0.0.
 
 ## What ships
 
@@ -24,17 +24,18 @@ The workspace also contains the worked [River Spin example](../examples/river_sp
 
 - **Career cover:** 15-year career loop, year-end handoff, save/load, retirement/graveyard, six neighbours, cottage upgrades, resources, charms/trophies and object bans.
 - **Weather and energy:** four weather states, 400-capped Wanderlight, rescue warmth, shrine reserve, freeze/respawn and generated weather cues.
-- **Content breadth:** 218 original object entries (197 authored + 21 placeholder-equivalents), 91 formulas, 60 room plans, generated 3×3 worlds, 122 secrets and 42 effects.
+- **Content breadth:** 218 original object entries (197 authored + 21 M4.4 expansion curios; 0 placeholder-equivalents), 91 formulas, 60 room plans, generated 3×3 worlds, 122 secrets and 42 effects.
 - **Literal object behaviors:** 29/29 reference flags with generated object traits, a behavior garden, text commands and deterministic proof transcripts.
 - **Neighbour meta:** six archetypes, bond-integrated levels 1–9, 18 schedule-driven presence slots, level-gated gift/errand limits, 57 original awards and HUD award inspection/claiming.
-- **Replaceable SFX:** 19 temporary placeholder clips, four sound banks, UI/action/weather/object cue wiring and a replacement manifest.
-- **Verification:** 29 seeded goldens, save/load, generator, terrain/audio, weather/energy, M3.8–M3.10 and extension checks, provenance and UI checks; 12 proof boards; working extension example.
+- **Replaceable SFX:** 19 original M4.4 synth cues (non-temporary, replaceable), four sound banks, UI/action/weather/object cue wiring and a replacement manifest.
+- **Extra content and spin variations:** 21 original expansion curios replace the placeholder-equivalent catalog entries, and [Orchard Watch](../examples/orchard_watch/README.md) is a second worked spin with a HUD-backed basket counter and guarded harvest action.
+- **Verification:** 29 seeded goldens, save/load, generator, terrain/audio, weather/energy, M3.8–M3.10 and extension checks, provenance and UI checks; 12 proof boards; two working extension examples.
 
 ## Known limits and intentional absences
 
 - **M3.6.3 hard and timed modes** are deliberately deferred.
 - **Achievements, leaderboards, ghost-child/Twitch features and basement tiers** are intentionally out of scope for this release.
-- **Content and audio placeholders:** 21 catalog entries are explicitly placeholder-equivalents (all have original generated/reused art), and 19 SFX clips are temporary/replaceable. See the [final parity ledger](final-parity-ledger.md) and [sfx-replacement.md](sfx-replacement.md).
+- **Content and audio replacement:** the 21 placeholder-equivalents were replaced by original expansion curios in M4.4; all 218 catalog entries have original generated/reused art. The 19 SFX cues are original M4.4 synth cues, non-temporary and still replaceable. See [m44-content-pass.md](m44-content-pass.md), the [final parity ledger](final-parity-ledger.md) and [sfx-replacement.md](sfx-replacement.md).
 - **No copied reference material.** `local/` is untracked calibration only; tracked modules, docs and tests contain original Hearthwood and River Spin material.
 
 ## Upgrade notes

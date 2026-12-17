@@ -10,7 +10,7 @@ summary: How a new campaign can require road-rules and road-art, ship its own st
 
 A new campaign can require **`road-rules`** and **`road-art`** and nothing else. `road-rules` supplies campaign-agnostic mechanics and reusable character pieces; `road-art` supplies presentational assets. The new campaign module supplies its own story, characters, map, UI, art choices, actions and optional bounded scripts. It does not need `road-cover`, the Hearthwood map, or any Hearthwood proper noun.
 
-The runnable worked example is **[River Spin](../examples/river_spin/README.md)**. It has its own module ID, character, river map, entries, events and two text actions, and it references no `road-cover` data. A second sketch is at the end of this guide.
+The runnable worked examples are **[River Spin](../examples/river_spin/README.md)** and **[Orchard Watch](../examples/orchard_watch/README.md)**. Both have their own module ID, character, map, entries, events and text actions, and both reference no `road-cover` data.
 
 ## Module boundaries
 
@@ -97,15 +97,15 @@ Only add scripts for campaign state, actions or data lookups that the data layer
 
 - **Adding custom mechanics:** put new reusable classes, items, conditions, recipes or mechanics in an extension module that requires `road-rules`; put only campaign names, story and presentation choices in the campaign. Do not copy Hearthwood names into `road-rules` or `road-art`.
 
-## Second spin sketch — Orchard Watch
+## Second worked spin — Orchard Watch
 
-Orchard Watch would use the same seams differently:
+[Orchard Watch](../examples/orchard_watch/README.md) uses the same seams differently:
 
-- Require `road-rules` and a different presentation module (or a new art module), not `road-cover`.
-- Define a new starting NPC and class in a rules-extension or campaign module, or reuse `road-rules:wayfinder` while changing the story and map.
-- Ship a tileset and campaign-specific orchard areas/events, with actions such as `harvest` and `rest` implemented as data-first campaign actions or bounded commands.
-- Add a campaign HUD that reads its own variables, for example `campaign.var.baskets`, without changing `road-rules`.
-- Keep its own tests and proof scripts beside its module; the River Spin check is a template.
+- It requires only `road-rules ^1.0.0` and `road-art ^1.0.0`, not `road-cover`.
+- It defines its own Orchard Keeper, tileset and 10×8 orchard map with apple trees, berry bushes, a bench and a sign.
+- Its `harvest` and `rest` actions are data-first campaign actions; `harvest` is guarded by `campaign.var.baskets < 6` and runs a `set` event that increments the counter.
+- Its campaign HUD reads `campaign.var.baskets` as **Baskets**, without changing `road-rules`.
+- `tests/example_spin_check.py` validates and plays both River Spin and Orchard Watch.
 
 ## Validation and packaging
 

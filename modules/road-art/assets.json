@@ -5948,573 +5948,6 @@
   },
   {
     "type": "asset",
-    "id": "m38_prop_placeholder_01",
-    "media": "sheet",
-    "file": "objects/m38/placeholder_01.png",
-    "sampling": "nearest",
-    "frame_size": [
-      32,
-      32
-    ],
-    "frame_count": 1,
-    "faces": "right",
-    "anchor": [
-      16,
-      31
-    ],
-    "height": 0.35,
-    "animations": {
-      "idle": {
-        "frames": [
-          0
-        ],
-        "fps": 1,
-        "loop": true
-      }
-    }
-  },
-  {
-    "type": "asset",
-    "id": "m38_prop_placeholder_02",
-    "media": "sheet",
-    "file": "objects/m38/placeholder_02.png",
-    "sampling": "nearest",
-    "frame_size": [
-      32,
-      32
-    ],
-    "frame_count": 1,
-    "faces": "right",
-    "anchor": [
-      16,
-      31
-    ],
-    "height": 0.35,
-    "animations": {
-      "idle": {
-        "frames": [
-          0
-        ],
-        "fps": 1,
-        "loop": true
-      }
-    }
-  },
-  {
-    "type": "asset",
-    "id": "m38_prop_placeholder_03",
-    "media": "sheet",
-    "file": "objects/m38/placeholder_03.png",
-    "sampling": "nearest",
-    "frame_size": [
-      32,
-      32
-    ],
-    "frame_count": 1,
-    "faces": "right",
-    "anchor": [
-      16,
-      31
-    ],
-    "height": 0.35,
-    "animations": {
-      "idle": {
-        "frames": [
-          0
-        ],
-        "fps": 1,
-        "loop": true
-      }
-    }
-  },
-  {
-    "type": "asset",
-    "id": "m38_prop_placeholder_04",
-    "media": "sheet",
-    "file": "objects/m38/placeholder_04.png",
-    "sampling": "nearest",
-    "frame_size": [
-      32,
-      32
-    ],
-    "frame_count": 1,
-    "faces": "right",
-    "anchor": [
-      16,
-      31
-    ],
-    "height": 0.35,
-    "animations": {
-      "idle": {
-        "frames": [
-          0
-        ],
-        "fps": 1,
-        "loop": true
-      }
-    }
-  },
-  {
-    "type": "asset",
-    "id": "m38_prop_placeholder_05",
-    "media": "sheet",
-    "file": "objects/m38/placeholder_05.png",
-    "sampling": "nearest",
-    "frame_size": [
-      32,
-      32
-    ],
-    "frame_count": 1,
-    "faces": "right",
-    "anchor": [
-      16,
-      31
-    ],
-    "height": 0.35,
-    "animations": {
-      "idle": {
-        "frames": [
-          0
-        ],
-        "fps": 1,
-        "loop": true
-      }
-    }
-  },
-  {
-    "type": "asset",
-    "id": "m38_prop_placeholder_06",
-    "media": "sheet",
-    "file": "objects/m38/placeholder_06.png",
-    "sampling": "nearest",
-    "frame_size": [
-      32,
-      32
-    ],
-    "frame_count": 1,
-    "faces": "right",
-    "anchor": [
-      16,
-      31
-    ],
-    "height": 0.35,
-    "animations": {
-      "idle": {
-        "frames": [
-          0
-        ],
-        "fps": 1,
-        "loop": true
-      }
-    }
-  },
-  {
-    "type": "asset",
-    "id": "m38_prop_placeholder_07",
-    "media": "sheet",
-    "file": "objects/m38/placeholder_07.png",
-    "sampling": "nearest",
-    "frame_size": [
-      32,
-      32
-    ],
-    "frame_count": 1,
-    "faces": "right",
-    "anchor": [
-      16,
-      31
-    ],
-    "height": 0.35,
-    "animations": {
-      "idle": {
-        "frames": [
-          0
-        ],
-        "fps": 1,
-        "loop": true
-      }
-    }
-  },
-  {
-    "type": "asset",
-    "id": "m38_prop_placeholder_08",
-    "media": "sheet",
-    "file": "objects/m38/placeholder_08.png",
-    "sampling": "nearest",
-    "frame_size": [
-      32,
-      32
-    ],
-    "frame_count": 1,
-    "faces": "right",
-    "anchor": [
-      16,
-      31
-    ],
-    "height": 0.35,
-    "animations": {
-      "idle": {
-        "frames": [
-          0
-        ],
-        "fps": 1,
-        "loop": true
-      }
-    }
-  },
-  {
-    "type": "asset",
-    "id": "m38_prop_placeholder_09",
-    "media": "sheet",
-    "file": "objects/m38/placeholder_09.png",
-    "sampling": "nearest",
-    "frame_size": [
-      32,
-      32
-    ],
-    "frame_count": 1,
-    "faces": "right",
-    "anchor": [
-      16,
-      31
-    ],
-    "height": 0.35,
-    "animations": {
-      "idle": {
-        "frames": [
-          0
-        ],
-        "fps": 1,
-        "loop": true
-      }
-    }
-  },
-  {
-    "type": "asset",
-    "id": "m38_prop_placeholder_10",
-    "media": "sheet",
-    "file": "objects/m38/placeholder_10.png",
-    "sampling": "nearest",
-    "frame_size": [
-      32,
-      32
-    ],
-    "frame_count": 1,
-    "faces": "right",
-    "anchor": [
-      16,
-      31
-    ],
-    "height": 0.35,
-    "animations": {
-      "idle": {
-        "frames": [
-          0
-        ],
-        "fps": 1,
-        "loop": true
-      }
-    }
-  },
-  {
-    "type": "asset",
-    "id": "m38_prop_placeholder_11",
-    "media": "sheet",
-    "file": "objects/m38/placeholder_11.png",
-    "sampling": "nearest",
-    "frame_size": [
-      32,
-      32
-    ],
-    "frame_count": 1,
-    "faces": "right",
-    "anchor": [
-      16,
-      31
-    ],
-    "height": 0.35,
-    "animations": {
-      "idle": {
-        "frames": [
-          0
-        ],
-        "fps": 1,
-        "loop": true
-      }
-    }
-  },
-  {
-    "type": "asset",
-    "id": "m38_prop_placeholder_12",
-    "media": "sheet",
-    "file": "objects/m38/placeholder_12.png",
-    "sampling": "nearest",
-    "frame_size": [
-      32,
-      32
-    ],
-    "frame_count": 1,
-    "faces": "right",
-    "anchor": [
-      16,
-      31
-    ],
-    "height": 0.35,
-    "animations": {
-      "idle": {
-        "frames": [
-          0
-        ],
-        "fps": 1,
-        "loop": true
-      }
-    }
-  },
-  {
-    "type": "asset",
-    "id": "m38_prop_placeholder_13",
-    "media": "sheet",
-    "file": "objects/m38/placeholder_13.png",
-    "sampling": "nearest",
-    "frame_size": [
-      32,
-      32
-    ],
-    "frame_count": 1,
-    "faces": "right",
-    "anchor": [
-      16,
-      31
-    ],
-    "height": 0.35,
-    "animations": {
-      "idle": {
-        "frames": [
-          0
-        ],
-        "fps": 1,
-        "loop": true
-      }
-    }
-  },
-  {
-    "type": "asset",
-    "id": "m38_prop_placeholder_14",
-    "media": "sheet",
-    "file": "objects/m38/placeholder_14.png",
-    "sampling": "nearest",
-    "frame_size": [
-      32,
-      32
-    ],
-    "frame_count": 1,
-    "faces": "right",
-    "anchor": [
-      16,
-      31
-    ],
-    "height": 0.35,
-    "animations": {
-      "idle": {
-        "frames": [
-          0
-        ],
-        "fps": 1,
-        "loop": true
-      }
-    }
-  },
-  {
-    "type": "asset",
-    "id": "m38_prop_placeholder_15",
-    "media": "sheet",
-    "file": "objects/m38/placeholder_15.png",
-    "sampling": "nearest",
-    "frame_size": [
-      32,
-      32
-    ],
-    "frame_count": 1,
-    "faces": "right",
-    "anchor": [
-      16,
-      31
-    ],
-    "height": 0.35,
-    "animations": {
-      "idle": {
-        "frames": [
-          0
-        ],
-        "fps": 1,
-        "loop": true
-      }
-    }
-  },
-  {
-    "type": "asset",
-    "id": "m38_prop_placeholder_16",
-    "media": "sheet",
-    "file": "objects/m38/placeholder_16.png",
-    "sampling": "nearest",
-    "frame_size": [
-      32,
-      32
-    ],
-    "frame_count": 1,
-    "faces": "right",
-    "anchor": [
-      16,
-      31
-    ],
-    "height": 0.35,
-    "animations": {
-      "idle": {
-        "frames": [
-          0
-        ],
-        "fps": 1,
-        "loop": true
-      }
-    }
-  },
-  {
-    "type": "asset",
-    "id": "m38_prop_placeholder_17",
-    "media": "sheet",
-    "file": "objects/m38/placeholder_17.png",
-    "sampling": "nearest",
-    "frame_size": [
-      32,
-      32
-    ],
-    "frame_count": 1,
-    "faces": "right",
-    "anchor": [
-      16,
-      31
-    ],
-    "height": 0.35,
-    "animations": {
-      "idle": {
-        "frames": [
-          0
-        ],
-        "fps": 1,
-        "loop": true
-      }
-    }
-  },
-  {
-    "type": "asset",
-    "id": "m38_prop_placeholder_18",
-    "media": "sheet",
-    "file": "objects/m38/placeholder_18.png",
-    "sampling": "nearest",
-    "frame_size": [
-      32,
-      32
-    ],
-    "frame_count": 1,
-    "faces": "right",
-    "anchor": [
-      16,
-      31
-    ],
-    "height": 0.35,
-    "animations": {
-      "idle": {
-        "frames": [
-          0
-        ],
-        "fps": 1,
-        "loop": true
-      }
-    }
-  },
-  {
-    "type": "asset",
-    "id": "m38_prop_placeholder_19",
-    "media": "sheet",
-    "file": "objects/m38/placeholder_19.png",
-    "sampling": "nearest",
-    "frame_size": [
-      32,
-      32
-    ],
-    "frame_count": 1,
-    "faces": "right",
-    "anchor": [
-      16,
-      31
-    ],
-    "height": 0.35,
-    "animations": {
-      "idle": {
-        "frames": [
-          0
-        ],
-        "fps": 1,
-        "loop": true
-      }
-    }
-  },
-  {
-    "type": "asset",
-    "id": "m38_prop_placeholder_20",
-    "media": "sheet",
-    "file": "objects/m38/placeholder_20.png",
-    "sampling": "nearest",
-    "frame_size": [
-      32,
-      32
-    ],
-    "frame_count": 1,
-    "faces": "right",
-    "anchor": [
-      16,
-      31
-    ],
-    "height": 0.35,
-    "animations": {
-      "idle": {
-        "frames": [
-          0
-        ],
-        "fps": 1,
-        "loop": true
-      }
-    }
-  },
-  {
-    "type": "asset",
-    "id": "m38_prop_placeholder_21",
-    "media": "sheet",
-    "file": "objects/m38/placeholder_21.png",
-    "sampling": "nearest",
-    "frame_size": [
-      32,
-      32
-    ],
-    "frame_count": 1,
-    "faces": "right",
-    "anchor": [
-      16,
-      31
-    ],
-    "height": 0.35,
-    "animations": {
-      "idle": {
-        "frames": [
-          0
-        ],
-        "fps": 1,
-        "loop": true
-      }
-    }
-  },
-  {
-    "type": "asset",
     "id": "sfx_ui_click",
     "media": "audio",
     "file": "audio/sfx_ui_click.wav"
@@ -6602,5 +6035,572 @@
     "id": "sfx_object_swap",
     "media": "audio",
     "file": "audio/sfx_object_swap.wav"
+  },
+  {
+    "type": "asset",
+    "id": "m38_prop_briar_basket",
+    "media": "sheet",
+    "file": "objects/m38/briar_basket.png",
+    "sampling": "nearest",
+    "frame_size": [
+      32,
+      32
+    ],
+    "frame_count": 1,
+    "faces": "right",
+    "anchor": [
+      16,
+      31
+    ],
+    "height": 0.35,
+    "animations": {
+      "idle": {
+        "frames": [
+          0
+        ],
+        "fps": 1,
+        "loop": true
+      }
+    }
+  },
+  {
+    "type": "asset",
+    "id": "m38_prop_clover_pin",
+    "media": "sheet",
+    "file": "objects/m38/clover_pin.png",
+    "sampling": "nearest",
+    "frame_size": [
+      32,
+      32
+    ],
+    "frame_count": 1,
+    "faces": "right",
+    "anchor": [
+      16,
+      31
+    ],
+    "height": 0.35,
+    "animations": {
+      "idle": {
+        "frames": [
+          0
+        ],
+        "fps": 1,
+        "loop": true
+      }
+    }
+  },
+  {
+    "type": "asset",
+    "id": "m38_prop_copper_dipper",
+    "media": "sheet",
+    "file": "objects/m38/copper_dipper.png",
+    "sampling": "nearest",
+    "frame_size": [
+      32,
+      32
+    ],
+    "frame_count": 1,
+    "faces": "right",
+    "anchor": [
+      16,
+      31
+    ],
+    "height": 0.35,
+    "animations": {
+      "idle": {
+        "frames": [
+          0
+        ],
+        "fps": 1,
+        "loop": true
+      }
+    }
+  },
+  {
+    "type": "asset",
+    "id": "m38_prop_ember_whistle",
+    "media": "sheet",
+    "file": "objects/m38/ember_whistle.png",
+    "sampling": "nearest",
+    "frame_size": [
+      32,
+      32
+    ],
+    "frame_count": 1,
+    "faces": "right",
+    "anchor": [
+      16,
+      31
+    ],
+    "height": 0.35,
+    "animations": {
+      "idle": {
+        "frames": [
+          0
+        ],
+        "fps": 1,
+        "loop": true
+      }
+    }
+  },
+  {
+    "type": "asset",
+    "id": "m38_prop_garden_trowel",
+    "media": "sheet",
+    "file": "objects/m38/garden_trowel.png",
+    "sampling": "nearest",
+    "frame_size": [
+      32,
+      32
+    ],
+    "frame_count": 1,
+    "faces": "right",
+    "anchor": [
+      16,
+      31
+    ],
+    "height": 0.35,
+    "animations": {
+      "idle": {
+        "frames": [
+          0
+        ],
+        "fps": 1,
+        "loop": true
+      }
+    }
+  },
+  {
+    "type": "asset",
+    "id": "m38_prop_hearth_loaf",
+    "media": "sheet",
+    "file": "objects/m38/hearth_loaf.png",
+    "sampling": "nearest",
+    "frame_size": [
+      32,
+      32
+    ],
+    "frame_count": 1,
+    "faces": "right",
+    "anchor": [
+      16,
+      31
+    ],
+    "height": 0.35,
+    "animations": {
+      "idle": {
+        "frames": [
+          0
+        ],
+        "fps": 1,
+        "loop": true
+      }
+    }
+  },
+  {
+    "type": "asset",
+    "id": "m38_prop_hearthlight_compass",
+    "media": "sheet",
+    "file": "objects/m38/hearthlight_compass.png",
+    "sampling": "nearest",
+    "frame_size": [
+      32,
+      32
+    ],
+    "frame_count": 1,
+    "faces": "right",
+    "anchor": [
+      16,
+      31
+    ],
+    "height": 0.35,
+    "animations": {
+      "idle": {
+        "frames": [
+          0
+        ],
+        "fps": 1,
+        "loop": true
+      }
+    }
+  },
+  {
+    "type": "asset",
+    "id": "m38_prop_linen_apron",
+    "media": "sheet",
+    "file": "objects/m38/linen_apron.png",
+    "sampling": "nearest",
+    "frame_size": [
+      32,
+      32
+    ],
+    "frame_count": 1,
+    "faces": "right",
+    "anchor": [
+      16,
+      31
+    ],
+    "height": 0.35,
+    "animations": {
+      "idle": {
+        "frames": [
+          0
+        ],
+        "fps": 1,
+        "loop": true
+      }
+    }
+  },
+  {
+    "type": "asset",
+    "id": "m38_prop_moss_covered_bell",
+    "media": "sheet",
+    "file": "objects/m38/moss_covered_bell.png",
+    "sampling": "nearest",
+    "frame_size": [
+      32,
+      32
+    ],
+    "frame_count": 1,
+    "faces": "right",
+    "anchor": [
+      16,
+      31
+    ],
+    "height": 0.35,
+    "animations": {
+      "idle": {
+        "frames": [
+          0
+        ],
+        "fps": 1,
+        "loop": true
+      }
+    }
+  },
+  {
+    "type": "asset",
+    "id": "m38_prop_mothwing_charm",
+    "media": "sheet",
+    "file": "objects/m38/mothwing_charm.png",
+    "sampling": "nearest",
+    "frame_size": [
+      32,
+      32
+    ],
+    "frame_count": 1,
+    "faces": "right",
+    "anchor": [
+      16,
+      31
+    ],
+    "height": 0.35,
+    "animations": {
+      "idle": {
+        "frames": [
+          0
+        ],
+        "fps": 1,
+        "loop": true
+      }
+    }
+  },
+  {
+    "type": "asset",
+    "id": "m38_prop_old_orchard_key",
+    "media": "sheet",
+    "file": "objects/m38/old_orchard_key.png",
+    "sampling": "nearest",
+    "frame_size": [
+      32,
+      32
+    ],
+    "frame_count": 1,
+    "faces": "right",
+    "anchor": [
+      16,
+      31
+    ],
+    "height": 0.35,
+    "animations": {
+      "idle": {
+        "frames": [
+          0
+        ],
+        "fps": 1,
+        "loop": true
+      }
+    }
+  },
+  {
+    "type": "asset",
+    "id": "m38_prop_pebble_rune",
+    "media": "sheet",
+    "file": "objects/m38/pebble_rune.png",
+    "sampling": "nearest",
+    "frame_size": [
+      32,
+      32
+    ],
+    "frame_count": 1,
+    "faces": "right",
+    "anchor": [
+      16,
+      31
+    ],
+    "height": 0.35,
+    "animations": {
+      "idle": {
+        "frames": [
+          0
+        ],
+        "fps": 1,
+        "loop": true
+      }
+    }
+  },
+  {
+    "type": "asset",
+    "id": "m38_prop_pinecone_garland",
+    "media": "sheet",
+    "file": "objects/m38/pinecone_garland.png",
+    "sampling": "nearest",
+    "frame_size": [
+      32,
+      32
+    ],
+    "frame_count": 1,
+    "faces": "right",
+    "anchor": [
+      16,
+      31
+    ],
+    "height": 0.35,
+    "animations": {
+      "idle": {
+        "frames": [
+          0
+        ],
+        "fps": 1,
+        "loop": true
+      }
+    }
+  },
+  {
+    "type": "asset",
+    "id": "m38_prop_quiet_windchime",
+    "media": "sheet",
+    "file": "objects/m38/quiet_windchime.png",
+    "sampling": "nearest",
+    "frame_size": [
+      32,
+      32
+    ],
+    "frame_count": 1,
+    "faces": "right",
+    "anchor": [
+      16,
+      31
+    ],
+    "height": 0.35,
+    "animations": {
+      "idle": {
+        "frames": [
+          0
+        ],
+        "fps": 1,
+        "loop": true
+      }
+    }
+  },
+  {
+    "type": "asset",
+    "id": "m38_prop_rain_catching_cup",
+    "media": "sheet",
+    "file": "objects/m38/rain_catching_cup.png",
+    "sampling": "nearest",
+    "frame_size": [
+      32,
+      32
+    ],
+    "frame_count": 1,
+    "faces": "right",
+    "anchor": [
+      16,
+      31
+    ],
+    "height": 0.35,
+    "animations": {
+      "idle": {
+        "frames": [
+          0
+        ],
+        "fps": 1,
+        "loop": true
+      }
+    }
+  },
+  {
+    "type": "asset",
+    "id": "m38_prop_seed_swap_box",
+    "media": "sheet",
+    "file": "objects/m38/seed_swap_box.png",
+    "sampling": "nearest",
+    "frame_size": [
+      32,
+      32
+    ],
+    "frame_count": 1,
+    "faces": "right",
+    "anchor": [
+      16,
+      31
+    ],
+    "height": 0.35,
+    "animations": {
+      "idle": {
+        "frames": [
+          0
+        ],
+        "fps": 1,
+        "loop": true
+      }
+    }
+  },
+  {
+    "type": "asset",
+    "id": "m38_prop_silver_thread",
+    "media": "sheet",
+    "file": "objects/m38/silver_thread.png",
+    "sampling": "nearest",
+    "frame_size": [
+      32,
+      32
+    ],
+    "frame_count": 1,
+    "faces": "right",
+    "anchor": [
+      16,
+      31
+    ],
+    "height": 0.35,
+    "animations": {
+      "idle": {
+        "frames": [
+          0
+        ],
+        "fps": 1,
+        "loop": true
+      }
+    }
+  },
+  {
+    "type": "asset",
+    "id": "m38_prop_star_seed_pouch",
+    "media": "sheet",
+    "file": "objects/m38/star_seed_pouch.png",
+    "sampling": "nearest",
+    "frame_size": [
+      32,
+      32
+    ],
+    "frame_count": 1,
+    "faces": "right",
+    "anchor": [
+      16,
+      31
+    ],
+    "height": 0.35,
+    "animations": {
+      "idle": {
+        "frames": [
+          0
+        ],
+        "fps": 1,
+        "loop": true
+      }
+    }
+  },
+  {
+    "type": "asset",
+    "id": "m38_prop_traveler_s_map",
+    "media": "sheet",
+    "file": "objects/m38/traveler_s_map.png",
+    "sampling": "nearest",
+    "frame_size": [
+      32,
+      32
+    ],
+    "frame_count": 1,
+    "faces": "right",
+    "anchor": [
+      16,
+      31
+    ],
+    "height": 0.35,
+    "animations": {
+      "idle": {
+        "frames": [
+          0
+        ],
+        "fps": 1,
+        "loop": true
+      }
+    }
+  },
+  {
+    "type": "asset",
+    "id": "m38_prop_wayfarer_s_kettle",
+    "media": "sheet",
+    "file": "objects/m38/wayfarer_s_kettle.png",
+    "sampling": "nearest",
+    "frame_size": [
+      32,
+      32
+    ],
+    "frame_count": 1,
+    "faces": "right",
+    "anchor": [
+      16,
+      31
+    ],
+    "height": 0.35,
+    "animations": {
+      "idle": {
+        "frames": [
+          0
+        ],
+        "fps": 1,
+        "loop": true
+      }
+    }
+  },
+  {
+    "type": "asset",
+    "id": "m38_prop_winterberry_jam",
+    "media": "sheet",
+    "file": "objects/m38/winterberry_jam.png",
+    "sampling": "nearest",
+    "frame_size": [
+      32,
+      32
+    ],
+    "frame_count": 1,
+    "faces": "right",
+    "anchor": [
+      16,
+      31
+    ],
+    "height": 0.35,
+    "animations": {
+      "idle": {
+        "frames": [
+          0
+        ],
+        "fps": 1,
+        "loop": true
+      }
+    }
   }
 ]

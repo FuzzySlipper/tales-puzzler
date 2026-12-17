@@ -1,0 +1,31 @@
+{
+  "type": "npc",
+  "id": "orchard_keeper",
+  "character": {
+    "name": "Orchard Keeper",
+    "race": "road-rules:hearthfolk",
+    "creation": "road-rules:wayfinder_creation",
+    "levels": [
+      {
+        "class": "road-rules:wayfinder",
+        "gain": 0
+      }
+    ],
+    "experience": 0,
+    "attributes": {
+      "strength": 10
+    },
+    "tracks": {
+      "wanderlight": {
+        "current": 60,
+        "max": 400
+      }
+    },
+    "balances": {},
+    "equipment": [],
+    "pack": [],
+    "conditions": [
+      "road-rules:cold_snap"
+    ]
+  }
+}

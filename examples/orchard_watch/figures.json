@@ -1,0 +1,8 @@
+[
+  {
+    "type": "figure",
+    "id": "orchard_keeper_figure",
+    "class": "road-rules:wayfinder",
+    "sprite": "road-art:wayfinder_stills"
+  }
+]

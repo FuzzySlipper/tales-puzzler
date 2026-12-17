@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "id": "orchard-watch",
+  "kind": "campaign",
+  "version": "0.1.0",
+  "title": "Orchard Watch — Second Spin Example",
+  "requires": [
+    {
+      "id": "road-rules",
+      "version": "^1.0.0"
+    },
+    {
+      "id": "road-art",
+      "version": "^1.0.0"
+    }
+  ],
+  "provenance": "Original second worked extension example by FuzzySlipper. It requires only road-rules and road-art and shares no campaign data, story or map with road-cover. MIT."
+}

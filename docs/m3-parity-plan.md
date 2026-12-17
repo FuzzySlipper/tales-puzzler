@@ -8,7 +8,7 @@ summary: Scope for the post-M3.6 parity path — weather/energy, content breadth
 
 # M3.7–M3.10 — Post-certification parity plan
 
-**Status:** M3.1–M3.6.2, M3.7, M3.8, M3.9 and M3.10 are complete; M3.8 prep (upstream `7f0280e8` re-pin, `#11808` retirement, `area.entered`, script split, recipe indexing and `read("vars.*")`) is complete; **M3.6.3 hard/timed modes are deliberately deferred** and remain the one open M3.6 task. M4.1–M4.3 are complete (extension guide, final ledger, release-ready 1.0.0 packages); only the optional M4.4 content expansion pass remains.
+**Status:** M3.1–M3.6.2, M3.7, M3.8, M3.9 and M3.10 are complete; M3.8 prep (upstream `7f0280e8` re-pin, `#11808` retirement, `area.entered`, script split, recipe indexing and `read("vars.*")`) is complete; **M3.6.3 hard/timed modes are deliberately deferred** and remain the one open M3.6 task. M4.1–M4.4 are complete (extension guide and examples, final ledger, release-ready 1.0.0 packages and optional content expansion).
 
 The reference counts below are calibration targets only. Every new object, recipe, room, NPC, award, state or sound is authored as original Hearthwood content; no reference config, text, art or audio is copied.
 

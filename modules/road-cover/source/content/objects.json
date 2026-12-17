@@ -10,11 +10,12 @@
     "charms_trophies": 16,
     "terrain_weather": 16,
     "secrets_curios": 45,
-    "placeholder_equivalents": 21
+    "expansion_curios": 21
   },
   "counts": {
     "total": 218,
-    "placeholder_equivalents": 21,
+    "placeholder_equivalents": 0,
+    "expansion_entries": 21,
     "secret_entries": 122,
     "generated_art": 194,
     "existing_art": 24,
@@ -10825,17 +10826,19 @@
       }
     },
     {
-      "id": "m38_placeholder_01",
-      "name": "Placeholder 01",
-      "family": "placeholder_equivalents",
-      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "id": "m38_briar_basket",
+      "name": "Briar Basket",
+      "family": "expansion_curios",
+      "description": "A basket woven from briars, strong enough for a winter's kindling.",
       "tags": [
-        "placeholder"
+        "expansion",
+        "crafted",
+        "basket"
       ],
-      "sprite": "road-art:m38_prop_placeholder_01",
+      "sprite": "road-art:m38_prop_briar_basket",
       "art_source": "generated",
       "secret": false,
-      "placeholder": true,
+      "placeholder": false,
       "blocking": false,
       "movable": false,
       "spawn": {
@@ -10870,17 +10873,19 @@
       }
     },
     {
-      "id": "m38_placeholder_02",
-      "name": "Placeholder 02",
-      "family": "placeholder_equivalents",
-      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "id": "m38_clover_pin",
+      "name": "Clover Pin",
+      "family": "expansion_curios",
+      "description": "A four-leaf clover pressed under a pale bead.",
       "tags": [
-        "placeholder"
+        "expansion",
+        "keepsake",
+        "luck"
       ],
-      "sprite": "road-art:m38_prop_placeholder_02",
+      "sprite": "road-art:m38_prop_clover_pin",
       "art_source": "generated",
       "secret": false,
-      "placeholder": true,
+      "placeholder": false,
       "blocking": false,
       "movable": false,
       "spawn": {
@@ -10915,17 +10920,19 @@
       }
     },
     {
-      "id": "m38_placeholder_03",
-      "name": "Placeholder 03",
-      "family": "placeholder_equivalents",
-      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "id": "m38_copper_dipper",
+      "name": "Copper Dipper",
+      "family": "expansion_curios",
+      "description": "A long-handled dipper for the well, polished by years of use.",
       "tags": [
-        "placeholder"
+        "expansion",
+        "crafted",
+        "tool"
       ],
-      "sprite": "road-art:m38_prop_placeholder_03",
+      "sprite": "road-art:m38_prop_copper_dipper",
       "art_source": "generated",
       "secret": false,
-      "placeholder": true,
+      "placeholder": false,
       "blocking": false,
       "movable": false,
       "spawn": {
@@ -10960,17 +10967,19 @@
       }
     },
     {
-      "id": "m38_placeholder_04",
-      "name": "Placeholder 04",
-      "family": "placeholder_equivalents",
-      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "id": "m38_ember_whistle",
+      "name": "Ember Whistle",
+      "family": "expansion_curios",
+      "description": "A whistle that carries a little warmth in its note.",
       "tags": [
-        "placeholder"
+        "expansion",
+        "crafted",
+        "charm"
       ],
-      "sprite": "road-art:m38_prop_placeholder_04",
+      "sprite": "road-art:m38_prop_ember_whistle",
       "art_source": "generated",
       "secret": false,
-      "placeholder": true,
+      "placeholder": false,
       "blocking": false,
       "movable": false,
       "spawn": {
@@ -11005,17 +11014,19 @@
       }
     },
     {
-      "id": "m38_placeholder_05",
-      "name": "Placeholder 05",
-      "family": "placeholder_equivalents",
-      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "id": "m38_garden_trowel",
+      "name": "Garden Trowel",
+      "family": "expansion_curios",
+      "description": "A small trowel with a handle worn to the shape of a hand.",
       "tags": [
-        "placeholder"
+        "expansion",
+        "crafted",
+        "garden"
       ],
-      "sprite": "road-art:m38_prop_placeholder_05",
+      "sprite": "road-art:m38_prop_garden_trowel",
       "art_source": "generated",
       "secret": false,
-      "placeholder": true,
+      "placeholder": false,
       "blocking": false,
       "movable": false,
       "spawn": {
@@ -11050,17 +11061,19 @@
       }
     },
     {
-      "id": "m38_placeholder_06",
-      "name": "Placeholder 06",
-      "family": "placeholder_equivalents",
-      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "id": "m38_hearth_loaf",
+      "name": "Hearth Loaf",
+      "family": "expansion_curios",
+      "description": "A small round loaf baked in the embers and shared while warm.",
       "tags": [
-        "placeholder"
+        "expansion",
+        "food",
+        "bread"
       ],
-      "sprite": "road-art:m38_prop_placeholder_06",
+      "sprite": "road-art:m38_prop_hearth_loaf",
       "art_source": "generated",
       "secret": false,
-      "placeholder": true,
+      "placeholder": false,
       "blocking": false,
       "movable": false,
       "spawn": {
@@ -11095,17 +11108,19 @@
       }
     },
     {
-      "id": "m38_placeholder_07",
-      "name": "Placeholder 07",
-      "family": "placeholder_equivalents",
-      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "id": "m38_hearthlight_compass",
+      "name": "Hearthlight Compass",
+      "family": "expansion_curios",
+      "description": "A brass compass that always finds the warmest window.",
       "tags": [
-        "placeholder"
+        "expansion",
+        "crafted",
+        "keepsake"
       ],
-      "sprite": "road-art:m38_prop_placeholder_07",
+      "sprite": "road-art:m38_prop_hearthlight_compass",
       "art_source": "generated",
       "secret": false,
-      "placeholder": true,
+      "placeholder": false,
       "blocking": false,
       "movable": false,
       "spawn": {
@@ -11140,17 +11155,19 @@
       }
     },
     {
-      "id": "m38_placeholder_08",
-      "name": "Placeholder 08",
-      "family": "placeholder_equivalents",
-      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "id": "m38_linen_apron",
+      "name": "Linen Apron",
+      "family": "expansion_curios",
+      "description": "An apron with flour in the seams and a pocket for seed packets.",
       "tags": [
-        "placeholder"
+        "expansion",
+        "home",
+        "cloth"
       ],
-      "sprite": "road-art:m38_prop_placeholder_08",
+      "sprite": "road-art:m38_prop_linen_apron",
       "art_source": "generated",
       "secret": false,
-      "placeholder": true,
+      "placeholder": false,
       "blocking": false,
       "movable": false,
       "spawn": {
@@ -11185,17 +11202,19 @@
       }
     },
     {
-      "id": "m38_placeholder_09",
-      "name": "Placeholder 09",
-      "family": "placeholder_equivalents",
-      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "id": "m38_moss_covered_bell",
+      "name": "Moss-Covered Bell",
+      "family": "expansion_curios",
+      "description": "A small bell with moss in its throat, so it rings soft and low.",
       "tags": [
-        "placeholder"
+        "expansion",
+        "charm",
+        "keepsake"
       ],
-      "sprite": "road-art:m38_prop_placeholder_09",
+      "sprite": "road-art:m38_prop_moss_covered_bell",
       "art_source": "generated",
       "secret": false,
-      "placeholder": true,
+      "placeholder": false,
       "blocking": false,
       "movable": false,
       "spawn": {
@@ -11230,17 +11249,19 @@
       }
     },
     {
-      "id": "m38_placeholder_10",
-      "name": "Placeholder 10",
-      "family": "placeholder_equivalents",
-      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "id": "m38_mothwing_charm",
+      "name": "Mothwing Charm",
+      "family": "expansion_curios",
+      "description": "A charm of paper wings that trembles when lamps are lit.",
       "tags": [
-        "placeholder"
+        "expansion",
+        "charm",
+        "keepsake"
       ],
-      "sprite": "road-art:m38_prop_placeholder_10",
+      "sprite": "road-art:m38_prop_mothwing_charm",
       "art_source": "generated",
       "secret": false,
-      "placeholder": true,
+      "placeholder": false,
       "blocking": false,
       "movable": false,
       "spawn": {
@@ -11275,17 +11296,19 @@
       }
     },
     {
-      "id": "m38_placeholder_11",
-      "name": "Placeholder 11",
-      "family": "placeholder_equivalents",
-      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "id": "m38_old_orchard_key",
+      "name": "Old Orchard Key",
+      "family": "expansion_curios",
+      "description": "A brass key from an orchard gate that no longer stands.",
       "tags": [
-        "placeholder"
+        "expansion",
+        "curio",
+        "memory"
       ],
-      "sprite": "road-art:m38_prop_placeholder_11",
+      "sprite": "road-art:m38_prop_old_orchard_key",
       "art_source": "generated",
       "secret": false,
-      "placeholder": true,
+      "placeholder": false,
       "blocking": false,
       "movable": false,
       "spawn": {
@@ -11320,17 +11343,19 @@
       }
     },
     {
-      "id": "m38_placeholder_12",
-      "name": "Placeholder 12",
-      "family": "placeholder_equivalents",
-      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "id": "m38_pebble_rune",
+      "name": "Pebble Rune",
+      "family": "expansion_curios",
+      "description": "A river pebble scratched with a mark only the road understands.",
       "tags": [
-        "placeholder"
+        "expansion",
+        "curio",
+        "mystery"
       ],
-      "sprite": "road-art:m38_prop_placeholder_12",
+      "sprite": "road-art:m38_prop_pebble_rune",
       "art_source": "generated",
       "secret": false,
-      "placeholder": true,
+      "placeholder": false,
       "blocking": false,
       "movable": false,
       "spawn": {
@@ -11365,17 +11390,19 @@
       }
     },
     {
-      "id": "m38_placeholder_13",
-      "name": "Placeholder 13",
-      "family": "placeholder_equivalents",
-      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "id": "m38_pinecone_garland",
+      "name": "Pinecone Garland",
+      "family": "expansion_curios",
+      "description": "A string of pinecones and red thread for the cottage door.",
       "tags": [
-        "placeholder"
+        "expansion",
+        "home",
+        "winter"
       ],
-      "sprite": "road-art:m38_prop_placeholder_13",
+      "sprite": "road-art:m38_prop_pinecone_garland",
       "art_source": "generated",
       "secret": false,
-      "placeholder": true,
+      "placeholder": false,
       "blocking": false,
       "movable": false,
       "spawn": {
@@ -11410,17 +11437,19 @@
       }
     },
     {
-      "id": "m38_placeholder_14",
-      "name": "Placeholder 14",
-      "family": "placeholder_equivalents",
-      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "id": "m38_quiet_windchime",
+      "name": "Quiet Windchime",
+      "family": "expansion_curios",
+      "description": "A chime of shell and bone that only speaks in still air.",
       "tags": [
-        "placeholder"
+        "expansion",
+        "home",
+        "wind"
       ],
-      "sprite": "road-art:m38_prop_placeholder_14",
+      "sprite": "road-art:m38_prop_quiet_windchime",
       "art_source": "generated",
       "secret": false,
-      "placeholder": true,
+      "placeholder": false,
       "blocking": false,
       "movable": false,
       "spawn": {
@@ -11455,17 +11484,19 @@
       }
     },
     {
-      "id": "m38_placeholder_15",
-      "name": "Placeholder 15",
-      "family": "placeholder_equivalents",
-      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "id": "m38_rain_catching_cup",
+      "name": "Rain-Catching Cup",
+      "family": "expansion_curios",
+      "description": "A clay cup left on the sill to measure how much the sky gave.",
       "tags": [
-        "placeholder"
+        "expansion",
+        "home",
+        "rain"
       ],
-      "sprite": "road-art:m38_prop_placeholder_15",
+      "sprite": "road-art:m38_prop_rain_catching_cup",
       "art_source": "generated",
       "secret": false,
-      "placeholder": true,
+      "placeholder": false,
       "blocking": false,
       "movable": false,
       "spawn": {
@@ -11500,17 +11531,19 @@
       }
     },
     {
-      "id": "m38_placeholder_16",
-      "name": "Placeholder 16",
-      "family": "placeholder_equivalents",
-      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "id": "m38_seed_swap_box",
+      "name": "Seed-Swap Box",
+      "family": "expansion_curios",
+      "description": "A little box of envelopes, each holding a promise of next spring.",
       "tags": [
-        "placeholder"
+        "expansion",
+        "garden",
+        "seed"
       ],
-      "sprite": "road-art:m38_prop_placeholder_16",
+      "sprite": "road-art:m38_prop_seed_swap_box",
       "art_source": "generated",
       "secret": false,
-      "placeholder": true,
+      "placeholder": false,
       "blocking": false,
       "movable": false,
       "spawn": {
@@ -11545,17 +11578,19 @@
       }
     },
     {
-      "id": "m38_placeholder_17",
-      "name": "Placeholder 17",
-      "family": "placeholder_equivalents",
-      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "id": "m38_silver_thread",
+      "name": "Silver Thread",
+      "family": "expansion_curios",
+      "description": "A spool of silver thread that catches even firelight.",
       "tags": [
-        "placeholder"
+        "expansion",
+        "crafted",
+        "cloth"
       ],
-      "sprite": "road-art:m38_prop_placeholder_17",
+      "sprite": "road-art:m38_prop_silver_thread",
       "art_source": "generated",
       "secret": false,
-      "placeholder": true,
+      "placeholder": false,
       "blocking": false,
       "movable": false,
       "spawn": {
@@ -11590,17 +11625,19 @@
       }
     },
     {
-      "id": "m38_placeholder_18",
-      "name": "Placeholder 18",
-      "family": "placeholder_equivalents",
-      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "id": "m38_star_seed_pouch",
+      "name": "Star-Seed Pouch",
+      "family": "expansion_curios",
+      "description": "A velvet pouch of dark seeds that glimmer when shaken.",
       "tags": [
-        "placeholder"
+        "expansion",
+        "garden",
+        "seed"
       ],
-      "sprite": "road-art:m38_prop_placeholder_18",
+      "sprite": "road-art:m38_prop_star_seed_pouch",
       "art_source": "generated",
       "secret": false,
-      "placeholder": true,
+      "placeholder": false,
       "blocking": false,
       "movable": false,
       "spawn": {
@@ -11635,17 +11672,19 @@
       }
     },
     {
-      "id": "m38_placeholder_19",
-      "name": "Placeholder 19",
-      "family": "placeholder_equivalents",
-      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "id": "m38_traveler_s_map",
+      "name": "Traveler's Map",
+      "family": "expansion_curios",
+      "description": "A folded map of small roads and one large question mark.",
       "tags": [
-        "placeholder"
+        "expansion",
+        "curio",
+        "road"
       ],
-      "sprite": "road-art:m38_prop_placeholder_19",
+      "sprite": "road-art:m38_prop_traveler_s_map",
       "art_source": "generated",
       "secret": false,
-      "placeholder": true,
+      "placeholder": false,
       "blocking": false,
       "movable": false,
       "spawn": {
@@ -11680,17 +11719,19 @@
       }
     },
     {
-      "id": "m38_placeholder_20",
-      "name": "Placeholder 20",
-      "family": "placeholder_equivalents",
-      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "id": "m38_wayfarer_s_kettle",
+      "name": "Wayfarer's Kettle",
+      "family": "expansion_curios",
+      "description": "A dented kettle that has boiled water over three hundred small fires.",
       "tags": [
-        "placeholder"
+        "expansion",
+        "home",
+        "prop"
       ],
-      "sprite": "road-art:m38_prop_placeholder_20",
+      "sprite": "road-art:m38_prop_wayfarer_s_kettle",
       "art_source": "generated",
       "secret": false,
-      "placeholder": true,
+      "placeholder": false,
       "blocking": false,
       "movable": false,
       "spawn": {
@@ -11725,17 +11766,19 @@
       }
     },
     {
-      "id": "m38_placeholder_21",
-      "name": "Placeholder 21",
-      "family": "placeholder_equivalents",
-      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "id": "m38_winterberry_jam",
+      "name": "Winterberry Jam",
+      "family": "expansion_curios",
+      "description": "A jar of bright jam saved for the deepest snow.",
       "tags": [
-        "placeholder"
+        "expansion",
+        "food",
+        "berry"
       ],
-      "sprite": "road-art:m38_prop_placeholder_21",
+      "sprite": "road-art:m38_prop_winterberry_jam",
       "art_source": "generated",
       "secret": false,
-      "placeholder": true,
+      "placeholder": false,
       "blocking": false,
       "movable": false,
       "spawn": {

@@ -24,7 +24,7 @@ TARGETS = {
     "charms_trophies": 16,
     "terrain_weather": 16,
     "secrets_curios": 45,
-    "placeholder_equivalents": 21,
+    "expansion_curios": 21,
 }
 TERRAINS = ["Hearthwood", "Amberfall", "Duskwood", "Frostmere", "Icehollow", "Weaver"]
 
@@ -67,7 +67,7 @@ FAMILY_SPAWN = {
     "charms_trophies": {"terrains": [], "min_year": 1, "max_year": 15, "weight": 1, "max_per_region": 1, "blocking": False, "movable": True},
     "terrain_weather": {"terrains": TERRAINS, "min_year": 1, "max_year": 15, "weight": 1, "max_per_region": 1, "blocking": True, "movable": False},
     "secrets_curios": {"terrains": TERRAINS, "min_year": 2, "max_year": 15, "weight": 1, "max_per_region": 1, "blocking": True, "movable": True},
-    "placeholder_equivalents": {"terrains": [], "min_year": 0, "max_year": 0, "weight": 0, "max_per_region": 0, "blocking": False, "movable": False},
+    "expansion_curios": {"terrains": [], "min_year": 0, "max_year": 0, "weight": 0, "max_per_region": 0, "blocking": False, "movable": False},
 }
 
 NAME_BANKS = {
@@ -167,6 +167,31 @@ def spawn_for(family: str, base: dict, footprint: list[int], placements: list[st
     return s
 
 
+EXPANSION_CURIOS = [
+    ("Hearthlight Compass", "A brass compass that always finds the warmest window.", ["expansion", "crafted", "keepsake"], False, False),
+    ("Wayfarer's Kettle", "A dented kettle that has boiled water over three hundred small fires.", ["expansion", "home", "prop"], False, False),
+    ("Seed-Swap Box", "A little box of envelopes, each holding a promise of next spring.", ["expansion", "garden", "seed"], False, False),
+    ("Moss-Covered Bell", "A small bell with moss in its throat, so it rings soft and low.", ["expansion", "charm", "keepsake"], False, False),
+    ("Rain-Catching Cup", "A clay cup left on the sill to measure how much the sky gave.", ["expansion", "home", "rain"], False, False),
+    ("Pinecone Garland", "A string of pinecones and red thread for the cottage door.", ["expansion", "home", "winter"], False, False),
+    ("Clover Pin", "A four-leaf clover pressed under a pale bead.", ["expansion", "keepsake", "luck"], False, False),
+    ("Ember Whistle", "A whistle that carries a little warmth in its note.", ["expansion", "crafted", "charm"], False, False),
+    ("Pebble Rune", "A river pebble scratched with a mark only the road understands.", ["expansion", "curio", "mystery"], False, False),
+    ("Mothwing Charm", "A charm of paper wings that trembles when lamps are lit.", ["expansion", "charm", "keepsake"], False, False),
+    ("Hearth Loaf", "A small round loaf baked in the embers and shared while warm.", ["expansion", "food", "bread"], False, False),
+    ("Winterberry Jam", "A jar of bright jam saved for the deepest snow.", ["expansion", "food", "berry"], False, False),
+    ("Copper Dipper", "A long-handled dipper for the well, polished by years of use.", ["expansion", "crafted", "tool"], False, False),
+    ("Linen Apron", "An apron with flour in the seams and a pocket for seed packets.", ["expansion", "home", "cloth"], False, False),
+    ("Garden Trowel", "A small trowel with a handle worn to the shape of a hand.", ["expansion", "crafted", "garden"], False, False),
+    ("Quiet Windchime", "A chime of shell and bone that only speaks in still air.", ["expansion", "home", "wind"], False, False),
+    ("Briar Basket", "A basket woven from briars, strong enough for a winter's kindling.", ["expansion", "crafted", "basket"], False, False),
+    ("Star-Seed Pouch", "A velvet pouch of dark seeds that glimmer when shaken.", ["expansion", "garden", "seed"], False, False),
+    ("Silver Thread", "A spool of silver thread that catches even firelight.", ["expansion", "crafted", "cloth"], False, False),
+    ("Old Orchard Key", "A brass key from an orchard gate that no longer stands.", ["expansion", "curio", "memory"], False, False),
+    ("Traveler's Map", "A folded map of small roads and one large question mark.", ["expansion", "curio", "road"], False, False),
+]
+
+
 def main() -> None:
     entries: list[dict] = []
     used_names: set[str] = reserved_names()
@@ -213,7 +238,7 @@ def main() -> None:
         base_by_family[family] += 1
 
     for family, target in TARGETS.items():
-        if family == "placeholder_equivalents":
+        if family == "expansion_curios":
             continue
         need = target - base_by_family[family]
         if need < 0:
@@ -241,24 +266,23 @@ def main() -> None:
                 "spawn": s,
             })
 
-    # 21 explicit placeholder-equivalents.
-    for index in range(1, TARGETS["placeholder_equivalents"] + 1):
-        name = f"Placeholder {index:02d}"
+    for name, description, tags, blocking, movable in EXPANSION_CURIOS:
         used_names.add(name)
-        family = "placeholder_equivalents"
+        family = "expansion_curios"
+        base_by_family[family] += 1
         entries.append({
-            "id": f"m38_placeholder_{index:02d}",
+            "id": "m38_" + slug(name),
             "name": name,
             "family": family,
-            "description": "A Hearthwood placeholder-equivalent reserved for later content.",
-            "tags": ["placeholder"],
-            "sprite": f"road-art:m38_prop_placeholder_{index:02d}",
+            "description": description,
+            "tags": tags,
+            "sprite": "road-art:m38_prop_" + slug(name),
             "art_source": "generated",
             "secret": False,
-            "placeholder": True,
-            "blocking": False,
-            "movable": False,
-            "spawn": spawn_for(family, {}, [1, 1], []),
+            "placeholder": False,
+            "blocking": blocking,
+            "movable": movable,
+            "spawn": spawn_for(family, {"blocking": blocking, "movable": movable}, [1, 1], []),
         })
 
     # Secrets: all flora/fauna/lost-folk/terrain/secrets plus three crafted tools.
@@ -315,7 +339,8 @@ def main() -> None:
     assert len(entries) == 218
     assert len({entry["id"] for entry in entries}) == 218
     assert len({entry["name"] for entry in entries}) == 218
-    assert sum(1 for entry in entries if entry["placeholder"]) == 21
+    assert sum(1 for entry in entries if entry["placeholder"]) == 0
+    assert sum(1 for entry in entries if entry["family"] == "expansion_curios") == 21
     assert sum(1 for entry in entries if entry["secret"]) == 122, sum(1 for entry in entries if entry["secret"])
     assert sum(1 for entry in entries if entry["spawn"]["footprint"] != [1, 1]) == 4
     assert all(entry["art_source"] in ("existing", "generated") for entry in entries)
@@ -327,6 +352,7 @@ def main() -> None:
         "counts": {
             "total": len(entries),
             "placeholder_equivalents": sum(1 for e in entries if e["placeholder"]),
+            "expansion_entries": sum(1 for e in entries if e["family"] == "expansion_curios"),
             "secret_entries": sum(1 for e in entries if e["secret"]),
             "generated_art": sum(1 for e in entries if e["art_source"] == "generated"),
             "existing_art": sum(1 for e in entries if e["art_source"] == "existing"),
@@ -350,7 +376,7 @@ def family_default_tags(family: str) -> list[str]:
         "charms_trophies": ["keepsake", "charm", "trophy"],
         "terrain_weather": ["terrain", "landmark"],
         "secrets_curios": ["curio", "secret", "liftable"],
-        "placeholder_equivalents": ["placeholder"],
+        "expansion_curios": ["expansion", "curio"],
     }[family]
 
 

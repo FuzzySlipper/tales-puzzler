@@ -1,0 +1,28 @@
+[
+  {
+    "type": "event",
+    "id": "orchard_arrival",
+    "kind": "text",
+    "text": "The orchard rows are heavy with red apples. The Orchard Keeper sets down a basket and listens to the leaves."
+  },
+  {
+    "type": "event",
+    "id": "orchard_harvest",
+    "kind": "set",
+    "variable": "baskets",
+    "value": "campaign.var.baskets + 1",
+    "next": "orchard_harvest_text"
+  },
+  {
+    "type": "event",
+    "id": "orchard_harvest_text",
+    "kind": "text",
+    "text": "One more basket of apples is added to the orchard tally."
+  },
+  {
+    "type": "event",
+    "id": "orchard_rest",
+    "kind": "text",
+    "text": "The Keeper rests under the boughs while the leaves count the afternoon."
+  }
+]

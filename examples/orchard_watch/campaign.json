@@ -1,0 +1,39 @@
+{
+  "type": "campaign",
+  "id": "orchard_watch",
+  "name": "Orchard Watch — Second Spin",
+  "start": {
+    "area": "orchard_rows",
+    "entry": "start"
+  },
+  "party": {
+    "min": 1,
+    "max": 1
+  },
+  "starting_party": [
+    "orchard_keeper"
+  ],
+  "skin": "road-art:hearthwood",
+  "intro": "orchard_arrival",
+  "hud": [
+    {
+      "id": "baskets",
+      "label": "Baskets",
+      "value": "campaign.var.baskets",
+      "slot": "context"
+    }
+  ],
+  "actions": [
+    {
+      "id": "harvest",
+      "label": "Pick apples",
+      "when": "campaign.var.baskets < 6",
+      "event": "orchard_harvest"
+    },
+    {
+      "id": "rest",
+      "label": "Rest under the bough",
+      "event": "orchard_rest"
+    }
+  ]
+}

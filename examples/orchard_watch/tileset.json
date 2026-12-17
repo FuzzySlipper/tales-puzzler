@@ -1,0 +1,27 @@
+{
+  "type": "tileset",
+  "id": "orchard_tiles",
+  "name": "Orchard Rows",
+  "sheet": "road-art:road_tiles_p0",
+  "tiles": {
+    ".": {
+      "name": "Orchard Grass",
+      "variants": [0, 1, 12, 13],
+      "passable": true,
+      "color": "#A9C97E"
+    },
+    "p": {
+      "name": "Orchard Path",
+      "variants": [4, 5],
+      "passable": true,
+      "color": "#D9A45B"
+    },
+    "#": {
+      "name": "Orchard Hedge",
+      "variants": [8, 9],
+      "passable": false,
+      "blocks_sight": true,
+      "color": "#355C46"
+    }
+  }
+}

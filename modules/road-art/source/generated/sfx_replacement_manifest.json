@@ -1,6 +1,6 @@
 {
   "schema": "road-m310-sfx-replacement-manifest-v1",
-  "note": "Temporary deterministic placeholder SFX. No sampled or copied audio; every clip is replaceable.",
+  "note": "M4.4 original generated cue set. No sampled or copied audio; every clip remains replaceable through this manifest.",
   "generated_by": "modules/road-art/source/generated/generate_sfx_placeholders.py",
   "clips": [
     {
@@ -8,9 +8,10 @@
       "file": "audio/sfx_ui_click.wav",
       "purpose": "UI button click",
       "bus": "ui",
-      "seconds": 0.08,
-      "temporary": true,
+      "seconds": 0.1,
+      "temporary": false,
       "replaceable": true,
+      "status": "M4.4 original generated cue",
       "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
     },
     {
@@ -18,9 +19,10 @@
       "file": "audio/sfx_ui_open.wav",
       "purpose": "UI panel open",
       "bus": "ui",
-      "seconds": 0.18,
-      "temporary": true,
+      "seconds": 0.24,
+      "temporary": false,
       "replaceable": true,
+      "status": "M4.4 original generated cue",
       "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
     },
     {
@@ -28,9 +30,10 @@
       "file": "audio/sfx_ui_close.wav",
       "purpose": "UI panel close",
       "bus": "ui",
-      "seconds": 0.16,
-      "temporary": true,
+      "seconds": 0.22,
+      "temporary": false,
       "replaceable": true,
+      "status": "M4.4 original generated cue",
       "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
     },
     {
@@ -38,9 +41,10 @@
       "file": "audio/sfx_ui_buy.wav",
       "purpose": "UI purchase or award confirmation",
       "bus": "ui",
-      "seconds": 0.22,
-      "temporary": true,
+      "seconds": 0.3,
+      "temporary": false,
       "replaceable": true,
+      "status": "M4.4 original generated cue",
       "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
     },
     {
@@ -48,9 +52,10 @@
       "file": "audio/sfx_ui_sell.wav",
       "purpose": "UI sale or trade confirmation",
       "bus": "ui",
-      "seconds": 0.2,
-      "temporary": true,
+      "seconds": 0.28,
+      "temporary": false,
       "replaceable": true,
+      "status": "M4.4 original generated cue",
       "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
     },
     {
@@ -58,9 +63,10 @@
       "file": "audio/sfx_ui_page.wav",
       "purpose": "UI page turn",
       "bus": "ui",
-      "seconds": 0.14,
-      "temporary": true,
+      "seconds": 0.18,
+      "temporary": false,
       "replaceable": true,
+      "status": "M4.4 original generated cue",
       "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
     },
     {
@@ -68,9 +74,10 @@
       "file": "audio/sfx_ui_refuse.wav",
       "purpose": "UI refusal or invalid action",
       "bus": "ui",
-      "seconds": 0.18,
-      "temporary": true,
+      "seconds": 0.22,
+      "temporary": false,
       "replaceable": true,
+      "status": "M4.4 original generated cue",
       "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
     },
     {
@@ -78,9 +85,10 @@
       "file": "audio/sfx_action_step.wav",
       "purpose": "Exploration footstep",
       "bus": "sfx",
-      "seconds": 0.1,
-      "temporary": true,
+      "seconds": 0.14,
+      "temporary": false,
       "replaceable": true,
+      "status": "M4.4 original generated cue",
       "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
     },
     {
@@ -88,9 +96,10 @@
       "file": "audio/sfx_action_door.wav",
       "purpose": "Door opening",
       "bus": "sfx",
-      "seconds": 0.3,
-      "temporary": true,
+      "seconds": 0.4,
+      "temporary": false,
       "replaceable": true,
+      "status": "M4.4 original generated cue",
       "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
     },
     {
@@ -98,9 +107,10 @@
       "file": "audio/sfx_action_equip.wav",
       "purpose": "Item equipped",
       "bus": "sfx",
-      "seconds": 0.16,
-      "temporary": true,
+      "seconds": 0.22,
+      "temporary": false,
       "replaceable": true,
+      "status": "M4.4 original generated cue",
       "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
     },
     {
@@ -108,9 +118,10 @@
       "file": "audio/sfx_action_unequip.wav",
       "purpose": "Item unequipped",
       "bus": "sfx",
-      "seconds": 0.15,
-      "temporary": true,
+      "seconds": 0.2,
+      "temporary": false,
       "replaceable": true,
+      "status": "M4.4 original generated cue",
       "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
     },
     {
@@ -118,9 +129,10 @@
       "file": "audio/sfx_action_use.wav",
       "purpose": "Item or charm used",
       "bus": "sfx",
-      "seconds": 0.22,
-      "temporary": true,
+      "seconds": 0.28,
+      "temporary": false,
       "replaceable": true,
+      "status": "M4.4 original generated cue",
       "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
     },
     {
@@ -128,9 +140,10 @@
       "file": "audio/sfx_object_charm.wav",
       "purpose": "Charm object interaction",
       "bus": "sfx",
-      "seconds": 0.24,
-      "temporary": true,
+      "seconds": 0.32,
+      "temporary": false,
       "replaceable": true,
+      "status": "M4.4 original generated cue",
       "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
     },
     {
@@ -138,9 +151,10 @@
       "file": "audio/sfx_object_item.wav",
       "purpose": "Keepsake object interaction",
       "bus": "sfx",
-      "seconds": 0.18,
-      "temporary": true,
+      "seconds": 0.24,
+      "temporary": false,
       "replaceable": true,
+      "status": "M4.4 original generated cue",
       "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
     },
     {
@@ -148,9 +162,10 @@
       "file": "audio/sfx_object_swap.wav",
       "purpose": "Board object swap",
       "bus": "sfx",
-      "seconds": 0.16,
-      "temporary": true,
+      "seconds": 0.2,
+      "temporary": false,
       "replaceable": true,
+      "status": "M4.4 original generated cue",
       "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
     },
     {
@@ -159,8 +174,9 @@
       "purpose": "Weather cue: Cold Snap",
       "bus": "sfx",
       "seconds": 0.9,
-      "temporary": true,
+      "temporary": false,
       "replaceable": true,
+      "status": "M4.4 refreshed original cue",
       "origin": "M3.7 generate_weather.py",
       "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
     },
@@ -170,8 +186,9 @@
       "purpose": "Weather cue: Still Air",
       "bus": "sfx",
       "seconds": 0.9,
-      "temporary": true,
+      "temporary": false,
       "replaceable": true,
+      "status": "M4.4 refreshed original cue",
       "origin": "M3.7 generate_weather.py",
       "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
     },
@@ -181,8 +198,9 @@
       "purpose": "Weather cue: Deep Snow",
       "bus": "sfx",
       "seconds": 0.9,
-      "temporary": true,
+      "temporary": false,
       "replaceable": true,
+      "status": "M4.4 refreshed original cue",
       "origin": "M3.7 generate_weather.py",
       "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
     },
@@ -192,8 +210,9 @@
       "purpose": "Weather cue: Blizzard",
       "bus": "sfx",
       "seconds": 0.9,
-      "temporary": true,
+      "temporary": false,
       "replaceable": true,
+      "status": "M4.4 refreshed original cue",
       "origin": "M3.7 generate_weather.py",
       "replacement_note": "Replace this WAV with any original licensed or generated clip of your choosing; keep the asset id and update the duration in this manifest."
     }

@@ -1,0 +1,9 @@
+[
+  {
+    "type": "variable",
+    "id": "baskets",
+    "value_type": "number",
+    "initial": "0",
+    "description": "Baskets of apples picked in the Orchard Watch example."
+  }
+]

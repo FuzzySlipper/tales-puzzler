@@ -38,8 +38,8 @@ def main() -> int:
     assets = {entry["id"]: entry for entry in load(ART / "assets.json")}
     banks = {entry["id"]: entry for entry in load(ART / "audio.json")}
     for clip in clips:
-        if not (clip.get("temporary") is True and clip.get("replaceable") is True):
-            print(f"m310 sfx check: {clip['asset']} is not marked temporary and replaceable", file=sys.stderr)
+        if clip.get("replaceable") is not True or clip.get("temporary") is not False:
+            print(f"m310 sfx check: {clip['asset']} is not a non-temporary replaceable M4.4 cue", file=sys.stderr)
             return 1
         path = ART / clip["file"]
         if not path.exists():
@@ -142,7 +142,7 @@ def main() -> int:
                 if clip["asset"] in text or clip["asset"].split(":", 1)[1] in text:
                     print(f"m310 sfx check: transcript or fixture {path.relative_to(ROOT)} depends on {clip['asset']}", file=sys.stderr)
                     return 1
-    print("ok m310 sfx: 19 replaceable clips (15 new UI/action/object + 4 weather), 4 sound banks, 7 UI cues, default action cue and 2 object cues")
+    print("ok m310 sfx: 19 non-temporary replaceable M4.4 cues (15 UI/action/object + 4 weather), 4 sound banks, 7 UI cues, default action cue and 2 object cues")
     return 0
 
 

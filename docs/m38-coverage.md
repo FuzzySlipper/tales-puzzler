@@ -16,7 +16,7 @@ The reference calibration corpus was used only to count classes and dimensions. 
 
 | Dimension | Reference calibration | Hearthwood target |
 | --- | ---: | --- |
-| Object types | 218 (with 21 placeholder equivalents) | 218 original entries: 197 authored + 21 explicitly marked placeholder-equivalents |
+| Object types | 218 (with 21 placeholder equivalents) | 218 original entries: 197 authored + 21 expansion curios (M4.4 replaced the 21 placeholder-equivalents) |
 | Formula classes | 91 | 91 original formula definitions with the class split below |
 | Room equivalents | 60 custom rooms | 60 original room plans, all 6×8, ten per terrain family |
 | Secret/discovery entries | 122 | 122 original secret object/discovery entries (a flagged subset of the catalog) |
@@ -36,10 +36,10 @@ The reference calibration corpus was used only to count classes and dimensions. 
 | Charms and trophies | 16 |
 | Terrain, weather and landmarks | 16 |
 | Secrets and curios | 45 |
-| Placeholder-equivalents | 21 |
+| Expansion curios (M4.4) | 21 |
 | **Total** | **218** |
 
-`secret_entries: 122` is a flag on 122 catalog entries drawn from the 197 authored entries; placeholder-equivalents are not counted as secret entries. Every catalog entry must carry an id, original name/description, family, tags, art reference, and spawn constraints (terrain family, year range, weight/caps, blocking/movable states). Placeholder-equivalents are marked in the source and in provenance.
+`secret_entries: 122` is a flag on 122 catalog entries drawn from the 197 authored entries; the 21 expansion curios are not counted as secret entries. Every catalog entry must carry an id, original name/description, family, tags, art reference, and spawn constraints (terrain family, year range, weight/caps, blocking/movable states). Placeholder-equivalents are marked in the source and in provenance.
 
 The authoring source will be [source/content/objects.json](../modules/road-cover/source/content/objects.json); the campaign's generated content file is rebuilt from it so the engine has typed, data-first access.
 
@@ -84,7 +84,7 @@ Each room plan carries an original grid, object legend, lock legend, difficulty 
 
 ## Review and acceptance
 
-- Object batch: **M3.8.2 complete.** The 218-entry catalog is in [objects.json](../modules/road-cover/source/content/objects.json), with 194 generated icons, 24 reused accepted sprites, 21 placeholder-equivalents, 122 secret flags, four multi-cell footprints, tags and spawn constraints. Art review board: [road_m38_object_catalog.png](../modules/road-art/source/generated/road_m38_object_catalog.png).
+- Object batch: **M3.8.2 complete; M4.4 replaced placeholders.** The 218-entry catalog is in [objects.json](../modules/road-cover/source/content/objects.json), with 194 generated icons, 24 reused accepted sprites, 21 M4.4 expansion curios (replacing the earlier 21 placeholder-equivalents), 122 secret flags, four multi-cell footprints, tags and spawn constraints. Art review board: [road_m38_object_catalog.png](../modules/road-art/source/generated/road_m38_object_catalog.png).
 - Formula batch: **M3.8.3 complete.** [formulas.json](../modules/road-cover/source/content/formulas.json) holds 91 original formulas with the exact class counts in this ledger, including the reference quantity-class distribution. The generic evaluator in `scripts/recipes.ts` uses one `board_groups("", 1)` query, includes the three legacy group recipes as formula_001–formula_003, and is exposed through `catalog formulas` / `catalog formula`; `tests/m38-formulas.script` is the text-command proof and `tests/m38_formula_check.py` exercises all four multi-cell exemplar classes through the real evaluator. The new formulas use generated M3.8 ingredients so the legacy goldens remain stable until the M3.8.4 content worlds place those ingredients.
 - Room/world batch: **M3.8.4 complete.** [rooms.json](../modules/road-cover/source/content/rooms.json) holds 60 original 6×8 plans with the exact family, flag, year and career-cap counts above; [hearthwood_3x3.json](../modules/road-cover/generators/hearthwood_3x3.json) carves a 3×3 grid, stamps nine room plans from the pool, places key objects and formula-example pieces under budgets, and requires a reachable key group before the locked exit. The hidden `content-world` command opens the generated instance through an inline teleport event; `m38_world_check.py` proves 12 year-one and 8 year-two seeds with real blocking-object reachability, and `save_load_check.py` round-trips the generated area after the formula engine has changed its object state. A visual review board is [road_m38_room_plans.png](../modules/road-art/source/generated/road_m38_room_plans.png).
 - Secret/effect batch: **M3.8.5 complete.** [secrets.json](../modules/road-cover/source/content/secrets.json) maps all 122 flagged catalog objects to Hearthwood discovery entries with area/adjacent/carry conditions, 1/1 caps and text readouts; [effects.json](../modules/road-cover/source/content/effects.json) holds the 42 effects in the 10/6/8/6/6/6 families with year/terrain/weather/ownership conditions, yearly/career caps and bond/energy/resource/charm/secret/trophy outcomes. The `discover`, `secrets`, `secret`, `effects` and `effect` commands are proved by `m38-secrets.script`; discoveries write journal/history and unlock the Secret Almanac codex entry. Effects run at `year-end` and write narrative journal entries; `m38_effect_check.py` confirms all 42 trigger in the 15-year full-career transcript without exceeding career caps.

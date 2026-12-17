@@ -11,7 +11,7 @@ seed 1
   charms_trophies: 16
   terrain_weather: 16
   secrets_curios: 45
-  placeholder_equivalents: 21
+  expansion_curios: 21
   Use catalog objects <family> or catalog object <name-or-id>.
   Use catalog formulas [class] or catalog formula <name-or-id>.
 > catalog object acorn
@@ -32,11 +32,11 @@ seed 1
   A shy Hearthwood creature whose tracks fade in the soft moss.
   Tags: creature, wild, liftable · blocking true · movable true
   Spawn: forest in Hearthwood, Amberfall, Duskwood, Frostmere, Icehollow, Weaver · years 2-15 · weight 1 · region cap 1 · footprint 1x1
-> catalog object m38_placeholder_01
-  Object — Placeholder 01 [m38_placeholder_01]
-  placeholder_equivalents · placeholder · generated art: road-art:m38_prop_placeholder_01
-  A Hearthwood placeholder-equivalent reserved for later content.
-  Tags: placeholder · blocking false · movable false
+> catalog object m38_hearthlight_compass
+  Object — Hearthlight Compass [m38_hearthlight_compass]
+  expansion_curios · generated art: road-art:m38_prop_hearthlight_compass
+  A brass compass that always finds the warmest window.
+  Tags: expansion, crafted, keepsake · blocking false · movable false
   Spawn: none · years 0-0 · weight 0 · region cap 0 · footprint 1x1
 > catalog objects charms_trophies
   Catalog objects — charms_trophies (16).
@@ -56,3 +56,26 @@ seed 1
   Wayfinder's Pin [m38_wayfinder_s_pin] — charms_trophies
   Wayfinder's Stone [m38_wayfinder_s_stone] — charms_trophies
   Woven Knot [m38_woven_knot] — charms_trophies
+> catalog objects expansion_curios
+  Catalog objects — expansion_curios (21).
+  Briar Basket [m38_briar_basket] — expansion_curios
+  Clover Pin [m38_clover_pin] — expansion_curios
+  Copper Dipper [m38_copper_dipper] — expansion_curios
+  Ember Whistle [m38_ember_whistle] — expansion_curios
+  Garden Trowel [m38_garden_trowel] — expansion_curios
+  Hearth Loaf [m38_hearth_loaf] — expansion_curios
+  Hearthlight Compass [m38_hearthlight_compass] — expansion_curios
+  Linen Apron [m38_linen_apron] — expansion_curios
+  Moss-Covered Bell [m38_moss_covered_bell] — expansion_curios
+  Mothwing Charm [m38_mothwing_charm] — expansion_curios
+  Old Orchard Key [m38_old_orchard_key] — expansion_curios
+  Pebble Rune [m38_pebble_rune] — expansion_curios
+  Pinecone Garland [m38_pinecone_garland] — expansion_curios
+  Quiet Windchime [m38_quiet_windchime] — expansion_curios
+  Rain-Catching Cup [m38_rain_catching_cup] — expansion_curios
+  Seed-Swap Box [m38_seed_swap_box] — expansion_curios
+  Silver Thread [m38_silver_thread] — expansion_curios
+  Star-Seed Pouch [m38_star_seed_pouch] — expansion_curios
+  Traveler's Map [m38_traveler_s_map] — expansion_curios
+  Wayfarer's Kettle [m38_wayfarer_s_kettle] — expansion_curios
+  Winterberry Jam [m38_winterberry_jam] — expansion_curios

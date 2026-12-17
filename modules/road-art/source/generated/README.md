@@ -25,3 +25,11 @@ python3 modules/road-art/source/generated/generate_m3_parity.py
 - `generate_m3_parity.py` renders `docs/m35-parity.md` as the reviewable M3 proof/parity board `road_m3_parity_board.png`.
 
 All generators are deterministic (fixed integer hashes/seeds or deterministic math), art uses the locked Hearthwood palette, and no reference game media is read.
+
+## Later batches
+
+- `generate_weather.py` draws the P5 weather icons and writes the four weather cue clips.
+- `generate_m38_objects.py` draws the M3.8 object icons (including the M4.4 expansion curios) and the object-catalog review board.
+- `generate_m39_behaviors.py` renders the M3.9 literal-behavior proof board.
+- `generate_m310_awards.py` renders the M3.10.2 57-award review board.
+- `generate_sfx_placeholders.py` writes the 15 UI/action/object cue clips and the replaceable-cue manifest; the M4.4 pass refreshes those clips and the four weather cues.

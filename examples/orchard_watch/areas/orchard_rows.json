@@ -1,0 +1,122 @@
+{
+  "type": "area",
+  "id": "orchard_rows",
+  "name": "Orchard Rows",
+  "view": "overhead",
+  "turn_mode": "per_action",
+  "board": {
+    "objects_block": true,
+    "carry_across_areas": true
+  },
+  "tilemap": {
+    "tileset": "orchard_tiles",
+    "layers": [
+      [
+        "##########",
+        "#........#",
+        "#.p..p...#",
+        "#........#",
+        "#.p..p...#",
+        "#........#",
+        "#........#",
+        "##########"
+      ]
+    ]
+  },
+  "entries": {
+    "start": {
+      "at": [5, 6],
+      "facing": "north"
+    }
+  },
+  "objects": [
+    {
+      "id": "apple_tree_a",
+      "kind": "apple_tree",
+      "name": "Apple Tree",
+      "at": [2, 1],
+      "aliases": ["tree", "apple"],
+      "description": "A small orchard tree with apples tucked among its leaves.",
+      "blocking": true,
+      "movable": false,
+      "sprite": "road-art:prop_sapling"
+    },
+    {
+      "id": "apple_tree_b",
+      "kind": "apple_tree",
+      "name": "Apple Tree",
+      "at": [4, 1],
+      "aliases": ["tree", "apple"],
+      "description": "A small orchard tree with apples tucked among its leaves.",
+      "blocking": true,
+      "movable": false,
+      "sprite": "road-art:prop_sapling"
+    },
+    {
+      "id": "apple_tree_c",
+      "kind": "apple_tree",
+      "name": "Apple Tree",
+      "at": [6, 1],
+      "aliases": ["tree", "apple"],
+      "description": "A small orchard tree with apples tucked among its leaves.",
+      "blocking": true,
+      "movable": false,
+      "sprite": "road-art:prop_sapling"
+    },
+    {
+      "id": "apple_tree_d",
+      "kind": "apple_tree",
+      "name": "Apple Tree",
+      "at": [8, 1],
+      "aliases": ["tree", "apple"],
+      "description": "A small orchard tree with apples tucked among its leaves.",
+      "blocking": true,
+      "movable": false,
+      "sprite": "road-art:prop_sapling"
+    },
+    {
+      "id": "orchard_berry_a",
+      "kind": "berry_bush",
+      "name": "Berry Bush",
+      "at": [2, 4],
+      "aliases": ["bush", "berries"],
+      "description": "A berry bush at the edge of the orchard row.",
+      "blocking": true,
+      "movable": false,
+      "sprite": "road-art:prop_berry_bush"
+    },
+    {
+      "id": "orchard_berry_b",
+      "kind": "berry_bush",
+      "name": "Berry Bush",
+      "at": [8, 4],
+      "aliases": ["bush", "berries"],
+      "description": "A berry bush at the edge of the orchard row.",
+      "blocking": true,
+      "movable": false,
+      "sprite": "road-art:prop_berry_bush"
+    },
+    {
+      "id": "orchard_bench",
+      "kind": "bench",
+      "name": "Orchard Bench",
+      "at": [5, 4],
+      "aliases": ["bench", "seat"],
+      "description": "A plain bench where the Keeper watches the rows.",
+      "blocking": true,
+      "movable": false,
+      "sprite": "road-art:prop_bench"
+    },
+    {
+      "id": "orchard_sign",
+      "kind": "signpost",
+      "name": "Orchard Sign",
+      "at": [7, 6],
+      "aliases": ["sign", "post"],
+      "description": "A small sign that reads: Pick gently, leave the boughs for tomorrow.",
+      "blocking": true,
+      "movable": false,
+      "sprite": "road-art:prop_signpost"
+    }
+  ]
+}

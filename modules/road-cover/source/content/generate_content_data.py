@@ -224,7 +224,7 @@ def main() -> None:
         "    " + ", ".join(json.dumps(family) for family in [
             "flora", "fauna", "lost_folk", "village_home", "food_forage",
             "crafted_tools", "charms_trophies", "terrain_weather", "secrets_curios",
-            "placeholder_equivalents"
+            "expansion_curios"
         ]),
         "];",
         "",
