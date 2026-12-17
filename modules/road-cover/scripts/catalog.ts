@@ -226,5 +226,15 @@ command("formula-trial", (words, _state) => {
 }, { hidden: true });
 
 command("content-world", (_words, _state) => {
-    op({ op: "run_event", event: "road-cover:enter_content_world" });
+    op({
+        op: "event",
+        event: {
+            kind: "teleport",
+            generator: "road-cover:hearthwood_3x3",
+            instance: "campaign.var.content_world_instance",
+            params: { year: "campaign.var.year" },
+            entry: "entry"
+        }
+    });
+    return;
 }, { hidden: true });

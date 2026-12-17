@@ -3,7 +3,7 @@ title: M3 Certification — Gates, Provenance and Publication
 type: note
 status: active
 tags: [m3, certification, validation, provenance, publication]
-summary: Accepted M3.6.1 gate results and M3.6.2 publication record for Road We Took.
+summary: Accepted M3.6.1 gate results and M3.6.2 publication record, with M3.7 and M3.8 post-certification updates.
 ---
 
 # M3 Certification — Gates, Provenance and Publication
@@ -85,9 +85,23 @@ The workspace is re-pinned to Rusty Tales `7f0280e8` and the pre-M3.8 cleanup is
 - **Full career:** **1,798** transcript lines, byte-identical runs, SHA-256 `f0f087015954ec62c6bc51c26f64dbf28e6b53f0b70069ee7f7a69dedf0f4e88`.
 - **State:** **182** tracked files; 55 runtime assets; 8 proof boards; **69** campaign variables; module graph: 4 areas, 31 events, 24 items, 55 assets, **0 issues**.
 - **Packs:** `road-rules.rpak` identity `e19612734372108aca3c3ff48fca26fc01498282772f69eb2e6ef754f26ef697`; `road-art.rpak` identity `3d20b4d43265b33e93fd25c13b025552b57fdc98e3a16dec784dda9a5e170e1c`; `road-cover.rpak` identity `3ce74918c566706302568bbb67135a34b648b8e4f8870f7cb68389538356045e`.
-- **Remaining:** M3.8 content breadth is not started; M3.9 and M3.10 remain planned; M3.6.3 hard/timed modes remain deferred.
+- **Remaining at that point:** M3.8 content breadth had not started; M3.9 and M3.10 remained planned; M3.6.3 hard/timed modes remained deferred. Section 9 records the M3.8 completion.
 
-## 9. Residuals
+## 9. M3.8 content breadth parity
+
+M3.8 closed across five batches on the pinned `7f0280e8` workspace.
+
+- **M3.8.1 ledger:** [m38-coverage.md](m38-coverage.md) maps the calibration counts and classes to original Hearthwood targets; 218 objects (21 placeholder-equivalents), 91 formula classes, 60 room plans, 122 secrets, 42 effects and a 3x3 world target.
+- **M3.8.2 objects:** 218 original catalog entries with 194 generated one-frame 32x32 sheets, 24 reused sprites, 122 secret flags, four multi-cell footprints and spawn constraints; typed content data and `catalog` text proof.
+- **M3.8.3 formulas:** 91 original formulas matching the 28/55/8 ingredient and 45/26/14 catalyst/remote/priority classes, with four multi-cell exemplars and a one-query evaluator; `catalog formulas` and the hidden `formula-trial` proof.
+- **M3.8.4 rooms/worlds:** 60 original 6x8 plans (10 per terrain family; 43 closed, 8 no-weather, 7 no-teleport, 3 lockless; caps 52/3/1/1/3), 60 fragments, a 3x3 room-grid generator with stamped plans and budgeted pools, reachable key-group lock/locked exit, inline hidden access and a generated-world save/load round trip.
+- **M3.8.5 secrets/effects:** 122 discovery entries and 42 effects in the 10/6/8/6/6/6 families with conditions, caps, narrative results, journal/history entries, discover/secrets/effects text commands and a full-career proof that every effect triggers within its career cap.
+- **Gates:** `bash scripts/check.sh` passes module validation/build, **22/22** seeded transcripts, save/load, 8-seed forest generation, 12 year-one plus 8 year-two 3x3 seeds with real reachability, formula and effect proofs, terrain/audio, weather/energy, provenance and the bespoke UI check.
+- **Full career:** **2,479** transcript lines, byte-identical runs, SHA-256 `1e766862705a382c5452f4a688a4fbb8ee384953e0eb4a11742c49a4b4b577cd`.
+- **State:** **409** tracked files; **249** runtime assets; **10** proof boards; **71** campaign variables; module graph: 4 areas, 31 events, 24 items, 249 assets, **0 issues**.
+- **Remaining:** M3.9 literal 29/29 reactive behavior parity, M3.10 NPC leveling/awards and generated SFX, then M4 shareable base. M3.6.3 hard/timed modes remain deferred.
+
+## 10. Residuals
 
 - **M3.6.3** hard and timed modes remain deferred after the M3.7–M3.10 parity path; they were not attempted as part of this certification.
 - The 29-class matrix is the cover's own taxonomy; the reference flags are mapped in the calibration index and some are composed into campaign-level systems rather than literal one-to-one object flags.
