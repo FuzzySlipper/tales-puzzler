@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import struct
 import sys
+from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -168,9 +169,9 @@ def main() -> int:
             print(f"m38 check: object {oid} has no qualified sprite", file=sys.stderr)
             return 1
         asset = assets.get(sprite_ref.split(":", 1)[1])
-        allowed_media = {"image"} if entry["art_source"] == "generated" else {"image", "sheet"}
+        allowed_media = {"sheet"}
         if not asset or asset.get("media") not in allowed_media:
-            print(f"m38 check: object {oid} sprite {sprite_ref} is not a declared image/sheet asset", file=sys.stderr)
+            print(f"m38 check: object {oid} sprite {sprite_ref} is not a declared sheet asset", file=sys.stderr)
             return 1
         asset_path = ROOT / "modules" / "road-art" / asset["file"]
         if not asset_path.exists():
@@ -184,6 +185,9 @@ def main() -> int:
             width, height = struct.unpack(">II", header[16:24])
             if (width, height) != (32, 32):
                 print(f"m38 check: generated object icon {asset['file']} is {width}x{height}", file=sys.stderr)
+                return 1
+            if asset.get("frame_size") != [32, 32] or asset.get("frame_count") != 1:
+                print(f"m38 check: generated object sheet {asset['id']} needs one 32x32 frame", file=sys.stderr)
                 return 1
         elif entry["art_source"] != "existing":
             print(f"m38 check: object {oid} has unknown art source {entry['art_source']}", file=sys.stderr)
@@ -325,7 +329,117 @@ def main() -> int:
         print("m38 check: generated campaign content_data.ts has no M38_FORMULAS", file=sys.stderr)
         return 1
 
-    print("ok m38 coverage ledger, object catalog and formulas: 218 objects, 21 placeholders, 122 secrets, 194 new icons, 91 formulas, 60 rooms, 42 effects, 3x3 world")
+    rooms_path = CONTENT / "rooms.json"
+    if not rooms_path.exists():
+        print("m38 check: room plan source is missing", file=sys.stderr)
+        return 1
+    room_document = json.loads(rooms_path.read_text())
+    rooms = room_document.get("rooms", [])
+    if len(rooms) != 60 or room_document.get("grid") != [6, 8]:
+        print("m38 check: room catalog must contain 60 plans on a 6x8 grid", file=sys.stderr)
+        return 1
+    formula_ingredients = {ingredient["kind"] for formula in formulas for ingredient in formula["ingredients"]}
+    room_family_counts = Counter()
+    room_caps = Counter()
+    room_flags = Counter()
+    room_ids = []
+    room_feature_ids = set()
+    for room in rooms:
+        rid = room.get("id")
+        room_ids.append(rid)
+        room_family_counts[room.get("family")] += 1
+        room_caps[str(room.get("max_placements"))] += 1
+        for flag in ("lockless", "no_weather", "dont_teleport_objects_in", "closed_side"):
+            room_flags[flag] += 1 if room.get("flags", {}).get(flag) else 0
+        grid = room.get("grid", [])
+        if len(grid) != 8 or any(len(row) != 6 for row in grid):
+            print(f"m38 check: room {rid} is not 6x8", file=sys.stderr)
+            return 1
+        legend = room.get("legend", {})
+        features = room.get("features", {})
+        if not isinstance(legend, dict) or not isinstance(features, dict):
+            print(f"m38 check: room {rid} needs legend and feature maps", file=sys.stderr)
+            return 1
+        used = {glyph for row in grid for glyph in row}
+        if not used.issubset(set(legend)):
+            print(f"m38 check: room {rid} uses a glyph outside its legend", file=sys.stderr)
+            return 1
+        for glyph, feature in features.items():
+            if feature not in object_ids:
+                print(f"m38 check: room {rid} feature {feature} is not in the object catalog", file=sys.stderr)
+                return 1
+            entry = next(entry for entry in objects if entry["id"] == feature)
+            if entry.get("placeholder") or feature in formula_ingredients:
+                print(f"m38 check: room {rid} feature {feature} must not be a placeholder or formula ingredient", file=sys.stderr)
+                return 1
+            room_feature_ids.add(feature)
+        if (room.get("lock_legend") is None) != bool(room["flags"]["lockless"]):
+            print(f"m38 check: room {rid} lock legend and lockless flag disagree", file=sys.stderr)
+            return 1
+    if Counter(room_family_counts.values()) != Counter({10: 6}):
+        print(f"m38 check: room family counts are {dict(room_family_counts)}", file=sys.stderr)
+        return 1
+    if room_flags != Counter({"closed_side": 43, "no_weather": 8, "dont_teleport_objects_in": 7, "lockless": 3}):
+        print(f"m38 check: room flags are {dict(room_flags)}", file=sys.stderr)
+        return 1
+    if room_caps != Counter({"1": 52, "2": 3, "unlimited": 3, "3": 1, "10": 1}):
+        print(f"m38 check: room career placement caps are {dict(room_caps)}", file=sys.stderr)
+        return 1
+    if len(set(room_ids)) != 60:
+        print("m38 check: room ids must be unique", file=sys.stderr)
+        return 1
+    if sum(1 for room in rooms if room.get("min_year") == 1) < 30:
+        print("m38 check: too few year-one room plans", file=sys.stderr)
+        return 1
+
+    fragments_path = ROOT / "modules" / "road-cover" / "fragments" / "m38_rooms.json"
+    if not fragments_path.exists():
+        print("m38 check: generated room fragments are missing", file=sys.stderr)
+        return 1
+    fragment_defs = json.loads(fragments_path.read_text())
+    if len(fragment_defs) != 60 or {entry.get("id") for entry in fragment_defs} != set(room_ids):
+        print("m38 check: fragment pool does not match the room catalog", file=sys.stderr)
+        return 1
+    for fragment, room in zip(fragment_defs, rooms):
+        if fragment.get("rows") != room["grid"] or fragment.get("legend") != room["legend"] or fragment.get("features") != room["features"]:
+            print(f"m38 check: fragment {fragment.get('id')} diverged from its room plan", file=sys.stderr)
+            return 1
+
+    generator_path = ROOT / "modules" / "road-cover" / "generators" / "hearthwood_3x3.json"
+    if not generator_path.exists():
+        print("m38 check: 3x3 content-world generator is missing", file=sys.stderr)
+        return 1
+    generator = json.loads(generator_path.read_text())
+    if generator.get("id") != "hearthwood_3x3" or generator.get("emit", {}).get("id") != "content_world":
+        print("m38 check: 3x3 generator id/emitted area id is wrong", file=sys.stderr)
+        return 1
+    layers = generator.get("layers", [])
+    grid_layer = next((layer for layer in layers if layer.get("step") == "room_grid"), None)
+    if not grid_layer or grid_layer.get("cols") != "3" or grid_layer.get("rows") != "3" or grid_layer.get("room_width") != 6 or grid_layer.get("room_height") != 8:
+        print("m38 check: 3x3 generator grid layer is wrong", file=sys.stderr)
+        return 1
+    stamp_layers = [layer for layer in layers if layer.get("step") == "stamp"]
+    if len(stamp_layers) != 9 or any(len(layer.get("fragments", [])) != 60 for layer in stamp_layers):
+        print("m38 check: 3x3 generator must stamp nine room interiors from the 60-plan pool", file=sys.stderr)
+        return 1
+    stamp_ids = {entry.get("fragment") for layer in stamp_layers for entry in layer.get("fragments", [])}
+    if stamp_ids != set(room_ids):
+        print("m38 check: 3x3 generator stamp pool does not cover the room catalog", file=sys.stderr)
+        return 1
+    key_object = room_document.get("key_object")
+    emitted_features = set(generator.get("emit", {}).get("objects", {}))
+    if key_object not in emitted_features or not room_feature_ids.issubset(emitted_features):
+        print("m38 check: 3x3 generator is missing emitted feature objects", file=sys.stderr)
+        return 1
+    requirements = generator.get("require", [])
+    if not any(req.get("key_group") == key_object and req.get("count") == 3 and req.get("behind_lock") for req in requirements):
+        print("m38 check: 3x3 generator is missing the reachable key-group requirement", file=sys.stderr)
+        return 1
+    if not any(req.get("holds") == "gen.count.room == 9" for req in requirements):
+        print("m38 check: 3x3 generator is missing the nine-room requirement", file=sys.stderr)
+        return 1
+
+    print("ok m38 coverage ledger, catalogs and worlds: 218 objects, 21 placeholders, 122 secrets, 194 new icons, 91 formulas, 60 rooms, 3x3 generator, 42 effects")
     return 0
 
 

@@ -60,6 +60,9 @@ def main() -> int:
         career_prefix = ROOT / "tests" / "m3-year-rollover.script"
         resume_career = work / "resume-career.script"
         career_save = work / "career.save.json"
+        enter_content = work / "enter-content.script"
+        resume_content = work / "resume-content.script"
+        content_save = work / "content.save.json"
         first.write_text("east\nlift\n")
         second.write_text("journal\nfling\njournal\n")
         enter_forest.write_text(
@@ -67,6 +70,8 @@ def main() -> int:
         )
         resume_forest.write_text("west\nwest\nwest\nnorth\nshrine\njournal\n")
         resume_career.write_text("year-end\njournal\n")
+        enter_content.write_text("content-world\nlook\nsurvey\n")
+        resume_content.write_text("look\nsurvey\n")
 
         run(base, first, "--save", str(save))
         resumed = run(base, second, "--load", str(save))
@@ -74,6 +79,8 @@ def main() -> int:
         forest_resumed = run(base, resume_forest, "--load", str(forest_save))
         run(base, career_prefix, "--save", str(career_save))
         career_resumed = run(base, resume_career, "--load", str(career_save))
+        content_entered = run(base, enter_content, "--save", str(content_save))
+        content_resumed = run(base, resume_content, "--load", str(content_save))
 
     required = [
         "wanderlight 60/400, Cold Snap, Laden",
@@ -114,6 +121,20 @@ def main() -> int:
     missing = [line for line in career_required if line not in career_resumed]
     if missing:
         print("mid-career save/load check missing expected state:", file=sys.stderr)
+        for line in missing:
+            print(f"  {line}", file=sys.stderr)
+        return 1
+    content_required = [
+        "Hearthwood Wide [4, 5], facing north",
+        "Survey — road-cover:content_world_content_1:",
+        "m38_dawn_pod 1",
+        "m38_mist_bloom 4",
+        "m38_rain_box 1",
+        "m38_seed_case 1",
+    ]
+    missing = [line for line in content_required if line not in content_entered + content_resumed]
+    if missing:
+        print("3x3 content-world save/load check missing expected state:", file=sys.stderr)
         for line in missing:
             print(f"  {line}", file=sys.stderr)
         return 1

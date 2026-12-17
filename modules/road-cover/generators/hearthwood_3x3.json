@@ -1,0 +1,3052 @@
+{
+  "type": "generator",
+  "id": "hearthwood_3x3",
+  "name": "Hearthwood Wide",
+  "size": [
+    22,
+    28
+  ],
+  "terrain": {
+    "floor": {
+      "glyph": "f"
+    },
+    "wall": {
+      "glyph": "#",
+      "solid": true
+    },
+    "path": {
+      "glyph": "p"
+    },
+    "stream": {
+      "glyph": "w",
+      "solid": true
+    }
+  },
+  "params": {
+    "year": 1
+  },
+  "attempts": 48,
+  "layers": [
+    {
+      "id": "grid",
+      "step": "room_grid",
+      "cols": "3",
+      "rows": "3",
+      "room_width": 6,
+      "room_height": 8,
+      "terrain": "floor",
+      "wall": "wall",
+      "start": "corner",
+      "loops": "0.2",
+      "locked_doors": "1",
+      "locked_door_fields": {
+        "locked": true,
+        "open_when": "has_group('m38_mist_bloom', 3)"
+      }
+    },
+    {
+      "id": "room_0_0",
+      "step": "stamp",
+      "fragments": [
+        {
+          "fragment": "m38_room_01",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_02",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_03",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_04",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_05",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_06",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_07",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_08",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_09",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_10",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_11",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_12",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_13",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_14",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_15",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_16",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_17",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_18",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_19",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_20",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_21",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_22",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_23",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_24",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_25",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_26",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_27",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_28",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_29",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_30",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_31",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_32",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_33",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_34",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_35",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_36",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_37",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_38",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_39",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_40",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_41",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_42",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_43",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_44",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_45",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_46",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_47",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_48",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_49",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_50",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_51",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_52",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_53",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_54",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_55",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_56",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_57",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_58",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_59",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_60",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        }
+      ],
+      "at": [
+        1,
+        1
+      ],
+      "region": false
+    },
+    {
+      "id": "room_0_1",
+      "step": "stamp",
+      "fragments": [
+        {
+          "fragment": "m38_room_01",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_02",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_03",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_04",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_05",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_06",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_07",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_08",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_09",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_10",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_11",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_12",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_13",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_14",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_15",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_16",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_17",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_18",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_19",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_20",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_21",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_22",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_23",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_24",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_25",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_26",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_27",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_28",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_29",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_30",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_31",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_32",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_33",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_34",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_35",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_36",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_37",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_38",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_39",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_40",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_41",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_42",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_43",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_44",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_45",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_46",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_47",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_48",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_49",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_50",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_51",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_52",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_53",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_54",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_55",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_56",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_57",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_58",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_59",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_60",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        }
+      ],
+      "at": [
+        8,
+        1
+      ],
+      "region": false
+    },
+    {
+      "id": "room_0_2",
+      "step": "stamp",
+      "fragments": [
+        {
+          "fragment": "m38_room_01",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_02",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_03",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_04",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_05",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_06",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_07",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_08",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_09",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_10",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_11",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_12",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_13",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_14",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_15",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_16",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_17",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_18",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_19",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_20",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_21",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_22",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_23",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_24",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_25",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_26",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_27",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_28",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_29",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_30",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_31",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_32",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_33",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_34",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_35",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_36",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_37",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_38",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_39",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_40",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_41",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_42",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_43",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_44",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_45",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_46",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_47",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_48",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_49",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_50",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_51",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_52",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_53",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_54",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_55",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_56",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_57",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_58",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_59",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_60",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        }
+      ],
+      "at": [
+        15,
+        1
+      ],
+      "region": false
+    },
+    {
+      "id": "room_1_0",
+      "step": "stamp",
+      "fragments": [
+        {
+          "fragment": "m38_room_01",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_02",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_03",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_04",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_05",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_06",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_07",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_08",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_09",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_10",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_11",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_12",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_13",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_14",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_15",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_16",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_17",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_18",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_19",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_20",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_21",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_22",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_23",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_24",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_25",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_26",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_27",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_28",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_29",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_30",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_31",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_32",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_33",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_34",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_35",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_36",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_37",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_38",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_39",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_40",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_41",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_42",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_43",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_44",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_45",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_46",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_47",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_48",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_49",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_50",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_51",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_52",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_53",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_54",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_55",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_56",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_57",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_58",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_59",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_60",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        }
+      ],
+      "at": [
+        1,
+        10
+      ],
+      "region": false
+    },
+    {
+      "id": "room_1_1",
+      "step": "stamp",
+      "fragments": [
+        {
+          "fragment": "m38_room_01",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_02",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_03",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_04",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_05",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_06",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_07",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_08",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_09",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_10",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_11",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_12",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_13",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_14",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_15",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_16",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_17",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_18",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_19",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_20",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_21",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_22",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_23",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_24",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_25",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_26",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_27",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_28",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_29",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_30",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_31",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_32",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_33",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_34",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_35",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_36",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_37",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_38",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_39",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_40",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_41",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_42",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_43",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_44",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_45",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_46",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_47",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_48",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_49",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_50",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_51",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_52",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_53",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_54",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_55",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_56",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_57",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_58",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_59",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_60",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        }
+      ],
+      "at": [
+        8,
+        10
+      ],
+      "region": false
+    },
+    {
+      "id": "room_1_2",
+      "step": "stamp",
+      "fragments": [
+        {
+          "fragment": "m38_room_01",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_02",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_03",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_04",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_05",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_06",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_07",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_08",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_09",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_10",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_11",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_12",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_13",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_14",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_15",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_16",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_17",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_18",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_19",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_20",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_21",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_22",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_23",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_24",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_25",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_26",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_27",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_28",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_29",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_30",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_31",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_32",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_33",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_34",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_35",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_36",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_37",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_38",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_39",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_40",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_41",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_42",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_43",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_44",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_45",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_46",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_47",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_48",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_49",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_50",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_51",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_52",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_53",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_54",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_55",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_56",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_57",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_58",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_59",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_60",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        }
+      ],
+      "at": [
+        15,
+        10
+      ],
+      "region": false
+    },
+    {
+      "id": "room_2_0",
+      "step": "stamp",
+      "fragments": [
+        {
+          "fragment": "m38_room_01",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_02",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_03",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_04",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_05",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_06",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_07",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_08",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_09",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_10",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_11",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_12",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_13",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_14",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_15",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_16",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_17",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_18",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_19",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_20",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_21",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_22",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_23",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_24",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_25",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_26",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_27",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_28",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_29",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_30",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_31",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_32",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_33",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_34",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_35",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_36",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_37",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_38",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_39",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_40",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_41",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_42",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_43",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_44",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_45",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_46",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_47",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_48",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_49",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_50",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_51",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_52",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_53",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_54",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_55",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_56",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_57",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_58",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_59",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_60",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        }
+      ],
+      "at": [
+        1,
+        19
+      ],
+      "region": false
+    },
+    {
+      "id": "room_2_1",
+      "step": "stamp",
+      "fragments": [
+        {
+          "fragment": "m38_room_01",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_02",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_03",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_04",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_05",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_06",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_07",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_08",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_09",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_10",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_11",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_12",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_13",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_14",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_15",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_16",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_17",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_18",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_19",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_20",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_21",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_22",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_23",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_24",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_25",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_26",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_27",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_28",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_29",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_30",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_31",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_32",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_33",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_34",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_35",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_36",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_37",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_38",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_39",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_40",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_41",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_42",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_43",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_44",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_45",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_46",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_47",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_48",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_49",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_50",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_51",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_52",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_53",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_54",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_55",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_56",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_57",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_58",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_59",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_60",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        }
+      ],
+      "at": [
+        8,
+        19
+      ],
+      "region": false
+    },
+    {
+      "id": "room_2_2",
+      "step": "stamp",
+      "fragments": [
+        {
+          "fragment": "m38_room_01",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_02",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_03",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_04",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_05",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_06",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_07",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_08",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_09",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_10",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_11",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_12",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_13",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_14",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_15",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_16",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_17",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_18",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_19",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_20",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_21",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_22",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_23",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_24",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_25",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_26",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_27",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_28",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_29",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_30",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_31",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_32",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_33",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_34",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_35",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_36",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_37",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_38",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_39",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_40",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_41",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_42",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_43",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_44",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_45",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_46",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_47",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_48",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_49",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_50",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_51",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_52",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_53",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_54",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_55",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_56",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_57",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        },
+        {
+          "fragment": "m38_room_58",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_59",
+          "weight": "1"
+        },
+        {
+          "fragment": "m38_room_60",
+          "weight": "if gen.param.year >= 2 then 1 else 0"
+        }
+      ],
+      "at": [
+        15,
+        19
+      ],
+      "region": false
+    },
+    {
+      "id": "keys",
+      "step": "populate",
+      "budget": "24",
+      "max_per_region": 1,
+      "pool": [
+        {
+          "feature": "m38_mist_bloom",
+          "min": "3",
+          "max": "4",
+          "cost": "1",
+          "weight": "1",
+          "max_per_region": 1,
+          "where": "cell.reachable.entry == 1 and cell.region > 0 and ((cell.x % 7 == 2 or cell.x % 7 == 3 or cell.x % 7 == 5) and (cell.y % 9 == 2 or cell.y % 9 == 3 or cell.y % 9 == 4 or cell.y % 9 == 6 or cell.y % 9 == 7))"
+        }
+      ]
+    },
+    {
+      "id": "pieces",
+      "step": "populate",
+      "budget": "28 + gen.param.year * 4",
+      "max_per_region": 5,
+      "max_types_per_region": 3,
+      "avoid_adjacent": true,
+      "pool": [
+        {
+          "feature": "m38_moon_tendril",
+          "min": "0",
+          "max": "2",
+          "cost": "1",
+          "weight": "1",
+          "max_per_region": 1,
+          "where": "cell.reachable.entry == 1 and cell.region > 0 and ((cell.x % 7 == 2 or cell.x % 7 == 3 or cell.x % 7 == 5) and (cell.y % 9 == 2 or cell.y % 9 == 3 or cell.y % 9 == 4 or cell.y % 9 == 6 or cell.y % 9 == 7))"
+        },
+        {
+          "feature": "m38_rose_hip_tea",
+          "min": "0",
+          "max": "2",
+          "cost": "1",
+          "weight": "1",
+          "max_per_region": 1,
+          "where": "cell.reachable.entry == 1 and cell.region > 0 and ((cell.x % 7 == 2 or cell.x % 7 == 3 or cell.x % 7 == 5) and (cell.y % 9 == 2 or cell.y % 9 == 3 or cell.y % 9 == 4 or cell.y % 9 == 6 or cell.y % 9 == 7))"
+        },
+        {
+          "feature": "m38_berry_bundle",
+          "min": "0",
+          "max": "2",
+          "cost": "1",
+          "weight": "1",
+          "max_per_region": 1,
+          "where": "cell.reachable.entry == 1 and cell.region > 0 and ((cell.x % 7 == 2 or cell.x % 7 == 3 or cell.x % 7 == 5) and (cell.y % 9 == 2 or cell.y % 9 == 3 or cell.y % 9 == 4 or cell.y % 9 == 6 or cell.y % 9 == 7))"
+        },
+        {
+          "feature": "m38_high_hollow",
+          "min": "0",
+          "max": "2",
+          "cost": "1",
+          "weight": "1",
+          "max_per_region": 1,
+          "where": "cell.reachable.entry == 1 and cell.region > 0 and ((cell.x % 7 == 2 or cell.x % 7 == 3 or cell.x % 7 == 5) and (cell.y % 9 == 2 or cell.y % 9 == 3 or cell.y % 9 == 4 or cell.y % 9 == 6 or cell.y % 9 == 7))"
+        },
+        {
+          "feature": "m38_oak_crock",
+          "min": "0",
+          "max": "2",
+          "cost": "1",
+          "weight": "1",
+          "max_per_region": 1,
+          "where": "cell.reachable.entry == 1 and cell.region > 0 and ((cell.x % 7 == 2 or cell.x % 7 == 3 or cell.x % 7 == 5) and (cell.y % 9 == 2 or cell.y % 9 == 3 or cell.y % 9 == 4 or cell.y % 9 == 6 or cell.y % 9 == 7))"
+        },
+        {
+          "feature": "m38_sweeping_barrel",
+          "min": "0",
+          "max": "2",
+          "cost": "1",
+          "weight": "1",
+          "max_per_region": 1,
+          "where": "cell.reachable.entry == 1 and cell.region > 0 and ((cell.x % 7 == 2 or cell.x % 7 == 3 or cell.x % 7 == 5) and (cell.y % 9 == 2 or cell.y % 9 == 3 or cell.y % 9 == 4 or cell.y % 9 == 6 or cell.y % 9 == 7))"
+        },
+        {
+          "feature": "m38_bramble_sugar",
+          "min": "0",
+          "max": "2",
+          "cost": "1",
+          "weight": "1",
+          "max_per_region": 1,
+          "where": "cell.reachable.entry == 1 and cell.region > 0 and ((cell.x % 7 == 2 or cell.x % 7 == 3 or cell.x % 7 == 5) and (cell.y % 9 == 2 or cell.y % 9 == 3 or cell.y % 9 == 4 or cell.y % 9 == 6 or cell.y % 9 == 7))"
+        },
+        {
+          "feature": "m38_linen_mat",
+          "min": "0",
+          "max": "2",
+          "cost": "1",
+          "weight": "1",
+          "max_per_region": 1,
+          "where": "cell.reachable.entry == 1 and cell.region > 0 and ((cell.x % 7 == 2 or cell.x % 7 == 3 or cell.x % 7 == 5) and (cell.y % 9 == 2 or cell.y % 9 == 3 or cell.y % 9 == 4 or cell.y % 9 == 6 or cell.y % 9 == 7))"
+        },
+        {
+          "feature": "m38_dawn_pod",
+          "min": "1",
+          "max": "2",
+          "cost": "1",
+          "weight": "1",
+          "max_per_region": 1,
+          "where": "cell.reachable.entry == 1 and cell.region > 0 and ((cell.x % 7 == 2 or cell.x % 7 == 3 or cell.x % 7 == 5) and (cell.y % 9 == 2 or cell.y % 9 == 3 or cell.y % 9 == 4 or cell.y % 9 == 6 or cell.y % 9 == 7))"
+        },
+        {
+          "feature": "m38_rain_box",
+          "min": "1",
+          "max": "1",
+          "cost": "1",
+          "weight": "1",
+          "max_per_region": 1,
+          "where": "cell.reachable.entry == 1 and cell.region > 0 and ((cell.x % 7 == 2 or cell.x % 7 == 3 or cell.x % 7 == 5) and (cell.y % 9 == 2 or cell.y % 9 == 3 or cell.y % 9 == 4 or cell.y % 9 == 6 or cell.y % 9 == 7))"
+        },
+        {
+          "feature": "m38_briar_lattice",
+          "min": "0",
+          "max": "1",
+          "cost": "3",
+          "weight": "if gen.param.year >= 2 then 1 else 0",
+          "max_per_region": 1,
+          "where": "cell.reachable.entry == 1 and cell.region > 0 and ((cell.x % 7 == 2 or cell.x % 7 == 3 or cell.x % 7 == 5) and (cell.y % 9 == 2 or cell.y % 9 == 3 or cell.y % 9 == 4 or cell.y % 9 == 6 or cell.y % 9 == 7))",
+          "footprint": [
+            1,
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "require": [
+    {
+      "key_group": "m38_mist_bloom",
+      "count": 3,
+      "from": "entry",
+      "to": "exit",
+      "behind_lock": true,
+      "spread_regions": 2,
+      "message": "3 key objects must be reachable before the locked gate across at least 2 rooms"
+    },
+    {
+      "holds": "gen.count.room == 9",
+      "message": "expected a 3x3 world of 9 connected rooms"
+    },
+    {
+      "connected": [
+        "entry",
+        "exit"
+      ],
+      "message": "entry and exit must be connected"
+    }
+  ],
+  "emit": {
+    "view": "overhead",
+    "id": "content_world",
+    "tileset": "deep_forest_terrain",
+    "door": "g",
+    "area": {
+      "name": "Hearthwood Wide",
+      "turn_mode": "per_action",
+      "board": {
+        "objects_block": true,
+        "carry_across_areas": true
+      },
+      "atmosphere": {
+        "ambient": {
+          "sound": "road-art:terrain_ambience",
+          "volume": 0.4,
+          "pitch": 1.0
+        }
+      }
+    },
+    "entries": {
+      "entry": "entry",
+      "exit": "exit"
+    },
+    "cells": {
+      "exit": {
+        "event": "return_to_clearing"
+      }
+    },
+    "objects": {
+      "berry_basket": {
+        "kind": "berry_basket",
+        "name": "Berry Basket",
+        "blocking": true,
+        "movable": true,
+        "description": "A basket of forest berries gathered along the path.",
+        "tags": [
+          "berry",
+          "basket",
+          "food",
+          "liftable"
+        ],
+        "sprite": "road-art:prop_berry_basket"
+      },
+      "boulder": {
+        "kind": "boulder",
+        "name": "Boulder",
+        "blocking": true,
+        "movable": false,
+        "description": "A round grey stone with a cap of moss.",
+        "tags": [
+          "stone",
+          "heavy"
+        ],
+        "sprite": "road-art:prop_boulder"
+      },
+      "flower": {
+        "kind": "flower",
+        "name": "Forest Blossom",
+        "blocking": true,
+        "movable": true,
+        "description": "A pale blossom that hums faintly when its kin are near.",
+        "tags": [
+          "flower",
+          "plant",
+          "liftable",
+          "key"
+        ],
+        "sprite": "road-art:prop_flower"
+      },
+      "lantern": {
+        "kind": "lantern",
+        "name": "Lantern",
+        "blocking": false,
+        "movable": true,
+        "description": "A warm little lantern, waiting to be carried.",
+        "tags": [
+          "light",
+          "lantern"
+        ],
+        "sprite": "road-art:prop_lantern"
+      },
+      "m38_berry_bundle": {
+        "kind": "m38_berry_bundle",
+        "name": "Berry Bundle",
+        "blocking": true,
+        "movable": true,
+        "description": "Foraged along the forest edge and shared at the village table.",
+        "tags": [
+          "food",
+          "forage",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_berry_bundle"
+      },
+      "m38_bramble_cake": {
+        "kind": "m38_bramble_cake",
+        "name": "Bramble Cake",
+        "blocking": true,
+        "movable": true,
+        "description": "Foraged along the forest edge and shared at the village table.",
+        "tags": [
+          "food",
+          "forage",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_bramble_cake"
+      },
+      "m38_bramble_sugar": {
+        "kind": "m38_bramble_sugar",
+        "name": "Bramble Sugar",
+        "blocking": true,
+        "movable": true,
+        "description": "Foraged along the forest edge and shared at the village table.",
+        "tags": [
+          "food",
+          "forage",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_bramble_sugar"
+      },
+      "m38_brass_pick": {
+        "kind": "m38_brass_pick",
+        "name": "Brass Pick",
+        "blocking": true,
+        "movable": true,
+        "description": "A simple Hearthwood tool made to last many seasons.",
+        "tags": [
+          "crafted",
+          "tool",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_brass_pick"
+      },
+      "m38_briar_lattice": {
+        "kind": "m38_briar_lattice",
+        "name": "Briar Lattice",
+        "blocking": true,
+        "movable": true,
+        "description": "A wide Hearthwood landmark that occupies more than one cell.",
+        "tags": [
+          "curio",
+          "secret",
+          "landmark",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_briar_lattice",
+        "footprint": [
+          1,
+          2
+        ]
+      },
+      "m38_carved_pin": {
+        "kind": "m38_carved_pin",
+        "name": "Carved Pin",
+        "blocking": true,
+        "movable": true,
+        "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+        "tags": [
+          "curio",
+          "secret",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_carved_pin"
+      },
+      "m38_carved_press": {
+        "kind": "m38_carved_press",
+        "name": "Carved Press",
+        "blocking": true,
+        "movable": true,
+        "description": "A familiar piece of Hearthwood cottage life.",
+        "tags": [
+          "village",
+          "home",
+          "prop"
+        ],
+        "sprite": "road-art:m38_prop_carved_press"
+      },
+      "m38_clover_seed": {
+        "kind": "m38_clover_seed",
+        "name": "Clover Seed",
+        "blocking": true,
+        "movable": true,
+        "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+        "tags": [
+          "curio",
+          "secret",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_clover_seed"
+      },
+      "m38_dawn_pod": {
+        "kind": "m38_dawn_pod",
+        "name": "Dawn Pod",
+        "blocking": true,
+        "movable": true,
+        "description": "A small Hearthwood plant that holds the forest's quiet light.",
+        "tags": [
+          "plant",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_dawn_pod"
+      },
+      "m38_door_kettle": {
+        "kind": "m38_door_kettle",
+        "name": "Door Kettle",
+        "blocking": true,
+        "movable": true,
+        "description": "A familiar piece of Hearthwood cottage life.",
+        "tags": [
+          "village",
+          "home",
+          "prop"
+        ],
+        "sprite": "road-art:m38_prop_door_kettle"
+      },
+      "m38_dried_apple_bundle": {
+        "kind": "m38_dried_apple_bundle",
+        "name": "Dried Apple Bundle",
+        "blocking": true,
+        "movable": true,
+        "description": "Foraged along the forest edge and shared at the village table.",
+        "tags": [
+          "food",
+          "forage",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_dried_apple_bundle"
+      },
+      "m38_garden_tokens": {
+        "kind": "m38_garden_tokens",
+        "name": "Garden Tokens",
+        "blocking": true,
+        "movable": true,
+        "description": "A simple Hearthwood tool made to last many seasons.",
+        "tags": [
+          "crafted",
+          "tool",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_garden_tokens"
+      },
+      "m38_hearth_cap": {
+        "kind": "m38_hearth_cap",
+        "name": "Hearth Cap",
+        "blocking": true,
+        "movable": true,
+        "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+        "tags": [
+          "curio",
+          "secret",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_hearth_cap"
+      },
+      "m38_herb_pesto": {
+        "kind": "m38_herb_pesto",
+        "name": "Herb Pesto",
+        "blocking": true,
+        "movable": true,
+        "description": "Foraged along the forest edge and shared at the village table.",
+        "tags": [
+          "food",
+          "forage",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_herb_pesto"
+      },
+      "m38_high_hollow": {
+        "kind": "m38_high_hollow",
+        "name": "High Hollow",
+        "blocking": true,
+        "movable": false,
+        "description": "A landmark that marks the forest's changing face and the weather that follows it.",
+        "tags": [
+          "terrain",
+          "landmark"
+        ],
+        "sprite": "road-art:m38_prop_high_hollow"
+      },
+      "m38_hollow_owl": {
+        "kind": "m38_hollow_owl",
+        "name": "Hollow Owl",
+        "blocking": true,
+        "movable": true,
+        "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+        "tags": [
+          "creature",
+          "wild",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_hollow_owl"
+      },
+      "m38_linen_mat": {
+        "kind": "m38_linen_mat",
+        "name": "Linen Mat",
+        "blocking": true,
+        "movable": true,
+        "description": "A familiar piece of Hearthwood cottage life.",
+        "tags": [
+          "village",
+          "home",
+          "prop"
+        ],
+        "sprite": "road-art:m38_prop_linen_mat"
+      },
+      "m38_linen_stool": {
+        "kind": "m38_linen_stool",
+        "name": "Linen Stool",
+        "blocking": true,
+        "movable": true,
+        "description": "A familiar piece of Hearthwood cottage life.",
+        "tags": [
+          "village",
+          "home",
+          "prop"
+        ],
+        "sprite": "road-art:m38_prop_linen_stool"
+      },
+      "m38_mending_pouch": {
+        "kind": "m38_mending_pouch",
+        "name": "Mending Pouch",
+        "blocking": true,
+        "movable": true,
+        "description": "A simple Hearthwood tool made to last many seasons.",
+        "tags": [
+          "crafted",
+          "tool",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_mending_pouch"
+      },
+      "m38_mist_bloom": {
+        "kind": "m38_mist_bloom",
+        "name": "Mist Bloom",
+        "blocking": true,
+        "movable": true,
+        "description": "A small Hearthwood plant that holds the forest's quiet light.",
+        "tags": [
+          "plant",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_mist_bloom"
+      },
+      "m38_mist_fox": {
+        "kind": "m38_mist_fox",
+        "name": "Mist Fox",
+        "blocking": true,
+        "movable": true,
+        "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+        "tags": [
+          "creature",
+          "wild",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_mist_fox"
+      },
+      "m38_moon_cap": {
+        "kind": "m38_moon_cap",
+        "name": "Moon Cap",
+        "blocking": true,
+        "movable": true,
+        "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+        "tags": [
+          "curio",
+          "secret",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_moon_cap"
+      },
+      "m38_moon_tendril": {
+        "kind": "m38_moon_tendril",
+        "name": "Moon Tendril",
+        "blocking": true,
+        "movable": true,
+        "description": "A small Hearthwood plant that holds the forest's quiet light.",
+        "tags": [
+          "plant",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_moon_tendril"
+      },
+      "m38_oak_crock": {
+        "kind": "m38_oak_crock",
+        "name": "Oak Crock",
+        "blocking": true,
+        "movable": true,
+        "description": "A familiar piece of Hearthwood cottage life.",
+        "tags": [
+          "village",
+          "home",
+          "prop"
+        ],
+        "sprite": "road-art:m38_prop_oak_crock"
+      },
+      "m38_pantry_mat": {
+        "kind": "m38_pantry_mat",
+        "name": "Pantry Mat",
+        "blocking": true,
+        "movable": true,
+        "description": "A familiar piece of Hearthwood cottage life.",
+        "tags": [
+          "village",
+          "home",
+          "prop"
+        ],
+        "sprite": "road-art:m38_prop_pantry_mat"
+      },
+      "m38_quiet_lamp": {
+        "kind": "m38_quiet_lamp",
+        "name": "Quiet Lamp",
+        "blocking": true,
+        "movable": true,
+        "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+        "tags": [
+          "curio",
+          "secret",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_quiet_lamp"
+      },
+      "m38_rain_barrel": {
+        "kind": "m38_rain_barrel",
+        "name": "Rain Barrel",
+        "blocking": true,
+        "movable": true,
+        "description": "A familiar piece of Hearthwood cottage life.",
+        "tags": [
+          "village",
+          "home",
+          "prop"
+        ],
+        "sprite": "road-art:m38_prop_rain_barrel"
+      },
+      "m38_rain_box": {
+        "kind": "m38_rain_box",
+        "name": "Rain Box",
+        "blocking": true,
+        "movable": true,
+        "description": "A familiar piece of Hearthwood cottage life.",
+        "tags": [
+          "village",
+          "home",
+          "prop"
+        ],
+        "sprite": "road-art:m38_prop_rain_box"
+      },
+      "m38_rose_hip_tea": {
+        "kind": "m38_rose_hip_tea",
+        "name": "Rose Hip Tea",
+        "blocking": true,
+        "movable": true,
+        "description": "Foraged along the forest edge and shared at the village table.",
+        "tags": [
+          "food",
+          "forage",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_rose_hip_tea"
+      },
+      "m38_runed_stone": {
+        "kind": "m38_runed_stone",
+        "name": "Runed Stone",
+        "blocking": true,
+        "movable": true,
+        "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+        "tags": [
+          "curio",
+          "secret",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_runed_stone"
+      },
+      "m38_seed_pesto": {
+        "kind": "m38_seed_pesto",
+        "name": "Seed Pesto",
+        "blocking": true,
+        "movable": true,
+        "description": "Foraged along the forest edge and shared at the village table.",
+        "tags": [
+          "food",
+          "forage",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_seed_pesto"
+      },
+      "m38_star_shard": {
+        "kind": "m38_star_shard",
+        "name": "Star Shard",
+        "blocking": true,
+        "movable": true,
+        "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+        "tags": [
+          "curio",
+          "secret",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_star_shard"
+      },
+      "m38_sweeping_barrel": {
+        "kind": "m38_sweeping_barrel",
+        "name": "Sweeping Barrel",
+        "blocking": true,
+        "movable": true,
+        "description": "A familiar piece of Hearthwood cottage life.",
+        "tags": [
+          "village",
+          "home",
+          "prop"
+        ],
+        "sprite": "road-art:m38_prop_sweeping_barrel"
+      },
+      "m38_sweeping_box": {
+        "kind": "m38_sweeping_box",
+        "name": "Sweeping Box",
+        "blocking": true,
+        "movable": true,
+        "description": "A familiar piece of Hearthwood cottage life.",
+        "tags": [
+          "village",
+          "home",
+          "prop"
+        ],
+        "sprite": "road-art:m38_prop_sweeping_box"
+      },
+      "m38_tidal_badger": {
+        "kind": "m38_tidal_badger",
+        "name": "Tidal Badger",
+        "blocking": true,
+        "movable": true,
+        "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+        "tags": [
+          "creature",
+          "wild",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_tidal_badger"
+      },
+      "m38_tidal_seed": {
+        "kind": "m38_tidal_seed",
+        "name": "Tidal Seed",
+        "blocking": true,
+        "movable": true,
+        "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+        "tags": [
+          "curio",
+          "secret",
+          "liftable"
+        ],
+        "sprite": "road-art:m38_prop_tidal_seed"
+      },
+      "mushroom": {
+        "kind": "mushroom",
+        "name": "Forest Mushroom",
+        "blocking": true,
+        "movable": true,
+        "description": "A mushroom with a cap as broad as a thumbprint.",
+        "tags": [
+          "plant",
+          "mushroom",
+          "food"
+        ],
+        "sprite": "road-art:prop_mushroom"
+      },
+      "sapling": {
+        "kind": "sapling",
+        "name": "Sapling",
+        "blocking": true,
+        "movable": true,
+        "description": "A young Hearthwood tree. Its roots are still finding the soil.",
+        "tags": [
+          "plant",
+          "wood",
+          "liftable",
+          "sapling"
+        ],
+        "sprite": "road-art:prop_sapling"
+      },
+      "wood_bundle": {
+        "kind": "wood_bundle",
+        "name": "Wood Bundle",
+        "blocking": true,
+        "movable": true,
+        "description": "Two fallen branches bound tightly for the winter store.",
+        "tags": [
+          "wood",
+          "bundle",
+          "liftable"
+        ],
+        "sprite": "road-art:prop_wood_bundle"
+      }
+    }
+  }
+}

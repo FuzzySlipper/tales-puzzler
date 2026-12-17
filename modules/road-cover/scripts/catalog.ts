@@ -224,3 +224,7 @@ command("formula-trial", (words, _state) => {
     say("Formula trial prepared: " + formula.id + " (" + formula.name + ").");
     return;
 }, { hidden: true });
+
+command("content-world", (_words, _state) => {
+    op({ op: "run_event", event: "road-cover:enter_content_world" });
+}, { hidden: true });

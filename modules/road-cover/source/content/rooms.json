@@ -1,0 +1,2701 @@
+{
+  "schema": "road-m38-rooms-v1",
+  "grid": [
+    6,
+    8
+  ],
+  "key_object": "m38_mist_bloom",
+  "counts": {
+    "total": 60,
+    "families": {
+      "Hearthwood": 10,
+      "Amberfall": 10,
+      "Duskwood": 10,
+      "Frostmere": 10,
+      "Icehollow": 10,
+      "Weaver": 10
+    },
+    "lockless": 3,
+    "no_weather": 8,
+    "dont_teleport_objects_in": 7,
+    "rooms_with_closed_side": 43,
+    "max_placements_in_career": {
+      "1": 52,
+      "unlimited": 3,
+      "2": 3,
+      "10": 1,
+      "3": 1
+    },
+    "feature_objects": [
+      "berry_basket",
+      "boulder",
+      "flower",
+      "lantern",
+      "m38_berry_bundle",
+      "m38_bramble_cake",
+      "m38_bramble_sugar",
+      "m38_brass_pick",
+      "m38_carved_pin",
+      "m38_carved_press",
+      "m38_clover_seed",
+      "m38_door_kettle",
+      "m38_dried_apple_bundle",
+      "m38_garden_tokens",
+      "m38_hearth_cap",
+      "m38_herb_pesto",
+      "m38_high_hollow",
+      "m38_hollow_owl",
+      "m38_linen_mat",
+      "m38_linen_stool",
+      "m38_mending_pouch",
+      "m38_mist_fox",
+      "m38_moon_cap",
+      "m38_moon_tendril",
+      "m38_oak_crock",
+      "m38_pantry_mat",
+      "m38_quiet_lamp",
+      "m38_rain_barrel",
+      "m38_rose_hip_tea",
+      "m38_runed_stone",
+      "m38_seed_pesto",
+      "m38_star_shard",
+      "m38_sweeping_barrel",
+      "m38_sweeping_box",
+      "m38_tidal_badger",
+      "m38_tidal_seed",
+      "mushroom",
+      "sapling",
+      "wood_bundle"
+    ]
+  },
+  "rooms": [
+    {
+      "id": "m38_room_01",
+      "name": "Hearthwood Mossy Nook",
+      "family": "Hearthwood",
+      "difficulty": 5,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "f#ffff",
+        "f#ffff",
+        "f#ffff",
+        "ffffff",
+        "ffffff",
+        "fbafff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor"
+      },
+      "features": {
+        "a": "m38_sweeping_barrel",
+        "b": "m38_dried_apple_bundle"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_02",
+      "name": "Hearthwood Quiet Glade",
+      "family": "Hearthwood",
+      "difficulty": 5,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "fb#fff",
+        "ff#fff",
+        "ff#fff",
+        "ffffff",
+        "ffffaf",
+        "fcffff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor"
+      },
+      "features": {
+        "a": "m38_rose_hip_tea",
+        "b": "m38_herb_pesto",
+        "c": "m38_pantry_mat"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_03",
+      "name": "Hearthwood Bright Reach",
+      "family": "Hearthwood",
+      "difficulty": 3,
+      "min_year": 2,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ffcfff",
+        "ffafdf",
+        "ffbfff",
+        "ffffff",
+        "ffffff",
+        "ffffff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor",
+        "d": "floor"
+      },
+      "features": {
+        "a": "m38_mending_pouch",
+        "b": "lantern",
+        "c": "m38_rose_hip_tea",
+        "d": "m38_bramble_cake"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": false
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_04",
+      "name": "Hearthwood Copper Priory",
+      "family": "Hearthwood",
+      "difficulty": 2,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ffffff",
+        "ffbfff",
+        "ffafff",
+        "ffffff",
+        "ffffff",
+        "ffffff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor"
+      },
+      "features": {
+        "a": "berry_basket",
+        "b": "m38_berry_bundle"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": true,
+        "closed_side": false
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_05",
+      "name": "Hearthwood Ember Hollow",
+      "family": "Hearthwood",
+      "difficulty": 5,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ffffff",
+        "ffffcf",
+        "ffbfff",
+        "ffffff",
+        "ffff#f",
+        "ffaf#f",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor"
+      },
+      "features": {
+        "a": "m38_bramble_cake",
+        "b": "m38_bramble_sugar",
+        "c": "m38_oak_crock"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "unlimited"
+    },
+    {
+      "id": "m38_room_06",
+      "name": "Hearthwood Frost Larder",
+      "family": "Hearthwood",
+      "difficulty": 5,
+      "min_year": 2,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "f#ffff",
+        "f#ffaf",
+        "f#bfff",
+        "ffffff",
+        "ffffff",
+        "ffcfdf",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor",
+        "d": "floor"
+      },
+      "features": {
+        "a": "m38_hollow_owl",
+        "b": "m38_dried_apple_bundle",
+        "c": "sapling",
+        "d": "m38_seed_pesto"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_07",
+      "name": "Hearthwood Tidal Cellar",
+      "family": "Hearthwood",
+      "difficulty": 2,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "fbffff",
+        "ffffff",
+        "ffffff",
+        "ffffff",
+        "ffffff",
+        "ffafff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor"
+      },
+      "features": {
+        "a": "m38_pantry_mat",
+        "b": "m38_dried_apple_bundle"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": false
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_08",
+      "name": "Hearthwood Woven Path",
+      "family": "Hearthwood",
+      "difficulty": 3,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "fbffff",
+        "faffff",
+        "ffffff",
+        "ffffff",
+        "ffffcf",
+        "ffffff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor"
+      },
+      "features": {
+        "a": "mushroom",
+        "b": "m38_sweeping_box",
+        "c": "m38_high_hollow"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": false
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_09",
+      "name": "Hearthwood High Rookery",
+      "family": "Hearthwood",
+      "difficulty": 5,
+      "min_year": 2,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ffffff",
+        "ffdfaf",
+        "fbffff",
+        "ffffff",
+        "f##fcf",
+        "f##fff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor",
+        "d": "floor"
+      },
+      "features": {
+        "a": "m38_hollow_owl",
+        "b": "m38_herb_pesto",
+        "c": "m38_sweeping_barrel",
+        "d": "m38_rain_barrel"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": true,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_10",
+      "name": "Hearthwood Soft Dell",
+      "family": "Hearthwood",
+      "difficulty": 2,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ffffff",
+        "ffbfff",
+        "ffffff",
+        "ffffff",
+        "ffffff",
+        "ffafff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor"
+      },
+      "features": {
+        "a": "flower",
+        "b": "mushroom"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": false
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "unlimited"
+    },
+    {
+      "id": "m38_room_11",
+      "name": "Amberfall Quiet Path",
+      "family": "Amberfall",
+      "difficulty": 5,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "f#ffbf",
+        "f#ffff",
+        "f#ffff",
+        "ffffff",
+        "fcpfff",
+        "faffpf",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor"
+      },
+      "features": {
+        "a": "mushroom",
+        "b": "m38_pantry_mat",
+        "c": "m38_seed_pesto"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_12",
+      "name": "Amberfall Bright Rookery",
+      "family": "Amberfall",
+      "difficulty": 5,
+      "min_year": 2,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "fp#fcf",
+        "fa#fff",
+        "ff#fff",
+        "ffffff",
+        "ffffbf",
+        "fdffpf",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor",
+        "d": "floor"
+      },
+      "features": {
+        "a": "m38_mist_fox",
+        "b": "m38_herb_pesto",
+        "c": "m38_berry_bundle",
+        "d": "sapling"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_13",
+      "name": "Amberfall Copper Dell",
+      "family": "Amberfall",
+      "difficulty": 2,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ffffff",
+        "fabfff",
+        "ffffff",
+        "ffffff",
+        "fpffff",
+        "ffpfff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor"
+      },
+      "features": {
+        "a": "m38_dried_apple_bundle",
+        "b": "m38_high_hollow"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": true,
+        "dont_teleport_objects_in": false,
+        "closed_side": false
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_14",
+      "name": "Amberfall Ember Nook",
+      "family": "Amberfall",
+      "difficulty": 5,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ffafff",
+        "fcpfff",
+        "fpffff",
+        "ffffff",
+        "f##fbf",
+        "f##fff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor"
+      },
+      "features": {
+        "a": "m38_pantry_mat",
+        "b": "m38_carved_press",
+        "c": "m38_high_hollow"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_15",
+      "name": "Amberfall Frost Glade",
+      "family": "Amberfall",
+      "difficulty": 3,
+      "min_year": 2,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "fdcfff",
+        "faffff",
+        "ffpfff",
+        "ffffff",
+        "fpbfff",
+        "ffffff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor",
+        "d": "floor"
+      },
+      "features": {
+        "a": "m38_tidal_seed",
+        "b": "m38_moon_tendril",
+        "c": "m38_seed_pesto",
+        "d": "sapling"
+      },
+      "flags": {
+        "lockless": true,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": false
+      },
+      "lock_legend": null,
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_16",
+      "name": "Amberfall Tidal Reach",
+      "family": "Amberfall",
+      "difficulty": 5,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "f#ffff",
+        "f#ffff",
+        "f#ffff",
+        "ffffff",
+        "fbpfaf",
+        "fpffff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor"
+      },
+      "features": {
+        "a": "m38_carved_press",
+        "b": "berry_basket"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": true,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "2"
+    },
+    {
+      "id": "m38_room_17",
+      "name": "Amberfall Woven Priory",
+      "family": "Amberfall",
+      "difficulty": 5,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ff#fpf",
+        "ff#faf",
+        "fb#fff",
+        "ffffff",
+        "fpffff",
+        "ffcfff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor"
+      },
+      "features": {
+        "a": "m38_sweeping_barrel",
+        "b": "m38_rose_hip_tea",
+        "c": "m38_herb_pesto"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_18",
+      "name": "Amberfall High Hollow",
+      "family": "Amberfall",
+      "difficulty": 5,
+      "min_year": 2,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "fbff#f",
+        "ffpf#f",
+        "ffdf#f",
+        "ffffff",
+        "ffafcf",
+        "fpffff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor",
+        "d": "floor"
+      },
+      "features": {
+        "a": "m38_carved_pin",
+        "b": "m38_dried_apple_bundle",
+        "c": "m38_linen_stool",
+        "d": "m38_seed_pesto"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_19",
+      "name": "Amberfall Soft Larder",
+      "family": "Amberfall",
+      "difficulty": 5,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "fbffpf",
+        "ffffff",
+        "ffffpf",
+        "ffffff",
+        "f##faf",
+        "f##fff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor"
+      },
+      "features": {
+        "a": "m38_sweeping_barrel",
+        "b": "flower"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_20",
+      "name": "Amberfall Mossy Cellar",
+      "family": "Amberfall",
+      "difficulty": 5,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ffcfbf",
+        "ffffff",
+        "ffffpf",
+        "ffffff",
+        "ffpf#f",
+        "faff#f",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor"
+      },
+      "features": {
+        "a": "m38_pantry_mat",
+        "b": "m38_high_hollow",
+        "c": "boulder"
+      },
+      "flags": {
+        "lockless": true,
+        "no_weather": true,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": null,
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_21",
+      "name": "Duskwood Bright Hollow",
+      "family": "Duskwood",
+      "difficulty": 5,
+      "min_year": 2,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "fwffff",
+        "fwffff",
+        "fwafff",
+        "ffffff",
+        "fdffff",
+        "fbcfff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor",
+        "d": "floor"
+      },
+      "features": {
+        "a": "m38_quiet_lamp",
+        "b": "m38_bramble_cake",
+        "c": "m38_seed_pesto",
+        "d": "m38_herb_pesto"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_22",
+      "name": "Duskwood Copper Larder",
+      "family": "Duskwood",
+      "difficulty": 5,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ffwfff",
+        "ffwfff",
+        "ffwfbf",
+        "ffffff",
+        "ffffff",
+        "ffffaf",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor"
+      },
+      "features": {
+        "a": "m38_moon_tendril",
+        "b": "m38_dried_apple_bundle"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": true,
+        "dont_teleport_objects_in": true,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_23",
+      "name": "Duskwood Ember Cellar",
+      "family": "Duskwood",
+      "difficulty": 5,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "fcffwf",
+        "fbffwf",
+        "ffffwf",
+        "ffffff",
+        "ffffff",
+        "faffff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor"
+      },
+      "features": {
+        "a": "m38_pantry_mat",
+        "b": "m38_bramble_cake",
+        "c": "m38_seed_pesto"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_24",
+      "name": "Duskwood Frost Path",
+      "family": "Duskwood",
+      "difficulty": 5,
+      "min_year": 2,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ffbfff",
+        "ffffff",
+        "faffff",
+        "ffffff",
+        "fwwfdf",
+        "fwwfcf",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor",
+        "d": "floor"
+      },
+      "features": {
+        "a": "m38_moon_cap",
+        "b": "m38_high_hollow",
+        "c": "m38_linen_mat",
+        "d": "m38_linen_stool"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_25",
+      "name": "Duskwood Tidal Rookery",
+      "family": "Duskwood",
+      "difficulty": 4,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ffffbf",
+        "ffffff",
+        "faffff",
+        "ffffff",
+        "ffffwf",
+        "ffffwf",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor"
+      },
+      "features": {
+        "a": "m38_berry_bundle",
+        "b": "m38_bramble_cake"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_26",
+      "name": "Duskwood Woven Dell",
+      "family": "Duskwood",
+      "difficulty": 5,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "fwffff",
+        "fwffff",
+        "fwffbf",
+        "ffffff",
+        "facfff",
+        "ffffff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor"
+      },
+      "features": {
+        "a": "m38_seed_pesto",
+        "b": "m38_bramble_sugar",
+        "c": "m38_bramble_cake"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_27",
+      "name": "Duskwood High Nook",
+      "family": "Duskwood",
+      "difficulty": 5,
+      "min_year": 2,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "fawfdf",
+        "fcwfff",
+        "ffwfbf",
+        "ffffff",
+        "ffffff",
+        "ffffff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor",
+        "d": "floor"
+      },
+      "features": {
+        "a": "m38_clover_seed",
+        "b": "sapling",
+        "c": "m38_carved_press",
+        "d": "m38_high_hollow"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_28",
+      "name": "Duskwood Soft Glade",
+      "family": "Duskwood",
+      "difficulty": 2,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ffffff",
+        "ffffff",
+        "ffbfff",
+        "ffffff",
+        "ffffff",
+        "ffffaf",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor"
+      },
+      "features": {
+        "a": "m38_bramble_sugar",
+        "b": "m38_oak_crock"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": false
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_29",
+      "name": "Duskwood Mossy Reach",
+      "family": "Duskwood",
+      "difficulty": 5,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ffffff",
+        "fcffbf",
+        "ffffff",
+        "ffffff",
+        "fwwfaf",
+        "fwwfff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor"
+      },
+      "features": {
+        "a": "m38_rose_hip_tea",
+        "b": "m38_high_hollow",
+        "c": "sapling"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "2"
+    },
+    {
+      "id": "m38_room_30",
+      "name": "Duskwood Quiet Priory",
+      "family": "Duskwood",
+      "difficulty": 5,
+      "min_year": 2,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "fdffcf",
+        "ffffaf",
+        "fbffff",
+        "ffffff",
+        "ffffwf",
+        "ffffwf",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor",
+        "d": "floor"
+      },
+      "features": {
+        "a": "m38_clover_seed",
+        "b": "m38_oak_crock",
+        "c": "m38_linen_stool",
+        "d": "m38_linen_mat"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": true,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_31",
+      "name": "Frostmere Copper Glade",
+      "family": "Frostmere",
+      "difficulty": 2,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ffffff",
+        "ffffff",
+        "faffff",
+        "ffffff",
+        "ffffbf",
+        "ffffff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor"
+      },
+      "features": {
+        "a": "m38_carved_press",
+        "b": "m38_rain_barrel"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": false
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "unlimited"
+    },
+    {
+      "id": "m38_room_32",
+      "name": "Frostmere Ember Reach",
+      "family": "Frostmere",
+      "difficulty": 5,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "fbwfaf",
+        "ffwfff",
+        "ffwfff",
+        "ffffff",
+        "ffffcf",
+        "ffffff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor"
+      },
+      "features": {
+        "a": "m38_berry_bundle",
+        "b": "m38_bramble_cake",
+        "c": "m38_high_hollow"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": true,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "10"
+    },
+    {
+      "id": "m38_room_33",
+      "name": "Frostmere Frost Priory",
+      "family": "Frostmere",
+      "difficulty": 3,
+      "min_year": 2,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ffffff",
+        "faffbf",
+        "ffffcf",
+        "ffffff",
+        "ffffff",
+        "fdffff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor",
+        "d": "floor"
+      },
+      "features": {
+        "a": "m38_tidal_seed",
+        "b": "berry_basket",
+        "c": "m38_berry_bundle",
+        "d": "m38_linen_stool"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": false
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_34",
+      "name": "Frostmere Tidal Hollow",
+      "family": "Frostmere",
+      "difficulty": 5,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ffbfff",
+        "ffffff",
+        "ffffff",
+        "ffffff",
+        "fwwfaf",
+        "fwwfff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor"
+      },
+      "features": {
+        "a": "m38_herb_pesto",
+        "b": "m38_berry_bundle"
+      },
+      "flags": {
+        "lockless": true,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": null,
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_35",
+      "name": "Frostmere Woven Larder",
+      "family": "Frostmere",
+      "difficulty": 3,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "fcffff",
+        "ffffff",
+        "fbffff",
+        "ffffff",
+        "ffffff",
+        "faffff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor"
+      },
+      "features": {
+        "a": "m38_high_hollow",
+        "b": "flower",
+        "c": "berry_basket"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": false
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_36",
+      "name": "Frostmere High Cellar",
+      "family": "Frostmere",
+      "difficulty": 5,
+      "min_year": 2,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "fwffff",
+        "fwffbf",
+        "fwffff",
+        "ffffff",
+        "fdffcf",
+        "faffff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor",
+        "d": "floor"
+      },
+      "features": {
+        "a": "m38_moon_cap",
+        "b": "m38_high_hollow",
+        "c": "m38_door_kettle",
+        "d": "m38_dried_apple_bundle"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_37",
+      "name": "Frostmere Soft Path",
+      "family": "Frostmere",
+      "difficulty": 5,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ffwfff",
+        "fbwfff",
+        "ffwfff",
+        "ffffff",
+        "ffffaf",
+        "ffffff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor"
+      },
+      "features": {
+        "a": "lantern",
+        "b": "m38_berry_bundle"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": true,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_38",
+      "name": "Frostmere Mossy Rookery",
+      "family": "Frostmere",
+      "difficulty": 5,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "fbffwf",
+        "ffffwf",
+        "facfwf",
+        "ffffff",
+        "ffffff",
+        "ffffff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor"
+      },
+      "features": {
+        "a": "m38_pantry_mat",
+        "b": "m38_oak_crock",
+        "c": "m38_high_hollow"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_39",
+      "name": "Frostmere Quiet Dell",
+      "family": "Frostmere",
+      "difficulty": 5,
+      "min_year": 2,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ffbfff",
+        "ffffff",
+        "fcdfaf",
+        "ffffff",
+        "fwwfff",
+        "fwwfff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor",
+        "d": "floor"
+      },
+      "features": {
+        "a": "m38_garden_tokens",
+        "b": "m38_sweeping_barrel",
+        "c": "m38_door_kettle",
+        "d": "m38_dried_apple_bundle"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_40",
+      "name": "Frostmere Bright Nook",
+      "family": "Frostmere",
+      "difficulty": 4,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ffffff",
+        "ffffaf",
+        "fbffff",
+        "ffffff",
+        "ffffwf",
+        "ffffwf",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor"
+      },
+      "features": {
+        "a": "m38_pantry_mat",
+        "b": "m38_dried_apple_bundle"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": true,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_41",
+      "name": "Icehollow Ember Rookery",
+      "family": "Icehollow",
+      "difficulty": 5,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "f#ffff",
+        "f#ffff",
+        "f#cfff",
+        "ffffff",
+        "fbffff",
+        "ffafff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor"
+      },
+      "features": {
+        "a": "m38_door_kettle",
+        "b": "berry_basket",
+        "c": "m38_dried_apple_bundle"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_42",
+      "name": "Icehollow Frost Dell",
+      "family": "Icehollow",
+      "difficulty": 5,
+      "min_year": 2,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "fd#fcf",
+        "ff#fff",
+        "ff#faf",
+        "ffffff",
+        "ffffff",
+        "fbffff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor",
+        "d": "floor"
+      },
+      "features": {
+        "a": "m38_tidal_badger",
+        "b": "boulder",
+        "c": "berry_basket",
+        "d": "m38_high_hollow"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "3"
+    },
+    {
+      "id": "m38_room_43",
+      "name": "Icehollow Tidal Nook",
+      "family": "Icehollow",
+      "difficulty": 5,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ffff#f",
+        "faff#f",
+        "ffff#f",
+        "ffffff",
+        "ffbfff",
+        "ffffff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor"
+      },
+      "features": {
+        "a": "m38_door_kettle",
+        "b": "m38_sweeping_box"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": true,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_44",
+      "name": "Icehollow Woven Glade",
+      "family": "Icehollow",
+      "difficulty": 5,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ffffff",
+        "ffbfff",
+        "ffafcf",
+        "ffffff",
+        "f##fff",
+        "f##fff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor"
+      },
+      "features": {
+        "a": "m38_pantry_mat",
+        "b": "m38_oak_crock",
+        "c": "m38_moon_tendril"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_45",
+      "name": "Icehollow High Reach",
+      "family": "Icehollow",
+      "difficulty": 3,
+      "min_year": 2,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ffdfff",
+        "ffffff",
+        "ffffbf",
+        "ffffff",
+        "ffffff",
+        "ffafcf",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor",
+        "d": "floor"
+      },
+      "features": {
+        "a": "m38_hearth_cap",
+        "b": "m38_linen_mat",
+        "c": "m38_linen_stool",
+        "d": "lantern"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": false
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "2"
+    },
+    {
+      "id": "m38_room_46",
+      "name": "Icehollow Soft Priory",
+      "family": "Icehollow",
+      "difficulty": 2,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "fbffff",
+        "ffffff",
+        "ffffaf",
+        "ffffff",
+        "ffffff",
+        "ffffff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor"
+      },
+      "features": {
+        "a": "flower",
+        "b": "m38_sweeping_box"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": false
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_47",
+      "name": "Icehollow Mossy Hollow",
+      "family": "Icehollow",
+      "difficulty": 5,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "fb#fff",
+        "ff#fff",
+        "ff#fff",
+        "ffffff",
+        "ffffff",
+        "facfff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor"
+      },
+      "features": {
+        "a": "m38_bramble_sugar",
+        "b": "m38_herb_pesto",
+        "c": "m38_seed_pesto"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_48",
+      "name": "Icehollow Quiet Larder",
+      "family": "Icehollow",
+      "difficulty": 5,
+      "min_year": 2,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "faff#f",
+        "ffbf#f",
+        "fdff#f",
+        "ffffff",
+        "ffffcf",
+        "ffffff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor",
+        "d": "floor"
+      },
+      "features": {
+        "a": "m38_quiet_lamp",
+        "b": "boulder",
+        "c": "m38_dried_apple_bundle",
+        "d": "m38_herb_pesto"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": true,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_49",
+      "name": "Icehollow Bright Cellar",
+      "family": "Icehollow",
+      "difficulty": 5,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ffffff",
+        "ffffff",
+        "ffafbf",
+        "ffffff",
+        "f##fff",
+        "f##fff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor"
+      },
+      "features": {
+        "a": "m38_bramble_sugar",
+        "b": "m38_pantry_mat"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_50",
+      "name": "Icehollow Copper Path",
+      "family": "Icehollow",
+      "difficulty": 5,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "fcffff",
+        "ffffff",
+        "fbffff",
+        "ffffff",
+        "ffff#f",
+        "ffaf#f",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor"
+      },
+      "features": {
+        "a": "m38_rain_barrel",
+        "b": "m38_sweeping_box",
+        "c": "berry_basket"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_51",
+      "name": "Weaver Frost Larder",
+      "family": "Weaver",
+      "difficulty": 5,
+      "min_year": 2,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "fwafdf",
+        "fwffcf",
+        "fwffff",
+        "ffffff",
+        "fpffff",
+        "fpffbf",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor",
+        "d": "floor"
+      },
+      "features": {
+        "a": "m38_runed_stone",
+        "b": "m38_door_kettle",
+        "c": "lantern",
+        "d": "m38_bramble_sugar"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_52",
+      "name": "Weaver Tidal Cellar",
+      "family": "Weaver",
+      "difficulty": 5,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ffwfff",
+        "ffwfbf",
+        "ffwfaf",
+        "ffffff",
+        "ffffpf",
+        "ffpfff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor"
+      },
+      "features": {
+        "a": "sapling",
+        "b": "m38_dried_apple_bundle"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_53",
+      "name": "Weaver Woven Path",
+      "family": "Weaver",
+      "difficulty": 3,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ffffff",
+        "fcpfpf",
+        "ffbfff",
+        "ffffff",
+        "ffffff",
+        "ffafff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor"
+      },
+      "features": {
+        "a": "m38_bramble_cake",
+        "b": "m38_carved_press",
+        "c": "m38_seed_pesto"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": false
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_54",
+      "name": "Weaver High Rookery",
+      "family": "Weaver",
+      "difficulty": 3,
+      "min_year": 2,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ffpfaf",
+        "ffcfff",
+        "ffpfdf",
+        "ffffff",
+        "ffffbf",
+        "ffffff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor",
+        "d": "floor"
+      },
+      "features": {
+        "a": "m38_brass_pick",
+        "b": "m38_sweeping_barrel",
+        "c": "m38_bramble_cake",
+        "d": "m38_rain_barrel"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": false
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_55",
+      "name": "Weaver Soft Dell",
+      "family": "Weaver",
+      "difficulty": 4,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ffffbf",
+        "fpffff",
+        "faffpf",
+        "ffffff",
+        "ffffwf",
+        "ffffwf",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor"
+      },
+      "features": {
+        "a": "m38_bramble_sugar",
+        "b": "m38_rose_hip_tea"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_56",
+      "name": "Weaver Mossy Nook",
+      "family": "Weaver",
+      "difficulty": 3,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "faffff",
+        "ffpfff",
+        "ffffff",
+        "ffffff",
+        "fcffpf",
+        "ffffbf",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor"
+      },
+      "features": {
+        "a": "sapling",
+        "b": "m38_bramble_sugar",
+        "c": "m38_linen_mat"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": false
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_57",
+      "name": "Weaver Quiet Glade",
+      "family": "Weaver",
+      "difficulty": 3,
+      "min_year": 2,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ffpfff",
+        "fcafff",
+        "fdffff",
+        "ffffff",
+        "ffpfbf",
+        "ffffff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor",
+        "d": "floor"
+      },
+      "features": {
+        "a": "m38_star_shard",
+        "b": "m38_oak_crock",
+        "c": "boulder",
+        "d": "m38_seed_pesto"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": false
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_58",
+      "name": "Weaver Bright Reach",
+      "family": "Weaver",
+      "difficulty": 5,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ffafwf",
+        "fpffwf",
+        "ffffwf",
+        "ffffff",
+        "fbffpf",
+        "ffffff",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor"
+      },
+      "features": {
+        "a": "m38_berry_bundle",
+        "b": "m38_linen_stool"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_59",
+      "name": "Weaver Copper Priory",
+      "family": "Weaver",
+      "difficulty": 5,
+      "min_year": 1,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "fbafcf",
+        "ffpfff",
+        "ffffff",
+        "ffffff",
+        "fwwfff",
+        "fwwfpf",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor"
+      },
+      "features": {
+        "a": "m38_sweeping_barrel",
+        "b": "m38_bramble_cake",
+        "c": "m38_linen_stool"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": false,
+        "dont_teleport_objects_in": false,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    },
+    {
+      "id": "m38_room_60",
+      "name": "Weaver Ember Hollow",
+      "family": "Weaver",
+      "difficulty": 5,
+      "min_year": 2,
+      "max_year": 15,
+      "grid": [
+        "ffffff",
+        "ffffff",
+        "fpcfff",
+        "fpffff",
+        "ffffff",
+        "fbafwf",
+        "ffdfwf",
+        "ffffff"
+      ],
+      "legend": {
+        "f": "floor",
+        "#": "wall",
+        "p": "path",
+        "w": "stream",
+        "a": "floor",
+        "b": "floor",
+        "c": "floor",
+        "d": "floor"
+      },
+      "features": {
+        "a": "wood_bundle",
+        "b": "m38_sweeping_barrel",
+        "c": "m38_door_kettle",
+        "d": "m38_pantry_mat"
+      },
+      "flags": {
+        "lockless": false,
+        "no_weather": true,
+        "dont_teleport_objects_in": true,
+        "closed_side": true
+      },
+      "lock_legend": {
+        "kind": "key_group",
+        "key": "m38_mist_bloom",
+        "count": 1
+      },
+      "max_placements": "1"
+    }
+  ]
+}

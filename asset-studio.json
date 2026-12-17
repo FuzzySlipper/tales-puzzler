@@ -128,7 +128,7 @@
       },
       {
         "id": "proofs",
-        "label": "Generated Proof Boards (P0/P1/P2/P3/P4/P5/M3.8)",
+        "label": "Generated Proof Boards (P0/P1/P2/P3/P4/P5/M3.8 objects & rooms)",
         "runtime": "modules/road-art/source/generated",
         "extensions": [
           ".png"

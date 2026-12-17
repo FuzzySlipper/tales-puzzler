@@ -481,5 +481,12 @@
     "value_type": "text",
     "initial": "'Hearthwood'",
     "description": "The terrain family used by the current year’s Deep Forest."
+  },
+  {
+    "type": "variable",
+    "id": "content_world_instance",
+    "value_type": "text",
+    "initial": "'content_1'",
+    "description": "The generator instance key for the Wide Hearthwood content world."
   }
 ]

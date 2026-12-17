@@ -421,7 +421,12 @@ def sync_assets(generated: list[dict]) -> None:
     for entry in generated:
         asset_id = entry["sprite"].split(":", 1)[1]
         file_path = f"objects/m38/{asset_id.removeprefix('m38_prop_')}.png"
-        item = {"type": "asset", "id": asset_id, "media": "image", "file": file_path, "sampling": "nearest"}
+        item = {
+            "type": "asset", "id": asset_id, "media": "sheet", "file": file_path,
+            "sampling": "nearest", "frame_size": [32, 32], "frame_count": 1,
+            "faces": "right", "anchor": [16, 31], "height": 0.35,
+            "animations": {"idle": {"frames": [0], "fps": 1, "loop": True}},
+        }
         if asset_id in by_id:
             by_id[asset_id].update(item)
         else:

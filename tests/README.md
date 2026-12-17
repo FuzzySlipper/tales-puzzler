@@ -36,11 +36,13 @@ python3 tests/run_tests.py --update   # only after reviewing intentional changes
 
 Scripts ending in `-refusal` intentionally contain a refused command and are run without `--fail-on-refusal`; all other transcripts run with it. Golden output lives in `tests/golden/`.
 
-`tests/save_load_check.py` runs three save/load round trips: a mid-clearing carry/turn check, entering the generated Deep Forest and reloading to use `shrine`/hooks, and a mid-career year-2 forest save resumed to year 3. It checks position, carried state, conditions, turns, generated-area state, script commands and year progression.
+`tests/save_load_check.py` runs four save/load round trips: a mid-clearing carry/turn check, entering the generated Deep Forest and reloading to use `shrine`/hooks, a mid-career year-2 forest save resumed to year 3, and a generated 3x3 content-world save whose formula-crafted Seed Case and key objects must survive. It checks position, carried state, conditions, turns, generated-area state, script commands and year progression.
 
 `tests/generator_check.py` checks `forest_world` over seeds 1..8 twice for identical output, six rooms, required counts, recipe pairs and budgets, then runs each seed's generator output and verifies with real blocking-object reachability that the key flowers and lost folk are reachable before the lock and the exit is behind it.
 
 `tests/terrain_check.py` verifies the P4 terrain sheet, all six family `tile_when` conditions, the forest generator's tileset/ambient wiring, the six-clip ambient bank and every four-second WAV.
+
+`tests/m38_world_check.py` samples the 3x3 `hearthwood_3x3` generator for 12 year-one and 8 year-two seeds, checks room counts, key/formula features and budgets, then runs each area with real blocking-object reachability to prove the key objects are reachable before the lock and the exit is behind it.
 
 `tests/m38_formula_check.py` runs four fresh seeded sessions through the hidden `formula-trial` fixture (plain mult-cell, catalyst, catalyst+remote, and remote+priority) to prove the real formula evaluator consumes ingredients and produces each product.
 
