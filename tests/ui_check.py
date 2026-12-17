@@ -155,8 +155,8 @@ def main() -> int:
             return 1
 
     camp_cam = campaign.get("camera", {})
-    if camp_cam.get("preset") != "overhead" or (camp_cam.get("follow") != "room" and not (7.0 <= float(camp_cam.get("ortho_size", 0)) <= 11.5)):
-        print(f"ui check: campaign.camera should use overhead single-room framing, got {camp_cam!r}", file=sys.stderr)
+    if camp_cam.get("preset") != "overhead" or camp_cam.get("follow") != "room":
+        print(f"ui check: campaign.camera should use overhead room framing (follow='room'), got {camp_cam!r}", file=sys.stderr)
         return 1
     for area_file in (
         "modules/road-cover/areas/m1_clearing.json",

@@ -16,7 +16,7 @@
   "skin": "road-art:hearthwood_board",
   "camera": {
     "preset": "overhead",
-    "ortho_size": 10.7
+    "follow": "room"
   },
   "controls": {
     "hide": [
