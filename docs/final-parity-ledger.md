@@ -67,7 +67,7 @@ All 21 expansion curios are original catalog-only content with generated icons; 
 
 ## Upgrade notes
 
-- **Upstream pin:** `tales.json` pins `../rusty-tales` at `7f0280e8c7556190c6e2022c86eb5102afffe893`. Re-pin only after validating a fresh clone and the workspace build.
+- **Upstream pin:** `tales.json` pins `../rusty-tales` at `acce7cf8f70966e5717f39a3fd8f926430afa83d`. Re-pin only after validating a fresh clone and the workspace build.
 - **Dependencies:** `road-cover` requires `road-rules` and `road-art` at `^1.0.0`; the River Spin example requires only those two modules. `road-rules` stays campaign-free and `road-art` stays presentation-only.
 - **Replacing audio:** follow [sfx-replacement.md](sfx-replacement.md). Keep asset IDs and cue/bank references, update the manifest duration, and re-run `bash scripts/check.sh`. Gameplay transcripts never reference placeholder clip IDs.
 - **Replacing or adding content:** use the source generators under `modules/road-cover/source/content/` and `modules/road-art/source/generated/`, then validate modules before regenerating goldens. Do not hand-edit generated `content_data.ts`.

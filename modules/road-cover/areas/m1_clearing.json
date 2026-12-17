@@ -25,21 +25,33 @@
   },
   "entries": {
     "start": {
-      "at": [4, 6],
+      "at": [
+        4,
+        6
+      ],
       "facing": "north"
     }
   },
   "cells": [
     {
-      "at": [3, 0],
+      "at": [
+        3,
+        0
+      ],
       "passable_when": "has_group('acorn', 2)"
     },
     {
-      "at": [9, 4],
+      "at": [
+        9,
+        4
+      ],
       "event": "enter_forest"
     },
     {
-      "at": [0, 4],
+      "at": [
+        0,
+        4
+      ],
       "event": "enter_village"
     }
   ],
@@ -48,10 +60,21 @@
       "id": "sapling_west",
       "kind": "sapling",
       "name": "Sapling",
-      "at": [1, 2],
-      "aliases": ["sapling", "tree"],
+      "at": [
+        1,
+        2
+      ],
+      "aliases": [
+        "sapling",
+        "tree"
+      ],
       "description": "A young Hearthwood tree. Its roots are still finding the soil.",
-      "tags": ["plant", "wood", "liftable", "sapling"],
+      "tags": [
+        "plant",
+        "wood",
+        "liftable",
+        "sapling"
+      ],
       "blocking": true,
       "movable": true,
       "sprite": "road-art:prop_sapling"
@@ -60,10 +83,20 @@
       "id": "boulder_east",
       "kind": "boulder",
       "name": "Boulder",
-      "at": [8, 2],
-      "aliases": ["boulder", "stone", "rock"],
+      "at": [
+        8,
+        2
+      ],
+      "aliases": [
+        "boulder",
+        "stone",
+        "rock"
+      ],
       "description": "A round grey stone with a cap of moss.",
-      "tags": ["stone", "heavy"],
+      "tags": [
+        "stone",
+        "heavy"
+      ],
       "blocking": true,
       "movable": false,
       "sprite": "road-art:prop_boulder"
@@ -72,10 +105,19 @@
       "id": "berry_bush_north",
       "kind": "berry_bush",
       "name": "Berry Bush",
-      "at": [2, 1],
-      "aliases": ["bush", "berries"],
+      "at": [
+        2,
+        1
+      ],
+      "aliases": [
+        "bush",
+        "berries"
+      ],
       "description": "Bright berries hide among the leaves.",
-      "tags": ["plant", "berry"],
+      "tags": [
+        "plant",
+        "berry"
+      ],
       "blocking": true,
       "movable": true,
       "sprite": "road-art:prop_berry_bush"
@@ -84,10 +126,19 @@
       "id": "flower_east",
       "kind": "flower",
       "name": "Flower",
-      "at": [8, 1],
-      "aliases": ["flower", "blossom"],
+      "at": [
+        8,
+        1
+      ],
+      "aliases": [
+        "flower",
+        "blossom"
+      ],
       "description": "A small cream blossom turning toward the light.",
-      "tags": ["flower", "plant"],
+      "tags": [
+        "flower",
+        "plant"
+      ],
       "blocking": false,
       "movable": true,
       "sprite": "road-art:prop_flower"
@@ -96,10 +147,18 @@
       "id": "mushroom_west",
       "kind": "mushroom",
       "name": "Mushroom",
-      "at": [2, 3],
-      "aliases": ["mushroom", "toadstool"],
+      "at": [
+        2,
+        3
+      ],
+      "aliases": [
+        "mushroom",
+        "toadstool"
+      ],
       "description": "A red-capped mushroom with pale spots.",
-      "tags": ["mushroom"],
+      "tags": [
+        "mushroom"
+      ],
       "blocking": false,
       "movable": true,
       "sprite": "road-art:prop_mushroom"
@@ -108,10 +167,19 @@
       "id": "lantern_path",
       "kind": "lantern",
       "name": "Lantern",
-      "at": [4, 5],
-      "aliases": ["lantern", "light"],
+      "at": [
+        4,
+        5
+      ],
+      "aliases": [
+        "lantern",
+        "light"
+      ],
       "description": "A warm little lantern, waiting to be carried.",
-      "tags": ["light", "lantern"],
+      "tags": [
+        "light",
+        "lantern"
+      ],
       "blocking": false,
       "movable": true,
       "sprite": "road-art:prop_lantern"
@@ -120,10 +188,19 @@
       "id": "waystone_center",
       "kind": "waystone",
       "name": "Waystone",
-      "at": [3, 4],
-      "aliases": ["waystone", "stone"],
+      "at": [
+        3,
+        4
+      ],
+      "aliases": [
+        "waystone",
+        "stone"
+      ],
       "description": "An old waystone with a teal mark worn into its face.",
-      "tags": ["waystone", "stone"],
+      "tags": [
+        "waystone",
+        "stone"
+      ],
       "blocking": true,
       "movable": false,
       "sprite": "road-art:prop_waystone"
@@ -132,10 +209,18 @@
       "id": "signpost_path",
       "kind": "signpost",
       "name": "Signpost",
-      "at": [7, 5],
-      "aliases": ["sign", "signpost"],
-      "description": "A wooden signpost pointing toward the deeper wood.",
-      "tags": ["sign"],
+      "at": [
+        7,
+        5
+      ],
+      "aliases": [
+        "sign",
+        "signpost"
+      ],
+      "description": "A wooden signpost pointing toward the deeper wood. A note beneath reads: lift a loose neighbouring piece, then fling <direction> to slide it.",
+      "tags": [
+        "sign"
+      ],
       "blocking": true,
       "movable": false,
       "sprite": "road-art:prop_signpost"
@@ -144,10 +229,19 @@
       "id": "fallen_branch_south",
       "kind": "fallen_branch",
       "name": "Fallen Branch",
-      "at": [7, 1],
-      "aliases": ["branch", "stick", "wood"],
+      "at": [
+        7,
+        1
+      ],
+      "aliases": [
+        "branch",
+        "stick",
+        "wood"
+      ],
       "description": "A dry branch, light enough to carry.",
-      "tags": ["wood"],
+      "tags": [
+        "wood"
+      ],
       "blocking": false,
       "movable": true,
       "sprite": "road-art:prop_fallen_branch"
@@ -156,10 +250,20 @@
       "id": "acorn_south",
       "kind": "acorn",
       "name": "Acorn",
-      "at": [6, 6],
-      "aliases": ["acorn", "seed"],
-      "description": "A fat acorn with a cap of textured scales.",
-      "tags": ["seed", "acorn", "liftable"],
+      "at": [
+        6,
+        6
+      ],
+      "aliases": [
+        "acorn",
+        "seed"
+      ],
+      "description": "A fat acorn with a cap of textured scales. Lift it, then fling it toward a matching pair.",
+      "tags": [
+        "seed",
+        "acorn",
+        "liftable"
+      ],
       "blocking": true,
       "movable": true,
       "sprite": "road-art:prop_acorn"
@@ -168,10 +272,20 @@
       "id": "acorn_east",
       "kind": "acorn",
       "name": "Acorn",
-      "at": [8, 5],
-      "aliases": ["acorn", "seed"],
-      "description": "A fat acorn with a cap of textured scales.",
-      "tags": ["seed", "acorn", "liftable"],
+      "at": [
+        8,
+        5
+      ],
+      "aliases": [
+        "acorn",
+        "seed"
+      ],
+      "description": "A fat acorn with a cap of textured scales. Lift it, then fling it toward a matching pair.",
+      "tags": [
+        "seed",
+        "acorn",
+        "liftable"
+      ],
       "blocking": true,
       "movable": true,
       "sprite": "road-art:prop_acorn"
@@ -180,10 +294,20 @@
       "id": "acorn_center",
       "kind": "acorn",
       "name": "Acorn",
-      "at": [6, 4],
-      "aliases": ["acorn", "seed"],
-      "description": "A fat acorn with a cap of textured scales.",
-      "tags": ["seed", "acorn", "liftable"],
+      "at": [
+        6,
+        4
+      ],
+      "aliases": [
+        "acorn",
+        "seed"
+      ],
+      "description": "A fat acorn with a cap of textured scales. Lift it, then fling it toward a matching pair.",
+      "tags": [
+        "seed",
+        "acorn",
+        "liftable"
+      ],
       "blocking": true,
       "movable": true,
       "sprite": "road-art:prop_acorn"
@@ -192,10 +316,20 @@
       "id": "lost_folk_west",
       "kind": "lost_folk",
       "name": "Lost Folk",
-      "at": [3, 6],
-      "aliases": ["lost folk", "wanderer"],
-      "description": "Someone who took a wrong turn when the light was low.",
-      "tags": ["person", "lost", "liftable"],
+      "at": [
+        3,
+        6
+      ],
+      "aliases": [
+        "lost folk",
+        "wanderer"
+      ],
+      "description": "Someone who took a wrong turn when the light was low. They are not a speaking actor yet; carry them toward their matching searcher.",
+      "tags": [
+        "person",
+        "lost",
+        "liftable"
+      ],
       "blocking": true,
       "movable": true,
       "facing": "south",
@@ -205,10 +339,19 @@
       "id": "searcher_west",
       "kind": "searcher",
       "name": "Searcher",
-      "at": [1, 6],
-      "aliases": ["searcher", "guide"],
+      "at": [
+        1,
+        6
+      ],
+      "aliases": [
+        "searcher",
+        "guide"
+      ],
       "description": "A neighbour who knows these paths by heart.",
-      "tags": ["person", "searcher"],
+      "tags": [
+        "person",
+        "searcher"
+      ],
       "blocking": true,
       "movable": false,
       "facing": "south",
@@ -218,10 +361,19 @@
       "id": "mossling_east",
       "kind": "critter",
       "name": "Mossling",
-      "at": [8, 3],
-      "aliases": ["mossling", "critter"],
+      "at": [
+        8,
+        3
+      ],
+      "aliases": [
+        "mossling",
+        "critter"
+      ],
       "description": "A round woodland creature with a sprout on its head.",
-      "tags": ["creature", "critter"],
+      "tags": [
+        "creature",
+        "critter"
+      ],
       "blocking": true,
       "movable": false,
       "facing": "south",

@@ -88,4 +88,4 @@ seed 1
 12                              
 13                              
 14                              
-Legend: @=Party at [5, 4] facing north | #=Hedge (blocked) | f=Forest Floor | g=Old Gate
+Legend: @=Party at [5, 4] facing north | #=Hedge (blocked) | f=Forest Floor | g=Old Gate |  =Unexplored fog

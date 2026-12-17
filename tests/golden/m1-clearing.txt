@@ -4,6 +4,8 @@ seed 1
   One Clearing [4, 6], facing north. north: open; east: open; south: wall; west: open; Objects: Lantern (look); Lost Folk (look).
 > look at lantern
   A warm little lantern, waiting to be carried.
+> look at lost folk
+  Someone who took a wrong turn when the light was low. They are not a speaking actor yet; carry them toward their matching searcher.
 > north
   The party moves to [4, 5], facing north.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":1}.
@@ -26,7 +28,7 @@ seed 1
 05  #.w..pp..#
 06  #....p...#
 07   #######  
-Legend: @=Party at [4, 4] facing west | #=Hedge (blocked) | .=Meadow | f=Forest Floor | g=Old Gate | p=Dirt Path | w=Stream (blocked)
+Legend: @=Party at [4, 4] facing west | #=Hedge (blocked) | .=Meadow | f=Forest Floor | g=Old Gate | p=Dirt Path | w=Stream (blocked) |  =Unexplored fog
 > journal
   Road We Took — One Clearing [4, 4] facing west (day 0, 2 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 60/400, Cold Snap)

@@ -76,7 +76,7 @@ seed 1
 05  #....@...#
 06  #........#
 07    ########
-Legend: @=Party at [5, 5] facing west | #=Hedge (blocked) | .=Meadow | g=Old Gate | p=Dirt Path
+Legend: @=Party at [5, 5] facing west | #=Hedge (blocked) | .=Meadow | g=Old Gate | p=Dirt Path |  =Unexplored fog
 > north
   The party moves to [5, 4], facing north.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":14}.

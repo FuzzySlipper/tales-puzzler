@@ -98,7 +98,7 @@ seed 1
 12                              
 13                              
 14                              
-Legend: @=Party at [5, 4] facing north | #=Hedge (blocked) | f=Forest Floor | g=Old Gate
+Legend: @=Party at [5, 4] facing north | #=Hedge (blocked) | f=Forest Floor | g=Old Gate |  =Unexplored fog
 > survey
   Survey — road-cover:deep_forest_year_1: objects acorn 3, berry_basket 1, berry_bush 1, fallen_branch 1, flower 3, lost_folk 4, sapling 3, searcher 2, shrine 1, wood_bundle 1; actors Forager Mossling 1, Mossling 1.
 > journal

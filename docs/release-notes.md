@@ -41,7 +41,7 @@ The workspace also contains the worked [River Spin example](../examples/river_sp
 ## Upgrade notes
 
 - The cover and its dependencies are versioned at `1.0.0`; downstream campaigns can require `road-rules` `^1.0.0` and `road-art` `^1.0.0` without requiring `road-cover`.
-- The paired upstream Rusty Tales checkout is pinned in `tales.json` at `7f0280e8c7556190c6e2022c86eb5102afffe893`.
+- The paired upstream Rusty Tales checkout is pinned in `tales.json` at `acce7cf8f70966e5717f39a3fd8f926430afa83d`.
 - Replace SFX by keeping the asset IDs/cue wiring and updating the replacement manifest; replace art through the source generators and revalidate modules before regenerating goldens.
 - New covers or RPG spins should start with [extension-guide.md](extension-guide.md); keep campaign names, story and HUD out of `road-rules` and `road-art`.
 - The M4.3 release line records packaging and the clean-clone check below; this note stays the feature-and-limits summary for the 1.0.0 cover.

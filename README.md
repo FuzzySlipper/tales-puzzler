@@ -33,7 +33,7 @@ The P0 Hearthwood art is generated from its own source scripts and wired into th
 
 The generator is checked across eight seeds for rooms, budgets, pre-lock keys, reachable exits, recipe pairs, shrine checkpoint entries and deterministic output. **Twenty-nine** seeded golden transcripts, six save/load round trips (including generated areas, the 3×3 content world, formula-mutated object state, mid-career, neighbour progression and award claims), forest and 3×3 generator checks, terrain/audio, weather/energy, the M3.8 catalog/world/formula/effect checks, the M3.9 29/29 literal-behavior proofs, the M3.10 neighbour, 57-award and SFX checks, the M4 extension-examples check and the release-packaging/clean-install check pass under `bash scripts/check.sh`.
 
-**Runtime generation is restored.** The clearing's east gate generates the **Deep Forest** through `forest_world`; script commands and hooks survive the generated area via the `#11802` fix, and the workspace is pinned to `7f0280e8`. The eight-seed generator check still runs the generator directly.
+**Runtime generation is restored.** The clearing's east gate generates the **Deep Forest** through `forest_world`; script commands and hooks survive the generated area via the `#11802` fix, and the workspace is pinned to `acce7cf8`. The eight-seed generator check still runs the generator directly.
 
 **M3.1–M3.10 are complete; M3.6.3 hard/timed modes are deferred and M4 is underway in Asset Studio.** `year-end` closes a year, accumulates career totals, resets per-year counters, opens the next year in Hearthwood Village with a 60-point village reserve plus half of unspent Wanderlight, advances the weather, and keys each year's forest instance (`year_1`, `year_2`, …). `m3-full-career` reaches the year-15 finale and the save/load check resumes mid-career into year 3. The M3 scope and task breakdown are in [docs/m3-career-plan.md](docs/m3-career-plan.md) and are tracked in Asset Studio as milestones **M3.1–M3.10** plus **M4** and their tasks.
 
@@ -141,7 +141,7 @@ The plan recommends **systems parity first**: every mechanic and behavior class 
 
 ```text
 tales-puzzler/
-  tales.json                     workspace manifest; pairs with rusty-tales 7f0280e8
+  tales.json                     workspace manifest; pairs with rusty-tales acce7cf8
   tales.mjs                      paired driver (node tales.mjs tales ... / dev)
   asset-studio.json              Asset Studio project, mounts, palette/style, catalog
   README.md, AGENTS.md, PROVENANCE.md, LICENSE
