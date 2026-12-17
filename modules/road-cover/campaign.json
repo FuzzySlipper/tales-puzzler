@@ -88,6 +88,13 @@
       "done": "campaign.var.reunited >= 1 and campaign.var.planted >= 1"
     },
     {
+      "id": "clearing_gates",
+      "category": "Almanac",
+      "title": "Clearing Gates",
+      "text": "The east gate of One Clearing leads into the Deep Forest. The west gate leads to Hearthwood Village. The north gate opens when two acorns stand together.",
+      "when": "campaign.var.reunited >= 1 and campaign.var.planted >= 1"
+    },
+    {
       "id": "deep_forest",
       "category": "Almanac",
       "title": "The Deep Forest",

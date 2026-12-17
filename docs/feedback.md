@@ -31,7 +31,7 @@ This ledger records Rusty Tales primitives that **Road We Took** needs, the Den 
 | `help` and `observe --section commands` list module script commands; `help <topic>` forwards to the campaign | `7f2ac948`, `acce7cf8` | Makes `lift`, `fling` and the other `road-cover` commands discoverable from the live console. |
 | `localNav` respects blocking `BoardObject`s; wording is `objects (move adjacent)` | `7f2ac948`, `acce7cf8` | Clearing directions now show blocked-by-object readouts instead of false `open` directions. |
 
-Re-pinned to `acce7cf8`. As a module-side follow-up for the same blind-playtest report, the One Clearing signpost, acorn and Lost Folk look descriptions now mention `lift`/`fling` and explain that Lost Folk are carried, not spoken to.
+Re-pinned to `acce7cf8`. As module-side follow-ups for the blind-playtest reports, the One Clearing signpost, acorn and Lost Folk look descriptions mention `lift`/`fling` and explain that Lost Folk are carried, not spoken to. A second re-test added a live `Carrying` HUD readout (with the side of each carried piece), carrying-aware `lift` refusal text, gate directions in the signpost and a `Clearing Gates` Almanac entry shown after the first clearing is complete, and a Mossling look hint.
 
 ## M3.8 prep: primitives adopted or queued from 7f0280e8
 

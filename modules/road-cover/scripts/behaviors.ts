@@ -1,5 +1,29 @@
 // Exploration, area-entry and defeat behaviors.
 
+function carriedSide(dx: number | null, dy: number | null): string {
+    if (dx !== null && dx > 0) return "E";
+    if (dx !== null && dx < 0) return "W";
+    if (dy !== null && dy > 0) return "S";
+    if (dy !== null && dy < 0) return "N";
+    return "here";
+}
+
+function carriedDescription(pieces: Array<{ name: string; dx: number | null; dy: number | null }>): string {
+    return pieces.map((piece) => piece.name + " (" + carriedSide(piece.dx, piece.dy) + ")").join(", ");
+}
+
+function refreshCarryingHud(state: State, removedIds: string[]): void {
+    const b = slice("board");
+    if (!b) {
+        return;
+    }
+    const carried = b.attached.filter((piece) => removedIds.indexOf(piece.id) < 0);
+    const text = carried.length > 0 ? carriedDescription(carried) : "nothing";
+    if (String(state.ui_carrying) !== text) {
+        set("ui_carrying", text);
+    }
+}
+
 function pruneBannedForestObjects(): void {
     const b = slice("board");
     if (!b || b.area.indexOf("deep_forest") < 0) {
@@ -83,12 +107,14 @@ on("turn.after", (event, state) => {
     // board and the campaign's Reunited score rises.
     const searchers = b.objects.filter((o) => o.kind === "searcher");
     const lost = b.objects.filter((o) => o.kind === "lost_folk");
+    const removedIds: string[] = [];
     for (const person of lost) {
         const beside = searchers.some((s) => Math.abs(s.x - person.x) + Math.abs(s.y - person.y) === 1);
         if (!beside) {
             continue;
         }
         op({ op: "destroy_object", id: person.id });
+        removedIds.push(person.id);
         const next = state.reunited + 1;
         set("reunited", next);
         set("ui_reunited", next);
@@ -111,6 +137,7 @@ on("turn.after", (event, state) => {
         break;
     }
 
+    refreshCarryingHud(state, removedIds);
     if (!applyFormulas(state)) {
         return;
     }

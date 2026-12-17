@@ -43,24 +43,28 @@ seed 1
   Lifted 1 piece(s): Stag Drop.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":9}.
   turns is now 9.
+  road-cover: ui_carrying is now Stag Drop (E).
 > behave MoveDrop
   road-cover: {"op":"detach_object","id":"m38_stag_drop_1"}.
   Detached m38_stag_drop_1 at [7, 1].
   MoveDrop: Stag Drop slips free of the harness.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":10}.
   turns is now 10.
+  road-cover: ui_carrying is now nothing.
 > lift
   road-cover: {"op":"attach_object","id":"m38_stag_drop_1"}.
   Attached m38_stag_drop_1 at offset [1, 0].
   Lifted 1 piece(s): Stag Drop.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":11}.
   turns is now 11.
+  road-cover: ui_carrying is now Stag Drop (E).
 > behave DropOneAsFreeMove
   road-cover: {"op":"detach_object","id":"m38_stag_drop_1"}.
   Detached m38_stag_drop_1 at [7, 1].
   DropOneAsFreeMove: Stag Drop is set down without an extra turn.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":12}.
   turns is now 12.
+  road-cover: ui_carrying is now nothing.
 > behave mobility
   road-cover: {"op":"move_object","object":"m38_mossback_otter_1","direction":"west","steps":"1","check_collision":true}.
   Moved m38_mossback_otter_1 from [12, 1] to [11, 1].

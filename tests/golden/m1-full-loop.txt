@@ -8,6 +8,7 @@ seed 1
   Lifted 1 piece(s): Lost Folk.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":1}.
   turns is now 1.
+  road-cover: ui_carrying is now Lost Folk (W).
 > west
   The party moves to [3, 6], facing west.
   Wayfinder loses 1 wanderlight (59 left).
@@ -24,6 +25,7 @@ seed 1
   Wayfinder regains 15 wanderlight (74).
   road-cover: {"op":"apply","do":{"op":"remove_condition","condition":"road-rules:laden","to":"self"}}.
   Wayfinder is no longer Laden.
+  road-cover: ui_carrying is now nothing.
 > east
   The party moves to [4, 6], facing east.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":3}.
@@ -40,6 +42,7 @@ seed 1
   Lifted 1 piece(s): Acorn.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":5}.
   turns is now 5.
+  road-cover: ui_carrying is now Acorn (E).
 > fling
   road-cover: {"op":"slide_object","id":"acorn_south","direction":"east","max_distance":999}.
   Slid acorn_south from [6, 6] to [8, 6] (2 cells, stopped by wall).
@@ -48,6 +51,7 @@ seed 1
   Flung all carried pieces.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":6}.
   turns is now 6.
+  road-cover: ui_carrying is now nothing.
 > north
   The party moves to [5, 5], facing north.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":7}.
@@ -112,6 +116,7 @@ seed 1
   Lifted 1 piece(s): Acorn.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":21}.
   turns is now 21.
+  road-cover: ui_carrying is now Acorn (E).
 > fling
   road-cover: {"op":"slide_object","id":"acorn_center","direction":"east","max_distance":999}.
   Slid acorn_center from [6, 4] to [8, 4] (2 cells, stopped by door).
@@ -120,6 +125,7 @@ seed 1
   Flung all carried pieces.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":22}.
   turns is now 22.
+  road-cover: ui_carrying is now nothing.
   road-cover: {"op":"destroy_object","id":"acorn_center"}.
   Removed acorn_center (acorn) from [8, 4].
   road-cover: {"op":"destroy_object","id":"acorn_east"}.
@@ -134,6 +140,11 @@ seed 1
   planted is now 1.
   Three acorns take root and become a sapling.
   road-cover: crafted_total is now 1.
+> codex
+  [Almanac | DONE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
+  [Almanac] Clearing Gates: The east gate of One Clearing leads into the Deep Forest. The west gate leads to Hearthwood Village. The north gate opens when two acorns stand together.
+  [Almanac] The Wayfinder's Almanac: This book fills as you walk: places you enter, people you befriend, charms you collect, trophies you earn, shrines you warm and roads you lay down are written here. Use codex <title> or journal to read it.
+  [Almanac] Neighbour Awards: Fifty-seven awards wait as neighbours grow from level 1 to level 9: seven keepsakes, thirteen resource gifts, twelve charms, seven trophies, twelve relationship deepenings and six cottage improvements. Use awards to inspect them and claim <award> to collect one. The HUD shows how many are available.
 > year-end
   road-cover: career_reunited is now 1.
   road-cover: career_made is now 1.

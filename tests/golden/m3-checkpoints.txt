@@ -129,6 +129,7 @@ seed 1
   Lifted 1 piece(s): Lost Folk.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":21}.
   turns is now 21.
+  road-cover: ui_carrying is now Lost Folk (W).
 > north
   The party moves to [6, 4], facing north.
   Wayfinder loses 1 wanderlight (59 left).

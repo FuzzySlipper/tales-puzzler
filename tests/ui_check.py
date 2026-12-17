@@ -68,7 +68,19 @@ def main() -> int:
     if not weather or weather.get("icon") != "{ui_weather_icon}":
         print("ui check: weather action does not bind the dynamic weather icon", file=sys.stderr)
         return 1
+    notes = [
+        entry.get("text")
+        for control in panel.get("body", [])
+        for entry in control.get("body", [])
+        if isinstance(entry, dict) and entry.get("kind") == "text"
+    ]
+    if "Carrying {$scripts.road-cover.ui_carrying}" not in notes:
+        print("ui check: board HUD has no Carrying readout", file=sys.stderr)
+        return 1
     module = load("modules/road-cover/module.json")
+    if module.get("scripts", {}).get("state", {}).get("ui_carrying") != "nothing":
+        print("ui check: carrying HUD state is not initialized", file=sys.stderr)
+        return 1
     if module.get("scripts", {}).get("state", {}).get("ui_weather_icon") != "road-art:weather_cold_snap":
         print("ui check: weather HUD icon state is not initialized", file=sys.stderr)
         return 1

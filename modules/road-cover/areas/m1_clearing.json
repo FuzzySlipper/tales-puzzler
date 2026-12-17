@@ -217,7 +217,7 @@
         "sign",
         "signpost"
       ],
-      "description": "A wooden signpost pointing toward the deeper wood. A note beneath reads: lift a loose neighbouring piece, then fling <direction> to slide it.",
+      "description": "A wooden signpost pointing toward the deeper wood. A note beneath reads: lift a loose neighbouring piece, then fling <direction> to slide it. The east gate leads to the Deep Forest; the west gate leads to Hearthwood Village; the north gate opens when two acorns stand together.",
       "tags": [
         "sign"
       ],
@@ -369,7 +369,7 @@
         "mossling",
         "critter"
       ],
-      "description": "A round woodland creature with a sprout on its head.",
+      "description": "A round woodland creature with a sprout on its head. It is not a speaking actor; it hops away when you come close.",
       "tags": [
         "creature",
         "critter"

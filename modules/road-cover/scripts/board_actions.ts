@@ -26,7 +26,7 @@ command("lift", (_words, _state) => {
         return "there is no board here.";
     }
     if (b.attached.length > 0) {
-        return "already carrying pieces; fling them first.";
+        return "already carrying " + carriedDescription(b.attached) + "; fling them first.";
     }
     const pickable = b.objects.filter((o) => isLiftable(o, b.party.x, b.party.y));
     if (pickable.length === 0) {

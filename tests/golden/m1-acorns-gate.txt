@@ -12,6 +12,7 @@ seed 1
   Lifted 1 piece(s): Acorn.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":2}.
   turns is now 2.
+  road-cover: ui_carrying is now Acorn (E).
 > fling
   road-cover: {"op":"slide_object","id":"acorn_south","direction":"east","max_distance":999}.
   Slid acorn_south from [6, 6] to [8, 6] (2 cells, stopped by wall).
@@ -20,6 +21,7 @@ seed 1
   Flung all carried pieces.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":3}.
   turns is now 3.
+  road-cover: ui_carrying is now nothing.
 > north
   The party moves to [5, 5], facing north.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":4}.
@@ -96,6 +98,7 @@ seed 1
   Lifted 1 piece(s): Acorn.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":18}.
   turns is now 18.
+  road-cover: ui_carrying is now Acorn (E).
 > fling
   road-cover: {"op":"slide_object","id":"acorn_center","direction":"east","max_distance":999}.
   Slid acorn_center from [6, 4] to [8, 4] (2 cells, stopped by door).
@@ -104,6 +107,7 @@ seed 1
   Flung all carried pieces.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":19}.
   turns is now 19.
+  road-cover: ui_carrying is now nothing.
   road-cover: {"op":"destroy_object","id":"acorn_center"}.
   Removed acorn_center (acorn) from [8, 4].
   road-cover: {"op":"destroy_object","id":"acorn_east"}.

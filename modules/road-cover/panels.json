@@ -60,6 +60,11 @@
             "kind": "text",
             "style": "note",
             "text": "Falls {$scripts.road-cover.ui_falls}"
+          },
+          {
+            "kind": "text",
+            "style": "note",
+            "text": "Carrying {$scripts.road-cover.ui_carrying}"
           }
         ]
       },

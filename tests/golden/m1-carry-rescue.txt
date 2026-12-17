@@ -10,6 +10,7 @@ seed 1
   Lifted 1 piece(s): Lost Folk.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":1}.
   turns is now 1.
+  road-cover: ui_carrying is now Lost Folk (W).
 > journal
   Road We Took — One Clearing [4, 6] facing north (day 0, 0 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 60/400, Cold Snap, Laden)
@@ -36,6 +37,7 @@ seed 1
   Wayfinder regains 15 wanderlight (74).
   road-cover: {"op":"apply","do":{"op":"remove_condition","condition":"road-rules:laden","to":"self"}}.
   Wayfinder is no longer Laden.
+  road-cover: ui_carrying is now nothing.
 > journal
   Road We Took — One Clearing [3, 6] facing west (day 0, 1 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 74/400, Cold Snap)
