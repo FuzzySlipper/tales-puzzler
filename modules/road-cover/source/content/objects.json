@@ -1,0 +1,8226 @@
+{
+  "schema": "road-m38-objects-v1",
+  "targets": {
+    "flora": 24,
+    "fauna": 20,
+    "lost_folk": 14,
+    "village_home": 24,
+    "food_forage": 18,
+    "crafted_tools": 20,
+    "charms_trophies": 16,
+    "terrain_weather": 16,
+    "secrets_curios": 45,
+    "placeholder_equivalents": 21
+  },
+  "counts": {
+    "total": 218,
+    "placeholder_equivalents": 21,
+    "secret_entries": 122,
+    "generated_art": 194,
+    "existing_art": 24,
+    "multi_cell": 4
+  },
+  "objects": [
+    {
+      "id": "acorn",
+      "name": "Acorn",
+      "family": "flora",
+      "description": "A fat acorn with a cap of textured scales.",
+      "tags": [
+        "seed",
+        "acorn",
+        "liftable"
+      ],
+      "sprite": "road-art:prop_acorn",
+      "art_source": "existing",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_amber_thistle",
+      "name": "Amber Thistle",
+      "family": "flora",
+      "description": "A small Hearthwood plant that holds the forest's quiet light.",
+      "tags": [
+        "plant",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_amber_thistle",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "berry_bush",
+      "name": "Berry Bush",
+      "family": "flora",
+      "description": "Bright berries hide among the leaves.",
+      "tags": [
+        "plant",
+        "berry",
+        "liftable"
+      ],
+      "sprite": "road-art:prop_berry_bush",
+      "art_source": "existing",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_bramble_tuft",
+      "name": "Bramble Tuft",
+      "family": "flora",
+      "description": "A small Hearthwood plant that holds the forest's quiet light.",
+      "tags": [
+        "plant",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_bramble_tuft",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_bright_fern",
+      "name": "Bright Fern",
+      "family": "flora",
+      "description": "A small Hearthwood plant that holds the forest's quiet light.",
+      "tags": [
+        "plant",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_bright_fern",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_clover_reed",
+      "name": "Clover Reed",
+      "family": "flora",
+      "description": "A small Hearthwood plant that holds the forest's quiet light.",
+      "tags": [
+        "plant",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_clover_reed",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_copper_blossom",
+      "name": "Copper Blossom",
+      "family": "flora",
+      "description": "A small Hearthwood plant that holds the forest's quiet light.",
+      "tags": [
+        "plant",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_copper_blossom",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_dawn_pod",
+      "name": "Dawn Pod",
+      "family": "flora",
+      "description": "A small Hearthwood plant that holds the forest's quiet light.",
+      "tags": [
+        "plant",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_dawn_pod",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_ember_petal",
+      "name": "Ember Petal",
+      "family": "flora",
+      "description": "A small Hearthwood plant that holds the forest's quiet light.",
+      "tags": [
+        "plant",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_ember_petal",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "fallen_branch",
+      "name": "Fallen Branch",
+      "family": "flora",
+      "description": "A dry branch, light enough to carry.",
+      "tags": [
+        "wood",
+        "liftable"
+      ],
+      "sprite": "road-art:prop_fallen_branch",
+      "art_source": "existing",
+      "secret": true,
+      "placeholder": false,
+      "blocking": false,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": false,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "flower",
+      "name": "Forest Blossom",
+      "family": "flora",
+      "description": "A pale blossom that hums faintly when its kin are near.",
+      "tags": [
+        "flower",
+        "plant",
+        "liftable",
+        "key"
+      ],
+      "sprite": "road-art:prop_flower",
+      "art_source": "existing",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "mushroom",
+      "name": "Forest Mushroom",
+      "family": "flora",
+      "description": "A mushroom with a cap as broad as a thumbprint.",
+      "tags": [
+        "plant",
+        "mushroom",
+        "food"
+      ],
+      "sprite": "road-art:prop_mushroom",
+      "art_source": "existing",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_honey_sprig",
+      "name": "Honey Sprig",
+      "family": "flora",
+      "description": "A small Hearthwood plant that holds the forest's quiet light.",
+      "tags": [
+        "plant",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_honey_sprig",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_mist_bloom",
+      "name": "Mist Bloom",
+      "family": "flora",
+      "description": "A small Hearthwood plant that holds the forest's quiet light.",
+      "tags": [
+        "plant",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_mist_bloom",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_mist_reed",
+      "name": "Mist Reed",
+      "family": "flora",
+      "description": "A small Hearthwood plant that holds the forest's quiet light.",
+      "tags": [
+        "plant",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_mist_reed",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_moon_tendril",
+      "name": "Moon Tendril",
+      "family": "flora",
+      "description": "A small Hearthwood plant that holds the forest's quiet light.",
+      "tags": [
+        "plant",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_moon_tendril",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_mossy_cap",
+      "name": "Mossy Cap",
+      "family": "flora",
+      "description": "A small Hearthwood plant that holds the forest's quiet light.",
+      "tags": [
+        "plant",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_mossy_cap",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_pale_seed",
+      "name": "Pale Seed",
+      "family": "flora",
+      "description": "A small Hearthwood plant that holds the forest's quiet light.",
+      "tags": [
+        "plant",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_pale_seed",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_quiet_frond",
+      "name": "Quiet Frond",
+      "family": "flora",
+      "description": "A small Hearthwood plant that holds the forest's quiet light.",
+      "tags": [
+        "plant",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_quiet_frond",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_rain_vine",
+      "name": "Rain Vine",
+      "family": "flora",
+      "description": "A small Hearthwood plant that holds the forest's quiet light.",
+      "tags": [
+        "plant",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_rain_vine",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "sapling",
+      "name": "Sapling",
+      "family": "flora",
+      "description": "A young Hearthwood tree. Its roots are still finding the soil.",
+      "tags": [
+        "plant",
+        "wood",
+        "liftable",
+        "sapling"
+      ],
+      "sprite": "road-art:prop_sapling",
+      "art_source": "existing",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_sun_tuft",
+      "name": "Sun Tuft",
+      "family": "flora",
+      "description": "A small Hearthwood plant that holds the forest's quiet light.",
+      "tags": [
+        "plant",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_sun_tuft",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_sun_vine",
+      "name": "Sun Vine",
+      "family": "flora",
+      "description": "A small Hearthwood plant that holds the forest's quiet light.",
+      "tags": [
+        "plant",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_sun_vine",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_wild_blossom",
+      "name": "Wild Blossom",
+      "family": "flora",
+      "description": "A small Hearthwood plant that holds the forest's quiet light.",
+      "tags": [
+        "plant",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_wild_blossom",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_briar_finch",
+      "name": "Briar Finch",
+      "family": "fauna",
+      "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+      "tags": [
+        "creature",
+        "wild",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_briar_finch",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_copper_hare",
+      "name": "Copper Hare",
+      "family": "fauna",
+      "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+      "tags": [
+        "creature",
+        "wild",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_copper_hare",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_copper_squirrel",
+      "name": "Copper Squirrel",
+      "family": "fauna",
+      "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+      "tags": [
+        "creature",
+        "wild",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_copper_squirrel",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_dusk_hare",
+      "name": "Dusk Hare",
+      "family": "fauna",
+      "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+      "tags": [
+        "creature",
+        "wild",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_dusk_hare",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_dusk_heron",
+      "name": "Dusk Heron",
+      "family": "fauna",
+      "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+      "tags": [
+        "creature",
+        "wild",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_dusk_heron",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_dusk_owl",
+      "name": "Dusk Owl",
+      "family": "fauna",
+      "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+      "tags": [
+        "creature",
+        "wild",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_dusk_owl",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_dusk_shrew",
+      "name": "Dusk Shrew",
+      "family": "fauna",
+      "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+      "tags": [
+        "creature",
+        "wild",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_dusk_shrew",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_ember_owl",
+      "name": "Ember Owl",
+      "family": "fauna",
+      "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+      "tags": [
+        "creature",
+        "wild",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_ember_owl",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_ember_shrew",
+      "name": "Ember Shrew",
+      "family": "fauna",
+      "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+      "tags": [
+        "creature",
+        "wild",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_ember_shrew",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_frost_squirrel",
+      "name": "Frost Squirrel",
+      "family": "fauna",
+      "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+      "tags": [
+        "creature",
+        "wild",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_frost_squirrel",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_hollow_owl",
+      "name": "Hollow Owl",
+      "family": "fauna",
+      "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+      "tags": [
+        "creature",
+        "wild",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_hollow_owl",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_hollow_thrush",
+      "name": "Hollow Thrush",
+      "family": "fauna",
+      "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+      "tags": [
+        "creature",
+        "wild",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_hollow_thrush",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_hollow_wren",
+      "name": "Hollow Wren",
+      "family": "fauna",
+      "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+      "tags": [
+        "creature",
+        "wild",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_hollow_wren",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_mist_fox",
+      "name": "Mist Fox",
+      "family": "fauna",
+      "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+      "tags": [
+        "creature",
+        "wild",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_mist_fox",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_mist_wren",
+      "name": "Mist Wren",
+      "family": "fauna",
+      "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+      "tags": [
+        "creature",
+        "wild",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_mist_wren",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_mossback_otter",
+      "name": "Mossback Otter",
+      "family": "fauna",
+      "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+      "tags": [
+        "creature",
+        "wild",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_mossback_otter",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "critter",
+      "name": "Mossling",
+      "family": "fauna",
+      "description": "A shy mossling that hops away when the Wayfinder comes near.",
+      "tags": [
+        "critter",
+        "mossling",
+        "wild"
+      ],
+      "sprite": "road-art:critter_stills",
+      "art_source": "existing",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_reed_badger",
+      "name": "Reed Badger",
+      "family": "fauna",
+      "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+      "tags": [
+        "creature",
+        "wild",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_reed_badger",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_tidal_badger",
+      "name": "Tidal Badger",
+      "family": "fauna",
+      "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+      "tags": [
+        "creature",
+        "wild",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_tidal_badger",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_tidal_squirrel",
+      "name": "Tidal Squirrel",
+      "family": "fauna",
+      "description": "A shy Hearthwood creature whose tracks fade in the soft moss.",
+      "tags": [
+        "creature",
+        "wild",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_tidal_squirrel",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_briar_weaver",
+      "name": "Briar Weaver",
+      "family": "lost_folk",
+      "description": "Someone who lost the path when the lanterns guttered; they still remember the way home.",
+      "tags": [
+        "person",
+        "lost",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_briar_weaver",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_dusk_carter",
+      "name": "Dusk Carter",
+      "family": "lost_folk",
+      "description": "Someone who lost the path when the lanterns guttered; they still remember the way home.",
+      "tags": [
+        "person",
+        "lost",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_dusk_carter",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_dusk_forager",
+      "name": "Dusk Forager",
+      "family": "lost_folk",
+      "description": "Someone who lost the path when the lanterns guttered; they still remember the way home.",
+      "tags": [
+        "person",
+        "lost",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_dusk_forager",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_frost_carter",
+      "name": "Frost Carter",
+      "family": "lost_folk",
+      "description": "Someone who lost the path when the lanterns guttered; they still remember the way home.",
+      "tags": [
+        "person",
+        "lost",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_frost_carter",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_frost_forager",
+      "name": "Frost Forager",
+      "family": "lost_folk",
+      "description": "Someone who lost the path when the lanterns guttered; they still remember the way home.",
+      "tags": [
+        "person",
+        "lost",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_frost_forager",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "lost_folk",
+      "name": "Lost Folk",
+      "family": "lost_folk",
+      "description": "Someone who took a wrong turn when the light was low.",
+      "tags": [
+        "person",
+        "lost",
+        "liftable"
+      ],
+      "sprite": "road-art:lost_folk_stills",
+      "art_source": "existing",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_moss_coat_spinner",
+      "name": "Moss-Coat Spinner",
+      "family": "lost_folk",
+      "description": "Someone who lost the path when the lanterns guttered; they still remember the way home.",
+      "tags": [
+        "person",
+        "lost",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_moss_coat_spinner",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_pale_potter",
+      "name": "Pale Potter",
+      "family": "lost_folk",
+      "description": "Someone who lost the path when the lanterns guttered; they still remember the way home.",
+      "tags": [
+        "person",
+        "lost",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_pale_potter",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_pale_woodcutter",
+      "name": "Pale Woodcutter",
+      "family": "lost_folk",
+      "description": "Someone who lost the path when the lanterns guttered; they still remember the way home.",
+      "tags": [
+        "person",
+        "lost",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_pale_woodcutter",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "searcher",
+      "name": "Searcher",
+      "family": "lost_folk",
+      "description": "A neighbour who knows these paths by heart.",
+      "tags": [
+        "person",
+        "searcher"
+      ],
+      "sprite": "road-art:searcher_stills",
+      "art_source": "existing",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": false,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_wandering_baker",
+      "name": "Wandering Baker",
+      "family": "lost_folk",
+      "description": "Someone who lost the path when the lanterns guttered; they still remember the way home.",
+      "tags": [
+        "person",
+        "lost",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_wandering_baker",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_wandering_carter",
+      "name": "Wandering Carter",
+      "family": "lost_folk",
+      "description": "Someone who lost the path when the lanterns guttered; they still remember the way home.",
+      "tags": [
+        "person",
+        "lost",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_wandering_carter",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_wandering_gardener",
+      "name": "Wandering Gardener",
+      "family": "lost_folk",
+      "description": "Someone who lost the path when the lanterns guttered; they still remember the way home.",
+      "tags": [
+        "person",
+        "lost",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_wandering_gardener",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_wayfaring_keeper",
+      "name": "Wayfaring Keeper",
+      "family": "lost_folk",
+      "description": "Someone who lost the path when the lanterns guttered; they still remember the way home.",
+      "tags": [
+        "person",
+        "lost",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_wayfaring_keeper",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_carved_press",
+      "name": "Carved Press",
+      "family": "village_home",
+      "description": "A familiar piece of Hearthwood cottage life.",
+      "tags": [
+        "village",
+        "home",
+        "prop"
+      ],
+      "sprite": "road-art:m38_prop_carved_press",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_clay_rack",
+      "name": "Clay Rack",
+      "family": "village_home",
+      "description": "A familiar piece of Hearthwood cottage life.",
+      "tags": [
+        "village",
+        "home",
+        "prop"
+      ],
+      "sprite": "road-art:m38_prop_clay_rack",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_door_kettle",
+      "name": "Door Kettle",
+      "family": "village_home",
+      "description": "A familiar piece of Hearthwood cottage life.",
+      "tags": [
+        "village",
+        "home",
+        "prop"
+      ],
+      "sprite": "road-art:m38_prop_door_kettle",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "bench",
+      "name": "Green Bench",
+      "family": "village_home",
+      "description": "A plain bench where neighbours stop to trade news.",
+      "tags": [
+        "seat",
+        "village"
+      ],
+      "sprite": "road-art:prop_bench",
+      "art_source": "existing",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": false,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "village"
+        ]
+      }
+    },
+    {
+      "id": "hearth",
+      "name": "Hearth",
+      "family": "village_home",
+      "description": "The cottage hearth, banked with embers for the night.",
+      "tags": [
+        "furniture",
+        "hearth",
+        "light",
+        "home"
+      ],
+      "sprite": "road-art:prop_hearth",
+      "art_source": "existing",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": false,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "home"
+        ]
+      }
+    },
+    {
+      "id": "shelf",
+      "name": "Hearthwood Shelf",
+      "family": "village_home",
+      "description": "A shelf of jars, seed packets and folded cloth.",
+      "tags": [
+        "furniture",
+        "shelf",
+        "home"
+      ],
+      "sprite": "road-art:prop_shelf",
+      "art_source": "existing",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "home"
+        ]
+      }
+    },
+    {
+      "id": "signpost",
+      "name": "Hearthwood Signpost",
+      "family": "village_home",
+      "description": "A fingerpost that points toward village, forest and road.",
+      "tags": [
+        "sign",
+        "village"
+      ],
+      "sprite": "road-art:prop_signpost",
+      "art_source": "existing",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": false,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest",
+          "village"
+        ]
+      }
+    },
+    {
+      "id": "well",
+      "name": "Hearthwood Well",
+      "family": "village_home",
+      "description": "A stone well that has heard every promise made on the green.",
+      "tags": [
+        "water",
+        "village"
+      ],
+      "sprite": "road-art:prop_well",
+      "art_source": "existing",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": false,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "village"
+        ]
+      }
+    },
+    {
+      "id": "m38_herb_oven",
+      "name": "Herb Oven",
+      "family": "village_home",
+      "description": "A familiar piece of Hearthwood cottage life.",
+      "tags": [
+        "village",
+        "home",
+        "prop"
+      ],
+      "sprite": "road-art:m38_prop_herb_oven",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "table",
+      "name": "Kitchen Table",
+      "family": "village_home",
+      "description": "A scarred table that holds a lantern, a map and supper.",
+      "tags": [
+        "furniture",
+        "table",
+        "home"
+      ],
+      "sprite": "road-art:prop_table",
+      "art_source": "existing",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "home"
+        ]
+      }
+    },
+    {
+      "id": "lantern",
+      "name": "Lantern",
+      "family": "village_home",
+      "description": "A warm little lantern, waiting to be carried.",
+      "tags": [
+        "light",
+        "lantern"
+      ],
+      "sprite": "road-art:prop_lantern",
+      "art_source": "existing",
+      "secret": false,
+      "placeholder": false,
+      "blocking": false,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": false,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest",
+          "village",
+          "home"
+        ]
+      }
+    },
+    {
+      "id": "m38_linen_mat",
+      "name": "Linen Mat",
+      "family": "village_home",
+      "description": "A familiar piece of Hearthwood cottage life.",
+      "tags": [
+        "village",
+        "home",
+        "prop"
+      ],
+      "sprite": "road-art:m38_prop_linen_mat",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_linen_stool",
+      "name": "Linen Stool",
+      "family": "village_home",
+      "description": "A familiar piece of Hearthwood cottage life.",
+      "tags": [
+        "village",
+        "home",
+        "prop"
+      ],
+      "sprite": "road-art:m38_prop_linen_stool",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_oak_box",
+      "name": "Oak Box",
+      "family": "village_home",
+      "description": "A familiar piece of Hearthwood cottage life.",
+      "tags": [
+        "village",
+        "home",
+        "prop"
+      ],
+      "sprite": "road-art:m38_prop_oak_box",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_oak_crock",
+      "name": "Oak Crock",
+      "family": "village_home",
+      "description": "A familiar piece of Hearthwood cottage life.",
+      "tags": [
+        "village",
+        "home",
+        "prop"
+      ],
+      "sprite": "road-art:m38_prop_oak_crock",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_pantry_mat",
+      "name": "Pantry Mat",
+      "family": "village_home",
+      "description": "A familiar piece of Hearthwood cottage life.",
+      "tags": [
+        "village",
+        "home",
+        "prop"
+      ],
+      "sprite": "road-art:m38_prop_pantry_mat",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_rain_barrel",
+      "name": "Rain Barrel",
+      "family": "village_home",
+      "description": "A familiar piece of Hearthwood cottage life.",
+      "tags": [
+        "village",
+        "home",
+        "prop"
+      ],
+      "sprite": "road-art:m38_prop_rain_barrel",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_rain_box",
+      "name": "Rain Box",
+      "family": "village_home",
+      "description": "A familiar piece of Hearthwood cottage life.",
+      "tags": [
+        "village",
+        "home",
+        "prop"
+      ],
+      "sprite": "road-art:m38_prop_rain_box",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_sweeping_barrel",
+      "name": "Sweeping Barrel",
+      "family": "village_home",
+      "description": "A familiar piece of Hearthwood cottage life.",
+      "tags": [
+        "village",
+        "home",
+        "prop"
+      ],
+      "sprite": "road-art:m38_prop_sweeping_barrel",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_sweeping_box",
+      "name": "Sweeping Box",
+      "family": "village_home",
+      "description": "A familiar piece of Hearthwood cottage life.",
+      "tags": [
+        "village",
+        "home",
+        "prop"
+      ],
+      "sprite": "road-art:m38_prop_sweeping_box",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_sweeping_stand",
+      "name": "Sweeping Stand",
+      "family": "village_home",
+      "description": "A familiar piece of Hearthwood cottage life.",
+      "tags": [
+        "village",
+        "home",
+        "prop"
+      ],
+      "sprite": "road-art:m38_prop_sweeping_stand",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "bed",
+      "name": "Wayfinder's Cot",
+      "family": "village_home",
+      "description": "A narrow cot with a quilt folded at the foot.",
+      "tags": [
+        "furniture",
+        "bed",
+        "home"
+      ],
+      "sprite": "road-art:prop_bed",
+      "art_source": "existing",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "home"
+        ]
+      }
+    },
+    {
+      "id": "cottage",
+      "name": "Wayfinder's Cottage",
+      "family": "village_home",
+      "description": "A small stone-and-timber cottage with a warm window.",
+      "tags": [
+        "building",
+        "home",
+        "village"
+      ],
+      "sprite": "road-art:prop_cottage",
+      "art_source": "existing",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": false,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "village",
+          "home"
+        ]
+      }
+    },
+    {
+      "id": "m38_woven_rug",
+      "name": "Woven Rug",
+      "family": "village_home",
+      "description": "A familiar piece of Hearthwood cottage life.",
+      "tags": [
+        "village",
+        "home",
+        "prop"
+      ],
+      "sprite": "road-art:m38_prop_woven_rug",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_apple_pot",
+      "name": "Apple Pot",
+      "family": "food_forage",
+      "description": "Foraged along the forest edge and shared at the village table.",
+      "tags": [
+        "food",
+        "forage",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_apple_pot",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "berry_basket",
+      "name": "Berry Basket",
+      "family": "food_forage",
+      "description": "A basket of forest berries gathered along the path.",
+      "tags": [
+        "berry",
+        "basket",
+        "food",
+        "liftable"
+      ],
+      "sprite": "road-art:prop_berry_basket",
+      "art_source": "existing",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest",
+          "village"
+        ]
+      }
+    },
+    {
+      "id": "m38_berry_bundle",
+      "name": "Berry Bundle",
+      "family": "food_forage",
+      "description": "Foraged along the forest edge and shared at the village table.",
+      "tags": [
+        "food",
+        "forage",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_berry_bundle",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_bramble_cake",
+      "name": "Bramble Cake",
+      "family": "food_forage",
+      "description": "Foraged along the forest edge and shared at the village table.",
+      "tags": [
+        "food",
+        "forage",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_bramble_cake",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_bramble_pesto",
+      "name": "Bramble Pesto",
+      "family": "food_forage",
+      "description": "Foraged along the forest edge and shared at the village table.",
+      "tags": [
+        "food",
+        "forage",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_bramble_pesto",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_bramble_sugar",
+      "name": "Bramble Sugar",
+      "family": "food_forage",
+      "description": "Foraged along the forest edge and shared at the village table.",
+      "tags": [
+        "food",
+        "forage",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_bramble_sugar",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_cress_loaf",
+      "name": "Cress Loaf",
+      "family": "food_forage",
+      "description": "Foraged along the forest edge and shared at the village table.",
+      "tags": [
+        "food",
+        "forage",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_cress_loaf",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_cress_pot",
+      "name": "Cress Pot",
+      "family": "food_forage",
+      "description": "Foraged along the forest edge and shared at the village table.",
+      "tags": [
+        "food",
+        "forage",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_cress_pot",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_dried_apple_bundle",
+      "name": "Dried Apple Bundle",
+      "family": "food_forage",
+      "description": "Foraged along the forest edge and shared at the village table.",
+      "tags": [
+        "food",
+        "forage",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_dried_apple_bundle",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_hazelnut_cake",
+      "name": "Hazelnut Cake",
+      "family": "food_forage",
+      "description": "Foraged along the forest edge and shared at the village table.",
+      "tags": [
+        "food",
+        "forage",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_hazelnut_cake",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_herb_pesto",
+      "name": "Herb Pesto",
+      "family": "food_forage",
+      "description": "Foraged along the forest edge and shared at the village table.",
+      "tags": [
+        "food",
+        "forage",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_herb_pesto",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_herb_sugar",
+      "name": "Herb Sugar",
+      "family": "food_forage",
+      "description": "Foraged along the forest edge and shared at the village table.",
+      "tags": [
+        "food",
+        "forage",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_herb_sugar",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_maple_bundle",
+      "name": "Maple Bundle",
+      "family": "food_forage",
+      "description": "Foraged along the forest edge and shared at the village table.",
+      "tags": [
+        "food",
+        "forage",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_maple_bundle",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_maple_drops",
+      "name": "Maple Drops",
+      "family": "food_forage",
+      "description": "Foraged along the forest edge and shared at the village table.",
+      "tags": [
+        "food",
+        "forage",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_maple_drops",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_mint_pot",
+      "name": "Mint Pot",
+      "family": "food_forage",
+      "description": "Foraged along the forest edge and shared at the village table.",
+      "tags": [
+        "food",
+        "forage",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_mint_pot",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_mushroom_bundle",
+      "name": "Mushroom Bundle",
+      "family": "food_forage",
+      "description": "Foraged along the forest edge and shared at the village table.",
+      "tags": [
+        "food",
+        "forage",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_mushroom_bundle",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_rose_hip_tea",
+      "name": "Rose Hip Tea",
+      "family": "food_forage",
+      "description": "Foraged along the forest edge and shared at the village table.",
+      "tags": [
+        "food",
+        "forage",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_rose_hip_tea",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_seed_pesto",
+      "name": "Seed Pesto",
+      "family": "food_forage",
+      "description": "Foraged along the forest edge and shared at the village table.",
+      "tags": [
+        "food",
+        "forage",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_seed_pesto",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 2,
+        "max_per_region": 2,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_apple_tokens",
+      "name": "Apple Tokens",
+      "family": "crafted_tools",
+      "description": "A simple Hearthwood tool made to last many seasons.",
+      "tags": [
+        "crafted",
+        "tool",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_apple_tokens",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_brass_latch",
+      "name": "Brass Latch",
+      "family": "crafted_tools",
+      "description": "A simple Hearthwood tool made to last many seasons.",
+      "tags": [
+        "crafted",
+        "tool",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_brass_latch",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_brass_pick",
+      "name": "Brass Pick",
+      "family": "crafted_tools",
+      "description": "A simple Hearthwood tool made to last many seasons.",
+      "tags": [
+        "crafted",
+        "tool",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_brass_pick",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_brass_press",
+      "name": "Brass Press",
+      "family": "crafted_tools",
+      "description": "A simple Hearthwood tool made to last many seasons.",
+      "tags": [
+        "crafted",
+        "tool",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_brass_press",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_candle_dipper",
+      "name": "Candle Dipper",
+      "family": "crafted_tools",
+      "description": "A simple Hearthwood tool made to last many seasons.",
+      "tags": [
+        "crafted",
+        "tool",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_candle_dipper",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_garden_tokens",
+      "name": "Garden Tokens",
+      "family": "crafted_tools",
+      "description": "A simple Hearthwood tool made to last many seasons.",
+      "tags": [
+        "crafted",
+        "tool",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_garden_tokens",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_hedge_ladle",
+      "name": "Hedge Ladle",
+      "family": "crafted_tools",
+      "description": "A simple Hearthwood tool made to last many seasons.",
+      "tags": [
+        "crafted",
+        "tool",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_hedge_ladle",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_herb_pick",
+      "name": "Herb Pick",
+      "family": "crafted_tools",
+      "description": "A simple Hearthwood tool made to last many seasons.",
+      "tags": [
+        "crafted",
+        "tool",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_herb_pick",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_honey_latch",
+      "name": "Honey Latch",
+      "family": "crafted_tools",
+      "description": "A simple Hearthwood tool made to last many seasons.",
+      "tags": [
+        "crafted",
+        "tool",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_honey_latch",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_honey_stone",
+      "name": "Honey Stone",
+      "family": "crafted_tools",
+      "description": "A simple Hearthwood tool made to last many seasons.",
+      "tags": [
+        "crafted",
+        "tool",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_honey_stone",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_kindling_pouch",
+      "name": "Kindling Pouch",
+      "family": "crafted_tools",
+      "description": "A simple Hearthwood tool made to last many seasons.",
+      "tags": [
+        "crafted",
+        "tool",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_kindling_pouch",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_lock_basket",
+      "name": "Lock Basket",
+      "family": "crafted_tools",
+      "description": "A simple Hearthwood tool made to last many seasons.",
+      "tags": [
+        "crafted",
+        "tool",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_lock_basket",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_mending_pouch",
+      "name": "Mending Pouch",
+      "family": "crafted_tools",
+      "description": "A simple Hearthwood tool made to last many seasons.",
+      "tags": [
+        "crafted",
+        "tool",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_mending_pouch",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_pattern_shears",
+      "name": "Pattern Shears",
+      "family": "crafted_tools",
+      "description": "A simple Hearthwood tool made to last many seasons.",
+      "tags": [
+        "crafted",
+        "tool",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_pattern_shears",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_pitch_tokens",
+      "name": "Pitch Tokens",
+      "family": "crafted_tools",
+      "description": "A simple Hearthwood tool made to last many seasons.",
+      "tags": [
+        "crafted",
+        "tool",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_pitch_tokens",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_seed_case",
+      "name": "Seed Case",
+      "family": "crafted_tools",
+      "description": "A simple Hearthwood tool made to last many seasons.",
+      "tags": [
+        "crafted",
+        "tool",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_seed_case",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_whet_ladle",
+      "name": "Whet Ladle",
+      "family": "crafted_tools",
+      "description": "A simple Hearthwood tool made to last many seasons.",
+      "tags": [
+        "crafted",
+        "tool",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_whet_ladle",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_whet_tokens",
+      "name": "Whet Tokens",
+      "family": "crafted_tools",
+      "description": "A simple Hearthwood tool made to last many seasons.",
+      "tags": [
+        "crafted",
+        "tool",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_whet_tokens",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "wood_bundle",
+      "name": "Wood Bundle",
+      "family": "crafted_tools",
+      "description": "Two fallen branches bound tightly for the winter store.",
+      "tags": [
+        "wood",
+        "bundle",
+        "liftable"
+      ],
+      "sprite": "road-art:prop_wood_bundle",
+      "art_source": "existing",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest",
+          "village"
+        ]
+      }
+    },
+    {
+      "id": "m38_woven_latch",
+      "name": "Woven Latch",
+      "family": "crafted_tools",
+      "description": "A simple Hearthwood tool made to last many seasons.",
+      "tags": [
+        "crafted",
+        "tool",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_woven_latch",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_acorn_drop",
+      "name": "Acorn Drop",
+      "family": "charms_trophies",
+      "description": "A small keepsake carried by Hearthwood folk who remember the road.",
+      "tags": [
+        "keepsake",
+        "charm",
+        "trophy"
+      ],
+      "sprite": "road-art:m38_prop_acorn_drop",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": false,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": false,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "village",
+          "home"
+        ]
+      }
+    },
+    {
+      "id": "m38_briar_badge",
+      "name": "Briar Badge",
+      "family": "charms_trophies",
+      "description": "A small keepsake carried by Hearthwood folk who remember the road.",
+      "tags": [
+        "keepsake",
+        "charm",
+        "trophy"
+      ],
+      "sprite": "road-art:m38_prop_briar_badge",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": false,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": false,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "village",
+          "home"
+        ]
+      }
+    },
+    {
+      "id": "m38_briar_pearl",
+      "name": "Briar Pearl",
+      "family": "charms_trophies",
+      "description": "A small keepsake carried by Hearthwood folk who remember the road.",
+      "tags": [
+        "keepsake",
+        "charm",
+        "trophy"
+      ],
+      "sprite": "road-art:m38_prop_briar_pearl",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": false,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": false,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "village",
+          "home"
+        ]
+      }
+    },
+    {
+      "id": "m38_briar_seal",
+      "name": "Briar Seal",
+      "family": "charms_trophies",
+      "description": "A small keepsake carried by Hearthwood folk who remember the road.",
+      "tags": [
+        "keepsake",
+        "charm",
+        "trophy"
+      ],
+      "sprite": "road-art:m38_prop_briar_seal",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": false,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": false,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "village",
+          "home"
+        ]
+      }
+    },
+    {
+      "id": "m38_clover_star",
+      "name": "Clover Star",
+      "family": "charms_trophies",
+      "description": "A small keepsake carried by Hearthwood folk who remember the road.",
+      "tags": [
+        "keepsake",
+        "charm",
+        "trophy"
+      ],
+      "sprite": "road-art:m38_prop_clover_star",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": false,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": false,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "village",
+          "home"
+        ]
+      }
+    },
+    {
+      "id": "m38_clover_thread",
+      "name": "Clover Thread",
+      "family": "charms_trophies",
+      "description": "A small keepsake carried by Hearthwood folk who remember the road.",
+      "tags": [
+        "keepsake",
+        "charm",
+        "trophy"
+      ],
+      "sprite": "road-art:m38_prop_clover_thread",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": false,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": false,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "village",
+          "home"
+        ]
+      }
+    },
+    {
+      "id": "m38_copper_drop",
+      "name": "Copper Drop",
+      "family": "charms_trophies",
+      "description": "A small keepsake carried by Hearthwood folk who remember the road.",
+      "tags": [
+        "keepsake",
+        "charm",
+        "trophy"
+      ],
+      "sprite": "road-art:m38_prop_copper_drop",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": false,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": false,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "village",
+          "home"
+        ]
+      }
+    },
+    {
+      "id": "m38_honey_mark",
+      "name": "Honey Mark",
+      "family": "charms_trophies",
+      "description": "A small keepsake carried by Hearthwood folk who remember the road.",
+      "tags": [
+        "keepsake",
+        "charm",
+        "trophy"
+      ],
+      "sprite": "road-art:m38_prop_honey_mark",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": false,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": false,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "village",
+          "home"
+        ]
+      }
+    },
+    {
+      "id": "m38_honey_pearl",
+      "name": "Honey Pearl",
+      "family": "charms_trophies",
+      "description": "A small keepsake carried by Hearthwood folk who remember the road.",
+      "tags": [
+        "keepsake",
+        "charm",
+        "trophy"
+      ],
+      "sprite": "road-art:m38_prop_honey_pearl",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": false,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": false,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "village",
+          "home"
+        ]
+      }
+    },
+    {
+      "id": "m38_lantern_medallion",
+      "name": "Lantern Medallion",
+      "family": "charms_trophies",
+      "description": "A small keepsake carried by Hearthwood folk who remember the road.",
+      "tags": [
+        "keepsake",
+        "charm",
+        "trophy"
+      ],
+      "sprite": "road-art:m38_prop_lantern_medallion",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": false,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": false,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "village",
+          "home"
+        ]
+      }
+    },
+    {
+      "id": "m38_rain_badge",
+      "name": "Rain Badge",
+      "family": "charms_trophies",
+      "description": "A small keepsake carried by Hearthwood folk who remember the road.",
+      "tags": [
+        "keepsake",
+        "charm",
+        "trophy"
+      ],
+      "sprite": "road-art:m38_prop_rain_badge",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": false,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": false,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "village",
+          "home"
+        ]
+      }
+    },
+    {
+      "id": "m38_rain_stone",
+      "name": "Rain Stone",
+      "family": "charms_trophies",
+      "description": "A small keepsake carried by Hearthwood folk who remember the road.",
+      "tags": [
+        "keepsake",
+        "charm",
+        "trophy"
+      ],
+      "sprite": "road-art:m38_prop_rain_stone",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": false,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": false,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "village",
+          "home"
+        ]
+      }
+    },
+    {
+      "id": "m38_stag_drop",
+      "name": "Stag Drop",
+      "family": "charms_trophies",
+      "description": "A small keepsake carried by Hearthwood folk who remember the road.",
+      "tags": [
+        "keepsake",
+        "charm",
+        "trophy"
+      ],
+      "sprite": "road-art:m38_prop_stag_drop",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": false,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": false,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "village",
+          "home"
+        ]
+      }
+    },
+    {
+      "id": "m38_wayfinder_s_pin",
+      "name": "Wayfinder's Pin",
+      "family": "charms_trophies",
+      "description": "A small keepsake carried by Hearthwood folk who remember the road.",
+      "tags": [
+        "keepsake",
+        "charm",
+        "trophy"
+      ],
+      "sprite": "road-art:m38_prop_wayfinder_s_pin",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": false,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": false,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "village",
+          "home"
+        ]
+      }
+    },
+    {
+      "id": "m38_wayfinder_s_stone",
+      "name": "Wayfinder's Stone",
+      "family": "charms_trophies",
+      "description": "A small keepsake carried by Hearthwood folk who remember the road.",
+      "tags": [
+        "keepsake",
+        "charm",
+        "trophy"
+      ],
+      "sprite": "road-art:m38_prop_wayfinder_s_stone",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": false,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": false,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "village",
+          "home"
+        ]
+      }
+    },
+    {
+      "id": "m38_woven_knot",
+      "name": "Woven Knot",
+      "family": "charms_trophies",
+      "description": "A small keepsake carried by Hearthwood folk who remember the road.",
+      "tags": [
+        "keepsake",
+        "charm",
+        "trophy"
+      ],
+      "sprite": "road-art:m38_prop_woven_knot",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": false,
+      "blocking": false,
+      "movable": true,
+      "spawn": {
+        "terrains": [],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": false,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "village",
+          "home"
+        ]
+      }
+    },
+    {
+      "id": "m38_amber_marker",
+      "name": "Amber Marker",
+      "family": "terrain_weather",
+      "description": "A landmark that marks the forest's changing face and the weather that follows it.",
+      "tags": [
+        "terrain",
+        "landmark"
+      ],
+      "sprite": "road-art:m38_prop_amber_marker",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": false,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "boulder",
+      "name": "Boulder",
+      "family": "terrain_weather",
+      "description": "A round grey stone with a cap of moss.",
+      "tags": [
+        "stone",
+        "heavy"
+      ],
+      "sprite": "road-art:prop_boulder",
+      "art_source": "existing",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": false,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_dusk_drift",
+      "name": "Dusk Drift",
+      "family": "terrain_weather",
+      "description": "A landmark that marks the forest's changing face and the weather that follows it.",
+      "tags": [
+        "terrain",
+        "landmark"
+      ],
+      "sprite": "road-art:m38_prop_dusk_drift",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": false,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "shrine",
+      "name": "Forest Shrine",
+      "family": "terrain_weather",
+      "description": "An old waystone where a traveller might leave an offering.",
+      "tags": [
+        "shrine",
+        "stone"
+      ],
+      "sprite": "road-art:prop_waystone",
+      "art_source": "existing",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": false,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_frost_vane",
+      "name": "Frost Vane",
+      "family": "terrain_weather",
+      "description": "A landmark that marks the forest's changing face and the weather that follows it.",
+      "tags": [
+        "terrain",
+        "landmark"
+      ],
+      "sprite": "road-art:m38_prop_frost_vane",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": false,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "graveyard_gate",
+      "name": "Graveyard Path",
+      "family": "terrain_weather",
+      "description": "The narrow waystone path toward the Hearthwood Graveyard.",
+      "tags": [
+        "gate",
+        "stone",
+        "village"
+      ],
+      "sprite": "road-art:prop_waystone",
+      "art_source": "existing",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": false,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "village"
+        ]
+      }
+    },
+    {
+      "id": "m38_high_hollow",
+      "name": "High Hollow",
+      "family": "terrain_weather",
+      "description": "A landmark that marks the forest's changing face and the weather that follows it.",
+      "tags": [
+        "terrain",
+        "landmark"
+      ],
+      "sprite": "road-art:m38_prop_high_hollow",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": false,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_high_log",
+      "name": "High Log",
+      "family": "terrain_weather",
+      "description": "A landmark that marks the forest's changing face and the weather that follows it.",
+      "tags": [
+        "terrain",
+        "landmark"
+      ],
+      "sprite": "road-art:m38_prop_high_log",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": false,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_mist_log",
+      "name": "Mist Log",
+      "family": "terrain_weather",
+      "description": "A landmark that marks the forest's changing face and the weather that follows it.",
+      "tags": [
+        "terrain",
+        "landmark"
+      ],
+      "sprite": "road-art:m38_prop_mist_log",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": false,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_mossy_marker",
+      "name": "Mossy Marker",
+      "family": "terrain_weather",
+      "description": "A landmark that marks the forest's changing face and the weather that follows it.",
+      "tags": [
+        "terrain",
+        "landmark"
+      ],
+      "sprite": "road-art:m38_prop_mossy_marker",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": false,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_pale_root",
+      "name": "Pale Root",
+      "family": "terrain_weather",
+      "description": "A landmark that marks the forest's changing face and the weather that follows it.",
+      "tags": [
+        "terrain",
+        "landmark"
+      ],
+      "sprite": "road-art:m38_prop_pale_root",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": false,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_rain_post",
+      "name": "Rain Post",
+      "family": "terrain_weather",
+      "description": "A landmark that marks the forest's changing face and the weather that follows it.",
+      "tags": [
+        "terrain",
+        "landmark"
+      ],
+      "sprite": "road-art:m38_prop_rain_post",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": false,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_snow_pool",
+      "name": "Snow Pool",
+      "family": "terrain_weather",
+      "description": "A landmark that marks the forest's changing face and the weather that follows it.",
+      "tags": [
+        "terrain",
+        "landmark"
+      ],
+      "sprite": "road-art:m38_prop_snow_pool",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": false,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "waystone",
+      "name": "Waystone",
+      "family": "terrain_weather",
+      "description": "An old waystone carved with a shallow map.",
+      "tags": [
+        "stone",
+        "landmark"
+      ],
+      "sprite": "road-art:prop_waystone",
+      "art_source": "existing",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": false,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest",
+          "village"
+        ]
+      }
+    },
+    {
+      "id": "m38_wind_marker",
+      "name": "Wind Marker",
+      "family": "terrain_weather",
+      "description": "A landmark that marks the forest's changing face and the weather that follows it.",
+      "tags": [
+        "terrain",
+        "landmark"
+      ],
+      "sprite": "road-art:m38_prop_wind_marker",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": false,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_wind_root",
+      "name": "Wind Root",
+      "family": "terrain_weather",
+      "description": "A landmark that marks the forest's changing face and the weather that follows it.",
+      "tags": [
+        "terrain",
+        "landmark"
+      ],
+      "sprite": "road-art:m38_prop_wind_root",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": false,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 1,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_amber_bell",
+      "name": "Amber Bell",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_amber_bell",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_amber_spoon",
+      "name": "Amber Spoon",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_amber_spoon",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_briar_lattice",
+      "name": "Briar Lattice",
+      "family": "secrets_curios",
+      "description": "A wide Hearthwood landmark that occupies more than one cell.",
+      "tags": [
+        "curio",
+        "secret",
+        "landmark",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_briar_lattice",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          2
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_bright_button",
+      "name": "Bright Button",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_bright_button",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_bright_pin",
+      "name": "Bright Pin",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_bright_pin",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_bright_spoon",
+      "name": "Bright Spoon",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_bright_spoon",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_carved_pin",
+      "name": "Carved Pin",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_carved_pin",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_carved_whistle",
+      "name": "Carved Whistle",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_carved_whistle",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_clover_seed",
+      "name": "Clover Seed",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_clover_seed",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_copper_mask",
+      "name": "Copper Mask",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_copper_mask",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_dawn_comb",
+      "name": "Dawn Comb",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_dawn_comb",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_dusk_locket",
+      "name": "Dusk Locket",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_dusk_locket",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_frost_cup",
+      "name": "Frost Cup",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_frost_cup",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_hearth_cap",
+      "name": "Hearth Cap",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_hearth_cap",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_hearth_cup",
+      "name": "Hearth Cup",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_hearth_cup",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_hearth_shard",
+      "name": "Hearth Shard",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_hearth_shard",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_hollow_cap",
+      "name": "Hollow Cap",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_hollow_cap",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_hollow_comb",
+      "name": "Hollow Comb",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_hollow_comb",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_hollow_whistle",
+      "name": "Hollow Whistle",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_hollow_whistle",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_little_bottle",
+      "name": "Little Bottle",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_little_bottle",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_little_knot",
+      "name": "Little Knot",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_little_knot",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_little_mask",
+      "name": "Little Mask",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_little_mask",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_little_seed",
+      "name": "Little Seed",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_little_seed",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_little_spoon",
+      "name": "Little Spoon",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_little_spoon",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_long_root_bridge",
+      "name": "Long Root Bridge",
+      "family": "secrets_curios",
+      "description": "A wide Hearthwood landmark that occupies more than one cell.",
+      "tags": [
+        "curio",
+        "secret",
+        "landmark",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_long_root_bridge",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          2
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_moon_cap",
+      "name": "Moon Cap",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_moon_cap",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_moon_spoon",
+      "name": "Moon Spoon",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_moon_spoon",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_mossy_shell",
+      "name": "Mossy Shell",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_mossy_shell",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_mossy_standing_stone",
+      "name": "Mossy Standing Stone",
+      "family": "secrets_curios",
+      "description": "A wide Hearthwood landmark that occupies more than one cell.",
+      "tags": [
+        "curio",
+        "secret",
+        "landmark",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_mossy_standing_stone",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          2,
+          2
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_old_leaf",
+      "name": "Old Leaf",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_old_leaf",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_quiet_lamp",
+      "name": "Quiet Lamp",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_quiet_lamp",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_runed_mirror",
+      "name": "Runed Mirror",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_runed_mirror",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_runed_pin",
+      "name": "Runed Pin",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_runed_pin",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_runed_stone",
+      "name": "Runed Stone",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_runed_stone",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_silver_button",
+      "name": "Silver Button",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_silver_button",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_silver_ring",
+      "name": "Silver Ring",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_silver_ring",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_star_lamp",
+      "name": "Star Lamp",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_star_lamp",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_star_pebble",
+      "name": "Star Pebble",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_star_pebble",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_star_shard",
+      "name": "Star Shard",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_star_shard",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_star_token",
+      "name": "Star Token",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_star_token",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_tidal_seed",
+      "name": "Tidal Seed",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_tidal_seed",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_twin_bole_gate",
+      "name": "Twin-Bole Gate",
+      "family": "secrets_curios",
+      "description": "A wide Hearthwood landmark that occupies more than one cell.",
+      "tags": [
+        "curio",
+        "secret",
+        "landmark",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_twin_bole_gate",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          2,
+          2
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_whispering_lamp",
+      "name": "Whispering Lamp",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_whispering_lamp",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_whispering_ring",
+      "name": "Whispering Ring",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_whispering_ring",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_whispering_stone",
+      "name": "Whispering Stone",
+      "family": "secrets_curios",
+      "description": "It waits in the quiet corners of Hearthwood for a careful Wayfinder.",
+      "tags": [
+        "curio",
+        "secret",
+        "liftable"
+      ],
+      "sprite": "road-art:m38_prop_whispering_stone",
+      "art_source": "generated",
+      "secret": true,
+      "placeholder": false,
+      "blocking": true,
+      "movable": true,
+      "spawn": {
+        "terrains": [
+          "Hearthwood",
+          "Amberfall",
+          "Duskwood",
+          "Frostmere",
+          "Icehollow",
+          "Weaver"
+        ],
+        "min_year": 2,
+        "max_year": 15,
+        "weight": 1,
+        "max_per_region": 1,
+        "blocking": true,
+        "movable": true,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": [
+          "forest"
+        ]
+      }
+    },
+    {
+      "id": "m38_placeholder_01",
+      "name": "Placeholder 01",
+      "family": "placeholder_equivalents",
+      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "tags": [
+        "placeholder"
+      ],
+      "sprite": "road-art:m38_prop_placeholder_01",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": true,
+      "blocking": false,
+      "movable": false,
+      "spawn": {
+        "terrains": [],
+        "min_year": 0,
+        "max_year": 0,
+        "weight": 0,
+        "max_per_region": 0,
+        "blocking": false,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": []
+      }
+    },
+    {
+      "id": "m38_placeholder_02",
+      "name": "Placeholder 02",
+      "family": "placeholder_equivalents",
+      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "tags": [
+        "placeholder"
+      ],
+      "sprite": "road-art:m38_prop_placeholder_02",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": true,
+      "blocking": false,
+      "movable": false,
+      "spawn": {
+        "terrains": [],
+        "min_year": 0,
+        "max_year": 0,
+        "weight": 0,
+        "max_per_region": 0,
+        "blocking": false,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": []
+      }
+    },
+    {
+      "id": "m38_placeholder_03",
+      "name": "Placeholder 03",
+      "family": "placeholder_equivalents",
+      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "tags": [
+        "placeholder"
+      ],
+      "sprite": "road-art:m38_prop_placeholder_03",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": true,
+      "blocking": false,
+      "movable": false,
+      "spawn": {
+        "terrains": [],
+        "min_year": 0,
+        "max_year": 0,
+        "weight": 0,
+        "max_per_region": 0,
+        "blocking": false,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": []
+      }
+    },
+    {
+      "id": "m38_placeholder_04",
+      "name": "Placeholder 04",
+      "family": "placeholder_equivalents",
+      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "tags": [
+        "placeholder"
+      ],
+      "sprite": "road-art:m38_prop_placeholder_04",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": true,
+      "blocking": false,
+      "movable": false,
+      "spawn": {
+        "terrains": [],
+        "min_year": 0,
+        "max_year": 0,
+        "weight": 0,
+        "max_per_region": 0,
+        "blocking": false,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": []
+      }
+    },
+    {
+      "id": "m38_placeholder_05",
+      "name": "Placeholder 05",
+      "family": "placeholder_equivalents",
+      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "tags": [
+        "placeholder"
+      ],
+      "sprite": "road-art:m38_prop_placeholder_05",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": true,
+      "blocking": false,
+      "movable": false,
+      "spawn": {
+        "terrains": [],
+        "min_year": 0,
+        "max_year": 0,
+        "weight": 0,
+        "max_per_region": 0,
+        "blocking": false,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": []
+      }
+    },
+    {
+      "id": "m38_placeholder_06",
+      "name": "Placeholder 06",
+      "family": "placeholder_equivalents",
+      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "tags": [
+        "placeholder"
+      ],
+      "sprite": "road-art:m38_prop_placeholder_06",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": true,
+      "blocking": false,
+      "movable": false,
+      "spawn": {
+        "terrains": [],
+        "min_year": 0,
+        "max_year": 0,
+        "weight": 0,
+        "max_per_region": 0,
+        "blocking": false,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": []
+      }
+    },
+    {
+      "id": "m38_placeholder_07",
+      "name": "Placeholder 07",
+      "family": "placeholder_equivalents",
+      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "tags": [
+        "placeholder"
+      ],
+      "sprite": "road-art:m38_prop_placeholder_07",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": true,
+      "blocking": false,
+      "movable": false,
+      "spawn": {
+        "terrains": [],
+        "min_year": 0,
+        "max_year": 0,
+        "weight": 0,
+        "max_per_region": 0,
+        "blocking": false,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": []
+      }
+    },
+    {
+      "id": "m38_placeholder_08",
+      "name": "Placeholder 08",
+      "family": "placeholder_equivalents",
+      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "tags": [
+        "placeholder"
+      ],
+      "sprite": "road-art:m38_prop_placeholder_08",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": true,
+      "blocking": false,
+      "movable": false,
+      "spawn": {
+        "terrains": [],
+        "min_year": 0,
+        "max_year": 0,
+        "weight": 0,
+        "max_per_region": 0,
+        "blocking": false,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": []
+      }
+    },
+    {
+      "id": "m38_placeholder_09",
+      "name": "Placeholder 09",
+      "family": "placeholder_equivalents",
+      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "tags": [
+        "placeholder"
+      ],
+      "sprite": "road-art:m38_prop_placeholder_09",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": true,
+      "blocking": false,
+      "movable": false,
+      "spawn": {
+        "terrains": [],
+        "min_year": 0,
+        "max_year": 0,
+        "weight": 0,
+        "max_per_region": 0,
+        "blocking": false,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": []
+      }
+    },
+    {
+      "id": "m38_placeholder_10",
+      "name": "Placeholder 10",
+      "family": "placeholder_equivalents",
+      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "tags": [
+        "placeholder"
+      ],
+      "sprite": "road-art:m38_prop_placeholder_10",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": true,
+      "blocking": false,
+      "movable": false,
+      "spawn": {
+        "terrains": [],
+        "min_year": 0,
+        "max_year": 0,
+        "weight": 0,
+        "max_per_region": 0,
+        "blocking": false,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": []
+      }
+    },
+    {
+      "id": "m38_placeholder_11",
+      "name": "Placeholder 11",
+      "family": "placeholder_equivalents",
+      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "tags": [
+        "placeholder"
+      ],
+      "sprite": "road-art:m38_prop_placeholder_11",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": true,
+      "blocking": false,
+      "movable": false,
+      "spawn": {
+        "terrains": [],
+        "min_year": 0,
+        "max_year": 0,
+        "weight": 0,
+        "max_per_region": 0,
+        "blocking": false,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": []
+      }
+    },
+    {
+      "id": "m38_placeholder_12",
+      "name": "Placeholder 12",
+      "family": "placeholder_equivalents",
+      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "tags": [
+        "placeholder"
+      ],
+      "sprite": "road-art:m38_prop_placeholder_12",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": true,
+      "blocking": false,
+      "movable": false,
+      "spawn": {
+        "terrains": [],
+        "min_year": 0,
+        "max_year": 0,
+        "weight": 0,
+        "max_per_region": 0,
+        "blocking": false,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": []
+      }
+    },
+    {
+      "id": "m38_placeholder_13",
+      "name": "Placeholder 13",
+      "family": "placeholder_equivalents",
+      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "tags": [
+        "placeholder"
+      ],
+      "sprite": "road-art:m38_prop_placeholder_13",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": true,
+      "blocking": false,
+      "movable": false,
+      "spawn": {
+        "terrains": [],
+        "min_year": 0,
+        "max_year": 0,
+        "weight": 0,
+        "max_per_region": 0,
+        "blocking": false,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": []
+      }
+    },
+    {
+      "id": "m38_placeholder_14",
+      "name": "Placeholder 14",
+      "family": "placeholder_equivalents",
+      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "tags": [
+        "placeholder"
+      ],
+      "sprite": "road-art:m38_prop_placeholder_14",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": true,
+      "blocking": false,
+      "movable": false,
+      "spawn": {
+        "terrains": [],
+        "min_year": 0,
+        "max_year": 0,
+        "weight": 0,
+        "max_per_region": 0,
+        "blocking": false,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": []
+      }
+    },
+    {
+      "id": "m38_placeholder_15",
+      "name": "Placeholder 15",
+      "family": "placeholder_equivalents",
+      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "tags": [
+        "placeholder"
+      ],
+      "sprite": "road-art:m38_prop_placeholder_15",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": true,
+      "blocking": false,
+      "movable": false,
+      "spawn": {
+        "terrains": [],
+        "min_year": 0,
+        "max_year": 0,
+        "weight": 0,
+        "max_per_region": 0,
+        "blocking": false,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": []
+      }
+    },
+    {
+      "id": "m38_placeholder_16",
+      "name": "Placeholder 16",
+      "family": "placeholder_equivalents",
+      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "tags": [
+        "placeholder"
+      ],
+      "sprite": "road-art:m38_prop_placeholder_16",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": true,
+      "blocking": false,
+      "movable": false,
+      "spawn": {
+        "terrains": [],
+        "min_year": 0,
+        "max_year": 0,
+        "weight": 0,
+        "max_per_region": 0,
+        "blocking": false,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": []
+      }
+    },
+    {
+      "id": "m38_placeholder_17",
+      "name": "Placeholder 17",
+      "family": "placeholder_equivalents",
+      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "tags": [
+        "placeholder"
+      ],
+      "sprite": "road-art:m38_prop_placeholder_17",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": true,
+      "blocking": false,
+      "movable": false,
+      "spawn": {
+        "terrains": [],
+        "min_year": 0,
+        "max_year": 0,
+        "weight": 0,
+        "max_per_region": 0,
+        "blocking": false,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": []
+      }
+    },
+    {
+      "id": "m38_placeholder_18",
+      "name": "Placeholder 18",
+      "family": "placeholder_equivalents",
+      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "tags": [
+        "placeholder"
+      ],
+      "sprite": "road-art:m38_prop_placeholder_18",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": true,
+      "blocking": false,
+      "movable": false,
+      "spawn": {
+        "terrains": [],
+        "min_year": 0,
+        "max_year": 0,
+        "weight": 0,
+        "max_per_region": 0,
+        "blocking": false,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": []
+      }
+    },
+    {
+      "id": "m38_placeholder_19",
+      "name": "Placeholder 19",
+      "family": "placeholder_equivalents",
+      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "tags": [
+        "placeholder"
+      ],
+      "sprite": "road-art:m38_prop_placeholder_19",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": true,
+      "blocking": false,
+      "movable": false,
+      "spawn": {
+        "terrains": [],
+        "min_year": 0,
+        "max_year": 0,
+        "weight": 0,
+        "max_per_region": 0,
+        "blocking": false,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": []
+      }
+    },
+    {
+      "id": "m38_placeholder_20",
+      "name": "Placeholder 20",
+      "family": "placeholder_equivalents",
+      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "tags": [
+        "placeholder"
+      ],
+      "sprite": "road-art:m38_prop_placeholder_20",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": true,
+      "blocking": false,
+      "movable": false,
+      "spawn": {
+        "terrains": [],
+        "min_year": 0,
+        "max_year": 0,
+        "weight": 0,
+        "max_per_region": 0,
+        "blocking": false,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": []
+      }
+    },
+    {
+      "id": "m38_placeholder_21",
+      "name": "Placeholder 21",
+      "family": "placeholder_equivalents",
+      "description": "A Hearthwood placeholder-equivalent reserved for later content.",
+      "tags": [
+        "placeholder"
+      ],
+      "sprite": "road-art:m38_prop_placeholder_21",
+      "art_source": "generated",
+      "secret": false,
+      "placeholder": true,
+      "blocking": false,
+      "movable": false,
+      "spawn": {
+        "terrains": [],
+        "min_year": 0,
+        "max_year": 0,
+        "weight": 0,
+        "max_per_region": 0,
+        "blocking": false,
+        "movable": false,
+        "footprint": [
+          1,
+          1
+        ],
+        "placements": []
+      }
+    }
+  ]
+}

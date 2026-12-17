@@ -17,12 +17,14 @@
   "scripts": {
     "files": [
       "scripts/catalogs.ts",
+      "scripts/content_data.ts",
       "scripts/weather_energy.ts",
       "scripts/recipes.ts",
       "scripts/behaviors.ts",
       "scripts/board_actions.ts",
       "scripts/village_meta.ts",
-      "scripts/actors.ts"
+      "scripts/actors.ts",
+      "scripts/catalog.ts"
     ],
     "state": {
       "planted": 0,

@@ -1,0 +1,57 @@
+seed 1
+  The party is in One Clearing at [4, 6], facing north.
+> catalog
+  Catalog — 218 Hearthwood object types across 10 families.
+  flora: 24
+  fauna: 20
+  lost_folk: 14
+  village_home: 24
+  food_forage: 18
+  crafted_tools: 20
+  charms_trophies: 16
+  terrain_weather: 16
+  secrets_curios: 45
+  placeholder_equivalents: 21
+  Use catalog objects <family> or catalog object <name-or-id>.
+> catalog object acorn
+  Object — Acorn [acorn]
+  flora · secret · existing art: road-art:prop_acorn
+  A fat acorn with a cap of textured scales.
+  Tags: seed, acorn, liftable · blocking true · movable true
+  Spawn: forest in Hearthwood, Amberfall, Duskwood, Frostmere, Icehollow, Weaver · years 1-15 · weight 2 · region cap 2 · footprint 1x1
+> catalog object m38_amber_thistle
+  Object — Amber Thistle [m38_amber_thistle]
+  flora · secret · generated art: road-art:m38_prop_amber_thistle
+  A small Hearthwood plant that holds the forest's quiet light.
+  Tags: plant, liftable · blocking true · movable true
+  Spawn: forest in Hearthwood, Amberfall, Duskwood, Frostmere, Icehollow, Weaver · years 1-15 · weight 2 · region cap 2 · footprint 1x1
+> catalog object m38_briar_finch
+  Object — Briar Finch [m38_briar_finch]
+  fauna · secret · generated art: road-art:m38_prop_briar_finch
+  A shy Hearthwood creature whose tracks fade in the soft moss.
+  Tags: creature, wild, liftable · blocking true · movable true
+  Spawn: forest in Hearthwood, Amberfall, Duskwood, Frostmere, Icehollow, Weaver · years 2-15 · weight 1 · region cap 1 · footprint 1x1
+> catalog object m38_placeholder_01
+  Object — Placeholder 01 [m38_placeholder_01]
+  placeholder_equivalents · placeholder · generated art: road-art:m38_prop_placeholder_01
+  A Hearthwood placeholder-equivalent reserved for later content.
+  Tags: placeholder · blocking false · movable false
+  Spawn: none · years 0-0 · weight 0 · region cap 0 · footprint 1x1
+> catalog objects charms_trophies
+  Catalog objects — charms_trophies (16).
+  Acorn Drop [m38_acorn_drop] — charms_trophies
+  Briar Badge [m38_briar_badge] — charms_trophies
+  Briar Pearl [m38_briar_pearl] — charms_trophies
+  Briar Seal [m38_briar_seal] — charms_trophies
+  Clover Star [m38_clover_star] — charms_trophies
+  Clover Thread [m38_clover_thread] — charms_trophies
+  Copper Drop [m38_copper_drop] — charms_trophies
+  Honey Mark [m38_honey_mark] — charms_trophies
+  Honey Pearl [m38_honey_pearl] — charms_trophies
+  Lantern Medallion [m38_lantern_medallion] — charms_trophies
+  Rain Badge [m38_rain_badge] — charms_trophies
+  Rain Stone [m38_rain_stone] — charms_trophies
+  Stag Drop [m38_stag_drop] — charms_trophies
+  Wayfinder's Pin [m38_wayfinder_s_pin] — charms_trophies
+  Wayfinder's Stone [m38_wayfinder_s_stone] — charms_trophies
+  Woven Knot [m38_woven_knot] — charms_trophies

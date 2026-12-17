@@ -84,6 +84,7 @@ Each room plan carries an original grid, object legend, lock legend, difficulty 
 
 ## Review and acceptance
 
+- Object batch: **M3.8.2 complete.** The 218-entry catalog is in [objects.json](../modules/road-cover/source/content/objects.json), with 194 generated icons, 24 reused accepted sprites, 21 placeholder-equivalents, 122 secret flags, four multi-cell footprints, tags and spawn constraints. Art review board: [road_m38_object_catalog.png](../modules/road-art/source/generated/road_m38_object_catalog.png).
 - Internal review: counts, class splits, totals and family sums were checked against the source JSON and the calibration notes; no reference payloads are tracked.
 - `tests/m38_check.py` will assert this ledger, then grow into the breadth proof gate: catalog counts, formula classes, room counts, secret/effect counts, generator seeds, reachability, save/load and provenance.
 - M3.8.2–M3.8.5 must keep these counts green; M3.8.6 closes the milestone only when the full gate passes.
