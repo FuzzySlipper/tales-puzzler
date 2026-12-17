@@ -1,7 +1,6 @@
 {
   "modules": [
-    "modules",
-    "../rusty-tales/modules"
+    "modules"
   ],
   "authoring": {
     "modules": [

@@ -52,7 +52,7 @@ M4.3 makes the modules release-ready:
 - `modules/road-rules/module.json`, `modules/road-art/module.json` and `modules/road-cover/module.json` are version `1.0.0`; `road-cover` requires `road-rules ^1.0.0` and `road-art ^1.0.0`.
 - `scripts/release.sh` validates the versions and dependencies, packs each module as `<id>-1.0.0.rpak`, merges their generated indexes into a single `module-index.json`, and writes `SHA256SUMS`. The default output is `exports/release/` (ignored build output).
 - `tests/release_check.py` runs the release script in a temporary directory, verifies the three packages and merged index, then installs `road-cover` into an empty `TALES_MODULE_LIBRARY` with `module get`, proving both required modules resolve and install too.
-- `scripts/clean_clone_check.sh` clones the committed repository into a temporary directory and runs the full `scripts/check.sh` gate there. It uses `TALES_SOURCE` when a sibling `../rusty-tales` checkout exists; otherwise `tales.mjs` syncs the recorded upstream pair.
+- `scripts/clean_clone_check.sh` clones the committed repository into a temporary directory and runs the full `scripts/check.sh` gate there. It uses a sibling `../rusty-tales` CLI through `TALES_CLI` when available; otherwise `tales.mjs` syncs the recorded upstream pair.
 
 ```bash
 bash scripts/release.sh
@@ -75,7 +75,7 @@ The example module `examples/river_spin` stays outside the root authoring list, 
 ```bash
 node tales.mjs tales module validate modules/road-rules --modules modules
 node tales.mjs tales module validate modules/road-art --modules modules
-node tales.mjs tales module validate modules/road-cover --modules modules --modules ../rusty-tales/modules
+node tales.mjs tales module validate modules/road-cover --modules modules
 node tales.mjs tales workspace build .
 node tales.mjs tales play --campaign modules/road-cover --modules modules \
   --seed 1 --script tests/m3-full-career.script
