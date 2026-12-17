@@ -18,15 +18,23 @@ Road We Took is a one-character, turn-based board game. The stock game layout sp
 - **Kept:** the full-bleed board, the collapsible journal/console on the left, the small minimap on the right, and a compact status strip with location, Day, the turn counter and Menu.
 - **Fallback:** the original `road-art:hearthwood` skin remains available as a classic sidebar skin in the player’s skin chooser.
 
-## Custom center HUD
+## Fixed board framing & puzzle readability
 
-The center HUD is the declarative panel `road-cover:wayfinder_board_hud` in [panels.json](../modules/road-cover/panels.json):
+- **Unobstructed fixed room framing:** Each `10×8` board area (`m1_clearing`, `hearthwood_village`, `wayfinder_home`, `hearthwood_graveyard`) sets `"camera": { "preset": "overhead", "ortho_size": 10.7, "target": [5.0, 0.0, 5.45] }` so the entire board and outer gate borders sit cleanly above the bottom HUD. Generated forests inherit `"camera": { "preset": "overhead", "ortho_size": 9.8 }` from `campaign.json` so rooms play at single-room puzzle scale rather than zoomed out across all six rooms (upstream per-room snapping tracked in Den **#11863**).
+- **Clear puzzle grid & decoy-free floor tiles:** Walkable meadow, forest, path, and cottage floor tiles draw subtle 1px inlaid cell borders in the locked Hearthwood palette, and empty floor variants exclude decoy mushroom/flower/log sprites so every visible prop on the grid is a real puzzle piece.
+- **Full-height Wayfinder (with Wanderlight wand) & cast:** The Wayfinder sprite carries a glowing Wanderlight wand/staff, and all character sprite sheets use `BillboardFigure` (`FigureBillboard.Facing`) so figures stand upright at 100% height in overhead view rather than cylindrical `cos(72°)` foreshortening (upstream `DirectionalStillsFigure` fix tracked in Den **#11862**).
 
-- `placement: hud`, `dock: center_hud`, source `scripts`; the title is **Road We Took**.
-- A compact row of live values: Year, weather, terrain, Reunited, Planted, Bonds, Charms, Trophies and Falls.
-- A dynamic **weather tile** (icon bound to `ui_weather_icon`, label `Weather`, command `weather`) followed by quick action buttons **Lift**, **Fling**, **Survey**, **Friends**, **Charms** and **Trophies**. They send the same command strings as the console and `tales play`, so the text-command parity rule holds.
-- `road-cover:wayfinder_vitality_hud` is a second panel sourced from the live party and docked at `bottom_hotbar`; its meter shows Wanderlight current/max without per-step script-state facts. It was added because the board layout hides the stock party strip.
-- `turns` remains the only top HUD readout, so the status strip does not stretch the layout.
+## Custom center HUD, digital controls & Almanac overlay
+
+The center HUD is the declarative panel `road-cover:wayfinder_board_hud` in [panels.json](../modules/road-cover/panels.json), paired with rebindable `campaign.controls.extra` hotkeys in [campaign.json](../modules/road-cover/campaign.json) and the `Z` overlay `road-cover:wayfinder_almanac_overlay`:
+
+- `placement: hud`, `dock: center_hud`, source `scripts`; the title bar summarizes core controls (`WASD Step · Space Wand · 1–4 Fling Dir · R Act · Z Almanac`).
+- A single-line row of live values: Year, weather, terrain, Carrying (with held sides), Reunited, Planted, Bonds, Charms, Trophies, Falls, and available Awards.
+- **Row 1 digital controls:** dynamic **Weather** tile (`weather`), 1-square step pad (**←** **↑** **↓** **→** -> `west`/`north`/`south`/`east`, matching `WASD`/Arrows), **Wand (Space)** (`wand`: lifts adjacent loose pieces when empty, flings carried pieces when holding), **Lift (E)** (`lift`), **Fling (F)** (`fling`), **Act (R)** (`here`: warms an adjacent Shrine, talks to an adjacent Neighbour, enters/upgrades the Cottage, enters/reads the Graveyard, or inspects adjacent pieces), **Gift (G)** (`gift-near`: gifts an adjacent Neighbour without typing their name), and **Guide** (`guide`).
+- **Row 2 directional flings & meta:** **↑N (1)**, **→E (2)**, **↓S (3)**, **←W (4)** (`fling north/east/south/west`), **Survey**, **Friends**, **Charms**, **Trophies**, **Awards**, and **End Year** (`year-end` with double-click confirmation). Every button dispatches a standard text command, preserving full text-command parity across `tales play`, the console, and `tales live`.
+- **Wayfinder's Almanac & Board Map (`Z` overlay):** `road-cover:wayfinder_almanac_overlay` (`source: board`, `placement: overlay`, `key: Z`) opens a 3-tab player guide and live spatial inspector: *How to Play & Recipes* (controls, recipes, weather costs), *Live Board Inspector* (held pieces with quick-fling buttons, active connected groups, nearby actors, and all board pieces including dynamic spawns with `[x, y]`, Held/Loose/Fixed badges, and `Inspect` buttons), and *Career & Village*.
+- `road-cover:wayfinder_vitality_hud` is docked at `bottom_hotbar` and sourced from `party`, showing live Wanderlight (`current/max`).
+- `turns` remains the only top HUD readout, keeping the bottom-right status strip compact.
 
 The HUD state fields (`ui_*`, including `ui_weather` and `ui_weather_icon`) are event-driven script state: they are written only when a value actually changes (shrine warmth, group recipe, reunion, gift, fall or year-end weather), so the custom panel stays live without per-turn state noise. The weather tile and energy meter are bound to the live projection, so paid movement updates the meter immediately.
 
@@ -40,7 +48,7 @@ Captured from the campaign’s live playtest host at 1440×900 with `tales live 
 
 ![Hearthwood Village in Year 2 after gifts, with the weather HUD tile and energy meter](../modules/road-art/source/live/live_hearthwood_village_year2.png)
 
-The refreshed M3.7 batch is on the Workbench feed: [Road We Took — M3.7 weather/energy HUD](http://192.168.1.10:8960/feed/feed-20261217023654967-87ad2116).
+The refreshed human-playability board UI proof batch is on the Asset Studio Hub feed: [Road We Took — Human-Friendly Overhead Board UI & Puzzle Grid Polish](https://asset-studio.dragonden.stream/?p=tales-puzzler&tab=feed&batch=fd-20261217-142049-a1549ce4).
 
 ## Reproduce and check
 

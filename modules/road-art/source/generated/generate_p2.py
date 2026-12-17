@@ -57,6 +57,7 @@ def tile_wood_floor(variant: int) -> p0.Canvas:
     for (x0, x1, y) in ((2, 8, 4 + offset), (15, 24, 12 - offset), (6, 14, 20 + offset), (21, 28, 27 - offset)):
         c.rect(x0, y % 32, x1, y % 32, HONEY)
         c.rect(x0 + 2, (y + 1) % 32, x1 - 1, (y + 1) % 32, TERRACOTTA)
+    p0.board_cell_border(c, PLUM, HONEY)
     return c
 
 

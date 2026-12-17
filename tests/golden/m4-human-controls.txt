@@ -1,0 +1,288 @@
+seed 1
+  The party is in One Clearing at [4, 6], facing north.
+> guide
+  === Road We Took — Quick Field Guide (press Z for the visual Almanac & Board Map) ===
+  Controls: WASD / Arrows (or ← ↑ ↓ →) move 1 square · Space (Wand) or E/F Lifts & Flings · 1/2/3/4 Fling N/E/S/W · R interacts nearby · G gifts neighbour · I opens Pack.
+  Current Board (One Clearing): Lift & Fling 3 Acorns together to root a Sapling, carry Lost Folk beside the Searcher (1 lost left here), then step East [9,4] → Deep Forest (or West [0,4] → Village).
+  Adjacent to you [4, 6]: Lantern (N), Lost Folk (W, liftable) · Carrying: nothing.
+  Recipes: 3 Acorns → Sapling · 3 Blossoms → Unlock Forest Gate · 2 Branches → Wood Bundle · 2 Berry Bushes → Berry Basket · Lost Folk + Searcher → Reunited (+15 Wanderlight). Craft at least 1 piece before ending the year.
+  Weather (Cold Snap): The usual Hearthwood chill; walking is free, carrying costs 1.
+> wand
+  road-cover: {"op":"attach_object","id":"lost_folk_west"}.
+  Attached lost_folk_west at offset [-1, 0].
+  road-cover: {"op":"apply","do":{"op":"apply_condition","condition":"road-rules:laden","to":"self"}}.
+  Wayfinder is Laden.
+  Lifted 1 piece(s): Lost Folk.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":1}.
+  turns is now 1.
+  road-cover: ui_carrying is now Lost Folk (W).
+> west
+  The party moves to [3, 6], facing west.
+  Wayfinder loses 1 wanderlight (59 left).
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":2}.
+  turns is now 2.
+  road-cover: {"op":"destroy_object","id":"lost_folk_west"}.
+  Removed lost_folk_west (lost_folk) from [2, 6].
+  road-cover: reunited is now 1.
+  road-cover: ui_reunited is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:reunited","value":1}.
+  reunited is now 1.
+  The lost neighbour is safely home. Reunited: 1.
+  road-cover: {"op":"apply","do":{"op":"heal","track":"road-rules:wanderlight","amount":"15","to":"self"}}.
+  Wayfinder regains 15 wanderlight (74).
+  road-cover: {"op":"apply","do":{"op":"remove_condition","condition":"road-rules:laden","to":"self"}}.
+  Wayfinder is no longer Laden.
+  road-cover: ui_carrying is now nothing.
+> east
+  The party moves to [4, 6], facing east.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":3}.
+  turns is now 3.
+> east
+  The party moves to [5, 6], facing east.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":4}.
+  turns is now 4.
+> wand
+  road-cover: {"op":"attach_object","id":"acorn_south"}.
+  Attached acorn_south at offset [1, 0].
+  road-cover: {"op":"apply","do":{"op":"apply_condition","condition":"road-rules:laden","to":"self"}}.
+  Wayfinder is Laden.
+  Lifted 1 piece(s): Acorn.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":5}.
+  turns is now 5.
+  road-cover: ui_carrying is now Acorn (E).
+> wand
+  road-cover: {"op":"slide_object","id":"acorn_south","direction":"east","max_distance":999}.
+  Slid acorn_south from [6, 6] to [8, 6] (2 cells, stopped by wall).
+  road-cover: {"op":"apply","do":{"op":"remove_condition","condition":"road-rules:laden","to":"self"}}.
+  Wayfinder is no longer Laden.
+  Flung all carried pieces.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":6}.
+  turns is now 6.
+  road-cover: ui_carrying is now nothing.
+> north
+  The party moves to [5, 5], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":7}.
+  turns is now 7.
+> west
+  The party moves to [4, 5], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":8}.
+  turns is now 8.
+> north
+  The party moves to [4, 4], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":9}.
+  turns is now 9.
+> north
+  The party moves to [4, 3], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":10}.
+  turns is now 10.
+> north
+  The party moves to [4, 2], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":11}.
+  turns is now 11.
+> north
+  The party moves to [4, 1], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":12}.
+  turns is now 12.
+> west
+  The party moves to [3, 1], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":13}.
+  turns is now 13.
+> north
+  The party moves to [3, 0], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":14}.
+  turns is now 14.
+> south
+  The party moves to [3, 1], facing south.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":15}.
+  turns is now 15.
+> east
+  The party moves to [4, 1], facing east.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":16}.
+  turns is now 16.
+> south
+  The party moves to [4, 2], facing south.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":17}.
+  turns is now 17.
+> south
+  The party moves to [4, 3], facing south.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":18}.
+  turns is now 18.
+> south
+  The party moves to [4, 4], facing south.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":19}.
+  turns is now 19.
+> east
+  The party moves to [5, 4], facing east.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":20}.
+  turns is now 20.
+> wand
+  road-cover: {"op":"attach_object","id":"acorn_center"}.
+  Attached acorn_center at offset [1, 0].
+  road-cover: {"op":"apply","do":{"op":"apply_condition","condition":"road-rules:laden","to":"self"}}.
+  Wayfinder is Laden.
+  Lifted 1 piece(s): Acorn.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":21}.
+  turns is now 21.
+  road-cover: ui_carrying is now Acorn (E).
+> wand
+  road-cover: {"op":"slide_object","id":"acorn_center","direction":"east","max_distance":999}.
+  Slid acorn_center from [6, 4] to [8, 4] (2 cells, stopped by door).
+  road-cover: {"op":"apply","do":{"op":"remove_condition","condition":"road-rules:laden","to":"self"}}.
+  Wayfinder is no longer Laden.
+  Flung all carried pieces.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":22}.
+  turns is now 22.
+  road-cover: ui_carrying is now nothing.
+  road-cover: {"op":"destroy_object","id":"acorn_center"}.
+  Removed acorn_center (acorn) from [8, 4].
+  road-cover: {"op":"destroy_object","id":"acorn_east"}.
+  Removed acorn_east (acorn) from [8, 5].
+  road-cover: {"op":"destroy_object","id":"acorn_south"}.
+  Removed acorn_south (acorn) from [8, 6].
+  road-cover: {"op":"spawn_object","id":"sapling_1","kind":"sapling","name":"Sapling","at":[8,5],"blocking":true,"movable":true,"tags":["plant","wood","liftable","sapling"],"sprite":"road-art:prop_sapling"}.
+  Spawned sapling_1 (sapling) at [8, 5].
+  road-cover: planted is now 1.
+  road-cover: ui_planted is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:planted","value":1}.
+  planted is now 1.
+  Three acorns take root and become a sapling. A sapling can be lifted aside if it blocks a path.
+  road-cover: crafted_total is now 1.
+> year-end
+  road-cover: career_reunited is now 1.
+  road-cover: career_made is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:career_reunited","value":1}.
+  career_reunited is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:career_made","value":1}.
+  career_made is now 1.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:hearth_mark","amount":"5","to":"self"}}.
+  Received 5 Hearth Mark.
+  Hearthwood pays 5 Hearth Mark(s) for the year's work.
+  road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:herbs","amount":"2","to":"self"}}.
+  Received 2 Herbs.
+  The storehouse gains 2 Herbs.
+  Year 1 in Hearthwood closes: 1 neighbour reunited, 1 piece(s) made, 22 turns taken.
+  The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.
+  road-cover: {"op":"record_history","category":"weather","title":"Cold Snap Kindling","text":"The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead."}.
+  [Monday, January 1, 1 09:17] Cold Snap Kindling: The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.
+  road-cover: effect_year is now .
+  road-cover: effect_career is now m38_effect_011:1.
+  road-cover: {"op":"event","event":{"kind":"teleport","area":"road-cover:hearthwood_village","entry":"start"}}.
+  The party is in Hearthwood Village at [8, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:village","value":1}.
+  village is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:year","value":2}.
+  year is now 2.
+  road-cover: {"op":"set_variable","variable":"road-cover:forest_instance","value":"year_2"}.
+  forest_instance is now year_2.
+  road-cover: {"op":"set_variable","variable":"road-cover:terrain_family","value":"Hearthwood"}.
+  terrain_family is now Hearthwood.
+  road-cover: reunited is now 0.
+  road-cover: planted is now 0.
+  road-cover: wood_bundles is now 0.
+  road-cover: berry_baskets is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:reunited","value":0}.
+  reunited is now 0.
+  road-cover: {"op":"set_variable","variable":"road-cover:planted","value":0}.
+  planted is now 0.
+  road-cover: ui_year is now 2.
+  road-cover: ui_terrain is now Hearthwood.
+  road-cover: ui_reunited is now 0.
+  road-cover: ui_planted is now 0.
+  road-cover: {"op":"apply","operations":[{"op":"set_track","track":"road-rules:wanderlight","value":"101","to":"self"}]}.
+  Wayfinder regains 27 wanderlight (101).
+  The new year begins with 101 Wanderlight: the village's 60-point reserve plus half of your unspent 37. The year's weather effects add 4 more.
+  The year turns. Year 2 opens in Hearthwood Village. The Deep Forest turns to Hearthwood.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":23}.
+  turns is now 23.
+> here
+  road-cover: {"op":"run_event","event":"road-cover:rowan_talk"}.
+  Rowan leans on a seed-staff. “Half of growing is knowing when to let a thing rest. The other half is rain.”
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":24}.
+  turns is now 24.
+> gift-near
+  road-cover: {"op":"apply","do":{"op":"take_currency","currency":"road-rules:hearth_mark","amount":"1"}}.
+  Paid 1 Hearth Mark.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_rowan","value":2}.
+  gift_rowan is now 2.
+  road-cover: {"op":"set_variable","variable":"road-cover:gift_count_rowan","value":1}.
+  gift_count_rowan is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:bond_rowan","value":1}.
+  bond_rowan is now 1.
+  road-cover: ui_awards is now 7.
+  You give Rowan a Hearth Mark and share a moment. Bond 1.
+  road-cover: {"op":"apply","do":{"op":"give_item","item":"road-rules:acorn_cap","count":"1","to":"self"}}.
+  Received 1x Acorn Cap.
+  Rowan shares the Acorn Cap charm.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophy_moth_lantern","value":1}.
+  trophy_moth_lantern is now 1.
+  Rowan gives you the Moth Lantern trophy.
+  road-cover: {"op":"set_variable","variable":"road-cover:charms_owned","value":1}.
+  charms_owned is now 1.
+  road-cover: {"op":"set_variable","variable":"road-cover:trophies_owned","value":2}.
+  trophies_owned is now 2.
+  road-cover: ui_bonds is now 1.
+  road-cover: ui_charms is now 1.
+  road-cover: ui_trophies is now 2.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":25}.
+  turns is now 25.
+> west
+  The party moves to [7, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":26}.
+  turns is now 26.
+> west
+  The party moves to [6, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":27}.
+  turns is now 27.
+> west
+  The party moves to [5, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":28}.
+  turns is now 28.
+> west
+  The party moves to [4, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":29}.
+  turns is now 29.
+> west
+  The party moves to [3, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":30}.
+  turns is now 30.
+> north
+  The party moves to [3, 3], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":31}.
+  turns is now 31.
+> north
+  The party moves to [3, 2], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":32}.
+  turns is now 32.
+> north
+  The party moves to [3, 1], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":33}.
+  turns is now 33.
+> here
+  road-cover: {"op":"run_event","event":"road-cover:enter_home"}.
+  The party is in Wayfinder's Cottage at [4, 6], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":34}.
+  turns is now 34.
+> north
+  The party moves to [4, 5], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":35}.
+  turns is now 35.
+> here
+  road-cover: {"op":"apply","do":{"op":"take_currency","currency":"road-rules:hearth_mark","amount":"1"}}.
+  Paid 1 Hearth Mark.
+  road-cover: {"op":"set_variable","variable":"road-cover:home_level","value":1}.
+  home_level is now 1.
+  The cottage gains a hearth: a stone fireplace warms the room.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":36}.
+  turns is now 36.
+> south
+  The party moves to [4, 6], facing south.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":37}.
+  turns is now 37.
+> here
+  road-cover: {"op":"apply","do":{"op":"take_currency","currency":"road-rules:hearth_mark","amount":"1"}}.
+  Paid 1 Hearth Mark.
+  road-cover: {"op":"set_variable","variable":"road-cover:home_level","value":2}.
+  home_level is now 2.
+  A guest bed is made up in the corner, ready for a neighbour.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":38}.
+  turns is now 38.

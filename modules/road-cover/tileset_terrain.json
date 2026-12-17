@@ -8,9 +8,7 @@
       "name": "Meadow",
       "variants": [
         0,
-        1,
-        12,
-        13
+        1
       ],
       "passable": true,
       "color": "#A9C97E",

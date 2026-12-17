@@ -104,7 +104,85 @@ def main() -> int:
     ):
         print("ui check: center HUD does not show the Wanderlight meter", file=sys.stderr)
         return 1
-    print("ok bespoke board UI: full-bleed layout, hidden party/hotbar/controls, center board HUD, weather tile and bottom energy meter")
+
+    commands = {action.get("command") for action in actions}
+    required_commands = {
+        "west",
+        "north",
+        "south",
+        "east",
+        "wand",
+        "lift",
+        "fling",
+        "fling north",
+        "fling east",
+        "fling south",
+        "fling west",
+        "here",
+        "gift-near",
+        "guide",
+        "year-end",
+    }
+    if not required_commands.issubset(commands):
+        print(f"ui check: board HUD is missing digital control commands: {sorted(required_commands - commands)}", file=sys.stderr)
+        return 1
+
+    almanac = next((entry for entry in panels if entry.get("id") == "wayfinder_almanac_overlay"), None)
+    if not almanac or almanac.get("source") != "board" or almanac.get("placement") != "overlay" or almanac.get("key") != "Z":
+        print("ui check: wayfinder_almanac_overlay (Z) board-sourced overlay panel is missing", file=sys.stderr)
+        return 1
+    tabs = next((c.get("tabs", []) for c in almanac.get("body", []) if c.get("kind") == "tabs"), [])
+    if len(tabs) < 3:
+        print("ui check: wayfinder_almanac_overlay should expose instructions, live board inspector and career tabs", file=sys.stderr)
+        return 1
+
+    controls_cfg = campaign.get("controls", {})
+    extra_ids = {entry.get("id"): entry for entry in controls_cfg.get("extra", []) if isinstance(entry, dict)}
+    for ctrl_id in (
+        "wand_toggle",
+        "wand_lift",
+        "wand_fling",
+        "fling_north",
+        "fling_east",
+        "fling_south",
+        "fling_west",
+        "context_act",
+        "gift_adjacent",
+        "field_guide",
+    ):
+        if ctrl_id not in extra_ids:
+            print(f"ui check: campaign.controls.extra is missing {ctrl_id!r}", file=sys.stderr)
+            return 1
+
+    camp_cam = campaign.get("camera", {})
+    if camp_cam.get("preset") != "overhead" or not (7.0 <= float(camp_cam.get("ortho_size", 0)) <= 11.0):
+        print(f"ui check: campaign.camera should keep single-room overhead framing, got {camp_cam!r}", file=sys.stderr)
+        return 1
+    for area_file in (
+        "modules/road-cover/areas/m1_clearing.json",
+        "modules/road-cover/areas/hearthwood_village.json",
+        "modules/road-cover/areas/wayfinder_home.json",
+        "modules/road-cover/areas/hearthwood_graveyard.json",
+    ):
+        area_cam = load(area_file).get("camera", {})
+        if area_cam.get("preset") != "overhead" or not isinstance(area_cam.get("target"), list):
+            print(f"ui check: {area_file} is missing fixed overhead room camera target framing", file=sys.stderr)
+            return 1
+
+    assets = load("modules/road-art/assets.json")
+    asset_entries = assets if isinstance(assets, list) else assets.get("sprites", [])
+    squashed = [
+        entry.get("id")
+        for entry in asset_entries
+        if isinstance(entry, dict)
+        and str(entry.get("id", "")).endswith("_stills")
+        and entry.get("figure", {}).get("kind") == "directional_stills"
+    ]
+    if squashed:
+        print(f"ui check: character sheets using cylindrical directional_stills will squash in overhead view: {squashed}", file=sys.stderr)
+        return 1
+
+    print("ok bespoke board UI: fixed room camera framing, full-height sprites, digital step/wand/fling controls, Z Almanac overlay, center HUD and Wanderlight meter")
     return 0
 
 

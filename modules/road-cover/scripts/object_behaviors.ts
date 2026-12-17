@@ -51,7 +51,7 @@ command("literal-behaviors", (words, _state) => {
         say(behavior.flag + " — " + behavior.exemplar + " · " + behavior.family + " · " + behavior.summary);
     }
     return;
-});
+}, { hidden: true });
 
 command("literal-behavior", (words, _state) => {
     let args = words.map((word) => word.toLowerCase());
@@ -77,7 +77,7 @@ command("literal-behavior", (words, _state) => {
     if (behavior.condition) say("Condition: " + behavior.condition);
     say(behavior.summary);
     return;
-});
+}, { hidden: true });
 
 command("object-traits", (words, _state) => {
     let args = words.map((word) => word.toLowerCase());
@@ -110,7 +110,7 @@ command("object-traits", (words, _state) => {
         say("behavior: none");
     }
     return;
-});
+}, { hidden: true });
 
 command("behavior-garden", (_words, _state) => {
     op({

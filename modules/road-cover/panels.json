@@ -2,7 +2,7 @@
   {
     "type": "panel",
     "id": "wayfinder_board_hud",
-    "title": "Road We Took",
+    "title": "Road We Took — WASD Step · Space Wand · 1–4 Fling Dir · R Act · Z Almanac",
     "source": "scripts",
     "placement": "hud",
     "dock": "center_hud",
@@ -14,57 +14,22 @@
           {
             "kind": "text",
             "style": "note",
-            "text": "Year {$scripts.road-cover.ui_year}"
-          },
-          {
-            "kind": "text",
-            "style": "note",
-            "text": "{$scripts.road-cover.ui_weather}"
-          },
-          {
-            "kind": "text",
-            "style": "note",
-            "text": "{$scripts.road-cover.ui_terrain}"
-          },
-          {
-            "kind": "text",
-            "style": "note",
-            "text": "Reunited {$scripts.road-cover.ui_reunited}"
-          },
-          {
-            "kind": "text",
-            "style": "note",
-            "text": "Planted {$scripts.road-cover.ui_planted}"
-          },
-          {
-            "kind": "text",
-            "style": "note",
-            "text": "Bonds {$scripts.road-cover.ui_bonds}"
-          },
-          {
-            "kind": "text",
-            "style": "note",
-            "text": "Charms {$scripts.road-cover.ui_charms}"
-          },
-          {
-            "kind": "text",
-            "style": "note",
-            "text": "Trophies {$scripts.road-cover.ui_trophies}"
-          },
-          {
-            "kind": "text",
-            "style": "note",
-            "text": "Awards {$scripts.road-cover.ui_awards}"
-          },
-          {
-            "kind": "text",
-            "style": "note",
-            "text": "Falls {$scripts.road-cover.ui_falls}"
+            "text": "Year {$scripts.road-cover.ui_year} · {$scripts.road-cover.ui_weather} · {$scripts.road-cover.ui_terrain}"
           },
           {
             "kind": "text",
             "style": "note",
             "text": "Carrying {$scripts.road-cover.ui_carrying}"
+          },
+          {
+            "kind": "text",
+            "style": "note",
+            "text": "Reunited {$scripts.road-cover.ui_reunited} · Planted {$scripts.road-cover.ui_planted} · Bonds {$scripts.road-cover.ui_bonds} · Charms {$scripts.road-cover.ui_charms} · Trophies {$scripts.road-cover.ui_trophies} · Falls {$scripts.road-cover.ui_falls}"
+          },
+          {
+            "kind": "text",
+            "style": "note",
+            "text": "Awards {$scripts.road-cover.ui_awards}"
           }
         ]
       },
@@ -75,22 +40,101 @@
             "label": "Weather",
             "icon": "{ui_weather_icon}",
             "command": "weather",
-            "tip": "Current weather: {$scripts.road-cover.ui_weather}. Click to read its Wanderlight costs."
+            "tip": "Current weather: {$scripts.road-cover.ui_weather}. Click to read its Wanderlight step costs."
+          },
+          {
+            "label": "←",
+            "command": "west",
+            "tip": "Step 1 square West (A or Left Arrow)"
+          },
+          {
+            "label": "↑",
+            "command": "north",
+            "tip": "Step 1 square North (W or Up Arrow)"
+          },
+          {
+            "label": "↓",
+            "command": "south",
+            "tip": "Step 1 square South (S or Down Arrow)"
+          },
+          {
+            "label": "→",
+            "command": "east",
+            "tip": "Step 1 square East (D or Right Arrow)"
+          },
+          {
+            "label": "Wand",
+            "command": "wand",
+            "tip": "Smart Wand (Space): Lifts all adjacent loose pieces when empty, or Flings carried pieces along their held sides"
           },
           {
             "label": "Lift",
+            "key": "E",
             "command": "lift",
-            "tip": "Lift every adjacent liftable piece"
+            "tip": "Lift every orthogonally adjacent loose piece with your wand (E)"
           },
           {
             "label": "Fling",
+            "key": "F",
             "command": "fling",
-            "tip": "Fling everything you carry; add north|east|south|west to choose a direction"
+            "tip": "Fling everything you carry along its held side (F); use 1–4 to choose North/East/South/West"
+          },
+          {
+            "label": "Act",
+            "key": "R",
+            "command": "here",
+            "tip": "Context Action (R): Warm an adjacent Shrine, Talk to a Neighbour, Enter/Improve Cottage, or Read adjacent pieces"
+          },
+          {
+            "label": "Gift",
+            "key": "G",
+            "command": "gift-near",
+            "tip": "Share a yearly gift with the Hearthwood neighbour standing beside you (G)"
+          },
+          {
+            "label": "Guide",
+            "command": "guide",
+            "tip": "Print current goal & recipes in Journal — or press Z on your keyboard to open the visual Almanac & Board Map overlay"
+          },
+          {
+            "label": "End Year",
+            "command": "year-end",
+            "confirm": "Close Year {ui_year} and return to Hearthwood Village?",
+            "tip": "Finish this year's forest expedition once at least one piece has been crafted"
+          }
+        ]
+      },
+      {
+        "kind": "actions",
+        "actions": [
+          {
+            "label": "↑N",
+            "key": "1",
+            "command": "fling north",
+            "tip": "Fling all carried pieces North (1)"
+          },
+          {
+            "label": "→E",
+            "key": "2",
+            "command": "fling east",
+            "tip": "Fling all carried pieces East (2)"
+          },
+          {
+            "label": "↓S",
+            "key": "3",
+            "command": "fling south",
+            "tip": "Fling all carried pieces South (3)"
+          },
+          {
+            "label": "←W",
+            "key": "4",
+            "command": "fling west",
+            "tip": "Fling all carried pieces West (4)"
           },
           {
             "label": "Survey",
             "command": "survey",
-            "tip": "Survey this area"
+            "tip": "List all object types and actors in this area"
           },
           {
             "label": "Friends",
@@ -100,12 +144,12 @@
           {
             "label": "Charms",
             "command": "charms",
-            "tip": "Read the charm collection"
+            "tip": "Read the charm collection (press I to open Pack and equip one)"
           },
           {
             "label": "Trophies",
             "command": "trophies",
-            "tip": "Read the trophy collection and bans"
+            "tip": "Read the trophy collection and active forest bans"
           },
           {
             "label": "Awards",
@@ -130,6 +174,258 @@
         "value": "0.tracks.0.current",
         "max": "0.tracks.0.max",
         "text": "{0.tracks.0.current}/{0.tracks.0.max}"
+      }
+    ]
+  },
+  {
+    "type": "panel",
+    "id": "wayfinder_almanac_overlay",
+    "title": "Wayfinder's Almanac & Board Map — Year {$scripts.road-cover.ui_year} ({$scripts.road-cover.ui_weather})",
+    "source": "board",
+    "placement": "overlay",
+    "key": "Z",
+    "body": [
+      {
+        "kind": "tabs",
+        "tabs": [
+          {
+            "title": "How to Play & Recipes",
+            "body": [
+              {
+                "kind": "section",
+                "title": "The Tune of Road We Took",
+                "body": [
+                  {
+                    "kind": "text",
+                    "text": "You are Hearthwood's Wayfinder, serving a 15-year forest career. Move one square at a time across overhead puzzle clearings, use your Wanderlight wand to lift and slide matching pieces into groups, carry Lost Folk beside Searchers to reunite them, and close each year to grow your cottage and village friendships."
+                  }
+                ]
+              },
+              {
+                "kind": "section",
+                "title": "Digital Controls",
+                "body": [
+                  {
+                    "kind": "text",
+                    "text": "• Move 1 Square: W / A / S / D or Arrow Keys (or the ← ↑ ↓ → buttons on the HUD)."
+                  },
+                  {
+                    "kind": "text",
+                    "text": "• Wand Lift / Fling: Press Space (Wand) or E (Lift) to pick up ALL orthogonally adjacent loose pieces. Carried pieces stay locked on the side they were lifted from and move with you. Press Space or F to slide them along their held sides, or press 1 / 2 / 3 / 4 to fling North / East / South / West."
+                  },
+                  {
+                    "kind": "text",
+                    "text": "• Context Action: Press R beside a Forest Shrine (refills Wanderlight to 60 & sets checkpoint), a Village Neighbour (Talk), your Cottage (Enter / Upgrade), Graveyard Path, or a Signpost."
+                  },
+                  {
+                    "kind": "text",
+                    "text": "• Gifts, Pack & Almanac: Press G beside a Neighbour to share a yearly gift · Press I to open your Pack and equip Charms · Press Z or Esc to toggle this Almanac."
+                  }
+                ]
+              },
+              {
+                "kind": "section",
+                "title": "Core Field Recipes & Survival Economy",
+                "body": [
+                  {
+                    "kind": "text",
+                    "text": "• 3 Connected Acorns → Sapling (+1 Planted, +1 Herb at year-end; 2 Acorns open One Clearing's north gate)."
+                  },
+                  {
+                    "kind": "text",
+                    "text": "• 3 Connected Forest Blossoms → Unlocks the sealed room gate in the Deep Forest."
+                  },
+                  {
+                    "kind": "text",
+                    "text": "• 2 Connected Fallen Branches → Wood Bundle (+1 Timber at year-end)."
+                  },
+                  {
+                    "kind": "text",
+                    "text": "• 2 Connected Berry Bushes → Berry Basket (+1 Berries at year-end)."
+                  },
+                  {
+                    "kind": "text",
+                    "text": "• Lost Folk carried beside a Searcher → Reunited! Restores +15 Wanderlight (+5 more with Hearth Charm) and earns +1 Hearth Mark & +1 Herb at year-end."
+                  },
+                  {
+                    "kind": "text",
+                    "text": "• Wanderlight & Weather: Cold Snap (walk 0, carry 1) · Still Air (walk 0, carry 0) · Deep Snow (walk 0, carry 2) · Blizzard (walk 1, carry 2). Half of unspent Wanderlight carries into the next year."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Live Board Inspector",
+            "body": [
+              {
+                "kind": "text",
+                "style": "title",
+                "text": "Wayfinder at [{party.x}, {party.y}] facing {party.facing} · Turn {turns} · Board {width}×{height}"
+              },
+              {
+                "kind": "section",
+                "title": "Currently Held by Your Wand",
+                "when": "attached",
+                "body": [
+                  {
+                    "kind": "list",
+                    "items": "attached",
+                    "label": "{name}",
+                    "detail": "at [{x}, {y}] · offset ({dx}, {dy}) from Wayfinder"
+                  },
+                  {
+                    "kind": "actions",
+                    "actions": [
+                      {
+                        "label": "Fling (Held Side)",
+                        "command": "fling"
+                      },
+                      {
+                        "label": "Fling North",
+                        "command": "fling north"
+                      },
+                      {
+                        "label": "Fling East",
+                        "command": "fling east"
+                      },
+                      {
+                        "label": "Fling South",
+                        "command": "fling south"
+                      },
+                      {
+                        "label": "Fling West",
+                        "command": "fling west"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "section",
+                "title": "Active Connected Groups",
+                "when": "groups",
+                "body": [
+                  {
+                    "kind": "list",
+                    "items": "groups",
+                    "label": "{key} ×{count}",
+                    "empty": "No multi-piece groups connected yet."
+                  }
+                ]
+              },
+              {
+                "kind": "section",
+                "title": "Neighbours & Creatures Here",
+                "when": "actors",
+                "body": [
+                  {
+                    "kind": "list",
+                    "items": "actors",
+                    "layout": "grid",
+                    "columns": "3",
+                    "label": "{name}",
+                    "detail": "[{x}, {y}] · {state}"
+                  }
+                ]
+              },
+              {
+                "kind": "section",
+                "title": "All Pieces on This Board (Click Inspect for Details)",
+                "body": [
+                  {
+                    "kind": "list",
+                    "items": "objects",
+                    "layout": "grid",
+                    "columns": "3",
+                    "label": "{name}",
+                    "detail": "[{x}, {y}] · {kind}",
+                    "badges": [
+                      {
+                        "text": "Held",
+                        "tone": "good",
+                        "when": "attached"
+                      },
+                      {
+                        "text": "Loose",
+                        "tone": "plain",
+                        "when": "movable"
+                      },
+                      {
+                        "text": "Fixed",
+                        "tone": "bad",
+                        "when": "!movable"
+                      }
+                    ],
+                    "actions": [
+                      {
+                        "label": "Inspect",
+                        "command": "look at {id}"
+                      }
+                    ],
+                    "empty": "No board pieces in this area."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Career & Village",
+            "body": [
+              {
+                "kind": "section",
+                "title": "Year {$scripts.road-cover.ui_year} of 15 · {$scripts.road-cover.ui_terrain} · {$scripts.road-cover.ui_weather}",
+                "body": [
+                  {
+                    "kind": "text",
+                    "text": "This Year — Reunited: {$scripts.road-cover.ui_reunited} · Saplings Planted: {$scripts.road-cover.ui_planted} · Carrying: {$scripts.road-cover.ui_carrying}"
+                  },
+                  {
+                    "kind": "text",
+                    "text": "Career & Hub — Total Bonds: {$scripts.road-cover.ui_bonds} · Charms Owned: {$scripts.road-cover.ui_charms} · Trophies: {$scripts.road-cover.ui_trophies} · Available Awards: {$scripts.road-cover.ui_awards} · Falls: {$scripts.road-cover.ui_falls}"
+                  }
+                ]
+              },
+              {
+                "kind": "actions",
+                "actions": [
+                  {
+                    "label": "Weather Costs",
+                    "command": "weather"
+                  },
+                  {
+                    "label": "Terrain Notes",
+                    "command": "terrain"
+                  },
+                  {
+                    "label": "Checkpoint Status",
+                    "command": "checkpoint"
+                  },
+                  {
+                    "label": "Neighbour Bonds",
+                    "command": "friends"
+                  },
+                  {
+                    "label": "Charms Catalog",
+                    "command": "charms"
+                  },
+                  {
+                    "label": "Trophies & Bans",
+                    "command": "trophies"
+                  },
+                  {
+                    "label": "Available Awards",
+                    "command": "awards"
+                  },
+                  {
+                    "label": "Discover Secrets",
+                    "command": "discover"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       }
     ]
   }

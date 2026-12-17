@@ -1,6 +1,6 @@
 // Hearthwood meta commands: home, relationships, collections and legacy.
 
-command("home-upgrade", (_words, _state) => {
+function doHomeUpgrade(): string | void {
     const b = slice("board");
     if (!b || b.area.indexOf("wayfinder_home") < 0) {
         return "You can only improve the cottage from inside.";
@@ -44,15 +44,17 @@ command("home-upgrade", (_words, _state) => {
     ];
     say(upgrades[level] ?? "The cottage is improved.");
     return;
-});
+}
 
-command("gift", (words, state) => {
+command("home-upgrade", (_words, _state) => doHomeUpgrade());
+
+function doGift(words: readonly string[], state: State): string | void {
     const b = slice("board");
     if (!b) {
         return "there is no board here.";
     }
     let args = words.map((word) => word.toLowerCase());
-    if (args[0] === "gift") {
+    if (args[0] === "gift" || args[0] === "gift-near") {
         args = args.slice(1);
     }
     const who = args.join(" ").trim();
@@ -149,6 +151,24 @@ command("gift", (words, state) => {
     }
     grantBondRewards(npc, bond, next);
     return;
+}
+
+command("gift", (words, state) => doGift(words, state));
+
+command("gift-near", (words, state) => {
+    const b = slice("board");
+    if (!b) {
+        return "there is no board here.";
+    }
+    const adjacent = NEIGHBOURS.find((candidate) => {
+        const actor = b.actors.find((a) => a.name === candidate.name);
+        return actor !== undefined && Math.abs(actor.x - b.party.x) + Math.abs(actor.y - b.party.y) === 1;
+    });
+    if (!adjacent) {
+        return "Stand next to a Hearthwood neighbour to share a gift (or use gift <neighbour> [timber|berries|herbs]).";
+    }
+    const extra = words.slice(1);
+    return doGift(["gift", adjacent.key].concat(extra), state);
 });
 
 command("friends", (_words, _state) => {
@@ -281,7 +301,7 @@ command("checkpoint", (_words, _state) => {
     return;
 });
 
-command("graveyard", (_words, _state) => {
+function doGraveyard(): void {
     const record = String(read("vars.graveyard"));
     if (record.length > 0) {
         say("Hearthwood Graveyard — " + record);
@@ -295,6 +315,10 @@ command("graveyard", (_words, _state) => {
     say("Hearthwood Graveyard — the newest stone is still blank. It would read: "
         + String(served) + " year(s), " + String(reunited) + " neighbour(s) home, "
         + String(made) + " piece(s) made, " + String(failures) + " fall(s).");
+}
+
+command("graveyard", (_words, _state) => {
+    doGraveyard();
     return;
 });
 

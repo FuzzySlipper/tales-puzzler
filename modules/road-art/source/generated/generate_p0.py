@@ -294,7 +294,24 @@ FOREST_MUSHROOMS = (
 # --------------------------------------------------------------------------
 
 
-def meadow_ground(cv: Canvas, salt: int, fleck: int = 29, light: int = 89):
+def board_cell_border(cv: Canvas, edge_dark, edge_light=None):
+    """Subtle 1px puzzle-board cell frame so every grid square reads clearly."""
+    for i in range(1, 31):
+        cv.put(i, 31, edge_dark)
+        cv.put(31, i, edge_dark)
+        if edge_light is not None and (i % 2 == 1):
+            cv.put(i, 0, edge_light)
+            cv.put(0, i, edge_light)
+        else:
+            cv.put(i, 0, edge_dark)
+            cv.put(0, i, edge_dark)
+    cv.put(0, 0, edge_dark)
+    cv.put(31, 0, edge_dark)
+    cv.put(0, 31, edge_dark)
+    cv.put(31, 31, edge_dark)
+
+
+def meadow_ground(cv: Canvas, salt: int, fleck: int = 79, light: int = 149):
     for y in range(32):
         for x in range(32):
             cv.put(x, y, MEADOW)
@@ -303,6 +320,7 @@ def meadow_ground(cv: Canvas, salt: int, fleck: int = 29, light: int = 89):
                 cv.put(x, y, MOSS)
             elif n % light == 0:
                 cv.put(x, y, CREAM)
+    board_cell_border(cv, MOSS, CREAM)
 
 
 def forest_ground(cv: Canvas, salt: int):
@@ -312,12 +330,11 @@ def forest_ground(cv: Canvas, salt: int):
     for y in range(32):
         for x in range(32):
             n = h2(x, y, salt)
-            if n % 17 == 0:
+            if n % 61 == 0:
                 cv.put(x, y, MOSS)
-            elif n % 43 == 0:
+            elif n % 113 == 0:
                 cv.put(x, y, PLUM)
-            elif n % 97 == 0:
-                cv.put(x, y, INK)
+    board_cell_border(cv, PLUM, MOSS)
 
 
 def earth_ground(cv: Canvas, salt: int):
@@ -327,12 +344,11 @@ def earth_ground(cv: Canvas, salt: int):
     for y in range(32):
         for x in range(32):
             n = h2(x, y, salt)
-            if n % 19 == 0:
+            if n % 53 == 0:
                 cv.put(x, y, TERRACOTTA)
-            elif n % 37 == 0:
+            elif n % 97 == 0:
                 cv.put(x, y, HONEY)
-            elif n % 103 == 0:
-                cv.put(x, y, INK)
+    board_cell_border(cv, TERRACOTTA, HONEY)
 
 
 def water_ground(cv: Canvas, salt: int, highlight: int = 71, deep: int = 23):
@@ -381,100 +397,59 @@ def stamp_pebble(cv: Canvas, x: int, y: int, big: bool = False):
 
 
 def tile_meadow_a() -> Canvas:
-    cv = Canvas(32, 32, wrap=True)
+    cv = Canvas(32, 32, wrap=False)
     meadow_ground(cv, 101)
-    for (x, y) in ((3, 4), (14, 2), (24, 7), (7, 14), (19, 15), (28, 21),
-                   (4, 23), (13, 27), (25, 28)):
+    for (x, y) in ((6, 7), (21, 9), (10, 22), (23, 23)):
         cv.ascii(x, y, TUFT)
-    # A pair of tiny cream-and-honey flowers with moss stems.
-    for (x, y) in ((21, 11), (10, 20)):
-        cv.put(x + 1, y + 2, MOSS_DEEP)
-        cv.ascii(x, y, TINY_FLOWER_CREAM)
     return cv
 
 
 def tile_meadow_b() -> Canvas:
-    cv = Canvas(32, 32, wrap=True)
-    meadow_ground(cv, 102, fleck=31, light=83)
-    # A broad clover patch under the flowers.
-    for (x, y) in ((4, 17), (9, 21), (5, 24), (12, 25)):
+    cv = Canvas(32, 32, wrap=False)
+    meadow_ground(cv, 102, fleck=83, light=157)
+    for (x, y) in ((7, 19), (21, 8)):
         cv.ascii(x, y, CLOVER)
-    # Buttercups (honey petals) and a couple of berry buds.
-    for (x, y) in ((20, 5), (26, 12), (22, 18), (15, 9)):
-        cv.put(x + 1, y + 3, MOSS_DEEP)
-        cv.ascii(x, y, TINY_FLOWER_HONEY)
-    cv.put(29, 25, MOSS)
-    cv.ascii(28, 24, (".c.", "chc", ".c."))
-    for (x, y) in ((2, 7), (18, 28), (27, 3)):
+    for (x, y) in ((20, 22), (9, 8)):
         cv.ascii(x, y, TUFT)
     return cv
 
 
 def tile_forest_a() -> Canvas:
-    cv = Canvas(32, 32, wrap=True)
+    cv = Canvas(32, 32, wrap=False)
     forest_ground(cv, 201)
-    # Leaf litter.
-    for (x, y, leaf) in ((4, 5, LEAF_OCHRE), (21, 8, LEAF_TERRA), (12, 15, LEAF_TERRA),
-                         (26, 20, LEAF_OCHRE), (6, 24, LEAF_MOSS), (17, 27, LEAF_OCHRE)):
+    # Calm leaf accents kept small so real puzzle pieces always pop against the board.
+    for (x, y, leaf) in ((6, 7, LEAF_MOSS), (21, 21, LEAF_MOSS)):
         cv.ascii(x, y, leaf)
-    # Two mossy twigs.
-    cv.ascii(2, 12, ("..i..", ".i.i.", "i...i"))
-    cv.ascii(22, 14, ("i....", ".i...", "..i.i"))
-    # Ferns.
-    cv.ascii(9, 8, FERN)
-    cv.ascii(25, 24, FERN)
+    cv.ascii(20, 8, FERN)
     return cv
 
 
 def tile_forest_b() -> Canvas:
-    cv = Canvas(32, 32, wrap=True)
+    cv = Canvas(32, 32, wrap=False)
     forest_ground(cv, 202)
-    for (x, y, leaf) in ((3, 3, LEAF_OCHRE), (16, 4, LEAF_OCHRE), (25, 10, LEAF_MOSS),
-                         (8, 14, LEAF_TERRA), (2, 21, LEAF_TERRA), (15, 22, LEAF_OCHRE),
-                         (23, 26, LEAF_MOSS), (11, 29, LEAF_TERRA)):
+    for (x, y, leaf) in ((20, 7, LEAF_MOSS), (7, 21, LEAF_MOSS)):
         cv.ascii(x, y, leaf)
-    cv.ascii(9, 9, FERN)
-    cv.ascii(27, 17, FERN)
-    # A tiny damp log end and mushroom pair.
-    cv.ascii(19, 17, ("iiiii", "totot", "ototo", "iiiii"))
-    cv.ascii(13, 12, FOREST_MUSHROOMS)
-    cv.ascii(2, 14, ("i....", ".i.i.", "..i.."))
+    cv.ascii(8, 8, FERN)
     return cv
 
 
 def tile_path_a() -> Canvas:
-    cv = Canvas(32, 32, wrap=True)
+    cv = Canvas(32, 32, wrap=False)
     earth_ground(cv, 301)
-    for (x, y, big) in ((4, 5, True), (19, 3, False), (11, 13, False),
-                        (24, 14, True), (5, 21, False), (16, 23, True), (27, 27, False)):
+    for (x, y, big) in ((7, 8, False), (22, 14, False), (13, 23, False)):
         stamp_pebble(cv, x, y, big)
-    # Sparse grass creeping in at the edges.
-    for (x, y) in ((2, 12), (14, 7), (26, 20), (9, 28)):
-        cv.put(x, y, MOSS)
-        cv.put(x + 1, y, MOSS_DEEP)
-        cv.put(x, y + 1, MOSS_DEEP)
     return cv
 
 
 def tile_path_b() -> Canvas:
-    cv = Canvas(32, 32, wrap=True)
+    cv = Canvas(32, 32, wrap=False)
     earth_ground(cv, 302)
-    # Worn wheel ruts: broken terracotta tracks running across the tile.
-    for x in range(32):
-        if (x % 8) in (0, 1, 2, 3, 4, 5):
-            cv.put(x, 14 + (1 if (x // 8) % 2 else 0), TERRACOTTA)
-            cv.put(x, 20 - (1 if (x // 8) % 2 else 0), TERRACOTTA)
-    # A pair of boot prints.
-    for (x, y) in ((6, 5), (15, 7), (23, 24)):
-        cv.ascii(x, y, (
-            ".ttt.",
-            "ttttt",
-            ".tii.",
-        ))
-    for (x, y) in ((25, 8), (3, 26)):
+    for x in range(3, 29):
+        if (x % 8) in (0, 1, 2, 3):
+            cv.put(x, 13, TERRACOTTA)
+            cv.put(x, 19, TERRACOTTA)
+    for (x, y) in ((22, 8), (7, 23)):
         stamp_pebble(cv, x, y, False)
-    cv.put(10, 11, HONEY)
-    cv.put(19, 28, CREAM)
     return cv
 
 
@@ -1588,7 +1563,18 @@ def _wayfinder_south(step: bool) -> Canvas:
     c.rect(20, 44, 20, 46, PLUM)
     c.put(12, 46, PLUM)
     c.put(18, 46, PLUM)
+    # Carved Wanderlight wand/staff in the right hand with a bright teal-and-cream flame.
+    wy = 22 if step else 23
+    c.rect(26, wy + 4, 27, 45, TERRACOTTA)
+    c.rect(26, wy + 4, 26, 44, OCHRE)
+    c.ellipse(26.5, wy + 1.5, 3.2, 3.4, TEAL)
+    c.ellipse(26.5, wy + 1.5, 2.0, 2.2, HONEY)
+    c.rect(26, wy, 27, wy + 2, CREAM)
+    c.put(26, wy - 2, TEAL)
+    c.put(27, wy - 1, CREAM)
     c.outline(INK)
+    c.put(26, wy - 3, TEAL)
+    c.put(29, wy + 1, TEAL)
     return c
 
 
@@ -1661,7 +1647,14 @@ def _wayfinder_north(step: bool) -> Canvas:
     c.rect(20, 44, 20, 46, PLUM)
     c.put(12, 46, PLUM)
     c.put(18, 46, PLUM)
+    wy = 22 if step else 23
+    c.rect(26, wy + 4, 27, 45, TERRACOTTA)
+    c.rect(26, wy + 4, 26, 44, OCHRE)
+    c.ellipse(26.5, wy + 1.5, 3.0, 3.2, TEAL)
+    c.ellipse(26.5, wy + 1.5, 1.8, 2.0, HONEY)
+    c.rect(26, wy, 27, wy + 2, CREAM)
     c.outline(INK)
+    c.put(26, wy - 2, TEAL)
     return c
 
 
@@ -1740,7 +1733,14 @@ def _wayfinder_east(step: bool) -> Canvas:
             c.put(x0 + 1, 43, HONEY)
             c.put(x0, 45, PLUM)
             c.put(x0, 46, PLUM)
+    wy = 22 if step else 23
+    c.rect(25, wy + 4, 26, 45, TERRACOTTA)
+    c.rect(25, wy + 4, 25, 44, OCHRE)
+    c.ellipse(25.5, wy + 1.5, 3.0, 3.2, TEAL)
+    c.ellipse(25.5, wy + 1.5, 1.8, 2.0, HONEY)
+    c.rect(25, wy, 26, wy + 2, CREAM)
     c.outline(INK)
+    c.put(25, wy - 2, TEAL)
     return c
 
 

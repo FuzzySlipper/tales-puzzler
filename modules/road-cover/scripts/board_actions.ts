@@ -20,7 +20,7 @@ function finishCareer(early: boolean, yearsServed: number, reunited: number, mad
     });
 }
 
-command("lift", (_words, _state) => {
+function doLift(): string | void {
     const b = slice("board");
     if (!b) {
         return "there is no board here.";
@@ -38,15 +38,17 @@ command("lift", (_words, _state) => {
     applyWeatherEnergy(String(read("vars.weather")), true);
     say("Lifted " + String(pickable.length) + " piece(s): " + pickable.map((p) => p.name).join(", ") + ".");
     return;
-});
+}
 
-command("fling", (words, _state) => {
+function doFling(words: readonly string[]): string | void {
     const b = slice("board");
     if (!b || b.attached.length === 0) {
         return "carrying nothing to fling.";
     }
     const args = words.map((word) => word.toLowerCase());
-    if (args[0] === "fling") args.shift();
+    if (args[0] === "fling" || args[0] === "wand" || args[0] === "toss") {
+        args.shift();
+    }
     const names: Record<string, "north" | "east" | "south" | "west"> = {
         north: "north", n: "north", east: "east", e: "east",
         south: "south", s: "south", west: "west", w: "west"
@@ -73,6 +75,22 @@ command("fling", (words, _state) => {
     applyWeatherEnergy(String(read("vars.weather")), false);
     say("Flung all carried pieces" + (typed ? " " + typed : "") + ".");
     return;
+}
+
+command("lift", (_words, _state) => doLift());
+
+command("fling", (words, _state) => doFling(words));
+command("toss", (words, _state) => doFling(words), { hidden: true });
+
+command("wand", (words, _state) => {
+    const b = slice("board");
+    if (!b) {
+        return "there is no board here.";
+    }
+    if (b.attached.length > 0) {
+        return doFling(words);
+    }
+    return doLift();
 });
 
 command("year-end", (_words, state) => {
@@ -260,7 +278,7 @@ command("year-end", (_words, state) => {
     return;
 });
 
-command("shrine", (_words, state) => {
+function doShrine(state: State): string | void {
     const b = slice("board");
     if (!b) {
         return "there is no board here.";
@@ -316,6 +334,102 @@ command("shrine", (_words, state) => {
     } else {
         say("The shrine remembers Year " + String(read("vars.year")) + " and warms your Wanderlight.");
     }
+    return;
+}
+
+command("shrine", (_words, state) => doShrine(state));
+
+function compassSide(fromX: number, fromY: number, toX: number, toY: number): string {
+    const dx = toX - fromX;
+    const dy = toY - fromY;
+    if (dx === 0 && dy < 0) return "N";
+    if (dx > 0 && dy === 0) return "E";
+    if (dx === 0 && dy > 0) return "S";
+    if (dx < 0 && dy === 0) return "W";
+    return "here";
+}
+
+command("here", (_words, state) => {
+    const b = slice("board");
+    if (!b) {
+        return "there is no board here.";
+    }
+    const nearShrine = b.objects.some((o) =>
+        o.kind === "shrine" && Math.abs(o.x - b.party.x) + Math.abs(o.y - b.party.y) === 1);
+    if (nearShrine) {
+        return doShrine(state);
+    }
+    const nearNpc = NEIGHBOURS.find((candidate) => {
+        const actor = b.actors.find((a) => a.name === candidate.name);
+        return actor !== undefined && Math.abs(actor.x - b.party.x) + Math.abs(actor.y - b.party.y) === 1;
+    });
+    if (nearNpc) {
+        op({ op: "run_event", event: ("road-cover:" + nearNpc.key + "_talk") as Ids["event"] });
+        return;
+    }
+    const nearHome = b.objects.some((o) =>
+        o.id === "wayfinder_cottage" && Math.abs(o.x - b.party.x) + Math.abs(o.y - b.party.y) === 1);
+    if (nearHome) {
+        op({ op: "run_event", event: "road-cover:enter_home" });
+        return;
+    }
+    if (b.area.indexOf("wayfinder_home") >= 0) {
+        return doHomeUpgrade();
+    }
+    const nearGrave = b.objects.some((o) =>
+        o.id === "graveyard_gate" && Math.abs(o.x - b.party.x) + Math.abs(o.y - b.party.y) === 1);
+    if (nearGrave) {
+        op({ op: "run_event", event: "road-cover:enter_graveyard" });
+        return;
+    }
+    if (b.area.indexOf("hearthwood_graveyard") >= 0) {
+        doGraveyard();
+        return;
+    }
+    const adjacentObjects = b.objects.filter((o) =>
+        !o.attached && Math.abs(o.x - b.party.x) + Math.abs(o.y - b.party.y) <= 1);
+    if (adjacentObjects.length > 0) {
+        const parts = adjacentObjects.map((o) => {
+            const side = compassSide(b.party.x, b.party.y, o.x, o.y);
+            const role = isLiftable(o, b.party.x, b.party.y) ? "liftable" : (o.blocking ? "fixed" : "floor");
+            return o.name + " (" + side + ", " + role + ")";
+        });
+        say("Nearby pieces — " + parts.join(" · ") + ". Press Space or E to lift loose adjacent pieces, or Z for the Almanac & Board Map.");
+        return;
+    }
+    say("Nothing adjacent to interact with here. Move next to a piece with WASD/Arrows, or press Z for the Almanac & Board Map.");
+    return;
+});
+
+command("guide", (_words, state) => {
+    const b = slice("board");
+    const year = Number(read("vars.year"));
+    const weather = String(read("vars.weather"));
+    const info = WEATHER_INFO[weather] ?? FALLBACK_WEATHER;
+    const made = state.planted + state.wood_bundles + state.berry_baskets;
+    say("=== Road We Took — Quick Field Guide (press Z for the visual Almanac & Board Map) ===");
+    say("Controls: WASD / Arrows (or ← ↑ ↓ →) move 1 square · Space (Wand) or E/F Lifts & Flings · 1/2/3/4 Fling N/E/S/W · R interacts nearby · G gifts neighbour · I opens Pack.");
+    if (b) {
+        const lostLeft = b.objects.filter((o) => o.kind === "lost_folk").length;
+        const searchers = b.objects.filter((o) => o.kind === "searcher").length;
+        const adjacent = b.objects.filter((o) => !o.attached && Math.abs(o.x - b.party.x) + Math.abs(o.y - b.party.y) === 1);
+        const adjSummary = adjacent.length > 0
+            ? adjacent.map((o) => o.name + " (" + compassSide(b.party.x, b.party.y, o.x, o.y) + (isLiftable(o, b.party.x, b.party.y) ? ", liftable" : "") + ")").join(", ")
+            : "none";
+        if (b.area.indexOf("clearing") >= 0) {
+            say("Current Board (One Clearing): Lift & Fling 3 Acorns together to root a Sapling, carry Lost Folk beside the Searcher (" + String(lostLeft) + " lost left here), then step East [9,4] → Deep Forest (or West [0,4] → Village).");
+        } else if (b.area.indexOf("deep_forest") >= 0) {
+            say("Current Board (Deep Forest, Year " + String(year) + "): " + String(lostLeft) + " Lost Folk & " + String(searchers) + " Searchers remaining. Match 3 Forest Blossoms to open the locked room; press R beside a Forest Shrine for checkpoint & Wanderlight.");
+        } else if (b.area.indexOf("hearthwood_village") >= 0) {
+            say("Current Board (Hearthwood Village): Walk beside neighbours and press R to Talk or G to Gift, press R beside your Cottage [2,1] to enter, or walk East [9,4] toward the forest.");
+        } else if (b.area.indexOf("wayfinder_home") >= 0) {
+            say("Current Board (Wayfinder's Cottage): Press R (or home-upgrade) to spend Hearth Marks on cottage improvements, or step South [4,7] to the village green.");
+        }
+        say("Adjacent to you [" + String(b.party.x) + ", " + String(b.party.y) + "]: " + adjSummary + " · Carrying: " + (b.attached.length > 0 ? carriedDescription(b.attached) : "nothing") + ".");
+    }
+    say("Recipes: 3 Acorns → Sapling · 3 Blossoms → Unlock Forest Gate · 2 Branches → Wood Bundle · 2 Berry Bushes → Berry Basket · Lost Folk + Searcher → Reunited (+15 Wanderlight)."
+        + (made >= 1 ? " Ready to End Year when you wish (" + String(made) + " crafted this year)." : " Craft at least 1 piece before ending the year."));
+    say("Weather (" + weather + "): " + info.note);
     return;
 });
 

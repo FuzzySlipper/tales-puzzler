@@ -14,6 +14,99 @@
     "wayfinder_start"
   ],
   "skin": "road-art:hearthwood_board",
+  "camera": {
+    "preset": "overhead",
+    "ortho_size": 9.8
+  },
+  "controls": {
+    "hide": [
+      "turn_around",
+      "spellbook",
+      "character_sheet"
+    ],
+    "extra": [
+      {
+        "id": "wand_toggle",
+        "category": "Wand & Board",
+        "label": "Wand: Lift / Fling",
+        "default_key": "Space",
+        "command": "wand",
+        "description": "Lifts all adjacent loose pieces when empty, or flings carried pieces along their held sides."
+      },
+      {
+        "id": "wand_lift",
+        "category": "Wand & Board",
+        "label": "Lift adjacent pieces",
+        "default_key": "KeyE",
+        "command": "lift",
+        "description": "Picks up every orthogonally adjacent loose piece with your wand."
+      },
+      {
+        "id": "wand_fling",
+        "category": "Wand & Board",
+        "label": "Fling carried pieces",
+        "default_key": "KeyF",
+        "command": "fling",
+        "description": "Slides carried pieces along the sides they were lifted from until blocked."
+      },
+      {
+        "id": "fling_north",
+        "category": "Wand & Board",
+        "label": "Fling North",
+        "default_key": "Digit1",
+        "command": "fling north",
+        "description": "Slides all carried pieces North."
+      },
+      {
+        "id": "fling_east",
+        "category": "Wand & Board",
+        "label": "Fling East",
+        "default_key": "Digit2",
+        "command": "fling east",
+        "description": "Slides all carried pieces East."
+      },
+      {
+        "id": "fling_south",
+        "category": "Wand & Board",
+        "label": "Fling South",
+        "default_key": "Digit3",
+        "command": "fling south",
+        "description": "Slides all carried pieces South."
+      },
+      {
+        "id": "fling_west",
+        "category": "Wand & Board",
+        "label": "Fling West",
+        "default_key": "Digit4",
+        "command": "fling west",
+        "description": "Slides all carried pieces West."
+      },
+      {
+        "id": "context_act",
+        "category": "Wand & Board",
+        "label": "Interact / Context Action",
+        "default_key": "KeyR",
+        "command": "here",
+        "description": "Warms an adjacent Forest Shrine, talks to a Neighbour, enters/upgrades your Cottage, or reads an adjacent Sign/Stone."
+      },
+      {
+        "id": "gift_adjacent",
+        "category": "Wand & Board",
+        "label": "Gift adjacent neighbour",
+        "default_key": "KeyG",
+        "command": "gift-near",
+        "description": "Shares a yearly gift with the Hearthwood neighbour standing beside you."
+      },
+      {
+        "id": "field_guide",
+        "category": "Interface",
+        "label": "Field Guide (or Z for Almanac & Board Map)",
+        "default_key": "KeyH",
+        "command": "guide",
+        "description": "Prints current objective, adjacent pieces, and recipe reminders in the Journal (press Z for the visual Almanac overlay)."
+      }
+    ]
+  },
   "hud": [
     {
       "id": "year",
