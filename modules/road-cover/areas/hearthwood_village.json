@@ -3,15 +3,6 @@
   "id": "hearthwood_village",
   "name": "Hearthwood Village",
   "view": "overhead",
-  "camera": {
-    "preset": "overhead",
-    "ortho_size": 10.7,
-    "target": [
-      5.0,
-      0.0,
-      5.45
-    ]
-  },
   "turn_mode": "per_action",
   "board": {
     "objects_block": true,

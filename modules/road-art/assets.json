@@ -200,19 +200,22 @@
       47
     ],
     "height": 1.15,
+    "figure": {
+      "kind": "directional_stills",
+      "views": 4
+    },
     "animations": {
       "idle": {
         "frames": [
-          0,
-          4
+          0
         ],
-        "fps": 2,
+        "fps": 1,
         "loop": true
       },
       "walk": {
         "frames": [
           0,
-          4
+          1
         ],
         "fps": 4,
         "loop": true
@@ -236,19 +239,22 @@
       47
     ],
     "height": 0.85,
+    "figure": {
+      "kind": "directional_stills",
+      "views": 4
+    },
     "animations": {
       "idle": {
         "frames": [
-          0,
-          4
+          0
         ],
-        "fps": 2,
+        "fps": 1,
         "loop": true
       },
       "walk": {
         "frames": [
           0,
-          4
+          1
         ],
         "fps": 4,
         "loop": true
@@ -272,19 +278,22 @@
       47
     ],
     "height": 1.15,
+    "figure": {
+      "kind": "directional_stills",
+      "views": 4
+    },
     "animations": {
       "idle": {
         "frames": [
-          0,
-          4
+          0
         ],
-        "fps": 2,
+        "fps": 1,
         "loop": true
       },
       "walk": {
         "frames": [
           0,
-          4
+          1
         ],
         "fps": 4,
         "loop": true
@@ -308,19 +317,22 @@
       47
     ],
     "height": 1.1,
+    "figure": {
+      "kind": "directional_stills",
+      "views": 4
+    },
     "animations": {
       "idle": {
         "frames": [
-          0,
-          4
+          0
         ],
-        "fps": 2,
+        "fps": 1,
         "loop": true
       },
       "walk": {
         "frames": [
           0,
-          4
+          1
         ],
         "fps": 4,
         "loop": true
@@ -344,19 +356,22 @@
       47
     ],
     "height": 0.98,
+    "figure": {
+      "kind": "directional_stills",
+      "views": 4
+    },
     "animations": {
       "idle": {
         "frames": [
-          0,
-          4
+          0
         ],
-        "fps": 2,
+        "fps": 1,
         "loop": true
       },
       "walk": {
         "frames": [
           0,
-          4
+          1
         ],
         "fps": 4,
         "loop": true
@@ -380,19 +395,22 @@
       47
     ],
     "height": 1.12,
+    "figure": {
+      "kind": "directional_stills",
+      "views": 4
+    },
     "animations": {
       "idle": {
         "frames": [
-          0,
-          4
+          0
         ],
-        "fps": 2,
+        "fps": 1,
         "loop": true
       },
       "walk": {
         "frames": [
           0,
-          4
+          1
         ],
         "fps": 4,
         "loop": true
@@ -416,19 +434,22 @@
       47
     ],
     "height": 1.05,
+    "figure": {
+      "kind": "directional_stills",
+      "views": 4
+    },
     "animations": {
       "idle": {
         "frames": [
-          0,
-          4
+          0
         ],
-        "fps": 2,
+        "fps": 1,
         "loop": true
       },
       "walk": {
         "frames": [
           0,
-          4
+          1
         ],
         "fps": 4,
         "loop": true
@@ -452,19 +473,22 @@
       47
     ],
     "height": 1.12,
+    "figure": {
+      "kind": "directional_stills",
+      "views": 4
+    },
     "animations": {
       "idle": {
         "frames": [
-          0,
-          4
+          0
         ],
-        "fps": 2,
+        "fps": 1,
         "loop": true
       },
       "walk": {
         "frames": [
           0,
-          4
+          1
         ],
         "fps": 4,
         "loop": true
@@ -488,19 +512,22 @@
       47
     ],
     "height": 1.02,
+    "figure": {
+      "kind": "directional_stills",
+      "views": 4
+    },
     "animations": {
       "idle": {
         "frames": [
-          0,
-          4
+          0
         ],
-        "fps": 2,
+        "fps": 1,
         "loop": true
       },
       "walk": {
         "frames": [
           0,
-          4
+          1
         ],
         "fps": 4,
         "loop": true
@@ -524,19 +551,22 @@
       47
     ],
     "height": 0.7,
+    "figure": {
+      "kind": "directional_stills",
+      "views": 4
+    },
     "animations": {
       "idle": {
         "frames": [
-          0,
-          4
+          0
         ],
-        "fps": 2,
+        "fps": 1,
         "loop": true
       },
       "walk": {
         "frames": [
           0,
-          4
+          1
         ],
         "fps": 4,
         "loop": true

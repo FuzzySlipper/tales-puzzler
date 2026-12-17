@@ -433,3 +433,38 @@ command("guide", (_words, state) => {
     return;
 });
 
+hook("board.cell_clicked", (event, state) => {
+    if (event.distance !== 1) {
+        return false;
+    }
+    const b = slice("board");
+    if (!b) {
+        return false;
+    }
+    if (event.actor_id) {
+        const clickedActor = b.actors.find((a) => a.id === event.actor_id);
+        const nearNpc = clickedActor ? NEIGHBOURS.find((candidate) => candidate.name === clickedActor.name) : undefined;
+        if (nearNpc) {
+            op({ op: "run_event", event: ("road-cover:" + nearNpc.key + "_talk") as Ids["event"] });
+            return true;
+        }
+    }
+    if (event.object_id) {
+        const clickedObj = b.objects.find((o) => o.id === event.object_id);
+        if (clickedObj?.kind === "shrine") {
+            doShrine(state);
+            return true;
+        }
+        if (event.object_id === "wayfinder_cottage") {
+            op({ op: "run_event", event: "road-cover:enter_home" });
+            return true;
+        }
+        if (event.object_id === "graveyard_gate") {
+            op({ op: "run_event", event: "road-cover:enter_graveyard" });
+            return true;
+        }
+    }
+    return false;
+});
+
+

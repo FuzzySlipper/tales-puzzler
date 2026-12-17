@@ -20,9 +20,10 @@ Road We Took is a one-character, turn-based board game. The stock game layout sp
 
 ## Fixed board framing & puzzle readability
 
-- **Unobstructed fixed room framing:** Each `10×8` board area (`m1_clearing`, `hearthwood_village`, `wayfinder_home`, `hearthwood_graveyard`) sets `"camera": { "preset": "overhead", "ortho_size": 10.7, "target": [5.0, 0.0, 5.45] }` so the entire board and outer gate borders sit cleanly above the bottom HUD. Generated forests inherit `"camera": { "preset": "overhead", "ortho_size": 9.8 }` from `campaign.json` so rooms play at single-room puzzle scale rather than zoomed out across all six rooms (upstream per-room snapping tracked in Den **#11863**).
+- **Unobstructed fixed board framing:** `campaign.json` sets `"camera": { "preset": "overhead", "ortho_size": 10.7 }` and relies on upstream `safe_area_bottom` (auto `0.24` in `widescreen_bar`, Den **#11863** / `47500817`) so all `10×8` boards (`m1_clearing`, `hearthwood_village`, `wayfinder_home`, `hearthwood_graveyard`) clear the bottom HUD with zero per-area camera overrides, while keeping generated forests at single-room puzzle scale (switching to `follow: "room"` waits on the party-token follow-up Den **#11879**).
 - **Clear puzzle grid & decoy-free floor tiles:** Walkable meadow, forest, path, and cottage floor tiles draw subtle 1px inlaid cell borders in the locked Hearthwood palette, and empty floor variants exclude decoy mushroom/flower/log sprites so every visible prop on the grid is a real puzzle piece.
-- **Full-height Wayfinder (with Wanderlight wand) & cast:** The Wayfinder sprite carries a glowing Wanderlight wand/staff, and all character sprite sheets use `BillboardFigure` (`FigureBillboard.Facing`) so figures stand upright at 100% height in overhead view rather than cylindrical `cos(72°)` foreshortening (upstream `DirectionalStillsFigure` fix tracked in Den **#11862**).
+- **Full-height directional Wayfinder (with Wanderlight wand) & cast:** The Wayfinder sprite carries a glowing Wanderlight wand/staff, and all 10 character sprite sheets (`*_stills`) use 4-direction `directional_stills`, which now honor `FigureBillboard.Facing` (`BillboardMode.Spherical`, Den **#11862** / `47500817`) to stand upright at 100% height while dynamically turning N/E/S/W.
+- **Board click, hover tooltip & held-piece tether (Den #11864 / `47500817`):** Hovering any board piece or actor shows a live `[x, y]` tooltip; held pieces display a golden 4-edge ground highlight frame + tether linking back to the Wayfinder; clicking empty adjacent squares steps 1 square, clicking objects inspects them, and `board.cell_clicked` lets clicking adjacent Neighbours talk, Shrines warm, and Cottage/Graveyard doors enter (stepping onto an adjacent carried piece via click awaits Den **#11880**).
 
 ## Custom center HUD, digital controls & Almanac overlay
 
@@ -48,7 +49,7 @@ Captured from the campaign’s live playtest host at 1440×900 with `tales live 
 
 ![Hearthwood Village in Year 2 after gifts, with the weather HUD tile and energy meter](../modules/road-art/source/live/live_hearthwood_village_year2.png)
 
-The refreshed human-playability board UI proof batch is on the Asset Studio Hub feed: [Road We Took — Human-Friendly Overhead Board UI & Puzzle Grid Polish](https://asset-studio.dragonden.stream/?p=tales-puzzler&tab=feed&batch=fd-20261217-142049-a1549ce4).
+The refreshed upstream-verification proof batch (`848b1037` / `#11862`–`#11865`) is on the Asset Studio Hub feed: [Road We Took — Upstream #11862–#11865 Verification](https://asset-studio.dragonden.stream/?p=tales-puzzler&tab=feed&batch=fd-20261217-162046-8e30732f).
 
 ## Reproduce and check
 

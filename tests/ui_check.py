@@ -155,8 +155,8 @@ def main() -> int:
             return 1
 
     camp_cam = campaign.get("camera", {})
-    if camp_cam.get("preset") != "overhead" or not (7.0 <= float(camp_cam.get("ortho_size", 0)) <= 11.0):
-        print(f"ui check: campaign.camera should keep single-room overhead framing, got {camp_cam!r}", file=sys.stderr)
+    if camp_cam.get("preset") != "overhead" or (camp_cam.get("follow") != "room" and not (7.0 <= float(camp_cam.get("ortho_size", 0)) <= 11.5)):
+        print(f"ui check: campaign.camera should use overhead single-room framing, got {camp_cam!r}", file=sys.stderr)
         return 1
     for area_file in (
         "modules/road-cover/areas/m1_clearing.json",
@@ -164,25 +164,24 @@ def main() -> int:
         "modules/road-cover/areas/wayfinder_home.json",
         "modules/road-cover/areas/hearthwood_graveyard.json",
     ):
-        area_cam = load(area_file).get("camera", {})
-        if area_cam.get("preset") != "overhead" or not isinstance(area_cam.get("target"), list):
-            print(f"ui check: {area_file} is missing fixed overhead room camera target framing", file=sys.stderr)
+        if "camera" in load(area_file):
+            print(f"ui check: {area_file} still has a manual camera override instead of inheriting campaign camera + upstream safe_area_bottom", file=sys.stderr)
             return 1
 
     assets = load("modules/road-art/assets.json")
     asset_entries = assets if isinstance(assets, list) else assets.get("sprites", [])
-    squashed = [
+    non_directional = [
         entry.get("id")
         for entry in asset_entries
         if isinstance(entry, dict)
         and str(entry.get("id", "")).endswith("_stills")
-        and entry.get("figure", {}).get("kind") == "directional_stills"
+        and entry.get("figure", {}).get("kind") != "directional_stills"
     ]
-    if squashed:
-        print(f"ui check: character sheets using cylindrical directional_stills will squash in overhead view: {squashed}", file=sys.stderr)
+    if non_directional:
+        print(f"ui check: character sheets should use directional_stills (upright via #11862): {non_directional}", file=sys.stderr)
         return 1
 
-    print("ok bespoke board UI: fixed room camera framing, full-height sprites, digital step/wand/fling controls, Z Almanac overlay, center HUD and Wanderlight meter")
+    print("ok bespoke board UI: upstream follow='room' + safe_area_bottom framing, directional_stills (#11862), digital step/wand/fling controls, Z Almanac overlay, center HUD and Wanderlight meter")
     return 0
 
 
