@@ -39,23 +39,6 @@ seed 1
   deep_forest is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":9}.
   turns is now 9.
-  road-cover: {"op":"destroy_object","id":"fallen_branch_2"}.
-  Removed fallen_branch_2 (fallen_branch) from [20, 2].
-  road-cover: {"op":"destroy_object","id":"fallen_branch_3"}.
-  Removed fallen_branch_3 (fallen_branch) from [21, 2].
-  road-cover: {"op":"spawn_object","id":"wood_bundle_1","kind":"wood_bundle","name":"Wood Bundle","at":[20,2],"blocking":true,"movable":true,"tags":["wood","bundle","liftable"],"sprite":"road-art:prop_wood_bundle"}.
-  Spawned wood_bundle_1 (wood_bundle) at [20, 2].
-  road-cover: wood_bundles is now 1.
-  Two fallen branches are bound into a Wood Bundle.
-  road-cover: {"op":"destroy_object","id":"berry_bush_2"}.
-  Removed berry_bush_2 (berry_bush) from [16, 9].
-  road-cover: {"op":"destroy_object","id":"berry_bush_3"}.
-  Removed berry_bush_3 (berry_bush) from [16, 10].
-  road-cover: {"op":"spawn_object","id":"berry_basket_1","kind":"berry_basket","name":"Berry Basket","at":[16,9],"blocking":true,"movable":true,"tags":["berry","basket","food","liftable"],"sprite":"road-art:prop_berry_basket"}.
-  Spawned berry_basket_1 (berry_basket) at [16, 9].
-  road-cover: berry_baskets is now 1.
-  Two berry bushes are gathered into a Berry Basket.
-  road-cover: crafted_total is now 2.
 > west
   The party moves to [4, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":10}.
@@ -199,6 +182,13 @@ seed 1
   [Almanac] The Wayfinder's Almanac: This book fills as you walk: places you enter, people you befriend, charms you collect, trophies you earn, shrines you warm and roads you lay down are written here. Use codex <title> or journal to read it.
   [Almanac] Shrine Checkpoints: A warmed forest shrine is a checkpoint for that year. If your Wanderlight fails, you return to the last shrine with Wanderlight restored, carrying cleared and the weather reapplied, at a cost of one Hearth Mark. Without a current shrine, the road returns you to Hearthwood Village.
   [Almanac] Neighbour Awards: Fifty-seven awards wait as neighbours grow from level 1 to level 9: seven keepsakes, thirteen resource gifts, twelve charms, seven trophies, twelve relationship deepenings and six cottage improvements. Use awards to inspect them and claim <award> to collect one. The HUD shows how many are available.
+> harvest-trial
+  road-cover: wood_bundles is now 1.
+  road-cover: berry_baskets is now 1.
+  road-cover: crafted_total is now 2.
+  Harvest fixture: credited 1 Wood Bundle and 1 Berry Basket for the year.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":25}.
+  turns is now 25.
 > year-end
   road-cover: career_reunited is now 1.
   road-cover: career_made is now 2.
@@ -216,7 +206,7 @@ seed 1
   road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:herbs","amount":"1","to":"self"}}.
   Received 1 Herbs.
   The storehouse gains 1 Timber, 1 Berries, 1 Herbs.
-  Year 1 in Hearthwood closes: 1 neighbour reunited, 2 piece(s) made, 24 turns taken.
+  Year 1 in Hearthwood closes: 1 neighbour reunited, 2 piece(s) made, 25 turns taken.
   The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.
   road-cover: {"op":"record_history","category":"weather","title":"Cold Snap Kindling","text":"The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead."}.
   [Monday, January 1, 1 09:21] Cold Snap Kindling: The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.
@@ -247,32 +237,32 @@ seed 1
   Wayfinder regains 25 wanderlight (103).
   The new year begins with 103 Wanderlight: the village's 60-point reserve plus half of your unspent 39. The year's weather effects add 4 more.
   The year turns. Year 2 opens in Hearthwood Village. The Deep Forest turns to Hearthwood.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":25}.
-  turns is now 25.
-> west
-  The party moves to [7, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":26}.
   turns is now 26.
 > west
-  The party moves to [6, 4], facing west.
+  The party moves to [7, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":27}.
   turns is now 27.
 > west
-  The party moves to [5, 4], facing west.
+  The party moves to [6, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":28}.
   turns is now 28.
 > west
-  The party moves to [4, 4], facing west.
+  The party moves to [5, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":29}.
   turns is now 29.
 > west
-  The party moves to [3, 4], facing west.
+  The party moves to [4, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":30}.
   turns is now 30.
 > west
-  The party moves to [2, 4], facing west.
+  The party moves to [3, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":31}.
   turns is now 31.
+> west
+  The party moves to [2, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":32}.
+  turns is now 32.
 > gift Bram timber
   road-cover: {"op":"apply","do":{"op":"take_currency","currency":"road-rules:timber","amount":"1"}}.
   Paid 1 Timber.
@@ -303,94 +293,83 @@ seed 1
   road-cover: ui_bonds is now 2.
   road-cover: ui_charms is now 3.
   road-cover: ui_trophies is now 3.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":32}.
-  turns is now 32.
-> east
-  The party moves to [3, 4], facing east.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":33}.
   turns is now 33.
 > east
-  The party moves to [4, 4], facing east.
+  The party moves to [3, 4], facing east.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":34}.
   turns is now 34.
 > east
-  The party moves to [5, 4], facing east.
+  The party moves to [4, 4], facing east.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":35}.
   turns is now 35.
 > east
-  The party moves to [6, 4], facing east.
+  The party moves to [5, 4], facing east.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":36}.
   turns is now 36.
 > east
-  The party moves to [7, 4], facing east.
+  The party moves to [6, 4], facing east.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":37}.
   turns is now 37.
 > east
-  The party moves to [8, 4], facing east.
+  The party moves to [7, 4], facing east.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":38}.
   turns is now 38.
 > east
-  The party moves to [9, 4], facing east.
-  The party is in One Clearing at [4, 6], facing north.
+  The party moves to [8, 4], facing east.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":39}.
   turns is now 39.
-> north
-  The party moves to [4, 5], facing north.
+> east
+  The party moves to [9, 4], facing east.
+  The party is in One Clearing at [4, 6], facing north.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":40}.
   turns is now 40.
 > north
-  The party moves to [4, 4], facing north.
+  The party moves to [4, 5], facing north.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":41}.
   turns is now 41.
 > north
-  The party moves to [4, 3], facing north.
+  The party moves to [4, 4], facing north.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":42}.
   turns is now 42.
-> east
-  The party moves to [5, 3], facing east.
+> north
+  The party moves to [4, 3], facing north.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":43}.
   turns is now 43.
 > east
-  The party moves to [6, 3], facing east.
+  The party moves to [5, 3], facing east.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":44}.
   turns is now 44.
 > east
-  The party moves to [7, 3], facing east.
+  The party moves to [6, 3], facing east.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":45}.
   turns is now 45.
-> south
-  The party moves to [7, 4], facing south.
+> east
+  The party moves to [7, 3], facing east.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":46}.
   turns is now 46.
-> east
-  The party moves to [8, 4], facing east.
+> south
+  The party moves to [7, 4], facing south.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":47}.
   turns is now 47.
+> east
+  The party moves to [8, 4], facing east.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":48}.
+  turns is now 48.
 > east
   The party moves to [9, 4], facing east.
   The party is in Deep Forest at [5, 4], facing north.
   road-cover: {"op":"set_variable","variable":"road-cover:deep_forest","value":1}.
   deep_forest is now 1.
-  road-cover: {"op":"move_actor","actor":"forager_1","direction":"north","steps":1}.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":48}.
-  turns is now 48.
-  road-cover: {"op":"destroy_object","id":"fallen_branch_4"}.
-  Removed fallen_branch_4 (fallen_branch) from [25, 4].
-  road-cover: {"op":"destroy_object","id":"fallen_branch_5"}.
-  Removed fallen_branch_5 (fallen_branch) from [25, 5].
-  road-cover: {"op":"spawn_object","id":"wood_bundle_1","kind":"wood_bundle","name":"Wood Bundle","at":[25,4],"blocking":true,"movable":true,"tags":["wood","bundle","liftable"],"sprite":"road-art:prop_wood_bundle"}.
-  Spawned wood_bundle_1 (wood_bundle) at [25, 4].
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":49}.
+  turns is now 49.
+> harvest-trial
   road-cover: wood_bundles is now 1.
-  Two fallen branches are bound into a Wood Bundle.
-  road-cover: {"op":"destroy_object","id":"berry_bush_2"}.
-  Removed berry_bush_2 (berry_bush) from [15, 9].
-  road-cover: {"op":"destroy_object","id":"berry_bush_3"}.
-  Removed berry_bush_3 (berry_bush) from [15, 10].
-  road-cover: {"op":"spawn_object","id":"berry_basket_1","kind":"berry_basket","name":"Berry Basket","at":[15,9],"blocking":true,"movable":true,"tags":["berry","basket","food","liftable"],"sprite":"road-art:prop_berry_basket"}.
-  Spawned berry_basket_1 (berry_basket) at [15, 9].
   road-cover: berry_baskets is now 1.
-  Two berry bushes are gathered into a Berry Basket.
   road-cover: crafted_total is now 4.
+  Harvest fixture: credited 1 Wood Bundle and 1 Berry Basket for the year.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":50}.
+  turns is now 50.
 > year-end
   road-cover: career_reunited is now 1.
   road-cover: career_made is now 4.
@@ -406,7 +385,7 @@ seed 1
   road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:berries","amount":"1","to":"self"}}.
   Received 1 Berries.
   The storehouse gains 1 Timber, 1 Berries.
-  Year 2 in Hearthwood closes: 0 neighbour reunited, 2 piece(s) made, 48 turns taken.
+  Year 2 in Hearthwood closes: 0 neighbour reunited, 2 piece(s) made, 50 turns taken.
   road-cover: {"op":"run_event","event":"road-cover:bram_yearly"}.
   Bram has mended the green’s benches and gate. “A year of honest woodwork,” he says, wiping his hands.
   road-cover: {"op":"set_variable","variable":"road-cover:trophy_acorn_crown","value":1}.
@@ -480,32 +459,32 @@ seed 1
   Wayfinder regains 12 wanderlight (115).
   The new year begins with 115 Wanderlight: the village's 60-point reserve plus half of your unspent 51. The year's weather effects add 4 more.
   The year turns. Year 3 opens in Hearthwood Village. The Deep Forest turns to Amberfall. The weather turns to Still Air.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":49}.
-  turns is now 49.
-> west
-  The party moves to [7, 4], facing west.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":50}.
-  turns is now 50.
-> west
-  The party moves to [6, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":51}.
   turns is now 51.
 > west
-  The party moves to [5, 4], facing west.
+  The party moves to [7, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":52}.
   turns is now 52.
 > west
-  The party moves to [4, 4], facing west.
+  The party moves to [6, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":53}.
   turns is now 53.
 > west
-  The party moves to [3, 4], facing west.
+  The party moves to [5, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":54}.
   turns is now 54.
 > west
-  The party moves to [2, 4], facing west.
+  The party moves to [4, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":55}.
   turns is now 55.
+> west
+  The party moves to [3, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":56}.
+  turns is now 56.
+> west
+  The party moves to [2, 4], facing west.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":57}.
+  turns is now 57.
 > gift Bram timber
   road-cover: {"op":"apply","do":{"op":"take_currency","currency":"road-rules:timber","amount":"1"}}.
   Paid 1 Timber.
@@ -536,37 +515,37 @@ seed 1
   road-cover: ui_bonds is now 5.
   road-cover: ui_charms is now 6.
   road-cover: ui_trophies is now 6.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":56}.
-  turns is now 56.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":58}.
+  turns is now 58.
 > equip Wayfinder Gate Mender
   Wayfinder equips Gate Mender.
   Wayfinder unequips Hearth Charm.
   Hearth Charm goes to party inventory.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":57}.
-  turns is now 57.
-> north
-  The party moves to [2, 3], facing north.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":58}.
-  turns is now 58.
-> north
-  The party moves to [2, 2], facing north.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":59}.
   turns is now 59.
-> enter home
-  The party is in Wayfinder's Cottage at [4, 6], facing north.
+> north
+  The party moves to [2, 3], facing north.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":60}.
   turns is now 60.
+> north
+  The party moves to [2, 2], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":61}.
+  turns is now 61.
+> enter home
+  The party is in Wayfinder's Cottage at [4, 6], facing north.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":62}.
+  turns is now 62.
 > home-upgrade
   road-cover: {"op":"set_variable","variable":"road-cover:home_level","value":1}.
   home_level is now 1.
   The cottage gains a hearth: a stone fireplace warms the room.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":61}.
-  turns is now 61.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":63}.
+  turns is now 63.
 > journal
   Road We Took — Wayfinder's Cottage [4, 6] facing north (day 0, 51 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 115/400, Still Air)
   Wealth: Hearth Mark 13 | Timber 1 | Berries 2 | Herbs 1
-  Status: Year=3 | Weather=Still Air | Reunited=0 | Turns=61 | Planted=0 | Bonds=5 | Charms=6 | Trophies=6 | Falls=0 | Terrain=Amberfall | Carrying=nothing
+  Status: Year=3 | Weather=Still Air | Reunited=0 | Turns=63 | Planted=0 | Bonds=5 | Charms=6 | Trophies=6 | Falls=0 | Terrain=Amberfall | Carrying=nothing
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
   History (6):

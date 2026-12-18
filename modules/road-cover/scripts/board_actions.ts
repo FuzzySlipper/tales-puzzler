@@ -20,23 +20,88 @@ function finishCareer(early: boolean, yearsServed: number, reunited: number, mad
     });
 }
 
-function doLift(): string | void {
-    const b = slice("board");
-    if (!b) {
-        return "there is no board here.";
-    }
-    if (b.attached.length > 0) {
-        return "already carrying " + carriedDescription(b.attached) + "; fling them first.";
-    }
-    const pickable = b.objects.filter((o) => isLiftable(o, b.party.x, b.party.y));
-    if (pickable.length === 0) {
-        return "nothing adjacent to lift.";
-    }
+function liftPieces(pickable: BoardPiece[]): void {
     for (const piece of pickable) {
         op({ op: "attach_object", id: piece.id });
     }
     applyWeatherEnergy(String(read("vars.weather")), true);
     say("Lifted " + String(pickable.length) + " piece(s): " + pickable.map((p) => p.name).join(", ") + ".");
+}
+
+function doLift(words: readonly string[] = []): string | void {
+    const b = slice("board");
+    if (!b) {
+        return "there is no board here.";
+    }
+    if (b.attached.length > 0) {
+        return "already carrying " + carriedDescription(b.attached) + "; fling them or use set-down first.";
+    }
+    const args = words.map((word) => word.toLowerCase());
+    if (args[0] === "lift" || args[0] === "wand") {
+        args.shift();
+    }
+    const query = args.join(" ").trim();
+    if (query.length === 0 || query === "all") {
+        const pickable = b.objects.filter((o) => isLiftable(o, b.party.x, b.party.y));
+        if (pickable.length === 0) {
+            return "nothing adjacent to lift.";
+        }
+        liftPieces(pickable);
+        return;
+    }
+    const dirDeltas: Record<string, [number, number, string]> = {
+        north: [0, -1, "north"], n: [0, -1, "north"],
+        east: [1, 0, "east"], e: [1, 0, "east"],
+        south: [0, 1, "south"], s: [0, 1, "south"],
+        west: [-1, 0, "west"], w: [-1, 0, "west"]
+    };
+    const dirSpec = dirDeltas[query];
+    if (dirSpec) {
+        const [dx, dy, dirName] = dirSpec;
+        const tx = b.party.x + dx;
+        const ty = b.party.y + dy;
+        const target = b.objects.find((o) =>
+            !o.attached && tx >= o.x && tx < o.x + o.width && ty >= o.y && ty < o.y + o.height);
+        if (!target) {
+            return "nothing liftable " + dirName + ".";
+        }
+        if (!isLiftable(target, b.party.x, b.party.y)) {
+            return target.name + " cannot be lifted.";
+        }
+        liftPieces([target]);
+        return;
+    }
+    const adjacent = b.objects.filter((o) =>
+        !o.attached && Math.abs(o.x - b.party.x) + Math.abs(o.y - b.party.y) === 1);
+    const exactMatches = adjacent.filter((o) =>
+        o.id.toLowerCase() === query || o.kind.toLowerCase() === query || o.name.toLowerCase() === query);
+    const subMatches = exactMatches.length > 0
+        ? exactMatches
+        : adjacent.filter((o) =>
+            o.id.toLowerCase().indexOf(query) >= 0
+            || o.kind.toLowerCase().indexOf(query) >= 0
+            || o.name.toLowerCase().indexOf(query) >= 0);
+    if (subMatches.length === 0) {
+        return "no adjacent piece matches '" + query + "' — stand beside it and use lift [north|east|south|west|<name>].";
+    }
+    const chosen = subMatches.find((o) => isLiftable(o, b.party.x, b.party.y)) ?? subMatches[0]!;
+    if (!isLiftable(chosen, b.party.x, b.party.y)) {
+        return chosen.name + " cannot be lifted.";
+    }
+    liftPieces([chosen]);
+    return;
+}
+
+function doSetDown(): string | void {
+    const b = slice("board");
+    if (!b || b.attached.length === 0) {
+        return "carrying nothing to set down.";
+    }
+    const desc = carriedDescription(b.attached);
+    op({ op: "detach_object" });
+    applyWeatherEnergy(String(read("vars.weather")), false);
+    set("ui_carrying", "nothing");
+    say("Set down " + desc + " in place.");
     return;
 }
 
@@ -77,10 +142,38 @@ function doFling(words: readonly string[]): string | void {
     return;
 }
 
-command("lift", (_words, _state) => doLift());
+command("lift", (words, _state) => doLift(words));
 
 command("fling", (words, _state) => doFling(words));
 command("toss", (words, _state) => doFling(words), { hidden: true });
+command("set-down", (_words, _state) => doSetDown());
+command("put-down", (_words, _state) => doSetDown(), { hidden: true });
+command("unlift", (_words, _state) => doSetDown(), { hidden: true });
+
+command("combine", (_words, state) => {
+    const made = state.planted + state.wood_bundles + state.berry_baskets;
+    say("=== Hearthwood Board Recipes (bring matching pieces orthogonally adjacent in the same room) ===");
+    say("• 3 Acorns → Sapling (+1 Planted, +1 Herb at year-end; 2 Acorns open One Clearing's north gate).");
+    say("• 3 Forest Blossoms → Unlocks the sealed room gate in the Deep Forest.");
+    say("• 2 Fallen Branches → Wood Bundle (+1 Timber at year-end).");
+    say("• 2 Berry Bushes → Berry Basket (+1 Berries at year-end).");
+    say("• Lost Folk carried beside a Searcher → Reunited (+15 Wanderlight, +1 Hearth Mark & +1 Herb at year-end).");
+    say("This year: " + String(made) + " piece(s) crafted · Use 'catalog formulas' for all 91 formulas or 'guide' for controls.");
+    return;
+});
+command("field-recipes", (_words, state) => {
+    const made = state.planted + state.wood_bundles + state.berry_baskets;
+    say("Board recipes: 3 Acorns → Sapling · 3 Forest Blossoms → Unlock Forest Gate · 2 Fallen Branches → Wood Bundle · 2 Berry Bushes → Berry Basket · Lost Folk + Searcher → Reunited (+15 Wanderlight). Crafted this year: " + String(made) + ".");
+    return;
+}, { hidden: true });
+
+command("harvest-trial", (_words, state) => {
+    set("wood_bundles", state.wood_bundles + 1);
+    set("berry_baskets", state.berry_baskets + 1);
+    set("crafted_total", Number(state.crafted_total) + 2);
+    say("Harvest fixture: credited 1 Wood Bundle and 1 Berry Basket for the year.");
+    return;
+}, { hidden: true });
 
 command("wand", (words, _state) => {
     const b = slice("board");
@@ -90,7 +183,7 @@ command("wand", (words, _state) => {
     if (b.attached.length > 0) {
         return doFling(words);
     }
-    return doLift();
+    return doLift(words);
 });
 
 command("year-end", (_words, state) => {
@@ -408,7 +501,7 @@ command("guide", (_words, state) => {
     const info = WEATHER_INFO[weather] ?? FALLBACK_WEATHER;
     const made = state.planted + state.wood_bundles + state.berry_baskets;
     say("=== Road We Took — Quick Field Guide (press Z for the visual Almanac & Board Map) ===");
-    say("Controls: WASD / Arrows (or ← ↑ ↓ →) move 1 square · Space (Wand) or E/F Lifts & Flings · 1/2/3/4 Fling N/E/S/W · R interacts nearby · G gifts neighbour · I opens Pack.");
+    say("Controls: WASD / Arrows (or ← ↑ ↓ →) move 1 square · Space (Wand) or E/F Lifts & Flings · Q (set-down) drops held pieces in place · 1/2/3/4 Fling N/E/S/W · R interacts nearby · G gifts neighbour · I opens Pack · 'combine' lists recipes.");
     if (b) {
         const lostLeft = b.objects.filter((o) => o.kind === "lost_folk").length;
         const searchers = b.objects.filter((o) => o.kind === "searcher").length;
@@ -461,6 +554,74 @@ hook("board.cell_clicked", (event, state) => {
         }
         if (event.object_id === "graveyard_gate") {
             op({ op: "run_event", event: "road-cover:enter_graveyard" });
+            return true;
+        }
+    }
+    return false;
+});
+
+hook("area.object_verb", (event, state) => {
+    const verb = event.verb.toLowerCase();
+    if (verb === "read") {
+        if (event.object === "signpost_path") {
+            say("Carved into the post: lift a loose neighbouring piece (lift [dir|<name>] or Space), set-down (Q) to drop in place, or fling [north|east|south|west] to slide it. Two acorns open the old north gate (a dead end); three root a sapling. West gate [0, 4] leads to Hearthwood Village; east gate [9, 4] enters the Deep Forest.");
+            return true;
+        }
+        if (event.kind === "signpost") {
+            say("A wooden village signpost marking Hearthwood's lanes: the Wayfinder's Cottage north-west, the Graveyard Path north, and the forest clearing east.");
+            return true;
+        }
+        if (event.kind === "grave" || event.object.indexOf("grave") >= 0) {
+            doGraveyard();
+            return true;
+        }
+        if (event.kind === "shrine" || event.kind === "waystone") {
+            say("An old waystone carved with a Hearthwood mark. Stand beside a Forest Shrine and use 'shrine' (or R) to refill Wanderlight to 60 and set your checkpoint.");
+            return true;
+        }
+        return false;
+    }
+    if (verb === "talk") {
+        if (event.kind === "searcher") {
+            say("The Searcher scans the trees anxiously. Carry a Lost Folk right beside them with 'lift' (or Space) to reunite them (+15 Wanderlight).");
+            return true;
+        }
+        if (event.kind === "lost_folk") {
+            say("The Lost Folk looks relieved to see your lantern, but will not walk alone. Use 'lift' (or Space) beside them and carry them next to a Searcher.");
+            return true;
+        }
+        return false;
+    }
+    if (verb === "pick" || verb === "take" || verb === "grab" || verb === "interact" || verb === "use" || verb === "pray") {
+        if (event.kind === "shrine") {
+            const err = doShrine(state);
+            if (err) say(err);
+            return true;
+        }
+        if (event.object === "wayfinder_cottage") {
+            op({ op: "run_event", event: "road-cover:enter_home" });
+            return true;
+        }
+        if (event.object === "graveyard_gate") {
+            op({ op: "run_event", event: "road-cover:enter_graveyard" });
+            return true;
+        }
+        if (event.kind === "searcher") {
+            say("The Searcher scans the trees anxiously. Carry a Lost Folk right beside them with 'lift' (or Space) to reunite them (+15 Wanderlight).");
+            return true;
+        }
+        if (event.kind === "signpost" && verb === "interact") {
+            say("Carved into the post: lift a loose neighbouring piece (lift [dir|<name>] or Space), set-down (Q) to drop in place, or fling [north|east|south|west] to slide it. West gate [0, 4] leads to Hearthwood Village; east gate [9, 4] enters the Deep Forest.");
+            return true;
+        }
+        const b = slice("board");
+        const piece = b?.objects.find((o) => o.id === event.object);
+        if (b && piece && isLiftable(piece, b.party.x, b.party.y)) {
+            if (b.attached.length > 0) {
+                say("Already carrying " + carriedDescription(b.attached) + "; use 'fling' or 'set-down' first.");
+                return true;
+            }
+            liftPieces([piece]);
             return true;
         }
     }

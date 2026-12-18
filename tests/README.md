@@ -34,6 +34,7 @@ The tests directory holds deterministic `tales play` scripts for the **Road We T
 - `m3-retire.script` — closes year 1, retires early from the village, and inspects the carved graveyard record and post-end Almanac.
 - `m3-full-career.script` — calls `terrain` and `weather` before each year-end, covering all six terrain families, all four weather states and the finale.
 - `m4-human-controls.script` — exercises the human-friendly digital board controls: `guide` readout, smart `wand` lift/fling to rescue a Lost Folk and craft a 3-acorn Sapling in One Clearing, `year-end` into Hearthwood Village, `here` and `gift-near` beside Rowan, and `here` to enter, upgrade and leave the Wayfinder's Cottage.
+- `m4-playtest-fixes.script` & `m4-playtest-fixes-refusal.script` — verify targeted `lift <dir|name>` (including refusal on non-liftable objects like `lantern_path` without lifting another piece), `set-down` (`Q`) in place, `combine` recipe summary, `read`/`pick`/`interact` via `area.object_verb`, room-scoped Deep Forest crafting (no off-screen auto-craft on entry), and zero `move_actor` refusal spam.
 
 Run:
 

@@ -39,23 +39,6 @@ seed 1
   deep_forest is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":9}.
   turns is now 9.
-  road-cover: {"op":"destroy_object","id":"fallen_branch_2"}.
-  Removed fallen_branch_2 (fallen_branch) from [20, 2].
-  road-cover: {"op":"destroy_object","id":"fallen_branch_3"}.
-  Removed fallen_branch_3 (fallen_branch) from [21, 2].
-  road-cover: {"op":"spawn_object","id":"wood_bundle_1","kind":"wood_bundle","name":"Wood Bundle","at":[20,2],"blocking":true,"movable":true,"tags":["wood","bundle","liftable"],"sprite":"road-art:prop_wood_bundle"}.
-  Spawned wood_bundle_1 (wood_bundle) at [20, 2].
-  road-cover: wood_bundles is now 1.
-  Two fallen branches are bound into a Wood Bundle.
-  road-cover: {"op":"destroy_object","id":"berry_bush_2"}.
-  Removed berry_bush_2 (berry_bush) from [16, 9].
-  road-cover: {"op":"destroy_object","id":"berry_bush_3"}.
-  Removed berry_bush_3 (berry_bush) from [16, 10].
-  road-cover: {"op":"spawn_object","id":"berry_basket_1","kind":"berry_basket","name":"Berry Basket","at":[16,9],"blocking":true,"movable":true,"tags":["berry","basket","food","liftable"],"sprite":"road-art:prop_berry_basket"}.
-  Spawned berry_basket_1 (berry_basket) at [16, 9].
-  road-cover: berry_baskets is now 1.
-  Two berry bushes are gathered into a Berry Basket.
-  road-cover: crafted_total is now 2.
 > west
   The party moves to [4, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":10}.
@@ -199,6 +182,13 @@ seed 1
   [Almanac] The Wayfinder's Almanac: This book fills as you walk: places you enter, people you befriend, charms you collect, trophies you earn, shrines you warm and roads you lay down are written here. Use codex <title> or journal to read it.
   [Almanac] Shrine Checkpoints: A warmed forest shrine is a checkpoint for that year. If your Wanderlight fails, you return to the last shrine with Wanderlight restored, carrying cleared and the weather reapplied, at a cost of one Hearth Mark. Without a current shrine, the road returns you to Hearthwood Village.
   [Almanac] Neighbour Awards: Fifty-seven awards wait as neighbours grow from level 1 to level 9: seven keepsakes, thirteen resource gifts, twelve charms, seven trophies, twelve relationship deepenings and six cottage improvements. Use awards to inspect them and claim <award> to collect one. The HUD shows how many are available.
+> harvest-trial
+  road-cover: wood_bundles is now 1.
+  road-cover: berry_baskets is now 1.
+  road-cover: crafted_total is now 2.
+  Harvest fixture: credited 1 Wood Bundle and 1 Berry Basket for the year.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":25}.
+  turns is now 25.
 > year-end
   road-cover: career_reunited is now 1.
   road-cover: career_made is now 2.
@@ -216,7 +206,7 @@ seed 1
   road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:herbs","amount":"1","to":"self"}}.
   Received 1 Herbs.
   The storehouse gains 1 Timber, 1 Berries, 1 Herbs.
-  Year 1 in Hearthwood closes: 1 neighbour reunited, 2 piece(s) made, 24 turns taken.
+  Year 1 in Hearthwood closes: 1 neighbour reunited, 2 piece(s) made, 25 turns taken.
   The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.
   road-cover: {"op":"record_history","category":"weather","title":"Cold Snap Kindling","text":"The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead."}.
   [Monday, January 1, 1 09:21] Cold Snap Kindling: The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.
@@ -247,12 +237,12 @@ seed 1
   Wayfinder regains 25 wanderlight (103).
   The new year begins with 103 Wanderlight: the village's 60-point reserve plus half of your unspent 39. The year's weather effects add 4 more.
   The year turns. Year 2 opens in Hearthwood Village. The Deep Forest turns to Hearthwood.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":25}.
-  turns is now 25.
-> talk Rowan
-  Rowan leans on a seed-staff. “Half of growing is knowing when to let a thing rest. The other half is rain.”
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":26}.
   turns is now 26.
+> talk Rowan
+  Rowan leans on a seed-staff. “Half of growing is knowing when to let a thing rest. The other half is rain.”
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":27}.
+  turns is now 27.
 > gift rowan
   road-cover: {"op":"apply","do":{"op":"take_currency","currency":"road-rules:hearth_mark","amount":"1"}}.
   Paid 1 Hearth Mark.
@@ -277,20 +267,20 @@ seed 1
   road-cover: ui_bonds is now 1.
   road-cover: ui_charms is now 2.
   road-cover: ui_trophies is now 2.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":27}.
-  turns is now 27.
-> talk Rowan
-  Rowan counts the year’s saplings on his fingers. “A good row,” he says. “A good year.”
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":28}.
   turns is now 28.
-> north
-  The party moves to [8, 3], facing north.
+> talk Rowan
+  Rowan counts the year’s saplings on his fingers. “A good row,” he says. “A good year.”
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":29}.
   turns is now 29.
-> talk Elowen
-  Elowen works at a loom on the green. “Every thread needs a neighbour to hold its other end. That is the whole craft.”
+> north
+  The party moves to [8, 3], facing north.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":30}.
   turns is now 30.
+> talk Elowen
+  Elowen works at a loom on the green. “Every thread needs a neighbour to hold its other end. That is the whole craft.”
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":31}.
+  turns is now 31.
 > gift elowen
   road-cover: {"op":"apply","do":{"op":"take_currency","currency":"road-rules:hearth_mark","amount":"1"}}.
   Paid 1 Hearth Mark.
@@ -315,36 +305,36 @@ seed 1
   road-cover: ui_bonds is now 2.
   road-cover: ui_charms is now 3.
   road-cover: ui_trophies is now 3.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":31}.
-  turns is now 31.
-> talk Elowen
-  Elowen has woven a long teal banner for the year’s end. “For the ones who came back,” she says.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":32}.
   turns is now 32.
-> south
-  The party moves to [8, 4], facing south.
+> talk Elowen
+  Elowen has woven a long teal banner for the year’s end. “For the ones who came back,” she says.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":33}.
   turns is now 33.
-> west
-  The party moves to [7, 4], facing west.
+> south
+  The party moves to [8, 4], facing south.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":34}.
   turns is now 34.
 > west
-  The party moves to [6, 4], facing west.
+  The party moves to [7, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":35}.
   turns is now 35.
 > west
-  The party moves to [5, 4], facing west.
+  The party moves to [6, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":36}.
   turns is now 36.
 > west
-  The party moves to [4, 4], facing west.
+  The party moves to [5, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":37}.
   turns is now 37.
-> talk Hearthkeeper Marlow
-  Hearthkeeper Marlow looks up from the well. “The forest is letting its flowers wander again. Bring our people home, Wayfinder, and the green will keep a lantern lit for you.”
+> west
+  The party moves to [4, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":38}.
   turns is now 38.
+> talk Hearthkeeper Marlow
+  Hearthkeeper Marlow looks up from the well. “The forest is letting its flowers wander again. Bring our people home, Wayfinder, and the green will keep a lantern lit for you.”
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":39}.
+  turns is now 39.
 > gift marlow
   road-cover: {"op":"apply","do":{"op":"take_currency","currency":"road-rules:hearth_mark","amount":"1"}}.
   Paid 1 Hearth Mark.
@@ -363,16 +353,16 @@ seed 1
   trophies_owned is now 4.
   road-cover: ui_bonds is now 3.
   road-cover: ui_trophies is now 4.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":39}.
-  turns is now 39.
-> talk Hearthkeeper Marlow
-  Marlow has set a lantern on every windowsill. “A year turns easier when someone remembers the way back.”
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":40}.
   turns is now 40.
-> talk Tansy
-  Tansy dusts flour from her sleeves. “You look like someone who has been walking since dawn. The rolls are still warm.”
+> talk Hearthkeeper Marlow
+  Marlow has set a lantern on every windowsill. “A year turns easier when someone remembers the way back.”
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":41}.
   turns is now 41.
+> talk Tansy
+  Tansy dusts flour from her sleeves. “You look like someone who has been walking since dawn. The rolls are still warm.”
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":42}.
+  turns is now 42.
 > gift tansy
   road-cover: {"op":"apply","do":{"op":"take_currency","currency":"road-rules:hearth_mark","amount":"1"}}.
   Paid 1 Hearth Mark.
@@ -397,24 +387,24 @@ seed 1
   road-cover: ui_bonds is now 4.
   road-cover: ui_charms is now 4.
   road-cover: ui_trophies is now 5.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":42}.
-  turns is now 42.
-> talk Tansy
-  Tansy has baked a ring of seed-bread for the green. “One for every neighbour still on the path,” she says.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":43}.
   turns is now 43.
-> west
-  The party moves to [3, 4], facing west.
+> talk Tansy
+  Tansy has baked a ring of seed-bread for the green. “One for every neighbour still on the path,” she says.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":44}.
   turns is now 44.
 > west
-  The party moves to [2, 4], facing west.
+  The party moves to [3, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":45}.
   turns is now 45.
-> talk Bram
-  Bram taps a barrel stave into place. “The forest gives wood; the green gives it a use. Bring us back a story.”
+> west
+  The party moves to [2, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":46}.
   turns is now 46.
+> talk Bram
+  Bram taps a barrel stave into place. “The forest gives wood; the green gives it a use. Bring us back a story.”
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":47}.
+  turns is now 47.
 > gift bram
   road-cover: {"op":"apply","do":{"op":"take_currency","currency":"road-rules:hearth_mark","amount":"1"}}.
   Paid 1 Hearth Mark.
@@ -439,16 +429,16 @@ seed 1
   road-cover: ui_bonds is now 5.
   road-cover: ui_charms is now 5.
   road-cover: ui_trophies is now 6.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":47}.
-  turns is now 47.
-> talk Bram
-  Bram has mended the green’s benches and gate. “A year of honest woodwork,” he says, wiping his hands.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":48}.
   turns is now 48.
-> talk Juniper
-  Juniper sorts leaves into little paper bundles. “The forest is a hundred small remedies if you know where to look.”
+> talk Bram
+  Bram has mended the green’s benches and gate. “A year of honest woodwork,” he says, wiping his hands.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":49}.
   turns is now 49.
+> talk Juniper
+  Juniper sorts leaves into little paper bundles. “The forest is a hundred small remedies if you know where to look.”
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":50}.
+  turns is now 50.
 > gift juniper
   road-cover: {"op":"apply","do":{"op":"take_currency","currency":"road-rules:hearth_mark","amount":"1"}}.
   Paid 1 Hearth Mark.
@@ -473,11 +463,11 @@ seed 1
   road-cover: ui_bonds is now 6.
   road-cover: ui_charms is now 6.
   road-cover: ui_trophies is now 7.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":50}.
-  turns is now 50.
-> talk Juniper
-  Juniper hangs a wreath of herbs over the well. “Let the new year smell of growing things,” she says.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":51}.
   turns is now 51.
+> talk Juniper
+  Juniper hangs a wreath of herbs over the well. “Let the new year smell of growing things,” she says.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":52}.
+  turns is now 52.
 > friends
   Hearthwood bonds — Marlow 1 · Tansy 1 · Bram 1 · Elowen 1 · Rowan 1 · Juniper 1

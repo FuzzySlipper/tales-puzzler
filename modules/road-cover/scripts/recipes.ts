@@ -73,6 +73,15 @@ function applyFormulas(state: State): boolean {
             if (!anchor) {
                 return false;
             }
+            if (b.area.indexOf("deep_forest") >= 0) {
+                const partyRx = Math.floor(b.party.x / 9);
+                const partyRy = Math.floor(b.party.y / 7);
+                const anchorRx = Math.floor(anchor.x / 9);
+                const anchorRy = Math.floor(anchor.y / 7);
+                if (anchorRx !== partyRx || anchorRy !== partyRy) {
+                    continue;
+                }
+            }
             const consume: string[] = group.ids.slice(0, primary.min);
             let valid = true;
             for (let index = 1; index < formula.ingredients.length; index += 1) {

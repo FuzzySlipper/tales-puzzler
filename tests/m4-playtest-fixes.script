@@ -1,0 +1,37 @@
+combine
+lift west
+east
+set-down
+lift lost_folk_west
+west
+west
+east
+east
+pick acorn_south
+set-down
+north
+east
+read signpost_path
+west
+north
+north
+east
+east
+south
+east
+east
+west
+west
+west
+north
+interact shrine
+south
+east
+east
+east
+east
+east
+north
+east
+east
+survey

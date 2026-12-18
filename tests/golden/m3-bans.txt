@@ -49,23 +49,6 @@ seed 1
   deep_forest is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":10}.
   turns is now 10.
-  road-cover: {"op":"destroy_object","id":"fallen_branch_2"}.
-  Removed fallen_branch_2 (fallen_branch) from [20, 2].
-  road-cover: {"op":"destroy_object","id":"fallen_branch_3"}.
-  Removed fallen_branch_3 (fallen_branch) from [21, 2].
-  road-cover: {"op":"spawn_object","id":"wood_bundle_1","kind":"wood_bundle","name":"Wood Bundle","at":[20,2],"blocking":true,"movable":true,"tags":["wood","bundle","liftable"],"sprite":"road-art:prop_wood_bundle"}.
-  Spawned wood_bundle_1 (wood_bundle) at [20, 2].
-  road-cover: wood_bundles is now 1.
-  Two fallen branches are bound into a Wood Bundle.
-  road-cover: {"op":"destroy_object","id":"berry_bush_2"}.
-  Removed berry_bush_2 (berry_bush) from [16, 9].
-  road-cover: {"op":"destroy_object","id":"berry_bush_3"}.
-  Removed berry_bush_3 (berry_bush) from [16, 10].
-  road-cover: {"op":"spawn_object","id":"berry_basket_1","kind":"berry_basket","name":"Berry Basket","at":[16,9],"blocking":true,"movable":true,"tags":["berry","basket","food","liftable"],"sprite":"road-art:prop_berry_basket"}.
-  Spawned berry_basket_1 (berry_basket) at [16, 9].
-  road-cover: berry_baskets is now 1.
-  Two berry bushes are gathered into a Berry Basket.
-  road-cover: crafted_total is now 2.
 > look
   Deep Forest [5, 4], facing north. north: open; east: open; south: open; west: open; Objects: Lost Folk (look).
 > journal
@@ -100,7 +83,7 @@ seed 1
 14                              
 Legend: @=Party at [5, 4] facing north | #=Hedge (blocked) | f=Forest Floor | g=Old Gate |  =Unexplored fog
 > survey
-  Survey — road-cover:deep_forest_year_1: objects acorn 3, berry_basket 1, berry_bush 1, fallen_branch 1, flower 3, lost_folk 4, sapling 3, searcher 2, shrine 1, wood_bundle 1; actors Forager Mossling 1, Mossling 1.
+  Survey — road-cover:deep_forest_year_1: objects acorn 3, berry_bush 3, fallen_branch 3, flower 3, lost_folk 4, sapling 3, searcher 2, shrine 1; actors Forager Mossling 1, Mossling 1.
 > journal
   Road We Took — Deep Forest [5, 4] facing north (day 0, 9 steps)
   Party: Wayfinder (Wayfinder 1, wanderlight 60/400, Cold Snap)

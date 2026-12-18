@@ -211,7 +211,7 @@
                   },
                   {
                     "kind": "text",
-                    "text": "• Wand Lift / Fling: Press Space (Wand) or E (Lift) to pick up ALL orthogonally adjacent loose pieces. Carried pieces stay locked on the side they were lifted from and move with you. Press Space or F to slide them along their held sides, or press 1 / 2 / 3 / 4 to fling North / East / South / West."
+                    "text": "• Wand Lift / Set Down / Fling: Press Space (Wand) or E (Lift) to pick up adjacent loose pieces (or run 'lift <dir|name>' to pick just one). Press Q ('set-down') to set carried pieces down in place so you can walk around and re-lift from another side. Press Space or F to fling them along their held sides, or 1 / 2 / 3 / 4 to fling North / East / South / West."
                   },
                   {
                     "kind": "text",
@@ -277,6 +277,10 @@
                   {
                     "kind": "actions",
                     "actions": [
+                      {
+                        "label": "Set Down (Q)",
+                        "command": "set-down"
+                      },
                       {
                         "label": "Fling (Held Side)",
                         "command": "fling"

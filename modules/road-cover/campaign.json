@@ -50,6 +50,14 @@
         "description": "Slides carried pieces along the sides they were lifted from until blocked."
       },
       {
+        "id": "wand_set_down",
+        "category": "Wand & Board",
+        "label": "Set down carried pieces",
+        "default_key": "KeyQ",
+        "command": "set-down",
+        "description": "Sets carried pieces down right where they sit without flinging them into a wall."
+      },
+      {
         "id": "fling_north",
         "category": "Wand & Board",
         "label": "Fling North",

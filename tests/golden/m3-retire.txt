@@ -39,23 +39,6 @@ seed 1
   deep_forest is now 1.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":9}.
   turns is now 9.
-  road-cover: {"op":"destroy_object","id":"fallen_branch_2"}.
-  Removed fallen_branch_2 (fallen_branch) from [20, 2].
-  road-cover: {"op":"destroy_object","id":"fallen_branch_3"}.
-  Removed fallen_branch_3 (fallen_branch) from [21, 2].
-  road-cover: {"op":"spawn_object","id":"wood_bundle_1","kind":"wood_bundle","name":"Wood Bundle","at":[20,2],"blocking":true,"movable":true,"tags":["wood","bundle","liftable"],"sprite":"road-art:prop_wood_bundle"}.
-  Spawned wood_bundle_1 (wood_bundle) at [20, 2].
-  road-cover: wood_bundles is now 1.
-  Two fallen branches are bound into a Wood Bundle.
-  road-cover: {"op":"destroy_object","id":"berry_bush_2"}.
-  Removed berry_bush_2 (berry_bush) from [16, 9].
-  road-cover: {"op":"destroy_object","id":"berry_bush_3"}.
-  Removed berry_bush_3 (berry_bush) from [16, 10].
-  road-cover: {"op":"spawn_object","id":"berry_basket_1","kind":"berry_basket","name":"Berry Basket","at":[16,9],"blocking":true,"movable":true,"tags":["berry","basket","food","liftable"],"sprite":"road-art:prop_berry_basket"}.
-  Spawned berry_basket_1 (berry_basket) at [16, 9].
-  road-cover: berry_baskets is now 1.
-  Two berry bushes are gathered into a Berry Basket.
-  road-cover: crafted_total is now 2.
 > west
   The party moves to [4, 4], facing west.
   road-cover: {"op":"set_variable","variable":"road-cover:turns","value":10}.
@@ -199,6 +182,13 @@ seed 1
   [Almanac] The Wayfinder's Almanac: This book fills as you walk: places you enter, people you befriend, charms you collect, trophies you earn, shrines you warm and roads you lay down are written here. Use codex <title> or journal to read it.
   [Almanac] Shrine Checkpoints: A warmed forest shrine is a checkpoint for that year. If your Wanderlight fails, you return to the last shrine with Wanderlight restored, carrying cleared and the weather reapplied, at a cost of one Hearth Mark. Without a current shrine, the road returns you to Hearthwood Village.
   [Almanac] Neighbour Awards: Fifty-seven awards wait as neighbours grow from level 1 to level 9: seven keepsakes, thirteen resource gifts, twelve charms, seven trophies, twelve relationship deepenings and six cottage improvements. Use awards to inspect them and claim <award> to collect one. The HUD shows how many are available.
+> harvest-trial
+  road-cover: wood_bundles is now 1.
+  road-cover: berry_baskets is now 1.
+  road-cover: crafted_total is now 2.
+  Harvest fixture: credited 1 Wood Bundle and 1 Berry Basket for the year.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":25}.
+  turns is now 25.
 > year-end
   road-cover: career_reunited is now 1.
   road-cover: career_made is now 2.
@@ -216,7 +206,7 @@ seed 1
   road-cover: {"op":"apply","do":{"op":"give_currency","currency":"road-rules:herbs","amount":"1","to":"self"}}.
   Received 1 Herbs.
   The storehouse gains 1 Timber, 1 Berries, 1 Herbs.
-  Year 1 in Hearthwood closes: 1 neighbour reunited, 2 piece(s) made, 24 turns taken.
+  Year 1 in Hearthwood closes: 1 neighbour reunited, 2 piece(s) made, 25 turns taken.
   The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.
   road-cover: {"op":"record_history","category":"weather","title":"Cold Snap Kindling","text":"The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead."}.
   [Monday, January 1, 1 09:21] Cold Snap Kindling: The Cold Snap leaves dry kindling stacked by the door. Some warmth stays for the year ahead.
@@ -247,8 +237,8 @@ seed 1
   Wayfinder regains 25 wanderlight (103).
   The new year begins with 103 Wanderlight: the village's 60-point reserve plus half of your unspent 39. The year's weather effects add 4 more.
   The year turns. Year 2 opens in Hearthwood Village. The Deep Forest turns to Hearthwood.
-  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":25}.
-  turns is now 25.
+  road-cover: {"op":"set_variable","variable":"road-cover:turns","value":26}.
+  turns is now 26.
 > retire
   road-cover: {"op":"set_variable","variable":"road-cover:retired","value":1}.
   retired is now 1.
@@ -262,7 +252,7 @@ seed 1
   Road We Took — Hearthwood Village [8, 4] facing west (day 0, 21 steps) [ENDED]
   Party: Wayfinder (Wayfinder 1, wanderlight 103/400, Cold Snap)
   Wealth: Hearth Mark 7 | Timber 1 | Berries 1 | Herbs 1
-  Status: Year=2 | Weather=Cold Snap | Reunited=0 | Turns=25 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1 | Falls=0 | Terrain=Hearthwood | Carrying=nothing
+  Status: Year=2 | Weather=Cold Snap | Reunited=0 | Turns=26 | Planted=0 | Bonds=0 | Charms=1 | Trophies=1 | Falls=0 | Terrain=Hearthwood | Carrying=nothing
   Active Quests:
   - [ACTIVE] The First Clearing: The road begins in Hearthwood. Read the land, gather what belongs together, and bring the lost folk home.
   History (1):

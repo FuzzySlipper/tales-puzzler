@@ -1,0 +1,10 @@
+seed 1
+  The party is in One Clearing at [4, 6], facing north.
+> set-down
+  Can't: carrying nothing to set down.
+> lift lantern_path
+  Can't: Lantern cannot be lifted.
+> lift north
+  Can't: Lantern cannot be lifted.
+> lift banana
+  Can't: no adjacent piece matches 'banana' — stand beside it and use lift [north|east|south|west|<name>].

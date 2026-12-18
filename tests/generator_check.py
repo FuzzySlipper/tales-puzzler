@@ -193,12 +193,19 @@ def main() -> int:
             return 1
         for kind in ("fallen_branch", "berry_bush"):
             cells = [tuple(o["at"]) for o in area["objects"] if o["kind"] == kind]
-            if not any(
+            if any(
                 abs(a[0] - b[0]) + abs(a[1] - b[1]) == 1
                 for i, a in enumerate(cells)
                 for b in cells[i + 1:]
             ):
-                print(f"seed {seed}: no adjacent {kind} pair for the recipe", file=sys.stderr)
+                print(f"seed {seed}: pre-merged adjacent {kind} pair would auto-craft off-screen", file=sys.stderr)
+                return 1
+            if not any(
+                abs(a[0] - b[0]) + abs(a[1] - b[1]) == 2
+                for i, a in enumerate(cells)
+                for b in cells[i + 1:]
+            ):
+                print(f"seed {seed}: no nearby {kind} pair (distance 2) for the recipe", file=sys.stderr)
                 return 1
     print("ok forest_world generates 8 playable seeds (6 rooms, open-door keys and reachable exits), deterministic")
     return 0

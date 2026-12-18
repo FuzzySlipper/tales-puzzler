@@ -142,6 +142,7 @@ def main() -> int:
         "wand_toggle",
         "wand_lift",
         "wand_fling",
+        "wand_set_down",
         "fling_north",
         "fling_east",
         "fling_south",

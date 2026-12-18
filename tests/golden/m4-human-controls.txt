@@ -2,7 +2,7 @@ seed 1
   The party is in One Clearing at [4, 6], facing north.
 > guide
   === Road We Took — Quick Field Guide (press Z for the visual Almanac & Board Map) ===
-  Controls: WASD / Arrows (or ← ↑ ↓ →) move 1 square · Space (Wand) or E/F Lifts & Flings · 1/2/3/4 Fling N/E/S/W · R interacts nearby · G gifts neighbour · I opens Pack.
+  Controls: WASD / Arrows (or ← ↑ ↓ →) move 1 square · Space (Wand) or E/F Lifts & Flings · Q (set-down) drops held pieces in place · 1/2/3/4 Fling N/E/S/W · R interacts nearby · G gifts neighbour · I opens Pack · 'combine' lists recipes.
   Current Board (One Clearing): Lift & Fling 3 Acorns together to root a Sapling, carry Lost Folk beside the Searcher (1 lost left here), then step East [9,4] → Deep Forest (or West [0,4] → Village).
   Adjacent to you [4, 6]: Lantern (N), Lost Folk (W, liftable) · Carrying: nothing.
   Recipes: 3 Acorns → Sapling · 3 Blossoms → Unlock Forest Gate · 2 Branches → Wood Bundle · 2 Berry Bushes → Berry Basket · Lost Folk + Searcher → Reunited (+15 Wanderlight). Craft at least 1 piece before ending the year.

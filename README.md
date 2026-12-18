@@ -31,7 +31,7 @@ The P0 Hearthwood art is generated from its own source scripts and wired into th
 - **Almanac and summary** — six new Almanac entries unlock as the forest, shrine, charm and village are discovered; `year-end` reports neighbours reunited, pieces made and turns taken.
 - **P1/M2 art** — wood bundle, berry basket, well, bench, cottage and Hearth Charm sprites in `modules/road-art/`; the review board is [road_p1_style_board.png](modules/road-art/source/generated/road_p1_style_board.png).
 
-The generator is checked across eight seeds for rooms, budgets, pre-lock keys, reachable exits, recipe pairs, shrine checkpoint entries and deterministic output. **Thirty** seeded golden transcripts, six save/load round trips (including generated areas, the 3×3 content world, formula-mutated object state, mid-career, neighbour progression and award claims), forest and 3×3 generator checks, terrain/audio, weather/energy, the M3.8 catalog/world/formula/effect checks, the M3.9 29/29 literal-behavior proofs, the M3.10 neighbour, 57-award and SFX checks, the M4 extension-examples check and the release-packaging/clean-install check pass under `bash scripts/check.sh`.
+The generator is checked across eight seeds for rooms, budgets, pre-lock keys, reachable exits, recipe pairs, shrine checkpoint entries and deterministic output. **Thirty-two** seeded golden transcripts, six save/load round trips (including generated areas, the 3×3 content world, formula-mutated object state, mid-career, neighbour progression and award claims), forest and 3×3 generator checks, terrain/audio, weather/energy, the M3.8 catalog/world/formula/effect checks, the M3.9 29/29 literal-behavior proofs, the M3.10 neighbour, 57-award and SFX checks, the M4 extension-examples check and the release-packaging/clean-install check pass under `bash scripts/check.sh`.
 
 **Runtime generation is restored.** The clearing's east gate generates the **Deep Forest** through `forest_world`; script commands and hooks survive the generated area via the `#11802` fix, and the workspace is pinned to `4a4ffab5`. The eight-seed generator check still runs the generator directly.
 
@@ -154,7 +154,7 @@ tales-puzzler/
     road-rules/                  Wayfinder/Wanderlight, cold/laden, Hearth Charm and slot
     road-art/                    P0 tiles/props/figures, P1/M2 sprites, generators, proofs
     road-cover/                  One Clearing, generated Deep Forest, Hearthwood Village, script
-  tests/                         thirty golden transcripts + save/load + generator checks
+  tests/                         thirty-two golden transcripts + save/load + generator checks
   scripts/check.sh               validate, build, run transcripts + save/load + generation
   local/                         git-ignored Road Not Taken reference copy; never shipped
 ```

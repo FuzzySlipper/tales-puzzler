@@ -75,7 +75,7 @@ def main() -> int:
             "north\nnorth\nnorth\neast\neast\neast\nsouth\neast\neast\n"
         )
         resume_forest.write_text("west\nwest\nwest\nnorth\nshrine\njournal\n")
-        resume_career.write_text("year-end\njournal\n")
+        resume_career.write_text("harvest-trial\nyear-end\njournal\n")
         enter_content.write_text("content-world\nlook\nsurvey\n")
         resume_content.write_text("look\nsurvey\n")
 
@@ -109,8 +109,7 @@ def main() -> int:
             print(f"  {line}", file=sys.stderr)
         return 1
     forest_required = [
-        "Two fallen branches are bound into a Wood Bundle.",
-        "Two berry bushes are gathered into a Berry Basket.",
+        "The party is in Deep Forest at [5, 4], facing north.",
         "The shrine warms your Wanderlight. A Hearth Charm settles into your pack",
         "Road We Took — Deep Forest [2, 3] facing north",
         "wanderlight 60/400, Cold Snap",
@@ -123,12 +122,19 @@ def main() -> int:
         for line in missing:
             print(f"  {line}", file=sys.stderr)
         return 1
+    for forbidden in (
+        "Two fallen branches are bound into a Wood Bundle.",
+        "Two berry bushes are gathered into a Berry Basket.",
+    ):
+        if forbidden in entered:
+            print(f"forest save/load check saw unexpected off-screen auto-craft on entry: {forbidden}", file=sys.stderr)
+            return 1
     career_required = [
         "Year 2 in Hearthwood closes",
         "The year turns. Year 3 opens in Hearthwood Village.",
         "The weather turns to Still Air.",
         "Road We Took — Hearthwood Village [8, 4] facing west",
-        "Status: Year=3 | Weather=Still Air | Reunited=0 | Turns=36 | Planted=0",
+        "Status: Year=3 | Weather=Still Air | Reunited=0 | Turns=37 | Planted=0",
         "wanderlight 114/400, Still Air",
     ]
     missing = [line for line in career_required if line not in career_resumed]

@@ -158,7 +158,7 @@
           "max": "1",
           "cost": "1",
           "weight": "1",
-          "where": "cell.distance.fallen_branch == 1 and cell.reachable.entry == 1"
+          "where": "cell.distance.fallen_branch == 2 and cell.reachable.entry == 1 and cell.x % 9 >= 2 and cell.x % 9 <= 7 and cell.y % 7 >= 2 and cell.y % 7 <= 5"
         },
         {
           "feature": "berry_bush",
@@ -166,7 +166,7 @@
           "max": "1",
           "cost": "1",
           "weight": "1",
-          "where": "cell.distance.berry_bush == 1 and cell.reachable.entry == 1"
+          "where": "cell.distance.berry_bush == 2 and cell.reachable.entry == 1 and cell.x % 9 >= 2 and cell.x % 9 <= 7 and cell.y % 7 >= 2 and cell.y % 7 <= 5"
         }
       ]
     }
@@ -235,7 +235,7 @@
           "liftable",
           "key"
         ],
-        "description": "A pale blossom that hums faintly when its kin are near.",
+        "description": "A pale Forest Blossom that hums faintly when its kin are near. Lift and bring three blossoms together to unlock the sealed forest gate.",
         "sprite": "road-art:prop_flower"
       },
       "acorn": {
@@ -262,7 +262,7 @@
           "liftable"
         ],
         "facing": "south",
-        "description": "Someone who took a wrong turn when the light was low.",
+        "description": "Someone who took a wrong turn when the light was low. They are not a speaking actor; use 'lift' (or Space) beside them and carry them next to a Searcher.",
         "sprite": "road-art:lost_folk_stills"
       },
       "searcher": {
@@ -275,7 +275,7 @@
           "searcher"
         ],
         "facing": "south",
-        "description": "A neighbour who knows these paths by heart.",
+        "description": "A neighbour searching the woods. Carry a Lost Folk right beside them with 'lift' (or Space) to reunite them (+15 Wanderlight).",
         "sprite": "road-art:searcher_stills"
       },
       "shrine": {
@@ -287,7 +287,7 @@
           "shrine",
           "stone"
         ],
-        "description": "An old waystone where a traveller might leave an offering.",
+        "description": "An old forest shrine. Stand beside it and use 'shrine' (or R) to warm Wanderlight to 60 and set your checkpoint.",
         "sprite": "road-art:prop_waystone"
       },
       "sapling": {
